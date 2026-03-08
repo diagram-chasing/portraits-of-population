@@ -1,0 +1,910 @@
+{
+  "source_pdf": "pdfs/29233_1981_POR.pdf",
+  "total_figures": 50,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.709,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is an adaptation from the Sarnath Lion Capital of Ashoka, representing the national symbol.",
+      "tags": [
+        "State Emblem",
+        "India",
+        "National Symbol"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 3,
+      "figure_index": 1,
+      "filename": "page_0003_fig_01.png",
+      "confidence": 0.977,
+      "caption": "JAHHU AND KASHMI ADMINISTRATIVE DIVISIONS 1981 \u00b0ADAA HIMACHAL PRADESH AB STATE CAPITAL OTAHOT ANALASLE D1STRrT. BOUNDARES TEHSIL STATE KLOWETRES DISTRICT 502! 00 150 TEHL T 7Eant f Grwith7 \u4e2d 81 38",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0003_fig_01.webp",
+      "title": "Administrative Divisions of Jammu and Kashmir, 1981",
+      "description": "A map of Jammu and Kashmir showing the administrative divisions in 1981, including international, state, district, and tehsil boundaries.",
+      "tags": [
+        "Jammu and Kashmir",
+        "administrative divisions",
+        "map",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 21,
+      "figure_index": 1,
+      "filename": "page_0021_fig_01.png",
+      "confidence": 0.792,
+      "caption": "181061 18-1161 141961 191561 15-16111261 161761 17-1161 1--1061 (01) +179.87 +177.00 +176.43 +227.44 +-249.75 +214.21 +196.22 \u2190114.70 -130.00 +186.91 +172.55 +-135.93 176.84 -121.97 +-119.78 +29.69 +23.58 +31.78 -24.27 +32.37 +32.91 +30.16 +39.16 +31.27 +26.68 +28.62 +25.52 +36.51 +30.82 +27.51 Percentage of decudal variation of population from 1901 to 1981\u2014\u2014State&districts +29.65 --29.06 +26.85 28.21 +25.76 +30.61 26.34 +18.50 +19.05 +30.38 +31.61 +31.74 +41.25 +26.73 +10.52 +9.44 +10.84 +12.62 +12.66 -9.09 +9.09 +7.66 +7.66 +14.18 9.32 +7.75 +9.28 3.52 () +10.84 +4.78 Percentage decadal variation +10.42 +12.15 12.15 +14.44 +14.49 9.99 +9.99 00'8-- +8.30 16.52 +10.28 +8.40 \u534110.23 -3.40 +5.01 STATEMENTII.4 +10.36 +5.79 -5.79 +13.99 14.03 +10.61 -10.61 -1-5.33 -7.38 -8.62 + 10.27 +15.03 +10.79 +10.17 6 -\u219110.14 +9.62 9.62 +14.60 +14.64 -11.47 +11.47 +4.78 4.78 +13.68 +6.37 +4.64 +10.9 +5.52 +8.25 +5.75 +5.74 +5.74 --9.10 +9.08 +10.58 -10.58 +1.31 +0.87 +4.45 \u00f71.59 \u00f72.26 +7.22 5.13  7.16 '+ -10.77 10.75 12.40 12.40 12.45 -+12.45 +8.10 -7.54 -1.60 -4.24 08.6 2 Jammu&Kashmir Leh (Ladakh) State/District Anantnag Udhampur Pulwama Srinagar Badgam Baramula Kupwara Kargil. Rajauri. Kathua Doda Jammu Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0021_fig_01.webp",
+      "title": "Decadal Population Variation in Jammu & Kashmir (1901-1981)",
+      "description": "Table showing the percentage decadal variation of population in various districts of Jammu & Kashmir from 1901 to 1981.",
+      "tags": [
+        "population data",
+        "decadal variation",
+        "Jammu & Kashmir",
+        "census data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 23,
+      "figure_index": 1,
+      "filename": "page_0023_fig_01.png",
+      "confidence": 0.969,
+      "caption": "POPULATION GROWTH I9OI-8I 260 250- 240- 230- 220- PERCENTAGE INCREASE 190I-81 210 200- 190- 180 170- 160 150- 140- 130 120- 110- 100- Anantnog Pulwama Srinogar Bodgam Baramula Kupwara Kargil (Lodakh) DpoO Udhampur Kathua Jommu Rojauri Punch Leh 14(a)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0023_fig_01.webp",
+      "title": "Population Growth in Jammu and Kashmir, 1901-1981",
+      "description": "A bar chart showing the percentage increase in population for various districts in Jammu and Kashmir between 1901 and 1981.",
+      "tags": [
+        "population growth",
+        "Jammu and Kashmir",
+        "districts",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 25,
+      "figure_index": 1,
+      "filename": "page_0025_fig_01.png",
+      "confidence": 0.93,
+      "caption": "Occupied 1residential houses, ssinD persous Oecupiedresidential Houscholds houses State/District Average Total Average Joaqtariu size of a persons household (excluding houseless popula- tion)per occupied residential house 1 2 3 4 5 Jammu&Kashmir 819,172 7.30 939,865 6.37 Anantnag 75,470 8.69 97,884 6.71 Pulwama 47,533 8.50 58,385 6.92 Srinagar 78,623 9.00 103,219 6.86 Badgam 44,274 8.29 54,504 6.74 Baramula 77,658 8.63 96,504 6.94 Kupwara 41,680 7.89 51,086 6.44 Kargil 10,654 6.19 11,264 5.86 Leh(Ladakh) 14,042 4.87 14,800 4.62 Doda 62,667 6.72 65,087 6.53 Udhampur 77,545 5.83 79,469 5.71 Kathua 58,118 6.31 61,481 6.09 Jammu 150,934 6.24 162,992 5.79 Rajauri 46,697 6.47 48,621 6.22 Punch 33,277 6.74 34,569 6.49",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0025_fig_01.webp",
+      "title": "Occupied Residential Houses and Households in India, 1981",
+      "description": "This table presents data on occupied residential houses and households in India by state and district in 1981. It includes total counts and average sizes.",
+      "tags": [
+        "housing",
+        "population",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 30,
+      "figure_index": 1,
+      "filename": "page_0030_fig_01.png",
+      "confidence": 0.567,
+      "caption": "India/State Total Urban Percentagc population population ofurban population to total population 1 2 3 4 AllIndia** 68,51,84,692 15,97,27,357 23.31 STATES Maharashtra 6,27,84,171 2,19,93,594 35.03 Tamil Nadu 4,84.08,077 1,59,51,875 32.95 Gujarat 3,40,85,799 1,06,01,653 31.10 Karnataka 3,71,35,714 1,07,29,606 28.89 Punjab 1,67,88,915 46,47,757 27.68 West Bengal 5,45,80,647 1,44,46,721 26.47 Manipur 14,20,953 3,75,460 26.42 Andhra Pradesh 5,35,49,673 1,24,87,576 23.32 Haryana 1,29,22,618 28,27,387 21.88 Janmti&Kashmir 59,87,389 12,60,403 21.05 Rajasthan 3,42,61,862 72,10,508 21.05 Madhya Pradesh 5,21,78,844 1,05,86,459 20.29 Kerala 2,54,53,680 47,71,275 18:74. Meghalaya 13,35,819 2,41,333 18:07 Uttar Pradesh 11,08,62,013 1,98,99,115 17.95",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0030_fig_01.webp",
+      "title": "Indian State Population Data",
+      "description": "A table displaying total population, urban population, and the percentage of urban population for various Indian states and the whole of India.",
+      "tags": [
+        "population",
+        "urban",
+        "Indian states",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 31,
+      "figure_index": 1,
+      "filename": "page_0031_fig_01.png",
+      "confidence": 0.978,
+      "caption": "DISTRIBUTION OF POPULATION BY MAJOR RELIGIONS I981 INDIA 0.434 1-96 10 2-43 0-48- 11-35 BUDDHISTS CHRISTIANS HINDUS JAINS JAMMU AND KASHMIR MUSLIMS 1-234 +1.17 0.14 SIKHS OTHERS 714 64-19 \u2192003 20(a)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0031_fig_01.webp",
+      "title": "Distribution of Population by Major Religions in India and Jammu & Kashmir, 1981",
+      "description": "A pair of pie charts showing the religious breakdown of the population in India and Jammu & Kashmir in 1981.",
+      "tags": [
+        "population",
+        "religion",
+        "India",
+        "Jammu & Kashmir"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 39,
+      "figure_index": 1,
+      "filename": "page_0039_fig_01.png",
+      "confidence": 0.853,
+      "caption": "5,000-9,99910,000& above 0.25 1 1 1 1 69.5 1 1 1 1 1 1861 'susp pun ais 'uomdod pm poy o auanjau ym sp uopmdod moms fo uoumdod fo aouand 2.41 0.95 1.47 3.67 1.60 605 2.44 2.83 1.25 1 4.23 5.33 7 1000-1,999 2,000-4,999 23.50 27.62 20.55 20.23 19.53 32.17 28.04 6 1 3.64 22.16 18.27 12.76 21.76 24.72 40.33 30.31 35.68 29.67 41.65 31.92 27.34 % 31.48 27.10 31.24 37.16 21.85 36.03 STATEMENT 1II. 4 666-005 25.78 25.17 25.89 20.58 26.20 22.37 26.04 35.80 24.13 30.17 4 27.61 29.83 22.99 15.57 200-499 14.57 9.01 19.37 11.22 16.44 11.13 10.70 8810 21.46 18.18 15.39 18.01 18.26 13.75 5\u00b700 3 200 2 3.18 1.57 3.05 2.65 4.31 1.90 2.13 5.68 6.35 5.60 3.68 4.46 4.07 2.51 0.46 Jammu&Kashmir State/District Leh (Ladakh) Anantnag Baramula Kupwara Udharipur Pulwama Srinagar Kargil Kathua Doda nuuef Rajauri Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0039_fig_01.webp",
+      "title": "Rural Population Percentage by District in Jammu & Kashmir, 1981",
+      "description": "This table shows the percentage of the population in various districts of Jammu & Kashmir residing in rural areas, categorized by population size.",
+      "tags": [
+        "rural population",
+        "Jammu & Kashmir",
+        "population statistics",
+        "1981 census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.704,
+      "caption": "SexratioIndia/States/Union'Territories,1981 India/State/Union Sex ratio Rank Territory (Females 1,000 males) 1 2 3 India* 934 1.Andhra Pradesh \u00b7975 6 2.Bihar 946 13 3.Gujarat\" 942 15 4.Haryana 870 24 5.Himachal Pradesh 973 9 6. .Jammu &Kashmir 892 21 7. Karnataka 963 11 8. Kerala 1,032 1",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Sex Ratio in India, States, and Union Territories, 1981",
+      "description": "This table shows the sex ratio (females per 1,000 males) for India, its states, and union territories in 1981, along with their respective ranks.",
+      "tags": [
+        "sex ratio",
+        "India",
+        "states",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 45,
+      "figure_index": 1,
+      "filename": "page_0045_fig_01.png",
+      "confidence": 0.955,
+      "caption": "SEX RATIO 18 -106l. 1000 980- 960. E IAL 940- M 0 920 0 K E 900- P s E 880- AL M E 860 u. OF 840- MBER 820 WnN T008 1061 1911 19211931 1941  1951 1961 1971 1981 INDIA J&K (Excluding Assam)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0045_fig_01.webp",
+      "title": "Sex Ratio in India and Jammu & Kashmir, 1901-1981",
+      "description": "Line chart showing the sex ratio (females per 1000 males) in India (excluding Assam) and Jammu & Kashmir from 1901 to 1981.",
+      "tags": [
+        "sex ratio",
+        "demographics",
+        "India",
+        "Jammu & Kashmir",
+        "census"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 49,
+      "figure_index": 1,
+      "filename": "page_0049_fig_01.png",
+      "confidence": 0.969,
+      "caption": "SEX RATIO BY AGE GROUPS 1981 1000- 960. S MALE 920 ALL AGES 880- 1000 840- PER 800- females 760- 720- % 680- NUMBER 640- 600 9 6 - 2 z- m 40-2 + 20 5 3 5 60 AGE \u4e00 GROUP 34 (a)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0049_fig_01.webp",
+      "title": "Sex Ratio by Age Groups in India, 1961",
+      "description": "A bar chart showing the number of females per 1000 males in India in 1961, categorized by age groups. The chart also includes a dashed line indicating the average sex ratio across all age groups.",
+      "tags": [
+        "sex ratio",
+        "age groups",
+        "India",
+        "1961",
+        "demographics"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.711,
+      "caption": "36 Percentage by broad age groups. 100,00 42.36 10.26 9E'8 7.86 6.36 5.9%6 6L'8 5.01 + *e+ .+.  Feinalcs 2,822,729 1,195,748 289,491 235,950 221,674 179.504 168.066 248,176 142.243 141,500 == 6 \u00b7\u00b7.\u00b7\u00b7 - I statement gives the sex-wise population and percentage b Perccntage 100.00 39.77 10.51 8'8 7.40 6.16 5.93 9.38 6.05 6.42 Sex-wise population and percentage by broad age-groups, 1981 3,164,660 ,258,555 332,629 265,145 234,284 194,812 187,494 296,922 191,246 203,065 Males STATEMENT IV.5 Parcentag: 100.00 40.99 60'01 8.37 7.62 6.25 5.94 11\u00b06 5.57 5.76 3 5,987,389 2,454,303 622,120 501,095 455,958 374,316 355,560 545,098 333,489 344.565 Persons 2 981, Jammu & Kashmir : The subjoined Age-group All ages -0 61-S1 20 -24 - 30.--3. 4049 6505 09",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "Sex-wise Population and Percentage by Broad Age Groups, 1981, Jammu & Kashmir",
+      "description": "This table presents sex-wise population and percentage data for broad age groups in Jammu & Kashmir in 1981, offering insights into demographic distribution.",
+      "tags": [
+        "population",
+        "age groups",
+        "Jammu & Kashmir",
+        "sex-wise data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 57,
+      "figure_index": 1,
+      "filename": "page_0057_fig_01.png",
+      "confidence": 0.888,
+      "caption": "Literacy rate S1. India/State/Union No Territory Persons Males Females 2 3 4 5 *India 36.23 46:89 24.82 Andhra Pradesh 29.94 39:26 20.39 2 Bihar 26.20 38.11 13.62 3 Gujarat 43.70 54,44 32.30 41",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0057_fig_01.webp",
+      "title": "India Literacy Rates by State 1981",
+      "description": "Table of literacy rates for India and selected states, broken down by gender. Data is from 1981.",
+      "tags": [
+        "literacy",
+        "India",
+        "state",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 59,
+      "figure_index": 1,
+      "filename": "page_0059_fig_01.png",
+      "confidence": 0.969,
+      "caption": "LITERACY INDIA AND STATES 1981 PERSONS 80 MALE FEMALE 70 60 04 INDIA MALE INDIA PERSON W G 30 INOIA N ERCE FEMALE 20 a 10 PRADHSA GUJARAT HARYANA KARNATAKA KERALA SIKKIM MANIPUR NO TRIPURA STATES 42",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0059_fig_01.webp",
+      "title": "Literacy in India and States, 1981",
+      "description": "Bar chart showing literacy rates for persons, males, and females in India and its states in 1981. Kerala has the highest literacy rate, while the national average is also indicated.",
+      "tags": [
+        "literacy",
+        "India",
+        "states",
+        "1981"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 63,
+      "figure_index": 1,
+      "filename": "page_0063_fig_01.png",
+      "confidence": 0.983,
+      "caption": "GROWTH OF LITERACY BY DISTRICTS 45 1971 1981 40 35 30 J&K E STATE PERCENTAG 25 1981 20 7971 15 01 LEH(LADAKH) ANANTNAG SRINAGAR BARAMULA UOHAMPUR PULWAMA KUPWARA BADGAM RAJAURI KARGIL KATHUA JAMMU PUNCH 00DA 46(a)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0063_fig_01.webp",
+      "title": "Growth of Literacy by Districts in J&K",
+      "description": "A bar chart comparing the literacy rate in different districts of Jammu and Kashmir between 1971 and 1981.",
+      "tags": [
+        "literacy rate",
+        "districts",
+        "Jammu and Kashmir",
+        "comparison"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 65,
+      "figure_index": 1,
+      "filename": "page_0065_fig_01.png",
+      "confidence": 0.612,
+      "caption": "47 Females 15.01 49.78 38.52 26.32 47.59 21.06 37.38 36.77 22.06 57.29 48.46 45.75 26.87 39.43 urban population 40.10 65.70 56.59 43.11 60.31 42.16 60.52 57.98 46.42 71.48 66.28 5:19 47.05 61.71 Males 10 Persons 28.42 58.10 48.03 34.75 54.18 32.28 50.72 48.02 34.62 64.88 57.94 55.26 37.49 51.07 9  Females 1,597 102'9 686 1,403 262 5,860 1,720 1,033 568 1,357 1,373 3 No. of literates 782 2,308 10,119 1,635 s,511 3,186 578 10,439 3,853 1,481 987 2,000 2,673 1,012 Males Literacy rate in towns, 1981 Persons 1,037 3,905 16,320 2,624 80'9 4,589 840 16,299 5,573 2,514 1,555 3,357 4,046 1,603 A LNIAILLYLS 1,699 3,208 L6091 3,758 5,405 6,661 120 15,939 7,798 1,803 1,172 2,966 5,110 1,499 Females Population 1,950 3,513 17,881 3,793 5,822 LSS'L $S6 18,006 10E'8 2,072 1,512 3,109 189's 1,640 Males Persons 3,649 6,721 7,551 11,227 14,218 1,656 33,945 16,099 3,875 2,684 6,075 10,791 3,139 3 Badamibagh Cantt. \u00b7 Name of town. Baribrahmana Bandipore. Bhaderwah . Anantnag Baramula Bijbehara Billawar Akhnoor Banihal Bashohli 2 Achabal Batote Arnin 0 11. 2 9 2 5 6 13 4",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0065_fig_01.webp",
+      "title": "Literacy Rates in Towns, 1981",
+      "description": "This table shows the literacy rates in towns in India, as recorded in 1981. It includes the population, number of literates, and percentage of literates to the total urban population, broken down by persons, males, and females.",
+      "tags": [
+        "literacy rates",
+        "India",
+        "1981 census",
+        "urban population"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 67,
+      "figure_index": 1,
+      "filename": "page_0067_fig_01.png",
+      "confidence": 0.821,
+      "caption": "Percentage of persons attending school/college tototalpopulation Females (1D) 10.94 8.03 21.98 - + ++.+ -+ \u00b1=+. . 1 19.12 17.49 25.17 Males (01) 8a1sy p m-xas iq udod pioi iasud y pu opoy Sum sosd fo o Persons 15.27 13.02 23.68 : wiwss + se=s: Total personsattendingschool/ Females 108'806 179,505 129,296 Fwv  ? Males 605,213 435,993 169,220 college E Persons 'A JNTWLIVIS 914,014 615,498 298,516 Females 5,987,3893,164,6602,822,729 2.234,573 588,156 Total population 2,492,413 672,247 Males 4,726,986 Persons 1,260,403 Urbanr Rural/ Total @ Jammu &Kashmir T R .-+ Unit -+ -=",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0067_fig_01.webp",
+      "title": "School and College Attendance by Sex in Jammu & Kashmir, 1981",
+      "description": "Table showing the number of persons attending school/college and their percentage to the total population by sex in Jammu & Kashmir in 1981, broken down by total, rural, and urban areas.",
+      "tags": [
+        "education",
+        "census",
+        "Jammu & Kashmir",
+        "school attendance"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 75,
+      "figure_index": 1,
+      "filename": "page_0075_fig_01.png",
+      "confidence": 0.979,
+      "caption": "PERCENTAGE OF RURAL AND URBAN POPULATION I98I 21.05 JAMMU AND KASHMIR STATE RURAL URBAN 58(a)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0075_fig_01.webp",
+      "title": "Percentage of Rural and Urban Population, Jammu and Kashmir, 1981",
+      "description": "Pie chart showing the percentage of rural and urban populations in Jammu and Kashmir state in 1981.",
+      "tags": [
+        "population",
+        "rural",
+        "urban",
+        "pie chart"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 77,
+      "figure_index": 1,
+      "filename": "page_0077_fig_01.png",
+      "confidence": 0.828,
+      "caption": "59 Religion Z Z -ensradig religions Z Z Z \u4e00 9 1981 1.89 3.53 65'0 0.61 0.63 1.62 1.75 0.32 0.89 0.06 1.10 2.23 Sikhs Percentage of eachrellgiouscommurity to total population,State&districts. Muslims 64.19 64.72 62.20 9:56 96.40 89.25 95.88 95.97 06'6 90.65 98.18 88.83 0.03 Z 0.12 0.01 0.01 Jains 6 LIA Hindus 32.24 31.95 33.33 3.77 3.01 10.07 2.50 2.27 4.78 66'8 1.76 10.00 0.14 0.06 0.45 Z Z 0.04 1 1 0.03 0.01 0.03 s Buddhists 1.17 1.37 0.38 0.03 Z 0.03 E Total! Rural/ Urban 2 T R D T R T R T R 5 Tammu&KashmirState. State/District Anantnag Pulwama Srinngar",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0077_fig_01.webp",
+      "title": "Religious Community Percentage by State & District, India, 1981",
+      "description": "A table showing the percentage of the population belonging to various religious communities in different states and districts of India, as of 1981.",
+      "tags": [
+        "religion",
+        "India",
+        "population",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 84,
+      "figure_index": 1,
+      "filename": "page_0084_fig_01.png",
+      "confidence": 0.514,
+      "caption": "STATEMBNTVIII.2-concla",
+      "caption_source": "layout",
+      "web_filename": "page_0084_fig_01.webp",
+      "title": "District-wise population statistics",
+      "description": "This table shows district-wise population statistics for Udhampur, Kathua, Jammu, Rajauri and Punch.",
+      "tags": [
+        "population",
+        "Jammu and Kashmir",
+        "district-wise data",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 85,
+      "figure_index": 1,
+      "filename": "page_0085_fig_01.png",
+      "confidence": 0.936,
+      "caption": "67 Females 10: 11.47 1 109.00, [ \uff01 .1 88.89 691 5.67 88'01 15.43 3.67 6.45 psfododpsmup sspsfosafo Males 1i.59 93.21 29.73 33.33 1.83 t0'9 10.86 15.52 4.05 1.12 Urban 9 Persons 11.53 93.03 28.21 ka 35.53 1.76 5.85 10.87 15.50 3.81 1.91 8 Percentage of scheduled castes Females 88.53 100.00 100.00 100.03 10).03 11.11 98.31 94.33 89.12 84.52 95.33 93.55 Males 100.00 100.00 6L'1 73.27 10).0) CO'C01 100.00 66.61 93.17 93.96 39.14 84.48 t656 8826 Rural 6 castes, 1981 Persons 88.47 100.00 100.00 0.92 71.79 CO'CC1 100.00 100.00 64.47 93.24 94.14 89.13 84.50 96.13 98.09 Females 100.00 100.03 100.00 10).0) 100.0) 100.00 100.0) 100.0J 100.0) 100.03 100.00 100.00 100.03 Total Males 100.00 100.00 100.00 100.03 100.00 100.00 100.00 103.03 100.00 100.00 100.00 100.00 100.00 100.00 100.00 Persons 100.00 100.00 100.03 100.00 100.00 8. 3. 3. 8. 100.00 100.00 100.00 100.00 2 100.0 3 aninu&Kashmir State/District Leh (Ladakh) Anantnag Udhampur P.ilwama B:ramula Kupwara Srinagar Kargil Doda Kathua Jammu Rajauri Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0085_fig_01.webp",
+      "title": "Percentage distribution of members of scheduled castes in rural and urban areas",
+      "description": "A table showing the percentage distribution of members of scheduled castes in rural and urban areas to total population of scheduled castes in 1981.",
+      "tags": [
+        "caste",
+        "demographics",
+        "india"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 87,
+      "figure_index": 1,
+      "filename": "page_0087_fig_01.png",
+      "confidence": 0.902,
+      "caption": "  F 4.65 0.02 \uff1a 0.22 2.62 11.47 21.98 15.14 5.60 01 0.03 T Urban ** 4.46 0.02 t0'0 1.45 2.59 85'11 21.68 5.42 0.03 M 4.55 0.02 0.02 + \uff1a 0.93 2.61 11.53 21.82 14.83 5.50 0.03 P . \u00b7 ~\u00b7\u00b7 9.45 Z. Z \uff1a Z \uff1a 0.01 Z 0.22 19.85 22.77 33.95 7.69 0.03 F 7 M 9.18 0.01 Z 0.02 0:03 0.02 81'0 00.47 9.03 ct'61 23.15 34.15 7.42 0.16 Rural Z 0.01 0.02 0.01 0.10 0.25 1'6 15'61 22.97 34.06 7.55 0.10 asss -- =. 1* ITIA 10'6 Z 0.01 Z NoTE :There are no scheduled tribes in Jamnu & Kashmir Stale. P L == 8.45 Z Z 0.02 Z \uff1a 0.01 0.03 t8'8 19.06 22.68 28.43 7.59 0.03 + W 8.18 Z 10'0 10'0 0.02 0.03 0.02 0.17 0.63 8.65 18.47 22.98 28.24 7.31 0.15 Total M +- - **- Z 0.01 0.02 0.01 0.01 0.01 0.10 tL'8 18.75 28.36 7.44 0.09 1 8.31 +=rg-  .\u2026 -.- \u2026\u00b7. mmu&Kashmir =-  State/District Leh (Ladakh) ^nantnag Kupwara Udhampur Pulwama Srinagar Badgani Baramula Kargil Kathua Rajauri Doda Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0087_fig_01.webp",
+      "title": "Percentage distribution of scheduled castes in Jammu & Kashmir State, 1981",
+      "description": "This table shows the percentage distribution of scheduled castes classified by sex-ratio in the Jammu & Kashmir State in 1981, broken down by district and urban/rural areas. Data includes population figures for male, female and persons in total, rural and urban areas.",
+      "tags": [
+        "scheduled castes",
+        "sex ratio",
+        "Jammu & Kashmir",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 89,
+      "figure_index": 1,
+      "filename": "page_0089_fig_01.png",
+      "confidence": 0.882,
+      "caption": " %age of literates to total popuation 11.70 100.00 42.85 66.03 100.00 11.11 6.6 15.6) 13.43 32.25 M 32.33 60.00 100.00 83.92 75.67 71.73 95.55 30.64 71.63 26.73 20.53 27.05 37.95 35.67 t0*19 P 22.43 66.66 1818 75.22 76.92 71.73 95.55 29.23 69.29 17.11 12.97 17.95 27.22 25.41 59.33 \uff08 Literacy rate (scheduled castes)\u2014\u20141981 27,919 \u5c71 3 3 2 1 1 1,189 1,989 3,157 20,064 1,468 0 'TTTA Literates M 3 8898 3 5 4 28 6 28 9 5 5,175 1406 11,977 52,756 4,255 114 STATEMENT 111,607 + 8 2 6 28 t96'9 11,036 15,134 72,820 5,724 2 P State/District Jammu&Kashmir Leh (Ladakh) Anantnag Srinagar. Badgam . Udhampur Pilwama Barainula Kupwara Kathua Kargil Doda Jammu Rajauri Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0089_fig_01.webp",
+      "title": "Literacy Rate by State/District in Jammu & Kashmir, 1981",
+      "description": "Table showing literacy rates for scheduled castes in Jammu & Kashmir by state/district in 1981, including total literates and percentage of literates to total population, broken down by gender.",
+      "tags": [
+        "literacy",
+        "census",
+        "scheduled castes",
+        "Jammu & Kashmir"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 93,
+      "figure_index": 1,
+      "filename": "page_0093_fig_01.png",
+      "confidence": 0.652,
+      "caption": "L 10 9 Total main workcrs I\u2014IX 2 3 6 5 2 3 23 M 9 522 3 2 3 3 3 3 53 503 Proportionfworkesad-workersttotalpopulatio,tatedistrict19 \u2192 d 8 304 3 30 3 314 436 335 316 \u5c71 7 3 326 395 299 304 30 337 359 == Totalworkers # M 6 558 559 565 526 594 3 620 3 552 560 d 5 \u5b66 454 489 546 465 .LNEWEIVIS = sebd 4 1,000 1,000 1,000 1,000 000'1 C001 C00'1 1,000 CC0'1 1,000 CC0'1 CC01 CCO'1 CC0`1 0001 TotalPopulation -M 3 0001 1,000 1,000 C00'1 CCO1 000'1 1,000 1,000 CCO'1 1,000 1,000 1,000 CC0'1 1,030 1,000 t= ,t. d 1,000 1,000 000 000\u00b01 1,000) 000'1 000 0001 1,000 ,000 OCO' CCO' CCG' 1,03.) C00'1 2 State/District 1.= amu&Kashmir Leh (Ladakh) Ananitnag Udhampur Pulwana Srinagar Batgam Baramula Kupwara Kargil Kathul Doda Jamnu Rajauri Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0093_fig_01.webp",
+      "title": "Workers and Non-Workers to Total Population by State/District in India, 1981",
+      "description": "Table showing the proportion of workers and non-workers to total population across different states and districts in India, based on 1981 data, disaggregated by gender.",
+      "tags": [
+        "India",
+        "population",
+        "workers",
+        "gender",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 94,
+      "figure_index": 1,
+      "filename": "page_0094_fig_01.png",
+      "confidence": 0.862,
+      "caption": "Household Industry,Manufac 'Servicing& 9 S Repairs-V(a) turing,Processing M 18 2 25 9 7. = P n 9 \u7eaa Agricultural Labourers- 2 Z Z Z Z Z W 19 \u4e8c 4 6 3 4 3 16 2 *= 4 2 2! \u8fc7 4 = 2 B 3 9 9 2 3 2 2 7 15 Cultivators- M 2 293 3 373 P 1 13 100 2 20 mmu&Kashmir Leh (Ladakh) Stale/Disrrict Anantnag Udhampur Pulwama Srinagar Baramula Kupwara m\u2192 r Kathua Rajauri Kargil Doda Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0094_fig_01.webp",
+      "title": "District-wise Cultivators, Agricultural Labourers and Household Industry Workers in Jammu & Kashmir",
+      "description": "This table presents district-wise data on the number of cultivators, agricultural laborers, and household industry workers in Jammu & Kashmir. It breaks down the data by person (P), male (M), and female (F) categories.",
+      "tags": [
+        "census data",
+        "employment",
+        "Jammu & Kashmir",
+        "economic activity"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 95,
+      "figure_index": 1,
+      "filename": "page_0095_fig_01.png",
+      "confidence": 0.86,
+      "caption": "6 ==\u3001 Non-workers +\uff1a M 27 4 4 4 \u7b49  == - \u00b7- 2 P 5. 15 59 46 4 3 *  e e= 25 \u5982 3 28 10 00 336 Marginalworkers -concld \u5fc6 6. 28 3 2 4 2 8 4 42 7 STATEMENTIX.1 P 2 8 3 % 9 4 128 \u5982 188 \u2014 F 2 10 7 7 3 4 9 3 12 19 9 ......... M 2 185 0 7 17 10 1 18 10 P 20 6 19 19 0 5 9.. 6 NoTE :--N-Negligible. State/District mmu&Kashmir Leh (Ladakh) Anantnag Udhampur Pulwama Badgan Baramula Kupwara Kargil Kathua Jammu Rajauri Doda Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0095_fig_01.webp",
+      "title": "Statement IX.1 - Workers by District",
+      "description": "A table presenting data on different types of workers (other, marginal, and non-workers) in various districts of Jammu & Kashmir, India.",
+      "tags": [
+        "census",
+        "employment",
+        "Jammu & Kashmir",
+        "worker types"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 99,
+      "figure_index": 1,
+      "filename": "page_0099_fig_01.png",
+      "confidence": 0.936,
+      "caption": "PERCENTAGE OF WORKERS IN INDUSTRIAL CATEGORIES TO TOTAL MAIN WORKERS 1981 100 06 INDUSTRIAL 80 CATEGORIES 31 70- 111 IV Vo 60 vb VI 50 IIA V111 1X 40- 30 20 10 Anantnag Pulwamo Srinagar Badgom Kupwara (Ladokh Doda Udhompur nwwor Rajauri Punch 80 (a)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0099_fig_01.webp",
+      "title": "Percentage of Workers in Industrial Categories to Total Main Workers in 1981",
+      "description": "This stacked bar chart depicts the percentage of workers in industrial categories relative to the total main workers across various regions in 1981.",
+      "tags": [
+        "employment",
+        "industrial categories",
+        "1981",
+        "India"
+      ],
+      "category": "Stacked Bar Chart"
+    },
+    {
+      "page": 101,
+      "figure_index": 1,
+      "filename": "page_0101_fig_01.png",
+      "confidence": 0.571,
+      "caption": "Live stock, Forestry, Plantations,Orchards \u5c71 13 2.92 1.48 1.05 2.14 0.48 1.25 0.40 0.10 3.89 4.22 7.68 6.64 2.55 11'6 0.41 andalliedactivities M 2 3.60 3.28 3.20 3.81 2.19 3.45 2.05 1.48 5.26 7.71 4.63 3.59 2.37 6.24 1.54 (H) 3.54 3.08 3.11 3.67 2.05 3.26 6%. 1.00 4.84 7.03 4.89 2.38 6.39 1.50 P 11 \u4e8c saMuu i o a pusn yonu somfod AgriculturalLabourers 100 2.19 1.26 0.42 2.22 0.49 0.65 2.57 0.57 11.03 0,60 0.57 19 7.24 0.90 2.37 M 9 3.63 2.99 2.12 2.72 2.86 4.16 7.12 4.66 5.75 3.14 0.80 5.86 5.37 1.32 4.11 (ID) 8 3.49 2.80 2.05 2.68 2.66 3.86 88'9 3.25 7.36 2.65 0.78 5.67 5.46 1.29 4.04 63.50 78.27 59.90 18.07 39.46 59.20 74.44 96.47 73.44 89.48 71.51 63.06 22.13 66.33 63.43 STATEMENT Cultivators M 56.18 64.09 65.78 16.55 57.20 57.41 72.94 62.53 51.94 72.20 69.05 60.23 43.11 73.68 74.18 6 P 56.85 65.67 65.53 16.68 55.73 57.57 73.02 74.23 58.48 75.57 69.25 60.47 42.03 73.29 73.76 5 \u5c71 + 100.00100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 Total main workers M 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 I 1m 3 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 00'001 100.00 100.00 100.00 100.00 P 2 1 arnmu&Kashmir Leh (Ladakh) tate/District Anantnag Baramula Kupwara Udhampur Pulwama Srinagar Badgam Kargil Kathua Jammu Rajauri Doda Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0101_fig_01.webp",
+      "title": "Percentage of Workers by Industrial Category in Kashmir Districts",
+      "description": "A table showing the percentage of workers in different districts of Jammu & Kashmir, categorized by industrial sector (cultivators, agricultural laborers, and livestock/forestry/fishing). The data is further broken down by gender.",
+      "tags": [
+        "employment",
+        "Kashmir",
+        "industrial sectors",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 103,
+      "figure_index": 1,
+      "filename": "page_0103_fig_01.png",
+      "confidence": 0.502,
+      "caption": "83 13.44 7.24 13.20 33.52 7.65 8.27 7.60 2.15 6.86 3.78 12.50 13.98 43.56 17.15 23.47 E Other services 13.10 10.30 9.45 21.45 10.26 11.87 00'8 22.57 28.09 7.47 10.80 10,61 18.32 10.80 12.29 Y M 3 13.13 9.96 19:6 22.42 10.05 11.57 7.99 15.54 21.63 6.75 10.94 10.90 19.62 11.13 12.73 P 32 L 0.45 0.05 0.12 0.70 0.13 0.08 0.03 0.03 0.24 0.03 0.35 1.14 3.14 0.09 0.16 Transport, storage and 3 Communicatious (VIII) 2.38 1.37 1.02 1.92 3.74 7.03 0.58 0.99 M 30 3.43 2.03 62'1 85.8 2.46 1.03 1.49 STATEMENT d 29 3.16 1.81 1.72 7.94 2.20 2.26 0.97 0.99 1.03 0.83 3.52 8'9 0.56 0.96 0.95 0.35 0.45 3.19 0.47 1.14 0.17 0.02 1.00 0.09 Q.32 89'0 3.24 0.22 0.41 2 Trade and Commerce 1 (VI) 6.04 5.24 4.29 13.87 3.24 5.18 3.06 2.49 3.11 2.99 4.03 4.59 10:oi 2.44 2.57 M 2 7- 5.58 4.70 4.13 13.00 3.01 4.84 2.91 91 2,47 2,42 3.71 4.24 d 9.67 2.32 2.48 Negligikl mmu&Kashmir State/District Leh (Ladakh) Baramula. Udhampur Z Anantnag Pulwama Srinagar Badgam Kupwara Kathua Jammu Rajauri Kargil Doda Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0103_fig_01.webp",
+      "title": "District-wise Commerce, Communications, and Services Data for Jammu & Kashmir",
+      "description": "A table showing district-wise data on trade, commerce, transport, storage, communications, and other services in Jammu & Kashmir, categorized by public (P), municipal (M), and forest (F) sectors.",
+      "tags": [
+        "district data",
+        "Jammu & Kashmir",
+        "economic sectors",
+        "statistical table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 111,
+      "figure_index": 1,
+      "filename": "page_0111_fig_01.png",
+      "confidence": 0.851,
+      "caption": "Religion Age group Age specific fertility rate 1 2 3 Hindus 1519 102.78 2024 1057.32 25-29 2554.79 3034 3780.61 35.39 4711.98 40-44 5228.95 45-49 5834.37 50-. 4916.47 Muslims 15-19 125.07 20.-24 1018.13 25--29 2349.65 30-34 3503.42 35--39 4450.07 :40-44 :4873.62 45-49 5129.89 50+ 4891.97",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0111_fig_01.webp",
+      "title": "Age Specific Fertility Rate by Religion",
+      "description": "Table showing the age-specific fertility rates for Hindus and Muslims, broken down by age group.",
+      "tags": [
+        "fertility rate",
+        "religion",
+        "age group",
+        "Hindus",
+        "Muslims"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 112,
+      "figure_index": 1,
+      "filename": "page_0112_fig_01.png",
+      "confidence": 0.949,
+      "caption": "STATEMENT X.2-.concid. 1 2 3. Christians. 15-19 169.68 20.-24 1253.23 25-29 2489.07 3034 3329.67 35-39 4076.09 40-44 4773.01 45--49 5212.60 50-i- 5006.94 Sikhs 15.-19 40.93 20-24 782.96 25-29 2319.69 30--34 3474.10 35-39 4486.67 40.--44 5129.44 4549 :5510.39 50. 5353.85 Buddhists 1519 24.94 2024 476.49 25-29 1526.86 30-34 2751.27 3539 3448.74 40.44 3799.66. 45~-49 3714.95 50- 3475.57",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0112_fig_01.webp",
+      "title": "Statement X.2: Religious Demographics by Age Group",
+      "description": "A table showing data related to religious demographics (Christians, Sikhs, Buddhists) broken down by age groups.",
+      "tags": [
+        "religion",
+        "demographics",
+        "age group",
+        "india"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 113,
+      "figure_index": 1,
+      "filename": "page_0113_fig_01.png",
+      "confidence": 0.843,
+      "caption": "STATEMENT--X.3",
+      "caption_source": "layout",
+      "web_filename": "page_0113_fig_01.webp",
+      "title": "Age Specific Marital Fertility Rate by District and Age Group",
+      "description": "A table showing the age-specific marital fertility rate for various districts in India, broken down by age group. The data includes Jammu & Kashmir, Anantnag, Pulwama, Srinagar, and Badgam.",
+      "tags": [
+        "fertility rate",
+        "age group",
+        "district",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 114,
+      "figure_index": 1,
+      "filename": "page_0114_fig_01.png",
+      "confidence": 0.944,
+      "caption": "STATEMENT-x3- cohia. 5.x 1 2 3 Baramula 15--19 118.66 20--24 204.48 25-29 194:22 30--34 161.83 3539 117.47 40-44 64.00 4549 31.68 50+ 9.17 Kupwara. 15--19 69.61 20--24 145.13 25\u201429 157.81 30--34 148.79 35-39 109.53 40-44 65.47 45-49 33.05 50+ 10.77 15-19 57.74 20\u201424 122.81 25-29 170.30 30-34 175.46 35-39 147.39 40-44 111.46 4549 51.13 50+ 9.10 Leh (Ladakh) 15-19 64.52 20-24 160.19 25-29 178.76 30--34 177.85 3539 130.75 40--44 83.21 45-49 35.71 50 + 5.28 Doda 15-19 104.51 20---24 203.79 25--29 211.69 30 .34 185.49 35..-39 136.49 40--44 75.16 45..4.9 39.23 50 9.59 Udhampur 15--19 137.62- 20.-24 245.85 25-29 233.05 188.78 35-39 140.33 40--44 77.08 45 --49 35.06 50 11.27",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0114_fig_01.webp",
+      "title": "Population distribution across locations and age groups in Jammu & Kashmir",
+      "description": "This table shows population distribution across different age groups (15-19, 20-24, 25-29, 30-34, 35-39, 40-44, 45-49, 50+) for different locations (Baramula, Kupwara, Kargil, Leh, Doda, Udhampur) in Jammu & Kashmir. The table presents numerical values representing the population for each age group within each location.",
+      "tags": [
+        "population distribution",
+        "age groups",
+        "Jammu & Kashmir",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 115,
+      "figure_index": 1,
+      "filename": "page_0115_fig_01.png",
+      "confidence": 0.939,
+      "caption": "STATEMENT X.3-\u2014concld. 1 .2 3 Kathua 15-19 135.47 2024 254.43 25-\u201429 247.79 30-34 185.62 35--39 130.79 4044 64.05 45-49 50-+ 8.08 Jammu 15-19 136.48 20--24 237.75 25-29 214.38 30-34 152.61 3539 4044 50.12 45-49 24.69 50-\u00f7 8.75 Rajauri 15-19 136.67 2024 224.25 25-29 222.97 30-34 185.17 35-39 138.06 40-44 45-49 48.36 50.+ 13.77 Punch 15--19 110.12 20-24 176.18 25-29 196.29 30-34 170.60 35-39 114.60 4044 84.53 45.-49 50.06 50+ 15.90",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0115_fig_01.webp",
+      "title": "Population by Age Group in Jammu and Kashmir Districts",
+      "description": "Table showing the population distribution across different age groups in the districts of Kathua, Jammu, Rajauri, and Punch in Jammu and Kashmir.",
+      "tags": [
+        "population",
+        "age groups",
+        "Jammu and Kashmir",
+        "districts"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 118,
+      "figure_index": 1,
+      "filename": "page_0118_fig_01.png",
+      "confidence": 0.959,
+      "caption": "86 based on birth place concept and last, Percentage to totalmuigrants 100.00 97.70 89.41 69.69 19.72 8.29 2,29 Last residence concept 1z @ Volume of migration based on birth place and last residence concepis, 1981Jammu &Kashmir State 1,100,977 1,075,657 984,373 767,274 217,099 91,284 25,191 28 13 s ? Total a.Elsewhereindistrcitofenume- In other districts of the state States in India beyond the State Within the State of enumera- placeof beyond Countries in Europe (exclud- Jammu & Kashmir State A. Last residence eisewhere in India (including U.S.S.R.) Countries in Oceania. tionbutoutsidethe B.Countries in Asia Total. of enumeration ofenumeration ing U.S.S.R) Unclassifiable enumeration migration India ration  given in the following statement :-  STATEMENT XI.1 '9 'II DERG Percentage to total migrants the magnitude of 100.00 96.87 88.62 68.32 20.30 8.25 3.12 Z1 Birth place concept ? 1,079,285 1,045,495 956,493 737,351 . 219,142 89,002 33,672 4 19 Total J0 Born in countries in Asia beyond Apnjs. Within the State of enumera- Bornin other districts of the States in India beyond the State Born elsewhere in the district of Countries in Europe (exclud- twoAmericas Jammu & Kashmir State India (Including U.S.S.R.) A comparative residence concept is  State ofenumeration. Countries in Oceania Africa ofenumeration. enumeration ing U.S.S.R.) Countries in Unclassifiable Born in India Countries in \u4e00 Total",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0118_fig_01.webp",
+      "title": "Migration Based on Birth Place and Last Residence, Jammu & Kashmir, 1981",
+      "description": "This table presents data on migration in Jammu & Kashmir, categorizing migrants by birth place and last residence concepts, based on the 1981 census.",
+      "tags": [
+        "migration",
+        "census",
+        "Jammu & Kashmir",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 120,
+      "figure_index": 1,
+      "filename": "page_0120_fig_01.png",
+      "confidence": 0.678,
+      "caption": "86504 9,217 4,846 $86 3,738 7,318 LIS 593 5,741 7.714 14,824 3,980 018\u00b01  gives rural to rural migration within the districts by duration of 24,811 2,905 1,171 2,723 1,223 323 761 1,874 2,990 6581 4,851 1,968 1,009 within the district by duration ot residence 7 Rural toruralmigratn withinthedistrictsbyduration ofresidence,1981 13,121 1,310 169 1 1 1,026 456 186 1,620 3,042 +18 Less than Iyear 10,809 1,024 404 89 232 1,331 489 9 100 1,082 1,759 1,294 2,055 768 M STATEMENT XI.2 494,247 63,832 35,537 815'9 26,308 51,156 3,818 4,086 41,127 51,356 45,756 106,765 21,761 615'01 L migration Toal migrants 131,118 14,588 6,472 1,412 3,726 10,922 5,158 1,231 2,730 8188 13,034 11,413 37,639 9,626 4,349. M 3 Rural to Urban 1 The sub-joined statement g 78,420 30,034 62,078 30,866 5,049 6,816 49,945 64,390 57,169 144,404 14,868 625,365 7,930 d 2 1981 : State/District mmu&Kashmir Leh (Ladakh) esidence, Anantnag Udhampur Pulwama Baramula Srinagar Badgam Kupwara Doda. Kargil Kathua Rajauri Punch 1  i",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0120_fig_01.webp",
+      "title": "Rural to Urban Migration in Districts by Duration of Residence, 1981",
+      "description": "This table shows the number of rural migrants within the districts of Jammu and Kashmir, broken down by the duration of residence (less than 1 year and 1-4 years) and gender (male and female).",
+      "tags": [
+        "migration",
+        "rural",
+        "gender",
+        "Jammu and Kashmir"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 121,
+      "figure_index": 1,
+      "filename": "page_0121_fig_01.png",
+      "confidence": 0.724,
+      "caption": "Period not stated 1 5,233 793 487 2 2 153 8 5. *=  W 15 4,472 3 n L71 69 243 520 242 6 1,243 91 3 205,324 26,407 14,902 2,708 L 11,665 22,190 11,276 1,638 1,653 16,691 21,142 20,549 43,397 3,492 s07 M 41,633 945 365 1,156 2,809 1,477 343 2,441 4,268 14,028 3,194. 852 STATEMENT XI.2--coneld.   ... ... . - .. \u4e00 71. 127.276 16,833 9,453 1,668 6,950 3,412 6,969 896 610'1 10,337 12,508 886\u00b001 27,790 5,565 2,816 \u5c71 10--19years 30,541 3,272 115'1 323 68 2,290 1,093 259 009 1,751 2,840 2,249 9,874 2,280 = ++ 4 +-- =- L 01 72,697 9,272 5,152 3,555 3,514 516 \u00b7195 6,144 7,654 6,330 16,481 3,612 5-9years M *+ *--..- . 18,852 2,106 857 576 749 268 1,150 1,823 5,589 1,253 9 116 State'District mnu&Kashmir Leh(Laidakh) Anantnag Pulwama Baramula Kupwara Udhanipur Srinagar Kargil Doda Kathua unch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0121_fig_01.webp",
+      "title": "State and District Population Statistics by Age Group and Gender",
+      "description": "This table presents population data for various states and districts in India, broken down by age groups (5-9 years, 10-19 years, 20 years, and a 'period not stated') and gender (Male and Female). The data is presented numerically.",
+      "tags": [
+        "population statistics",
+        "age groups",
+        "gender data",
+        "indian districts"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 123,
+      "figure_index": 1,
+      "filename": "page_0123_fig_01.png",
+      "confidence": 0.614,
+      "caption": "7;051 713 13 120 3 3 3 2,569 \u56fd 7,166 474 120 13 \u4e66 946 1 3 1,983 313 M N Ruraltourban mgration witthe dstict byduraion ofresdene, 198 1,521 2 7 104 2 \u3002 3 1 9 2 \u5c71 6 Less than 1 year 2,484 130 8 7 2 110 3 2 184 818 131: `IX M STATEMENT L 42,567 4,885 2,471 1,373 6L 4,700 1,470 3,230 4,036 15,275 951 \u5c71 27,550 1,722 II' 2 1,293 1905 2,640 10,478 948 1,397 M 3 70,117 6,607 3,298 2,097 1,048 7,111 1,530 798 6LL'1 2,763 6,294 6,676 25,753 1,899 2,500 P mmu&Kashmir State/District Leh (Ladakh) Udhampur rearas eremdny Kathua Doda nuue Rajauri Puncb",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0123_fig_01.webp",
+      "title": "Rural to Urban Migration in India, 1981",
+      "description": "A table showing rural to urban migration within districts of India, broken down by duration of residence and gender for the year 1981.",
+      "tags": [
+        "migration",
+        "rural",
+        "urban",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 124,
+      "figure_index": 1,
+      "filename": "page_0124_fig_01.png",
+      "confidence": 0.898,
+      "caption": "9 016 % 2 3 9 3 1 3 26. 78 437 5 3 \u5c71 M 1,103 110 2 4 1 2 28 8 7 4 16,056 1,966 1,070 629 270 68661 353 2 \u5e74. 1,033 1,547 5,495 660 \u5c71 20 years } M 13 7,462 384 3 1 2 837 3,410 772 ppuo-x L F 2 10,806 1,233 $09 1,221 336 128 972 3,933 250 3 STATEMBNT '.\u3001 M 5,352 326 6 430 3 199 15 2,264 192 F 6,324 732 370 184 677 100 8 1 23 965 2,249\u201d 145 10 5--9 years 3984 299 5 6 10 5 518 405. 122. M . mmu&Kashmir State/District Leh (Ladakh) Anantnag: Baramula. Udhampur Pulwama Srinagar Kupwara Badgam Kargil Kathua Rajauri Doda",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0124_fig_01.webp",
+      "title": "Age-wise Population Distribution in Jammu & Kashmir",
+      "description": "A table showing age and sex-wise distribution of population in various districts of Jammu & Kashmir, broken down into age groups (5-9 years, 10-19 years, and 20+ years) along with numbers for 'Period not stated'.",
+      "tags": [
+        "demographics",
+        "population",
+        "Jammu & Kashmir",
+        "age distribution"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 126,
+      "figure_index": 1,
+      "filename": "page_0126_fig_01.png",
+      "confidence": 0.658,
+      "caption": "100 8 2,540 LL. 10 2 9 4 7 840 8 2 \u5c71 Ruralto urban migration within the State but outside the district by duration of residence\u20141981 M 4,318 16 8 1,830 12 29 13 58 38 6 7 762. 6 2 19 4. 2 5 5 3 2 2 10 Lessthan1year n 1,973 3 2 3 30 6 3 9 STATEMENTXI.4 2 13,072 515 4 17 8 7 %6 2 4,340 $ 6 \u5c71 Totalmigrants 14,938 233 5,384 1 38 3 1,032 875 4,613 M 3 28,010 880 160'6 754 1,357 8. 3 1,948 1,507 8,953 1,013 454 P 2 ammu&Kashmir State/District Leh (Ladakh) Anantnag. Udhampur Pulwama Srinagar Baramula Kupwara Badgam Kargil Kathua Jammu Rajauri Doda Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0126_fig_01.webp",
+      "title": "Rural to urban migration in Jammu & Kashmir, 1981",
+      "description": "A table showing rural to urban migration within the state of Jammu & Kashmir but outside the district, by duration of residence in 1981. Data is broken down by sex and district.",
+      "tags": [
+        "migration",
+        "urbanization",
+        "Jammu & Kashmir",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 127,
+      "figure_index": 1,
+      "filename": "page_0127_fig_01.png",
+      "confidence": 0.884,
+      "caption": "-+. -.. d 16 556 12 9 1 1 10 2 15 6 Period notstated M 15 975 2 3 3 3 6 8 5 280 5 2 L 4,416 205 262 1,153 20 4 1 6 0 2 1,447 20 years M 3 3,252 $ 716 $ 7 1 12 8 1,376 13 \u5c71 12 2,931 12 3 1 4 3 28 976 10-19years 2,236 6 3 2 105 5 + 4 24 170 8 776 3 4 M 1 1,866 78 8 107 2 4 9 120 661 6 8 01 M 2,184 6 2. 9 6 3 12 605 9 2 9 nmu&Kashmir tate/District Anantnag. ch(Ladakh) Baramula Jahampur Srinagar Badgam Kargil athua Rajauri epoo Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0127_fig_01.webp",
+      "title": "Statement XI.4 - conld.",
+      "description": "This table presents data categorized by state/district and age groups (5-9 years, 10-19 years, 20+ years, and period not stated), broken down by gender (Male and Female).",
+      "tags": [
+        "demographics",
+        "age distribution",
+        "gender data",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 128,
+      "figure_index": 1,
+      "filename": "page_0128_fig_01.png",
+      "confidence": 0.849,
+      "caption": "\u5c71 8 202'7 \u4e00 23 127 5 3 m. 8 1,141 1--4 years M 2,073 2 2 1 1 + 282 155 1,154 7 iaafouqfosasoofuunon \u4e00 861'1 2 3. + 3 \u4e00 144 Less than 1 year 1,202 1 400 1 3 1 7 3 144 \u4e8c 1 M 6,837 4 2 120 2 28 2 8 1,817 3.226 12 Totat migrants M 5,533 2 1 5 2,897 9 3 12,370 \u5fc6 1,664 315 \u54c1 19 9 % 3 1,289 2,482 6,123 142 2 2 Immu&.Kashmir State/Dstrict Leh (Ladakh) Anantnag. Udhampur Pulwama Badgam Baramula Srinagar Kupwara tpoa Kathua Jammu Rajauri. Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0128_fig_01.webp",
+      "title": "Rural to Urban Migration in India by Duration of Residence - 1981",
+      "description": "Table displaying rural to urban migration from other states of India, broken down by duration of residence and sex (Male/Female) for various states and districts. Data is from 1981.",
+      "tags": [
+        "migration",
+        "India",
+        "rural to urban",
+        "1981 census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 129,
+      "figure_index": 1,
+      "filename": "page_0129_fig_01.png",
+      "confidence": 0.933,
+      "caption": "109 16 100 1 6 1 4 28 Period not stated M 5 407 2 \u4e00 126 3 2 2 3 151 1 14 1,277 \u4e00 4 4 5 2 454 2 20 years\u5341 \"M 3 1 23 2 4 3 30 1 289 1 \u4e00 concld. 12 1,070 7 1 3 4 2 38 6 4 3 STATEMENT XI.5- 10-19 years M 11 628 1 2 $ 2 1 4 1 7 2 10 831 10 1 $ 6 3 00 3 2 5 2 7 5 \u00b7M 9 683 2 2 8 i 2 2 5 ammu &Kashmir State/District Leh (Ladakh) Anantmag. Baramula Kupwara Udhampur Pulwama Badgam Kargil Doda Kathua Rajauri Punch",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0129_fig_01.webp",
+      "title": "Literacy Rates by District and Age Group in Jammu & Kashmir",
+      "description": "A table showing literacy rates for males and females across various districts of Jammu & Kashmir, broken down by age groups (5-9 years, 10-19 years, and 20+ years) and a category for those with period not stated.",
+      "tags": [
+        "literacy",
+        "Jammu & Kashmir",
+        "age groups",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 131,
+      "figure_index": 1,
+      "filename": "page_0131_fig_01.png",
+      "confidence": 0.899,
+      "caption": "KashmirState Growthrate 21.49 18.73 22.63 20.60 30.39 20.93 (-) 8.56 4.17 3()23.53 211.11 81'06(-) Last residence concept 8 25,191( 1,100,977 1,075,657 984,373 767,274 217,099 91,284 3 8 3 Total migrants 1981 906,161 878,148 802,669 636,180 166,489 75,479 27,550 7 9 2 387 1971 6 Indix (including U.S.S.R.) two Americas State Jammu &Kashmir I. Within the State of enume- States inIndia beyond the A.Lastresidenceelsewhere Countries inAsiabayond Elsewhere in district of Inother districts ofthe Countries in Oceania. ration but outside the placeofenumeration Stateofenumeration State ofenumeration Countries in Europe D. Countries in Africa (excluding U.S.S.R.) Countries int G: Unclassifable enumeration inIndia Total (a) L B. Growthrate 26.64 40(\u2014)87.06\uff08 24.39 26.45 22.46 42.02 23.67 ()19.26 (\u2014\u2014)2.00 31.57 ()220.00 Birth place concept 1,079,285 33,672 49 1,045,495 219,142 tC0*68 3 1981 956,493 737,351 Total migrants 3 1971 867,636 825,548 756,382 602,080 154,302 69,165 41,704 9 5 60 2 yond India(including U.S.S.R.) Within the State ofenumsration ContriesinEurope(excluding (a) Born elsewhere in the dis. Jo BornincountriesinAsiabe- Countries in two Americas Born in other districts thestate ofenumeration StatesinIndia beyon1 the State Jammu&Kashmir trict ofenumeration state ofenumeration Countrles in Oceania Countrles in Africa Born in India . G.Unclassifiable U.S.S.R.) Total",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0131_fig_01.webp",
+      "title": "Growth Rate of Migrants in Jammu & Kashmir (1971-81)",
+      "description": "This table shows the growth rate of migrants in Jammu & Kashmir from 1971 to 1981, based on birth place and last residence. It provides a detailed breakdown of migration patterns within India and from other countries.",
+      "tags": [
+        "migration",
+        "Jammu & Kashmir",
+        "demographics",
+        "growth rate"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 132,
+      "figure_index": 1,
+      "filename": "page_0132_fig_01.png",
+      "confidence": 0.949,
+      "caption": "= + 2.17 2.18 1.26 12.10 11.72 -9.76 34.92 Reasonformigration Employment 7 \u56fd 13 7 Family Move 29.93 27.24 15.58 33.43 32:58 32.69 DE'EE 54.60 M 30.51 M 2 6 3 \uff1a 3 10.53 10.57 8.87 6.54 17.11 28.88 46:8 18.52 17.90 L1:91. 36.53 44.79 Reason for migration P 1 P 583,302 125,790 47,886 12,621 0.48 0.47 0.42 0.31 0.92 1.32 0.70 769,599 756,978 709,092 10 STTMENF-XI,7 Education Total.Migrants 43,398 2.66 331,378 183,972 91,309 12,699 0.96 318,680 275,281 M 9 22 1 1,100,977 1,075,658 767,274 1.13 901 0.79 984,373 0:83 P 8 P 2 StatesinIndiabeyondStateofenumeration Eisewhere in the district ofenumration (a)Elsewherein thedistrict ofenumeration Lastresidenceelsewhere inIndia LastresidenceelsewhereinIndia InotherdistrictsofState WithinStateOfenumeration WithinStateofenumeration (b)InotherdistrictsofState Total of other countries. Last residence Totalofother countries Last residenco Total",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0132_fig_01.webp",
+      "title": "Percentage of Migrants Classified by Reason for Migration",
+      "description": "A table showing the percentage of migrants classified by reason for migration to total migrants, broken down by last residence, total migrants, employment, education, and family move.",
+      "tags": [
+        "migration",
+        "demographics",
+        "India",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 133,
+      "figure_index": 1,
+      "filename": "page_0133_fig_01.png",
+      "confidence": 0.75,
+      "caption": "19 7.00 6.87 6.80 5.66 12.09 7.80 14.72 Others M 18 24.75 24.65 26.46 27.28 24.82 13.14 27.26 Reason for migration 7 12.34 P 12.13 12.30 10.85 17.45 10.34 21.01 9 78.25 78.76 \u201881.23 85.29 62.71 41.49 47.74 \u5c71 Marriage M 5 9.23 3.54 10.89 13.78 5.06 0.99 1.60 57.48 58.26 61.6) 68.14 38.46 22.24 24.60 P (a) Elsewhere in the district of enumcration . States in India beyond State ofenumaration Last residence elsewhere inIndia WithinStateofenumeration (b)Inotherdistrictsof State Totalof other countries. Last residence Total",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0133_fig_01.webp",
+      "title": "Migration Statistics by Reason",
+      "description": "Table showing migration statistics categorized by last residence and reason for migration, further broken down by gender (Male/Female) and place (P).",
+      "tags": [
+        "migration",
+        "gender",
+        "India",
+        "statistics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 138,
+      "figure_index": 1,
+      "filename": "page_0138_fig_01.png",
+      "confidence": 0.93,
+      "caption": "Isthe household engaged inan enterpriscout- side thiscensus house ant with- out premises ? cnterprisc list If yes. fill JoN the head ofhousc- hold Household CodeNo Code No. Code No. CENSUSOF INDIA 1981 No. HOUSELIST used (If wholly or partly_non-residen- ANNEXURE-I Purposefor which census houseis Name of Tehsil/Taluka/P.S./Dev. Block/Circle etc. .... (S! Census, house No. NameofState/UnionTerritory Name of District Building No. (Municipalor localauthority or census No.)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0138_fig_01.webp",
+      "title": "Census of India 1981 - Houselist",
+      "description": "A houselist form from the 1981 Census of India, requesting information about the state, district, tehsil, building number, census house number, purpose of the census house, name of head of household, and if the household is engaged in an enterprise.",
+      "tags": [
+        "census",
+        "India",
+        "form",
+        "houselist"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 140,
+      "figure_index": 1,
+      "filename": "page_0140_fig_01.png",
+      "confidence": 0.938,
+      "caption": "Page No.... Remarks quna 3 in thehousehold?lf so,indicatenumber Crippled + +.+....... Enumerator's Block No. of thosewho are totally 2 ANNEXUREI-concld. CENSUSOFINDIA 1981 HOUSELIST Code No. Blind 1 Date Date Numberof persons normallyresidingincensus household Total 0 Name or No.ofWard/Mohalla/Hamlet \u4e00 Females 9 Signaturc of Supervisor SignatureofCompiler Males 8",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0140_fig_01.webp",
+      "title": "Census of India 1981 Houselist Form",
+      "description": "A form used in the 1981 Census of India to collect houselist information including demographic details and information on disabled individuals.",
+      "tags": [
+        "census",
+        "India",
+        "1981",
+        "form"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 142,
+      "figure_index": 1,
+      "filename": "page_0142_fig_01.png",
+      "confidence": 0.783,
+      "caption": "CENSUS OFINDIA 1981 Pan i: Popiania M A 1 E Ser Utsey Enty h 14 Ralrionahipt haed (indieta Seril No. o! mothwwitin brackes pt in theood foi chidren upto 10 yem Mele Femwie Aga ratus Cuwce Trba Yn No 1 1 3. 5 7 8 10 11 12 13 X. Chhd",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0142_fig_01.webp",
+      "title": "Census of India 1981 Form",
+      "description": "A form used in the 1981 Census of India to collect demographic data, including sex, age, marital status, caste, tribe, and literacy.",
+      "tags": [
+        "census",
+        "India",
+        "demographics",
+        "form"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 146,
+      "figure_index": 1,
+      "filename": "page_0146_fig_01.png",
+      "confidence": 0.595,
+      "caption": "yment (1) Education (2) Family moved (3) Marriage (4) 0",
+      "caption_source": "layout",
+      "web_filename": "page_0146_fig_01.webp",
+      "title": "Census of India 1981 Individual Slip (Sample)",
+      "description": "This is a sample of the individual slip used in the Census of India 1981.",
+      "tags": [
+        "census",
+        "India",
+        "form",
+        "1981"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:45:16"
+}

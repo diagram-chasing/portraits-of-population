@@ -1,0 +1,673 @@
+{
+  "source_pdf": "pdfs/40177_1981_POR.pdf",
+  "total_figures": 37,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.58,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is the national emblem and is used by the union government, state governments and other government agencies. It is an adaptation of the Lion Capital of Ashoka.",
+      "tags": [
+        "State Emblem",
+        "India",
+        "Government"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 9,
+      "figure_index": 1,
+      "filename": "page_0009_fig_01.png",
+      "confidence": 0.979,
+      "caption": "MAP1 POSITION OF TRIPURA IA:IAIU AND KASHMIR IN INDIA,1981 lebeu. \u4eba Boundary, intersatrem HIMACHAIF Cae-tai sf India + PRADESR C Xionetres PUNIAB SNel a 100 HARYANA N E SKRIP UTTAR PRADESH1 A L KAIASTHAN Depu NVSSV SlloLe Pa'na HEGHNAYA EIH A R BANGLADESH Gacinaga N D TRPURA WEST rmZOMAN GUJARAT MADiYA PRADESH BENGAL \u65e5 G. D, 8 O ORISSA [WPA) N AHA R ASHT R A BhgdeneswiBE BAY Grarer Bomy BEN ARADIAN SEA Hydest50 KARNATAKA ANDHRA PRADESH GA, DAMAN&C< PtNqji Thedsvehu Chnd nsnd Pnia eChrdigh. G.D.&O.GOA,DAANDU Forschery PCNOCHEAAy TAMIL NADUMHOCHEAY SR1 D N LANKA E A N EMRt ol Gr",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0009_fig_01.webp",
+      "title": "Position of Tripura in India, 1981",
+      "description": "A map of India in 1981, highlighting the position of Tripura.",
+      "tags": [
+        "India",
+        "Tripura",
+        "Map",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 10,
+      "figure_index": 1,
+      "filename": "page_0010_fig_01.png",
+      "confidence": 0.973,
+      "caption": "mpee Sunwey of indie map with the permioelon of the Surweyor Gengrsi of indi. The.Inda~Banplsdnsh xseo p 9t omoyt Kepnon1 Porto tec.luioeofthearreomanonMyM.Ifkbutunn Indiaundlaagladoah",
+      "caption_source": "layout",
+      "web_filename": "page_0010_fig_01.webp",
+      "title": "Tripura Administrative Divisions, 1981",
+      "description": "A map depicting the administrative divisions of Tripura, India in 1981, showing district boundaries, headquarters, and major towns.",
+      "tags": [
+        "Tripura",
+        "Administrative Divisions",
+        "1981",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 13,
+      "figure_index": 1,
+      "filename": "page_0013_fig_01.png",
+      "confidence": 0.792,
+      "caption": "Birthplace 5Forallever-marriedwomenonly (a)Place ofbirth.. (a)Age atmarriage.. (b)Rural(1)Urban(2).. (t)Numberofchildrensurviving at presert (c)Disirict.. '(d)State/Country Male Fermale! Toa\u4e8c 2 Last residence (a)Place oflastresidence. (b)Rural (1)/Urban(2) \uff08c\uff09Numberofchildren bornalive (c)District.. (d)State/Country- Male |Fefnale Totdl4 3Reasonsformigrationfrom place tflastresidence(Code)* 6Forcurrentlymarriedwomeronly 4Dunatronofresidenceatthevillageo Anychildborfaliveduring townofenumeration Jastone",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0013_fig_01.webp",
+      "title": "1981 Census - Household Schedule Form",
+      "description": "A form used in the 1981 Indian census to collect household data, including information on birth place, last residence, reasons for migration, and details about ever-married women.",
+      "tags": [
+        "census",
+        "household",
+        "India",
+        "form"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 20,
+      "figure_index": 1,
+      "filename": "page_0020_fig_01.png",
+      "confidence": 0.877,
+      "caption": "AND POPULATION VIONI ta=/Unia Diagram 13 A 11",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0020_fig_01.webp",
+      "title": "India Area and Population 1981",
+      "description": "A diagram showing the area and population of India's states and union territories in 1981, represented as pie charts and bar graphs.",
+      "tags": [
+        "India",
+        "Population",
+        "Area",
+        "1981"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 26,
+      "figure_index": 1,
+      "filename": "page_0026_fig_01.png",
+      "confidence": 0.965,
+      "caption": "TRIPURA-DENSITY OF POPULATION,1981 MAP3 TRIPURA DENSITYOFPOPULATION1981 KILOMETRES 15 NUMBER OF PERSONSPER Km 4IANO ABOVE STAEAW.1 SUE-D ANDBELOW",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0026_fig_01.webp",
+      "title": "Tripura Density of Population, 1981",
+      "description": "This map depicts the population density of Tripura in 1981, categorized into four different density ranges.",
+      "tags": [
+        "population density",
+        "Tripura",
+        "1981",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 36,
+      "figure_index": 1,
+      "filename": "page_0036_fig_01.png",
+      "confidence": 0.535,
+      "caption": "10 +-5\u00b775 -112\u00b749 -16\u00b799 +3\u00b767 6L\u00b7L+ -1-9\u00b770 +1\u00b722 7\u00b716 3.60 - 11 \u00b775 -115\u00b730 -10\u00b774 21\u00b771 +15\u00b771 - 46\u00b776 +10\u00b744 -10.98 -0\u00b713 +20\u00b748 99\u00b70 6. t- $6-I-1- $9-[ S\u00b7S1- 60.I1 91.6 1\u00b738 --2 \u00b791 -10\u00b792 +7\u00b721 6\u00b755 1\u00b794 -6\u00b726 9 00- -12\u00b799 16.61i- 11\u00b745 12\u00b792 -- 7\u00b714 -\u2193 10\u00b714 8:6 S8-17 -11\u00b739 14\u00b791 - 16 \u00b704 +13\u00b783 12\u00b762 11\u00b794 -12\u00b702 population from 1901 to 1981 -\u300d14\u00b722 -12\u00b775 +20\u00b740 - 12 \u00b720 2 3 10\u00b736 60.11 16\u00b704 -12\u00b734 66\u00b711\u00b71 :14\u00b792 15\u00b759 0\u00b79 +10\u00b722 28.61- 192 15 Percentagovariation -13\u00b731 +14\u00b702 6-61-t- --10 \u00b727 --18\u00b769 - 5 \u00b742 10\u00b742 19 \u00b736 -1\u00b7 22 \u00b782 -8\u00b767 -19 \u00b727 -12\u00b780 -8\u00b797 09.8 8.9 +4\u00b758 6 L- \u4e3a\u97f5 +15\u00b765 -34\u00b798 +19\u00b776 26\u00b788 33\u00b779 +17\u00b787 9\u00b744 - 21 \u00b757 +24 \u00b776 --2.4 \u00b717 +23\u00b760 -27\u00b703 14\u00b707 +19\u00b782 +21\u00b756 T Percentage variatioa of 11-196118-16118-1061 +24\u00b780 -20 \u00b790 +34\u00b795 +29\u00b739 +32\u00b723 t0. 2 -26 \u00b729 +28\u00b767 -27-45 37\u00b753 88.68+ +25-05 +21\u00b770 + +23 + 00-S7 +23\u00b710 -36\u00b705 24\u00b706 +27\u00b767 28\u00b775 -23\u00b771 +26 \u00b769 +26\u00b775 -19\u00b724 -25\u00b727 -24\u00b754 \uff0132\u00b746 -- 32 \u00b704 +50\u00b705 +20\u00b717 +23\u00b789 +187\u00b705 +180\u00b787 +504\u00b783 155\u00b799 -274\u00b779 122\u00b793 179\u00b787 -184 \u00b746 +297\u00b795 +209\u00b747 + 223 \u00b777 +399\u00b752 +292\u00b728 +435\u00b736 \u00f7155\u00b795 --122\u00b752 2 ndia/State/ Union Jammu&Kashmir Himachal Pradesh Andhra Pradesh Madhya Pradesh Maharashtra 1 Karnataka Mcghalaya Haryana Kerala. Manipur Nagaland Assam. Gujarat \uff1asajo Bihar Orissa Punjab VIGN",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0036_fig_01.webp",
+      "title": "Population Variation in India: 1901-1981",
+      "description": "A table showing the percentage variation of the Indian population, broken down by state/union territory, from 1901 to 1981.",
+      "tags": [
+        "population",
+        "India",
+        "demographics",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 39,
+      "figure_index": 1,
+      "filename": "page_0039_fig_01.png",
+      "confidence": 0.965,
+      "caption": "Tripura- Growth of Population 1901\u201481",
+      "caption_source": "layout",
+      "web_filename": "page_0039_fig_01.webp",
+      "title": "Tripura Population Growth 1901-81",
+      "description": "A map of Tripura with bar charts showing the growth of population from 1901 to 1981 in various regions. The charts indicate population in urban and rural areas.",
+      "tags": [
+        "population growth",
+        "Tripura",
+        "bar chart",
+        "map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.872,
+      "caption": "1861 AVERAGE AREA SIZE AVERAGE POPULATIONSZA OF REVENUE VILLAGES OF REVENUEVILLAGESI9 1861 15 j01 39 3.5 13 5 27 Average(2.0)- 1 24 2# 10.5 10.5 21 18 17,5 00 /5 L5 N7 12 14.3 3 3 1.51 +1.5 H 0 NORTH SOUTH \uff01 WEST WEST NORTH SOUTH FRIPURA TRIPURA TRIPURA TRIPURA FRIPURA TRFPURA DISTRICTS DISTRICTS TRIPURA TOWN DWELLERS 198! GROWTH OFTOWNS PERCENTAGEGROWTH OP 1971 - 81 URBAN POPULATION 18~1461 116 1231 161 14- 2- WES? NORTH SOUTH TRIPURA WEST NORTH SOUTH TIIPURA TRIPURA TRIPURA STATE TRIPURA TRIPURA TRIPURA DISTRICTS DISTRICTS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Tripura Village and Town Dwellers in 1981",
+      "description": "This image contains four bar charts that compare average village area, average village population, growth of towns, and urban population growth in Tripura across its districts and the state in 1981.",
+      "tags": [
+        "Tripura",
+        "Demographics",
+        "Bar Chart",
+        "Population"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.79,
+      "caption": "INDIA SEX rATIo 1981 (StateelUnion Territories) 1!00- 10 1000 900 Diogron",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "India Sex Ratio 1981",
+      "description": "A bar chart showing the sex ratio in India for the year 1981, broken down by states and union territories. The chart displays the number of females per thousand males.",
+      "tags": [
+        "sex ratio",
+        "India",
+        "1981",
+        "demographics"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 56,
+      "figure_index": 1,
+      "filename": "page_0056_fig_01.png",
+      "confidence": 0.896,
+      "caption": "SEXANDAGESTROCI PERCENTAGE PERCENTAGE 0 2 3 5 AGE GE GROU OUPS OL 70+ 65-69 95-69 60-64 60-64 j55-59 35-59 50-54 50-54 45-49 45.49 40-44 35.39 6E-Se 30-34 C-O6 25-29 ?5-291 20-24 20-24 15-19 43-19 10-14 40-14 FEMALES -9 5-91 0-4 15012010080604020020406080100120140 (000.N)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0056_fig_01.webp",
+      "title": "Sex and Age Structure, 1981",
+      "description": "A pyramid chart visualizing the sex and age structure in 1981, with males on the left and females on the right.",
+      "tags": [
+        "population pyramid",
+        "demographics",
+        "age structure",
+        "sex ratio"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 60,
+      "figure_index": 1,
+      "filename": "page_0060_fig_01.png",
+      "confidence": 0.967,
+      "caption": "TRIPURA MARITAL STATUS 1981 KILOMETIUES WEST TRIPURA NEVIR MAAA0O WIbO OTNERS 100 020 STATE'U B (Scae reued 0.5 s)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0060_fig_01.webp",
+      "title": "Tripura Marital Status 1981",
+      "description": "Map of Tripura, India showing the distribution of marital status by district, using bar charts to represent male and female populations for each marital category.",
+      "tags": [
+        "Tripura",
+        "Marital Status",
+        "1981",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 62,
+      "figure_index": 1,
+      "filename": "page_0062_fig_01.png",
+      "confidence": 0.964,
+      "caption": "WORKABLE POPULATION",
+      "caption_source": "layout",
+      "web_filename": "page_0062_fig_01.webp",
+      "title": "Indian Population Age Distribution",
+      "description": "An illustration depicting the age distribution of the Indian population with accompanying dependency ratio.",
+      "tags": [
+        "population",
+        "age distribution",
+        "dependency ratio",
+        "demographics"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 66,
+      "figure_index": 1,
+      "filename": "page_0066_fig_01.png",
+      "confidence": 0.744,
+      "caption": "LITERACYININDIA 1981 LITERACYRATE IN DISTRUCTS OF TRAUAA 0 888888888888888888888888X88X8 XXXXXXXX \u4e2dy BXXXXXXX8XXXX*8888 888X888X8X8X88 88x8888x88888 WEST NORTH SOUTH 88888XXXXX52X2 TRIURA TIUPURA TRAURA NOONA 323.\u4e03 XXX 30 XXXX X X XX XXX RXXX CKNDIGAH ZOAAN GGA QAAN &, DIU CEAOYHEW mOiN  nOVN TRNYA awio WHN RAIMTHAN AAV/.AChAPRADE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0066_fig_01.webp",
+      "title": "Literacy in India, 1981",
+      "description": "Bar chart showing literacy rates in India in 1981. Inset bar chart shows literacy rates in districts of Tripura, 1971-1981.",
+      "tags": [
+        "literacy",
+        "India",
+        "bar chart",
+        "1981"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 74,
+      "figure_index": 1,
+      "filename": "page_0074_fig_01.png",
+      "confidence": 0.957,
+      "caption": "BISHNUIRIYA- 16917(0.83%\uff09 TRIPURA MOTHER TONGI MOGH \u2605ORITA 16 917(0.83 %) 14218 1981 (0.70%) OTHERS MANURI/MEITHEI- 38952 17 475(0.86 %) (16'1) HALAM- 18 312(0.90%) HINDI. 26005(1.28%) (33.29  41556. 1h9.59%)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0074_fig_01.webp",
+      "title": "Tripura Mother Tongue 1981",
+      "description": "A pie chart showing the percentage of people speaking different languages in Tripura, India in 1981. It also includes an illustration of a mother and child.",
+      "tags": [
+        "India",
+        "Tripura",
+        "Language",
+        "Pie Chart"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 79,
+      "figure_index": 1,
+      "filename": "page_0079_fig_01.png",
+      "confidence": 0.917,
+      "caption": "633(0.04) CHRISTIANS Note- figuiesn brocket edatet fam297\uff08002) 24872(1.2 percentoge co tcecl peiudatse 1kh285\uff080.01) BUDDHISTS- 54 806(2.98) OthersReligio0s &Persuotions 24(-N\u00b71 MUSLIM Religonnol27(-N.) 138529 \uff087.33) Stoted TAIPUAA TRIPURA 2053058 Persona NONIH 1834218(88.44)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0079_fig_01.webp",
+      "title": "Tripura Religious Demographics",
+      "description": "A pie chart showing the religious distribution of Tripura, with Hindu being the majority at 88.44%.",
+      "tags": [
+        "religion",
+        "demographics",
+        "pie chart",
+        "Tripura"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 79,
+      "figure_index": 2,
+      "filename": "page_0079_fig_02.png",
+      "confidence": 0.831,
+      "caption": "JIHEPS 1rUe080.481 282650210:11 aUDDHISYS- Ouners Religions 110\uff09961 * &Persuatrons 21776 285 (0.42) >RS 1078141\uff09 Religion not Stoted RIS?ANS- 602170011 16165 47(? 43) MUSLIM 5512439 (11.35) INOIA INDIA 665287849 (Exciuding Assam) HINDU 59779 431,82.64)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0079_fig_02.webp",
+      "title": "Religious composition of India (excluding Assam)",
+      "description": "A donut chart showing the religious distribution of the Indian population, excluding Assam. Hindus form the majority at 82.64%, followed by Muslims at 11.35%.",
+      "tags": [
+        "religion",
+        "population",
+        "India",
+        "donut chart"
+      ],
+      "category": "Donut Chart"
+    },
+    {
+      "page": 91,
+      "figure_index": 1,
+      "filename": "page_0091_fig_01.png",
+      "confidence": 0.885,
+      "caption": "Note*-Figeres inside the circle represents percemtoge ralue",
+      "caption_source": "layout",
+      "web_filename": "page_0091_fig_01.webp",
+      "title": "Tripura District Composition by Caste and Tribe",
+      "description": "A set of pie charts showing the distribution of population into Scheduled Castes, Scheduled Tribes, and Others across Tripura State and its four districts.",
+      "tags": [
+        "Tripura",
+        "Caste",
+        "Tribe",
+        "Demographics"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 92,
+      "figure_index": 1,
+      "filename": "page_0092_fig_01.png",
+      "confidence": 0.917,
+      "caption": "LITERACYRATES 1981 Moies SCHEDULED SCHEDULED 50 CASTES TRIBES ersons 50 40 40 Femgles FOE 30 20 20 +0- TRIPURA WEST SOUTH TRIPURA WEST NORTH SOUTH STATE TRIPURATRIPURA TRIPURA STATETRIPURATRIPURATRIPURA DISTRICTS DISTRICTS SEX RATIO 1861 000 SCHEDULED CASTES SCHEDULED TRIBES r1000 per thausend Moies 900 900 ehousend 800 800 Niumber of Femoles Femoles 100 100 'ON WEST NORTH SOUTH TRIPURA WEST NORTH SOUTH T9JPURA TRIPURA TRIPURA STATE TRIPURA TRIPURA TRIPURA DISTRICTS DISTRICTS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0092_fig_01.webp",
+      "title": "Literacy rates and sex ratio in Tripura, 1981",
+      "description": "A comparison of literacy rates and sex ratios between scheduled castes and scheduled tribes in Tripura state and its districts in 1981.",
+      "tags": [
+        "literacy",
+        "sex ratio",
+        "Tripura",
+        "scheduled castes",
+        "scheduled tribes"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 106,
+      "figure_index": 1,
+      "filename": "page_0106_fig_01.png",
+      "confidence": 0.659,
+      "caption": "1985.1986 31\u00b76 32\u00b74 28\u00b77 34\u00b77 35\u00b75 24 \u00b78 36\u00b75 37\u00b72 29\u00b78 32\u00b72 32\u00b79 30\u00b78 35\u00b73 36\u00b79 9.67 India during  1976--1986 13 29.9 12 29\u00b78 30\u00b72 34\u00b73 35\u00b70 25\u00b70 37\u00b77 38\u00b75 1.15 33\u00b70 33\u00b78 31\u00b72 35\u00b77 36\u00b75 32\u00b79 19831984 31\u00b72 31\u00b74 30\u00b76 35\u00b73 36\u00b70 26\u00b71 39\u00b79 40\u00b76 33\u00b76 33\u00b74 34\u00b76 30\u00b79 37\u00b72 38\u00b75 32\u00b76 10 30\u00b78 31\u00b75 28\u00b74 34\u00b77 35\u00b76 24 \u00b75 37\u00b72 37\u00b77 32\u00b71 34\u00b72 35\u00b72 31\u00b76 35\u00b79 37\u00b78 1982 31\u00b72 32\u00b70 28\u00b70 34\u00b72 35\u00b71 23\u00b79 37\u00b73 37\u00b78 32\u00b75 34\u00b73 35\u00b76 31\u00b72 36\u00b77 38\u00b74 1.0 6 States/Union Territories of 1861 0861 6161 8161 1161 9661 31\u00b77 32\u00b77 27\u00b75 33\u00b70 33\u00b78 23\u00b72 39\u00b71 39\u00b77 33\u00b79 34\u00b75 36\u00b71 29\u00b78 36\u00b75 37\u00b78 29\u00b76 8 31\u00b70 32\u00b70 26\u00b79 31\u00b79 32\u00b77 22\u00b75 37.8 38\u00b74 34\u00b72 35\u00b78 37\u00b71 31\u00b79 37\u00b72 38\u00b73 31\u00b74 7 32\u00b71 32\u00b78 29\u00b74 33.8 34 \u00b77 24\u00b70 38\u00b74 39\u00b74 30\u00b72 34\u00b79 360 31\u00b77 9.9 37.9 29.8 9 33\u00b76 34\u00b77 28\u00b76 30\u00b78 31\u00b76 23\u00b70 31\u00b72 31\u00b76 27\u00b72 35\u00b78 37\u00b74 31\u00b70 33\u00b75 34\u00b78 26\u00b78 5 32\u00b73 33\u00b73 27.7 30\u00b71 30\u00b76 24\u00b77 30\u00b71 30\u00b74 26\u00b74 36\u00b71 37.8 31\u00b72 34\u00b76 35 \u00b77 29.0 33\u00b77 34\u00b76 29\u00b78 32\u00b78 33\u00b77 24\u00b70 31\u00b71 31\u00b74 27\u00b76 37\u00b74 39\u00b70 32\u00b77 38\u00b73 37\u00b76 29.7        r 3 Combined Combined Combined Combined Combined Area 2 Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban States/Union Territories AndhraPradesh Gujarat Haryana Bihar. STATES 1 2 4",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0106_fig_01.webp",
+      "title": "Annual Birth Rate in Tripura and in other States/Union Territories of India during 1976-1986",
+      "description": "This table displays the annual birth rates in Tripura and other States/Union Territories of India during the period 1976-1986, broken down by combined, rural, and urban areas.",
+      "tags": [
+        "birth rate",
+        "India",
+        "time series",
+        "tabular data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 107,
+      "figure_index": 1,
+      "filename": "page_0107_fig_01.png",
+      "confidence": 0.731,
+      "caption": "30\u00b76 31\u00b73 20\u00b70 33\u00b74 35\u00b76 25\u00b74 29\u00b70 26\u00b78 5 4 23\u00b70 37\u00b72 39\u00b70 30\u00b71 30 \u00b71 31\u00b77 27 \u00b74 25\u00b77 4 20\u00b72 35\u00b74 38\u00b73 21\u00b77 29 2 2 2 30\u00b72 30\u00b77 23\u00b78 33\u00b76 35\u00b79 25\u00b74 29 \u00b76 26-2 23\u00b73 23\u00b71 24 \u00b71 39\u00b74 410 330 29\u00b70 27\u00b77 28\u00b75 29\u00b78 24 \u00b74 39\u00b71 42\u00b74 24\u00b71 30 32\u00b79.308 31\u00b73 23 \u00b76 33\u00b75 35\u00b75 26\u00b72 30\u00b73 30\u00b79 9 24 \u00b71 36\u00b79 38\u00b71 32\u00b72 31\u00b71 32\u00b71 29\u00b73 27\u00b71 38\u00b73 41\u00b79 20.9 8 2 2 2 6 33\u00b76 22\u00b72 32\u00b70 33\u00b79 25\u00b71 29\u00b71 30\u00b72 26\u00b70 9 9 3 40\u00b71 32\u00b70 29\u00b78 31\u00b74 26\u00b79 30\u00b70 30\u00b70 32\u00b78 17\u00b72 \u5fc6 25 38 28 32\u00b75 33\u00b72 22\u00b79 30\u00b77 33\u00b72 22\u00b78 27\u00b79 28\u00b78 25 \u00b77 26\u00b72 26\u00b74 3 39\u00b79 32\u00b74 29\u00b78 31\u00b73 26\u00b73 23\u00b73 31 \u00b71 32\u00b79 23\u00b71 2 38 31\u00b75 32\u00b74 17\u00b73 31\u00b76 33\u00b79 21\u00b74 28\u00b73 29\u00b72 25\u00b77 9. 26 \u00b70 23\u00b75 37.6 38\u00b78 31\u00b74 28\u00b75 30\u00b74 24\u00b75 26\u00b76 26\u00b78 24 \u00b74 32\u00b76 18\u00b75 32\u00b71 32\u00b79 19.7 31\u00b73 33\u00b75 21\u00b74 27\u00b76 28\u00b79 24 \u00b74 26\u00b78 27\u00b70 25\u00b75 37\u00b71 38 \u00b71 32\u00b70 29 \u00b73 30\u00b79 25\u00b79 30\u00b79 31\u00b76 24\u00b71 31\u00b72 33\u00b76 18\u00b78 30\u00b76 31\u00b73 20\u00b74 31\u00b71 33\u00b73 21\u00b74 28\u00b71 29\u00b70 25\u00b79 26\u00b73 23\u00b79 37\u00b78 39\u00b70 31\u00b75 27\u00b72 28 \u00b73 24 \u00b77 28\u00b76 33\u00b72 36\u00b77 15\u00b73 2 2 2 27\u00b73 27\u00b76 23\u00b74 31\u00b78 33\u00b77 24\u00b70 29 \u00b72 30\u00b72 26 \u00b74 25\u00b72 25\u00b73 24 \u00b79 37\u00b72 38\u00b74 30\u00b74 26\u00b79 9. 32\u00b72 6. 32\u00b70 34\u00b77 17\u00b78 2 2 3 32\u00b75 33\u00b73 19 \u00b79 31\u00b76 33\u00b76 23\u00b73 26\u00b73 27\u00b72 240 25\u00b78 26\u00b71 24\u00b71 38\u00b73 39\u00b74 32\u00b75 26\u00b72 26\u00b78 25\u00b70 26\u00b76 27\u00b73 19\u00b74 32\u00b75 15\u00b79 32\u00b75 33\u00b72 32\u00b71 34\u00b76 21\u00b77 29 \u00b74 31\u00b71 2 8. 8. 2 3 0\u00b71 27\u00b76 25\u00b73 21\u00b72 S\u00b7 1. 20\u00b76 2 27 28 7 39 4 3 2 3 5 23 Combined Combined Combined Combined Combined Combined Combined Combined Rural Urban Rural Urbna Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban Himachal Pradesh Jammu & Kashmir Madhya Pradesh . Maharashtra Karnataka Meghalaya Manipur Kerala 6 7 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0107_fig_01.webp",
+      "title": "Statewise Rural-Urban Differentials in Selected Indicators",
+      "description": "This table presents state-wise data on selected indicators, differentiated by rural and urban areas, offering insights into regional disparities and development levels.",
+      "tags": [
+        "India",
+        "Rural-Urban Divide",
+        "State-wise Data",
+        "Indicators"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 108,
+      "figure_index": 1,
+      "filename": "page_0108_fig_01.png",
+      "confidence": 0.641,
+      "caption": "25\u00b72 26\u00b76 18\u00b76 33\u00b72 26\u00b78 3 4 37\u00b79 29\u00b78 13 24\u00b71 3 29 \u00b71 22\u00b74 2 28 2 2 36 2 3 2 2 28. 25\u00b73 28\u00b74 2 28\u00b78 27\u00b76 39.7 41\u00b71 33\u00b76 33\u00b71 35\u00b71 5 2 8. 27\u00b73 .27.6 24\u00b77 12 0 3 28 28 24 2 2 20\u00b77 22\u00b77 11\u00b72 32\u00b77 .33\u00b70 29.8 30\u00b73 6.0 28\u00b76 39\u00b77 40\u00b78 35\u00b70 31\u00b77 34 \u00b71 20\u00b76 0.8 8.4 27\u00b72 26\u00b76 27.4 19.7 28 28 10 23\u00b71 24\u00b70 18\u00b76 34\u00b70 34\u00b74 30\u00b75 30\u00b72 30\u00b77 28\u00b78 40 \u00b71 41\u00b75 34\u00b73 34\u00b75 36\u00b70 27\u00b72 27\u00b79 29:0 6. 23\u00b77 24 \u00b75 .16\u00b76 2 33\u00b74 33\u00b77 30\u00b74 6.0 28\u00b77 0.8 39\u00b73 33\u00b71 9.10 32\u00b72 29\u00b72 27.7 29\u00b72 24\u00b79 24\u00b74 25 \u00b71 18\u00b75 9 21\u00b74 33\u00b71 33\u00b74 29\u00b73 3 30\u00b78 28\u00b75 37\u00b71 38\u00b73 31\u00b72 31\u00b70 32\u00b72 26\u00b76 28\u00b70 9 26\u00b74 27\u00b76 .14\u00b78 8 30 23 20\u00b79 \uff1a 31\u00b76 31\u00b79 29\u00b70 30\u00b73 28\u00b73 38\u00b77 39\u00b77 34\u00b70 * 27\u00b79 29 \u00b74 24\u00b74 28\u00b74 29\u00b73 20\u00b75 7 29 24\u00b79 31\u00b70 31\u00b70 3\u00b75 28\u00b77 28\u00b78 28\u00b71 35\u00b75 36\u00b70 8.7 28\u00b79 29 \u00b77 27\u00b72 28 \u00b74 29\u00b73 20\u00b75 6 +. 22\u00b79 .32\u00b79 33\u00b73 28\u00b79 29\u00b74 30\u00b72 26\u00b75 35\u00b75 36\u00b77 29\u00b77 28\u00b78 29\u00b79 28\u00b78 29\u00b79 5 26 20\u00b79 29\u00b79 30\u00b72 26\u00b70 31\u00b70 31\u00b78 28\u00b72 33\u00b78 35\u00b70 28\u00b71 .29\u00b78 30.7 27\u00b75 28\u00b72 29\u00b75 14\u00b74 4 20\u00b73 34\u00b78 35\u00b73 29\u00b71 31\u00b76 3 33\u00b74 34\u00b77 27\u00b73 + 32\u00b72 27\u00b72 34 \u00b77 36\u00b74 17\u00b77 3 2 28 Combined Combined Combined Combined Combined Combined Combined 2 Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban Rural Ursan Tamil Nadu Nagaland Rajasthan Punjab Sikkim S 6 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0108_fig_01.webp",
+      "title": "Statewise Combined, Rural and Urban Crude Death Rates",
+      "description": "Table showing state-wise Combined, Rural, and Urban Crude Death Rates for the years 1971-1983.",
+      "tags": [
+        "mortality rates",
+        "India",
+        "demographics",
+        "death rates"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 109,
+      "figure_index": 1,
+      "filename": "page_0109_fig_01.png",
+      "confidence": 0.663,
+      "caption": "99 37\u00b75 39\u00b71 30 \u00b77 29\u00b77 33\u00b75 20\u00b71 25\u00b75 27\u00b70 20.6 40\u00b72 40.7 33.9 29.6 23\u00b72 43\u00b74 29\u00b75 35\u00b79 29\u00b70 33\u00b70 20\u00b75 28\u00b73 30\u00b76 20\u00b79 35.9 30\u00b75 24.5 32\u00b73 23\u00b79 36\u00b79 29\u00b74 32\u00b78 35\u00b78 32\u00b76 37\u00b76 39\u00b70 31\u00b76 20\u00b75 30\u00b74 32\u00b77 22\u00b76 34\u00b75 35\u00b71 26\u00b78 23.4 0\u00b7 22\u00b77 45\u00b79 31\u00b70 38\u00b72 30\u00b74 38\u00b77 39\u00b78 34\u00b73 30\u00b74 34\u00b73 36\u00b70 21\u00b77 32\u00b75 34\u00b74 25\u00b75 35\u00b74 36\u00b77 19\u00b79 22\u00b72 27\u00b74 21\u00b79 40\u00b71 27\u00b77 33\u00b71 27.0 38\u00b74 39\u00b76 32\u00b78 32\u00b70 37\u00b70 20\u00b74 36\u00b74 38\u00b74 29\u00b70 34.2 35 \u00b71 22\u00b74 26 \u00b70 31\u00b79 25\u00b76 41\u00b77 28 \u00b77 27\u00b78 9.8 39\u00b79 32\u00b75 32\u00b73 37\u00b70 20:0 34\u00b70 35\u00b75 22\u00b77 32\u00b71 24 6 32\u00b79 23\u00b74 36\u00b78 26\u00b79 36\u00b70 25\u00b78 39 \u00b76 40\u00b78 31\u00b75 33\u00b72 35\u00b74 19.6 34\u00b77 36\u00b73 24\u00b73 25\u00b79 28\u00b79 40\u00b73 27.8 34\u00b79 28\u00b73 37\u00b74 27\u00b72 39\u00b76 40\u00b73 33\u00b70 31\u00b77 + 26\u00b77 33\u00b70 25\u00b79 39\u00b76 40\u00b77 32\u00b71 32\u00b77 36\u00b74 20\u00b70 32\u00b76 35.\u00b70 15-4 41\u00b73 26\u00b76 37\u00b79 25\u00b77 32\u00b71 21\u00b79 33\u00b71 34\u00b77 23\u00b72 9.Q 26\u00b75 34\u00b73 25\u00b79 36\u00b73 25\u00b77 32\u00b71 25\u00b70 40.4 41\u00b76 32\u00b70 28\u00b74 30\u00b74 \uff0c 40\u00b73 35\u00b73 21\u00b76 3\u00b770 1-8 30\u00b70 38-4 30\u00b70 26\u00b72 0.0 34\u00b70 27\u00b73 38\u00b72 32\u00b73 32\u00b71 26\u00b72 41\u00b75 39\u00b70 40\u00b76 29\u00b72 32\u00b75 2 31\u00b74 42\u00b71 28\u00b76 39\u00b74 27\u00b74 40\u00b70 41\u00b72 32\u00b75 31\u00b79 34 \u00b71 24 \u00b76 3 28 Combined Combined Comibined Combined Combined Combined Combined Urban Urban Urban Urban Rural Urban Rurai Urban Rural Urban Rural Rural Rural Rural Andman&NicobarIsland JNION TERRITORIES : Dadra & Nagar Haveli Pradesh Uttar Pradesh Chandigarh. West Bengal Arunachal Delli . ci 3 +",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0109_fig_01.webp",
+      "title": "State-Wise Percentage of Population",
+      "description": "This table displays the state-wise percentage of the population in India, categorized by combined, rural, and urban areas, covering Uttar Pradesh, West Bengal, Andaman & Nicobar Islands, Arunachal Pradesh, Chandigarh, Dadra & Nagar Haveli, and Delhi.",
+      "tags": [
+        "population percentage",
+        "Indian demographics",
+        "urban-rural distribution",
+        "state-wise data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 110,
+      "figure_index": 1,
+      "filename": "page_0110_fig_01.png",
+      "confidence": 0.53,
+      "caption": "13 21\u00b72 21\u00b74 20\u00b79 32\u00b71 37.0 26\u00b78 23\u00b74 21-8 33\u00b7932\u00b7932\u00b76 34\u00b7334\u00b72 22 20\u00b7619\u00b74 20.719\u00b75 19\u00b76 35\u00b70 37\u00b72 32\u00b77 22\u00b71 26\u00b71 18\u00b78 1 29.7 25\u00b73 24\u00b73 35\u00b73 20\u00b77 30\u00b74 28.7 26\u00b75 11 521.421\u00b73 20.0 31.8 34\u00b76 28\u00b75 23\u00b75 23\u00b75 23\u00b75 33\u00b77 35\u00b73 0 2\u00b71 22 22\u00b70 20\u00b74 29.929.729.3 23.8 23\u00b75 23\u00b79 33\u00b78 35\u00b75 9 19\u00b7618\u00b7115\u00b75 16\u00b73 13\u00b72 29.027.426.725\u00b7921.7 22\u00b78 14\u00b77 33\u00b79 35\u00b76 20.719.6 216.413.8 26\u00b79 21\u00b7020\u00b70 33.733.7 35\u00b71 33\u00b73 27\u00b75 35\u00b71 6 24.419.921\u00b70 30\u00b7030\u00b76 24\u00b71 27\u00b79 34\u00b7633\u00b7033\u00b73 19\u00b72 35\u00b7834\u00b7334\u00b77 L\u00b7 *+ 5 21 20.8 21.017.7 29\u00b77 24\u00b72 + 4 35\u00b72 25 \u00b76 31\u00b71 33\u00b74 17\u00b79 Combined Combined Combined Combined 2 Rural Urban Rural Urban Rural Urban Rurbal Urban Goa, Daman & Diu Lakshadweep Pondicherry INDIA D cd",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0110_fig_01.webp",
+      "title": "Literacy Rate Data for Indian Territories",
+      "description": "A table presenting literacy rates for various Indian territories, broken down by 'Combined', 'Rural', and 'Urban' categories across multiple columns labeled with numerical indices.",
+      "tags": [
+        "literacy rate",
+        "Indian territories",
+        "statistical data",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 111,
+      "figure_index": 1,
+      "filename": "page_0111_fig_01.png",
+      "confidence": 0.771,
+      "caption": "1986 10\u00b77 12\u00b76 12\u00b79 8.7 9\u00b72 9.9 3 6.6 7\u00b71 7\u00b79 13\u00b78 14 \u00b74 8.8 10\u00b75 11\u00b73 8.6 198319841985 12 10\u00b73 11\u00b71 7\u00b73 13\u00b72 13\u00b75 8.4 15\u00b70 15\u00b76 0.6 10\u00b78 11\u00b78 8.7 1.6 6\u00b76 7\u00b71 t States/Union Territories of India during 1976--i986 10.411:0 11 11\u00b77 9.8 13\u00b72 13\u00b75 9\u00b73 14\u00b75 15 \u00b71 9.7 10\u00b78 12\u00b70 8\u00b72 10.9 L\u00b7II 7\u00b79 10 11\u00b72 7\u00b72 12\u00b71 12\u00b75 7\u00b72 13\u00b70 13\u00b75 7.4 11\u00b76 12\u00b78 0.6 0.6 8.6 6\u00b75 Annual Death Rate during 1979198019811982 10\u00b76 11\u00b78 6\u00b75 12\u00b74 12\u00b78 7.8 14 \u00b71 14\u00b78 7\u00b72 11\u00b77 13\u00b72 \u00b78 9.2 10\u00b72 5.7 6 11\u00b7311\u00b71 12\u00b72 S\u00b79 12\u00b76 13\u00b70 8.0 13\u00b79 14\u00b77 0.8 12\u00b70 12\u00b74 10\u00b77 11 \u00b73 6.1 7.6 12\u00b74 8.9 10\u00b77 11 \u00b70 6.9 15\u00b70 0.91 8\u00b72 12\u00b72 13 \u00b70 10.0 11\u00b72 12\u00b70 7\u00b72 7 12\u00b76 13\u00b76 0.8 11\u00b72 11\u00b76 9.9 15 \u00b71 16\u00b73 7\u00b74 12\u00b79 13\u00b76 10\u00b78 10\u00b75 10\u00b78 8.7 6 197619771978 13\u00b73 14\u00b73 6.8 13\u00b72 13\u00b77 0.8 13 \u00b75 13\u00b76 [\u00b76 12\u00b77 13\u00b78 9.4 13\u00b75 14 \u00b74 6.8 14\u00b72 15\u00b76 0.8 12\u00b79 13\u00b74 7.6 12\u00b71 12 \u00b74 0.8 14\u00b78 15\u00b78 11 \u00b78 13 \u00b77 14 \u00b79 7.7 8 14\u00b75 15\u00b76 S\u00b76 14\u00b79 15\u00b74 9.7 12\u00b71 12 \u00b73 9.4 15\u00b73 16\u00b78 11 \u00b70 12 \u00b78 13 \u00b79 7\u00b78 3 Annual Death Rates in different Combined Combined Combined Combined Combined Area 2 Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban States/Union Territories Andhra Pradesh Bihar. Haryana Gujarat TATES : Assam + 2 si",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0111_fig_01.webp",
+      "title": "Annual Death Rates in India, 1976-1986",
+      "description": "A table showing the annual death rates in different states and union territories of India from 1976 to 1986, broken down by combined, rural, and urban areas.",
+      "tags": [
+        "mortality",
+        "death rate",
+        "india",
+        "time series"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 112,
+      "figure_index": 1,
+      "filename": "page_0112_fig_01.png",
+      "confidence": 0.753,
+      "caption": "10Z 8\u00b77 8.8 7.2 9.8 0\u00b76 8.9 8.7 9\u00b74 8\u00b79 3 6\u00b71 0.9 6.9 13\u00b76 14\u00b78 8.8 8.4 9.2 6\u00b71 6.7 7\u00b71 5.2 10\u00b75 10\u00b78 6\u00b75 8.6 10\u00b75 7\u00b72 8.8 8.6 6\u00b71 S\u00b79 S\u00b79 9.9 14\u00b72 15\u00b73 2 9.4 8\u00b74 9.4 6\u00b77 7.7 7\u00b79 7.1 10\u00b73 10\u00b76 6\u00b73 S\u00b76 10\u00b71 7\u00b73 9.6 10\u00b77 9.9 6\u00b74 6\u00b72 7\u00b73 14\u00b72 15 \u00b75 0\u00b76 9.4 10\u00b77 6\u00b72 6\u00b74 1 10\u00b73 10\u00b75 6\u00b73 8.8 9.4 6.7 9\u00b73 10\u00b76 0.9 6.7 6\u00b77 6\u00b79 14 \u00b75 15\u00b79 10 8.7 9\u00b72 10\u00b74 8-8 7.0 7\u00b73 8\u00b71 S\u00b76 8.6 4\u00b75 8\u00b74 1.6 S\u00b79 9\u00b72 10\u00b72 6\u00b73 9.9 9.9 9.9 14 \u00b79 16\u00b73 9.0 8.8 6\u00b76 6\u00b77 7\u00b71 9 11\u00b71 11 \u00b75 5\u00b71 0.6 L\u00b76 0\u00b79 1.6 10\u00b72 6\u00b73 9.9 6\u00b77 5.8 16 \u00b76 18\u00b70 \u00b76 9.6 10\u00b76 7\u00b74 9.9 6\u00b78 8 10\u00b74 10\u00b76 6\u00b71 9.6 10\u00b75 9.S 9.6 10\u00b77 9.9 7.0 7\u00b71 6\u00b75 15\u00b72 16\u00b74 \u00b76 9.7 10\u00b79 7\u00b71 6\u00b73 6\u00b74 4.6 7 10\u00b75 10\u00b78 9.S 9\u00b73 10\u00b73 5\u00b72 10\u00b74 11\u00b78 6\u00b74 6.9 6\u00b79 9.9 15\u00b73 16\u00b75 8.7 10\u00b77 12\u00b70 7.9 6\u00b77 7.0 3\u00b75 6 11\u00b78 12\u00b72 6\u00b78 11 \u00b77 12\u00b76 9. 12\u00b70 13 \u00b76 8\u00b72 7.0 7\u00b71 6.7 15\u00b71 16\u00b70 6.6 10\u00b73 11\u00b73 8\u00b72 7\u00b76 7.8 5 5 7 11\u00b76 12\u00b70 5\u00b74 11\u00b73 12\u00b73 8.9 11\u00b71 12\u00b75 7.8 7\u00b73 7.4 6\u00b78 17\u00b79 19\u00b74 9.6 12\u00b78 14\u00b75 0.6 6\u00b73 4 4\u00b78 4 6 13 \u00b75 14\u00b70 6\u00b78 11\u00b75 11\u00b77 13\u00b74 7.7 1 8.2 7.6 5 17\u00b77 10\u00b72 11\u00b73 12\u00b75 8.7 6\u00b79 7\u00b71 4 3 2 7 8 6 Combined Combined Combined Combined Combined Combined Combined 2 Rural Urban Urban Rural Urban Rural Rural Urban Rural Urban Rural Urban Rural Urban Himachal Pradesh. Jammu & Kashmir Madhya Pradesh Maharashtra Karnataka Manipur Kerala 1 ci",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0112_fig_01.webp",
+      "title": "State-wise Comparison of Combined, Rural, and Urban Values",
+      "description": "A table presenting numerical data categorized by state and type of area (combined, rural, urban) across various columns (1-13).",
+      "tags": [
+        "numerical data",
+        "state comparison",
+        "rural-urban divide",
+        "tabular data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 113,
+      "figure_index": 1,
+      "filename": "page_0113_fig_01.png",
+      "confidence": 0.748,
+      "caption": "103 1.01 11\u00b72 6\u00b7S 9.9 2.7 13-0 13 \u00b75 1.8 8\u00b72 8\u00b77 9.9 11\u00b77 12\u00b75 8\u00b74 11\u00b77 12\u00b79 6\u00b71 S.6 10\u00b77 7\u00b71 10 \u00b73 10\u00b75 2 9 12\u00b77 14 \u00b73 9.S 6\u00b73 7.0 3-0 14 \u00b70 14\u00b76 1-8 6-9 7 13 \u00b72 14 \u00b70 10 \u00b77 11 \u00b77 2 S\u00b76 6.01 6.9 66 -10\u00b71 C.8 9 6 9 8 8.11 \u201c13\u00b72 S\u00b7S S\u00b70 14 \u00b74 14 \u00b78 10\u00b71 \u00b7S 6\u00b73 0.6 10 \u00b71 5\u00b78 14 \u00b73 15\u00b73 10\u00b72 !1 8-01 11 \u00b79 8\u00b77 9.6 L\u00b76 GL 9 3 9\u00b72 4\u00b74 6\u00b73 7\u00b73 12\u00b75 12\u00b78 10\u00b73 13\u00b76 14 \u00b74 1\u00b701 1\u00b76 7\u00b73 6\u00b701 12\u00b72 4\u00b78 11 \u00b77 13 \u00b74 S\u00b78 7\u00b75 S\u00b76 7.8 9 80 1 9 13\u00b75 0\u00b78 6\u00b74 12 \u00b71 13\u00b73 7.8 $\u00b76 6.6 0.8 11\u00b72 4 7.7 0\u00b78 1\u00b76 5-7 8 9 4 13 3 7 2 9 4\u00b73 13 \u00b71 8.1 6\u00b7L 9\u00b74 10\u00b70 7.1 14\u00b73 15\u00b78 7.6 6\u00b78 6.6 5\u00b74 11\u00b78 13\u00b75 7.9 8 8.0 8\u00b72 4 1\u00b711 12 \u00b73 4\u00b77 7-1 14 \u00b73 14\u00b79 L\u00b78 2 9.9 13 \u00b74 1 8 .7 11\u00b72 12\u00b74 8\u00b73 7.8 8\u00b71 4-9 9 12\u00b71 13\u00b72 6\u00b74 \u00b78 14\u00b78 12\u00b78 13 \u00b76 L-8 12\u00b71 13 \u00b74 11\u00b74 11\u00b79 15 \u00b72 10 \u00b71 S\u00b76 \u00b78 9 10\u00b72 11\u00b73 0\u00b7S 14 \u00b71 15 \u00b75 8.6 11\u00b76 12\u00b73 0.6 15\u00b76 16 \u00b77 \u00b701 8. 14 \u00b74 1\u00b76 11:6 9.8.12\u00b79 6\u00b75 12 14\u00b71 16\u00b70 4\u00b76 6\u00b77 16\u00b76 17\u00b72 9.6 14\u00b78 16\u00b70 7.6 13 \u00b77 15\u00b72 10\u00b71 10\u00b78 11 \u00b74 9. y\u00b74 4-6 8 15 \u00b75 17.6 ? 15 \u00b78 \u00b791 6.6 11 \u00b70 11 \u00b74 \u00b76 14 \u00b77 16\u00b72 7\u00b79 14 \u00b76 16\u00b77 8.6 10\u00b72 10\u00b75 9-S 5 8 Combined Combined Combined Combine:d Combined Combined Combined Conbined Rural Urban Rural Urban Urban Rural Urban Rural Urban Rural Urban Rura! Urban. Rural Urban Rurai Tamil Nadu Meghalaya Nagaland Rajas.han Orissa. Sikkim Punjab 3 4 'S1 16. 17. 18. 19. 20.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0113_fig_01.webp",
+      "title": "Statewise Rural Urban Data",
+      "description": "Table displaying numerical data categorized by state and urban/rural division.",
+      "tags": [
+        "India",
+        "Statewise Data",
+        "Rural Urban",
+        "Numerical Data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 114,
+      "figure_index": 1,
+      "filename": "page_0114_fig_01.png",
+      "confidence": 0.796,
+      "caption": "14.6 15.7 0.01 9.6 6. 7 S\u00b78 S\u00b7S 15\u00b70 15\u00b70 4.6 13 9. 4\u00b76 4\u00b76 9.4 15.8 17\u00b72 9.6 9.6 10.7 6.8 7.9 14 \u00b73 15\u00b72 2.2 4.0 6\u00b71 8. 12 11\u00b79 17\u00b78 19\u00b71 10.7 12\u00b70 7.5 6.8 10\u00b71 12\u00b72 4\u00b78 11 16\u00b77 17\u00b76 8. 4.8 11 \u00b71 4\u00b72 15\u00b75 15\u00b77 16\u00b79 10\u00b74 10\u00b73 11.6 6.9 7.7 9.8 4\u00b72 17\u00b73 18\u00b77 1\u00b75 3.7 6.7 14.0 10 16\u00b73 .6 10\u00b74 12\u00b70 \u00b79 6\u00b71 6.7 6. 15\u00b79 15\u00b71 17\u00b70 2.6 3.7 S\u00b76 3\u00b74 13\u00b72 9 16\u00b73 17\u00b73 6.6 10\u00b79.11\u00b70 12\u00b72 6.9 8 9\u00b72 4 12\u00b71 4 9 ? 14\u00b71 8 2 2 5 16\u00b76 17\u00b76 10\u00b73 12\u00b72 6\u00b74 7.8 3 8.\uff01 2\u00b70 9. 15\u00b78 7 1 16\u00b72 17\u00b71 1-01 12 \u00b71 13 \u00b77 6.4 \u00b78 9 3 19\u00b72 2 16\u00b74 6 3 3 20\u00b72 21\u00b72 13 \u00b74 11\u00b76 12\u00b76 .8 \u00b78 9.8 \u00b79 17\u00b73 9.6 6 17\u00b75 12\u00b78 8.4 9.8 7\u00b76 14\u00b75 19\u00b71 20\u00b71 11\u00b79 L\u00b7II S\u00b78 6 7\u00b72 9. 22\u00b77 + 3.6 27.0 10\u00b75 21\u00b77 12\u00b79 11\u00b79 12 \u00b75 1\u00b76 8.6 5.0 4\u00b75 12\u00b73 3 4 Combined Co.nbined Combined Combined Combined Combined Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban Rural Urban 2 Andanan & Nicobar Island NION TERRITORIES: Dadra & Nagar Haveli Arunachal Pradesh Uttar Pradesh West Bengal Chandigarh.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0114_fig_01.webp",
+      "title": "Comparative Statistics Across Indian States",
+      "description": "A table presenting comparative statistics across several Indian states and union territories, disaggregated by combined, rural, and urban categories.",
+      "tags": [
+        "Indian Statistics",
+        "State Comparison",
+        "Rural Urban Divide"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 115,
+      "figure_index": 1,
+      "filename": "page_0115_fig_01.png",
+      "confidence": 0.631,
+      "caption": "9 9 2 ? ? 1 12\u00b72 ? 4 11 1 ? ? ? 2 2 ? 3 11.8 13.0 7.8 8 6 7 6 8 6 2 2 ? 2 12\u00b75 13.7 8.7 7 6 8 8 2 2 3 9 11.9 13\u00b71 7.9 9 9 8 00 6 + 3 2 ? 6\u00b71 11.9 13\u00b71 7.4 7 6 6 7 2 8.9 7 ? + 7\u00b73 7\u00b73 7\u00b72 12\u00b75 13.7 7.8 9 6 7 8 9 6.4 6.6 7.7 7.6 S\u00b78 14\u00b7213.012.6 13.7 6.2 6 8 6 7 3 ? 2 6.8 7.7 \u00b78 9 11\u00b72 8.6 10\u00b72 7.1 14\u00b71 9.49.48\u00b71 7 8 8\u00b71 11\u00b79 7.7 9.2 8.6 6 6.8 10\u00b76 10\u00b79 10\u00b73 15\u00b73 7 8.4 11\u00b76 0.8 p.6 10\u00b72 7\u00b75 8.7 10\u00b73 10\u00b77 8\u00b71 15.014.7 16\u00b70 + 7.6 10\u00b71 7\u00b73 9.2 10.4 8.8 11.6 12\u00b76 0.9 16\u00b73 9\u00b75 Combined Combined Combined Combined Combined Rural Urban Rura! Urban Rural Urban Rural Urban Urban Goa Daman &Diu Lakshiadweep Pondicberry Delhi INDIA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0115_fig_01.webp",
+      "title": "Literacy Rates in India by Region and Area Type",
+      "description": "A table displaying literacy rates for combined, rural, and urban populations in various regions of India. The rates are shown as numerical values, possibly percentages.",
+      "tags": [
+        "literacy rate",
+        "India",
+        "urban",
+        "rural"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 116,
+      "figure_index": 1,
+      "filename": "page_0116_fig_01.png",
+      "confidence": 0.818,
+      "caption": "FERTILNY AGE-SPECIFICMARITAL AGE-SPECINC FERTILITYRATESIHB! FERTILITYRATES198I 225 225 1226 200 200 175 RURAL 175 47s 153 50 fiso 1231 AURB i25- 125 100 100 100 75 75 75 50 50 25 25  25 0 \u53f7 \u53f7 $ \u53f7 AGE-GROUPS AGE-GROUPS NUMBER OF CHILDREN EVER BORN-PARITY (Among 100o males females) 75] RURAL URBAN os 25 32 100 30 25 00 10 75 15 501 50 25 25 \u53f7 P AGE-GROUPS AGE-GROUPS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0116_fig_01.webp",
+      "title": "Fertility Rates 1981",
+      "description": "A comparative analysis of fertility rates in India in 1981, contrasting rural and urban demographics using age-specific fertility rates, age-specific marital fertility rates, and parity among males and females.",
+      "tags": [
+        "fertility rates",
+        "India",
+        "1981",
+        "demographics"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 116,
+      "figure_index": 2,
+      "filename": "page_0116_fig_02.png",
+      "confidence": 0.741,
+      "caption": "NUMBER ROFCHILDRENEVER BORN-PARITY (Amonz 1000 males females)",
+      "caption_source": "layout",
+      "web_filename": "page_0116_fig_02.webp",
+      "title": "Rural and Urban Fertility Rates in India by Age",
+      "description": "This line chart compares the number of children ever born to women in rural and urban India across different age groups for males and females.",
+      "tags": [
+        "fertility rates",
+        "India",
+        "age groups",
+        "rural vs urban"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 116,
+      "figure_index": 3,
+      "filename": "page_0116_fig_03.png",
+      "confidence": 0.65,
+      "caption": "NUMBER ROFCHILDRENEVER BORN-PARITY (Amonz 1000 males females)",
+      "caption_source": "layout",
+      "web_filename": "page_0116_fig_03.webp",
+      "title": "Age-Specific Fertility Rates in India, 1981",
+      "description": "Line charts comparing age-specific fertility rates in rural and urban India in 1981. The y-axis represents the number of children born per 1000 women, and the x-axis represents age groups.",
+      "tags": [
+        "fertility rates",
+        "age groups",
+        "rural",
+        "urban"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 122,
+      "figure_index": 1,
+      "filename": "page_0122_fig_01.png",
+      "confidence": 0.836,
+      "caption": "Urban 333\u00b733 375\u00b700 333\u00b733 Persons compared with the other after decline in the older age group of n be seen in rcsrect 9 Christins Buddhist 20-24 178\u00b717 204\u00b796 178\u00b725 159.01 118\u00b736 65\u00b728 31\u00b708 Rura! .group and Urban 250\u00b700 275\u00b710 166\u00b767 363\u00b764 in age Muslims Christian Age Specific Marital Fertility Rate 163\u00b742 212\u00b786 183\u00b749 136\u00b715 102\u00b743 54\u00b704 27\u00b732 when ASMFR Rural found for in number Urban 187\u00b710 206\u00b714 186\u00b767 144 \u00b774 115\u00b794 65\u00b793 48\u00b778 highest asteep 5 lso Muslim TABLE X\u00b76 158\u00b782 211\u00b783 199\u00b778 182\u00b777 115\u00b733 75\u00b749 42\u00b732 Jain etc. are few HinJus have the  and_then currently married women. Similar trend of fertility is Rural by religion8 197\u00b738 223\u00b783 162\u00b727 96\u00b737 43\u00b780 18\u00b776 Urban 6\u00b761 35-39 3 Hindus religions.In rural areas of the State, which there is a gradul decline upto Rural 166\u00b725 215\u00b773 187\u00b752 147\u00b773 105\u00b733 58\u00b707 29\u00b799 2  digerentials Present age of the currently Fertility marriedwomen uralareas. fMuslims 15\u201419 20\u201424 25-29 30\u201434 35--39 40\u201444 45\u201449",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0122_fig_01.webp",
+      "title": "Fertility Differentials by Religion and Age Group in Rural and Urban Areas",
+      "description": "Table showing age-specific marital fertility rates for Hindus, Muslims, Christians, and Buddhists in rural and urban areas.",
+      "tags": [
+        "fertility rates",
+        "religion",
+        "urban-rural",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 125,
+      "figure_index": 1,
+      "filename": "page_0125_fig_01.png",
+      "confidence": 0.909,
+      "caption": "M 34.01 TRIPURA M 0.87 F.1.19 2053058 MI.0 Persons",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0125_fig_01.webp",
+      "title": "Tripura Population by Gender - Donut Chart",
+      "description": "A donut chart showing the population of Tripura divided by gender. The population is 2,053,058 persons.",
+      "tags": [
+        "population",
+        "gender",
+        "Tripura",
+        "donut chart"
+      ],
+      "category": "Donut Chart"
+    },
+    {
+      "page": 126,
+      "figure_index": 1,
+      "filename": "page_0126_fig_01.png",
+      "confidence": 0.955,
+      "caption": "EGRESGMEN BELOW MAFAREIN PETCE",
+      "caption_source": "layout",
+      "web_filename": "page_0126_fig_01.webp",
+      "title": "Migrants Classified by Duration of Residence",
+      "description": "A pie chart showing the classification of migrants by duration of residence in the place of enumeration, with data on male and female percentages for different time periods.",
+      "tags": [
+        "migration",
+        "demographics",
+        "residence duration",
+        "India"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 126,
+      "figure_index": 2,
+      "filename": "page_0126_fig_02.png",
+      "confidence": 0.905,
+      "caption": "17.03 774 824",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0126_fig_02.webp",
+      "title": "Pie Chart Showing Demographic Breakdown",
+      "description": "A pie chart divided into segments representing different demographic groups, with labels indicating the percentage and gender (Male/Female) for each segment. The number 774824 is at the center.",
+      "tags": [
+        "pie chart",
+        "demographics",
+        "gender",
+        "percentages"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 126,
+      "figure_index": 3,
+      "filename": "page_0126_fig_03.png",
+      "confidence": 0.53,
+      "caption": "WIIHINTRESIATEOFENOAERATSON BUT OUTSIDETHE PLACEOF ENUMERATION 1.Elswhere n the qistrct of Emmcrotior nochtr districuoftovc enumeroten ILSTATESIN INDIA BEYOND THESTATEOFENUMERATION",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0126_fig_03.webp",
+      "title": "State Enumeration Illustration",
+      "description": "Illustration showing different regions and the state enumeration for India.",
+      "tags": [
+        "India",
+        "State Enumeration",
+        "Regions",
+        "Illustration"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:58:33"
+}

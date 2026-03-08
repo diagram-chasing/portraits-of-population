@@ -1,0 +1,623 @@
+{
+  "source_pdf": "pdfs/38856_1971_POR.pdf",
+  "total_figures": 34,
+  "figures": [
+    {
+      "page": 15,
+      "figure_index": 1,
+      "filename": "page_0015_fig_01.png",
+      "confidence": 0.966,
+      "caption": "LACCADVE, MINICOY AND AMINDM ISLANDS (NOTONALMAP) CHERBANANOR VALYPANNNAMREEF BYRAMGOREOR CHERYAPANNNOM REEF CALCUT BAICACAA ANDROTH GATT PIT KAVARATT SUMEL VALTYAKARA SUHELICHERYAKARA TRAXKAM PITTI KALPEN REFERENCE COCHIN MAINLAND REEF SAND AND BEACH UNION TERRTORY ADMINISTRATTVE HEAD QUARTERS VIRINGILI MINICOY",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0015_fig_01.webp",
+      "title": "Laccadive, Minicoy and Amindivi Islands",
+      "description": "A notional map of the Laccadive, Minicoy, and Amindivi Islands (now Lakshadweep), showing islands, reefs, mainland India, and administrative headquarters.",
+      "tags": [
+        "map",
+        "islands",
+        "lakshadweep",
+        "india"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 20,
+      "figure_index": 1,
+      "filename": "page_0020_fig_01.png",
+      "confidence": 0.736,
+      "caption": "REGISTRAR GENERAL INDIA",
+      "caption_source": "layout",
+      "web_filename": "page_0020_fig_01.webp",
+      "title": "Census Operations Hierarchy",
+      "description": "Organizational chart showing the hierarchy of census operations, from Deputy Registrar General to Enumerators.",
+      "tags": [
+        "census",
+        "organization",
+        "hierarchy",
+        "India"
+      ],
+      "category": "Organogram"
+    },
+    {
+      "page": 25,
+      "figure_index": 1,
+      "filename": "page_0025_fig_01.png",
+      "confidence": 0.949,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0025_fig_01.webp",
+      "title": "Fishermen at Sea",
+      "description": "A black and white image of fishermen looking out at the sea.",
+      "tags": [
+        "fishermen",
+        "sea",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 28,
+      "figure_index": 1,
+      "filename": "page_0028_fig_01.png",
+      "confidence": 0.905,
+      "caption": "COMPARATIVE POPULATION SIZE OF STATES OF INDIA 1L61 CENSUS EXCLUDING SIKXIM",
+      "caption_source": "layout",
+      "web_filename": "page_0028_fig_01.webp",
+      "title": "Indian State Populations",
+      "description": "A radial chart showing the populations of different Indian states, excluding Sikkim.",
+      "tags": [
+        "population",
+        "radial chart",
+        "indian states"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 33,
+      "figure_index": 1,
+      "filename": "page_0033_fig_01.png",
+      "confidence": 0.955,
+      "caption": "1951,I96l&1971CENSUSES 6000 195ICENSUS 1961CENSUS 5000 1971CENSUS 4000 3000 0002 000 MINICOY ANDROTH KAVARATTI KADMAT CHETLAT KALPENI AGATTI AMIN! KILTAN BITRA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0033_fig_01.webp",
+      "title": "Islandwise Population During 1951, 1961 & 1971 Censuses",
+      "description": "A bar chart comparing island populations during the 1951, 1961, and 1971 censuses.",
+      "tags": [
+        "population",
+        "census",
+        "islands",
+        "India"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 36,
+      "figure_index": 1,
+      "filename": "page_0036_fig_01.png",
+      "confidence": 0.96,
+      "caption": "LACCADIVE MINICOYAND HMANGALORE AMINDIV ISLANDS (NOTIONAL MAP} COMPARATTVEPOPULATIONSIZEOFISLANDS CHERBANIAN OA VALYAPANNIYAMREEF BYRANIGORE OR CHERYAPANNYAM REEF CANNANORE CHETLAT KILTAN CALICUT KADMAT TINNAKARA RANGARAUN ARA AMINI =PITT1 ANDROTH KALPITTI AGATTI KAVARAT T! SUHELVALYAKARA /SUHELICHERYAKARA PITTI TILAKKAM- KALPENI COCHIN (EACHFULL FIGURE REPRESENTS ONE THOSAND CF POPULATION) VIRINGILI MINICOY",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0036_fig_01.webp",
+      "title": "Laccadive, Minicoy and Amindivi Islands Comparative Population Size",
+      "description": "A notional map showing the comparative population size of the Laccadive, Minicoy, and Amindivi Islands. Each figure represents one thousand of population.",
+      "tags": [
+        "population",
+        "islands",
+        "India",
+        "map"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 39,
+      "figure_index": 1,
+      "filename": "page_0039_fig_01.png",
+      "confidence": 0.698,
+      "caption": "900 800 700 600 500 400 1061 1161 1921 1931 1941 1S61 1961 197!",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0039_fig_01.webp",
+      "title": "Line Chart of Increasing Values Over Time",
+      "description": "This line chart shows a general increase in values from the early 1900s to 1970s. The line on the chart represents the values over the years, showing a general upward trend.",
+      "tags": [
+        "line chart",
+        "time series",
+        "growth",
+        "vintage"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.95,
+      "caption": "POPULATION OFINDIA COMPARED TO 750 SOME IMPORTANT COUNTRIESOF 550 THE WORLD 500; 250. POPULATION IN MILLION 200 150 100 50 CHINA(MAINLAND FEDERALREPUBLIC OF GERMANY INDONESIA US.S.R. U.S.A. NIGERIA MEXICO INDIA JAPAN U.K.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Population of India Compared to Some Important Countries of the World",
+      "description": "A bar chart comparing the population of India to other countries like China, USSR, USA, Indonesia, Japan, Germany, Nigeria, UK and Mexico.",
+      "tags": [
+        "India",
+        "population",
+        "comparative data",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 45,
+      "figure_index": 1,
+      "filename": "page_0045_fig_01.png",
+      "confidence": 0.963,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0045_fig_01.webp",
+      "title": "A middle-class house in India",
+      "description": "A monochrome photograph showcasing the exterior of a middle-class house in India, providing a glimpse into residential architecture.",
+      "tags": [
+        "Indian architecture",
+        "housing",
+        "residential",
+        "black and white"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 46,
+      "figure_index": 1,
+      "filename": "page_0046_fig_01.png",
+      "confidence": 0.956,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0046_fig_01.webp",
+      "title": "Residential Hut Made of Plaited Coconut Leaves",
+      "description": "A black and white photograph of a residential hut made of plaited coconut leaves, likely in India.",
+      "tags": [
+        "coconut leaves",
+        "hut",
+        "indian architecture",
+        "traditional housing"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 53,
+      "figure_index": 1,
+      "filename": "page_0053_fig_01.png",
+      "confidence": 0.953,
+      "caption": "PERCENTAGE DECADAL GROWTH RATE OF POPULATION L.M & A.ISLANDS FROM 1261-1061 INCREASE KCREASE 09' + ERCENTAGS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0053_fig_01.webp",
+      "title": "Decadal Growth Rate of Population of L.M & A Islands from 1901-1971",
+      "description": "This chart visualizes the decadal growth rate of the population of L.M & A Islands from 1901 to 1971, showing both increases and decreases in population percentage.",
+      "tags": [
+        "population growth",
+        "decadal change",
+        "L.M & A Islands",
+        "historical data"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 54,
+      "figure_index": 1,
+      "filename": "page_0054_fig_01.png",
+      "confidence": 0.615,
+      "caption": "GROWTH OF POPULATION IN L..M& A ISLANDS 1261-1061 1061 EACH SYMBOL.REPRESE 1161 FOUR THOUSANDS OF POPULATION. 1921 1561 1941 1S6l 1961 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0054_fig_01.webp",
+      "title": "Population Growth in L.M.&A Islands, 1901-1971",
+      "description": "Pictorial chart showing the population growth in L.M.&A Islands from 1901 to 1971, with each symbol representing four thousand people.",
+      "tags": [
+        "population",
+        "growth",
+        "LMA Islands",
+        "pictorial chart"
+      ],
+      "category": "Pictogram"
+    },
+    {
+      "page": 59,
+      "figure_index": 1,
+      "filename": "page_0059_fig_01.png",
+      "confidence": 0.909,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0059_fig_01.webp",
+      "title": "Coastal Scene Illustration",
+      "description": "A black and white illustration depicting a coastal scene with palm trees, boats, and the ocean.",
+      "tags": [
+        "coast",
+        "palm trees",
+        "boats",
+        "indian ocean"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 69,
+      "figure_index": 1,
+      "filename": "page_0069_fig_01.png",
+      "confidence": 0.86,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0069_fig_01.webp",
+      "title": "Pinnate Spadefish Illustration",
+      "description": "A black and white illustration depicting two Pinnate Spadefish.",
+      "tags": [
+        "fish",
+        "illustration",
+        "marine life",
+        "black and white"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 75,
+      "figure_index": 1,
+      "filename": "page_0075_fig_01.png",
+      "confidence": 0.934,
+      "caption": "SEX RATIO, 19OI-I97I 1080 MA 1060 i040 PER 1020 ES 1000 EMAI L.M&A.ISLANDS F 980 OF NUMBER 960 INDIA 940 920 1061 1161 1921 1961 1561 1461 116] 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0075_fig_01.webp",
+      "title": "Sex Ratio in India, 1901-1971",
+      "description": "A line chart showing the sex ratio (females per 1000 males) in India and the Laccadive, Minicoy, and Amindivi Islands (L.M&A Islands) from 1901 to 1971.",
+      "tags": [
+        "sex ratio",
+        "demographics",
+        "India",
+        "time series"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 82,
+      "figure_index": 1,
+      "filename": "page_0082_fig_01.png",
+      "confidence": 0.964,
+      "caption": "AGEGROUP 15. 59 (SL99 PERCENT)",
+      "caption_source": "layout",
+      "web_filename": "page_0082_fig_01.webp",
+      "title": "India's Population by Age Group, Cartoon",
+      "description": "This illustration depicts a map of India being filled with people. A group of older people are illustrated at the top, representing the older population, while at the bottom children are trying to climb into the map, representing the younger population of India.",
+      "tags": [
+        "demographics",
+        "India",
+        "population",
+        "age groups"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 85,
+      "figure_index": 1,
+      "filename": "page_0085_fig_01.png",
+      "confidence": 0.915,
+      "caption": "AGE - PYRaMID 70+ Males 65-69 FEMALES 60-64 55-59 50-54 45-49 40-44 3 5 = 39 30-34 25-29 20-24 15 =19 10-14 3 2",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0085_fig_01.webp",
+      "title": "Age-Sex Pyramid",
+      "description": "A population pyramid showing the distribution of various age groups in a population (typically that of a country or region of the world), which forms the shape of a pyramid when the population is growing.",
+      "tags": [
+        "population",
+        "demographics",
+        "age",
+        "pyramid"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 86,
+      "figure_index": 1,
+      "filename": "page_0086_fig_01.png",
+      "confidence": 0.89,
+      "caption": "FEMALES PERCENT JAPAN,1969 99 45_49 E\"OE 20.24 Biy PERCENT AGE PYRAMID MALES 0 FEMALES PERCENT 5 India, 197! 65.69 60.$4 65SS t5\"0s 45.49 &OA4 30_34 25.29 61\u00b0s1 10_14 5.9 04 PERCENT MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0086_fig_01.webp",
+      "title": "Age Pyramid Comparison: India (1971) vs. Japan (1969)",
+      "description": "A comparative age pyramid displaying the population distribution by age and sex for India in 1971 and Japan in 1969, showing the percentage of males and females in different age groups.",
+      "tags": [
+        "population",
+        "age distribution",
+        "India",
+        "Japan"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 87,
+      "figure_index": 1,
+      "filename": "page_0087_fig_01.png",
+      "confidence": 0.96,
+      "caption": "FEMALES West germany, 1968 S PERCENT \u62cd \u3002 +OL 65_69 9-09 55.59 50_54 45.49 40.44 35_39 25.29 20.24 6151 10_14 6-5 0-4 PERCENT AGE PYRAMID MALES 5 ? FEMALES PERCENT 5 SWEDEN,1969 \u3002 70 69-59 60_64 SS-59 50_54 45_49 40.44 35_39 30.34 25.29 20.24 15 _19 10.14 6S 0.4 \u3002 PERCENT MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0087_fig_01.webp",
+      "title": "Age Pyramid of Sweden and West Germany",
+      "description": "A comparative age pyramid showing the population distribution by age and gender for Sweden in 1969 and West Germany in 1968.",
+      "tags": [
+        "population pyramid",
+        "age distribution",
+        "gender",
+        "Sweden",
+        "West Germany"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 89,
+      "figure_index": 1,
+      "filename": "page_0089_fig_01.png",
+      "confidence": 0.568,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0089_fig_01.webp",
+      "title": "Coconut Gathering Scene",
+      "description": "An illustration depicting men gathering coconuts on a beach, possibly in India, with palm trees in the background.",
+      "tags": [
+        "illustration",
+        "coconut harvesting",
+        "indian culture",
+        "beach scene"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 92,
+      "figure_index": 1,
+      "filename": "page_0092_fig_01.png",
+      "confidence": 0.946,
+      "caption": "ASSAM PERCENTAGE DELHI INCREASE IN MANIPUR LITERACY BIHAR MEGHALAYA BY WEST BENGAL STATES ANDHRAPRADESH & GUJARAT UNION CHANDIGARH TERRITORIES ORISSA DURING UTTARPRADESH PONDICHERRY 1961 & '71 MYSORE RAJASTHAN TAMILNADU PUNJAB KERALA MADHYAPRADESH A\u00b7& N.ISLANDS MAHARASHTRA HARYANA SIKKIM GOADAMAN&DIU HIMACHALPRADESH NAGALAND TRIPURA DADRA&NAGARHAVEL! ARUN.PRADESH JAMMU&KASHMIR L.M&A_ISLANDS o 20 40 60 80 PERCENTAGE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0092_fig_01.webp",
+      "title": "Literacy Increase by States and Union Territories in India (1961-1971)",
+      "description": "A bar chart illustrating the percentage increase in literacy for various states and union territories in India between 1961 and 1971.",
+      "tags": [
+        "literacy",
+        "India",
+        "census",
+        "demographics"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 99,
+      "figure_index": 1,
+      "filename": "page_0099_fig_01.png",
+      "confidence": 0.962,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0099_fig_01.webp",
+      "title": "Indian Shorebirds Illustration",
+      "description": "An illustration depicts various Indian shorebird species, including a heron, curlew, and plover, set against a coastal backdrop with a palm tree.",
+      "tags": [
+        "birds",
+        "illustration",
+        "shorebirds",
+        "India",
+        "wildlife"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 105,
+      "figure_index": 1,
+      "filename": "page_0105_fig_01.png",
+      "confidence": 0.856,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0105_fig_01.webp",
+      "title": "Fishermen unloading their catch",
+      "description": "A black and white illustration depicts fishermen unloading their boats with a pile of fish on the beach.",
+      "tags": [
+        "fishing",
+        "fishermen",
+        "India",
+        "economy"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 109,
+      "figure_index": 1,
+      "filename": "page_0109_fig_01.png",
+      "confidence": 0.883,
+      "caption": "Muhiyidt'een Mosque, Kavaratti",
+      "caption_source": "layout",
+      "web_filename": "page_0109_fig_01.webp",
+      "title": "Indian Architecture Illustration",
+      "description": "An illustration of a traditional Indian house with palm trees.",
+      "tags": [
+        "architecture",
+        "illustration",
+        "Indian house",
+        "palm trees"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 110,
+      "figure_index": 1,
+      "filename": "page_0110_fig_01.png",
+      "confidence": 0.679,
+      "caption": "PERCENTAGEOFPOPULATIONBYR BUDDISTS1% SIKHS2% JAINS&OTHERS% FCHRISTIANS2 NDIA 83% HINDUS OTHERRELIGIONS1 .M&A SLANDS 5% MUSL 94%",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0110_fig_01.webp",
+      "title": "Religious Demographics of India and the Laccadive, Minicoy, and Amindivi Islands",
+      "description": "A comparative pie chart illustrating the percentage of population by religion in India and the Laccadive, Minicoy, and Amindivi Islands.",
+      "tags": [
+        "religion",
+        "demographics",
+        "pie chart",
+        "India"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 120,
+      "figure_index": 1,
+      "filename": "page_0120_fig_01.png",
+      "confidence": 0.882,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0120_fig_01.webp",
+      "title": "Toddy Tapper",
+      "description": "Illustration of a toddy tapper climbing a tree and tapping the sap.",
+      "tags": [
+        "toddy tapper",
+        "illustration",
+        "India",
+        "tree"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 129,
+      "figure_index": 1,
+      "filename": "page_0129_fig_01.png",
+      "confidence": 0.964,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0129_fig_01.webp",
+      "title": "Indian Well Digging",
+      "description": "A monochrome photograph of men digging a well in India.",
+      "tags": [
+        "India",
+        "Well",
+        "Digging",
+        "Monochrome"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 130,
+      "figure_index": 1,
+      "filename": "page_0130_fig_01.png",
+      "confidence": 0.957,
+      "caption": "G",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0130_fig_01.webp",
+      "title": "Hats made of coconut leaves",
+      "description": "A photograph showing three hats made of coconut leaves, showcasing traditional Indian craftsmanship and resourcefulness.",
+      "tags": [
+        "Indian Crafts",
+        "Coconut Leaf Products",
+        "Traditional Hats",
+        "Handicrafts",
+        "Sustainable Materials"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 133,
+      "figure_index": 1,
+      "filename": "page_0133_fig_01.png",
+      "confidence": 0.853,
+      "caption": "Trade &Transport, Other storage&services 9 20\u00b79 13.4 9 6 44.8 19.8 18.1 14.9 16.2 6.7 25. .8 commu- nication 5.6 27\u00b70 1\u00b79 1\u00b70 0\u00b73 4\u00b79 1\u00b78 0\u00b75 0.5 0.8 IIIA VII Com- merce 3.4 4\u00b72 3\u00b71 2.8 3 4.8 8 2.8 2\u00b79 1\u00b76 4 Const- ruction\uff08 7.6 8\u00b74 2.0 7.1 1\u00b79 26\u00b78 5\u00b72 4\u00b75 3\u00b75 5\u00b73 IA industry Other house- (q) than hold 6 8 2.9 3 5 8 7 2.9 33\u00b74 3\u00b73 4 4 House- industry CATEGORIES hold 30.1 18.9 49.5 19\u00b75 52\u00b73 5.4 54\u00b76 3.4 22:8 25.8 35\u00b70 E Mining &Quar- AI rying. Z 0\u00b71 * 0\u00b75 Agricul- Livestock, sununH Forestry, Fishing, Orchards Planta- &allied activities III tions, 26.7 15.8 6.8 30\u00b71 .4.5 11\u00b72 5 52.5 16:9 55\u00b70 \u00b789 labourer tural Cultiva- 0\u00b71 0.4 tors Minicoy&Amin- Laccadive, diviIslands Minicoy: Androth Kavaratti Kalpeni Agatti Kadmat Amini Kiltan Chetlat Bitra",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0133_fig_01.webp",
+      "title": "Islandwise Percentage Distribution of Workers by Nine Industrial Categories",
+      "description": "Table showing the percentage distribution of workers across different islands in India, categorized by nine industrial sectors.",
+      "tags": [
+        "India",
+        "employment",
+        "industry",
+        "statistics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 141,
+      "figure_index": 1,
+      "filename": "page_0141_fig_01.png",
+      "confidence": 0.844,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0141_fig_01.webp",
+      "title": "Illustration of a Man on a Beach",
+      "description": "This is an illustration of a man wading in water near a beach, with palm trees and a hill in the background.",
+      "tags": [
+        "beach",
+        "man",
+        "palm trees",
+        "illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 142,
+      "figure_index": 1,
+      "filename": "page_0142_fig_01.png",
+      "confidence": 0.969,
+      "caption": "Island Seon:",
+      "caption_source": "layout",
+      "web_filename": "page_0142_fig_01.webp",
+      "title": "Tropical Coastal Scene",
+      "description": "A black and white photograph of a tropical beach with palm trees and clouds.",
+      "tags": [
+        "beach",
+        "palm trees",
+        "coastal",
+        "tropical"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 146,
+      "figure_index": 1,
+      "filename": "page_0146_fig_01.png",
+      "confidence": 0.963,
+      "caption": "Snake boat race.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0146_fig_01.webp",
+      "title": "Snake Boat Race, Minicoy",
+      "description": "This image captures a snake boat race at Minicoy, featuring a long, narrow boat propelled by many rowers, surrounded by trees and water.",
+      "tags": [
+        "boat race",
+        "minicoy",
+        "indian tradition",
+        "water sport"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 149,
+      "figure_index": 1,
+      "filename": "page_0149_fig_01.png",
+      "confidence": 0.778,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0149_fig_01.webp",
+      "title": "Fish Emblem with Coastal Scene",
+      "description": "A graphic featuring two fish curved to frame a coastal scene with palm trees, likely an emblem or logo.",
+      "tags": [
+        "fish",
+        "emblem",
+        "coastal scene",
+        "logo",
+        "India"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 151,
+      "figure_index": 1,
+      "filename": "page_0151_fig_01.png",
+      "confidence": 0.955,
+      "caption": "14. 13. Educational 12.Liseraey 11. 10. Religion. 8. LAST RESIDENCE- BIRTH PLACE- 9 CONFIDEN'TIAL (a) Place or birth. 4. 3. Ivoether Duration of Residence at the Village (d) State/Country- (c) District- (b) Rural/Urban- (a) Place of last residence. or town of Enumeration. (c)District- (b) Rural/Urban (b) Any child birth in the last one year. (a)Age at Marriage- Agc- Sex to hcld Relationship languages. Narme- Location Code. S.C. \u4e00 Individual Slip 115 INDIA 1971 -(f) Class of worker 17. SECONDARY WORK \u5341 17. SECONDARY WORK 16. MAIN ACTIVITY (e) Description of Work (c) Name of Establishme umoL/aA jo s (q) Ca)eBrond (f)Classofworker. (e) Discription of Work. () Nature of Industry, Trade (c) Name of Establishment (a)Brogdry 16.MAIN ACTIVITY (b)1 Houschold No., Profession Profession of Service. WONTO (i)workenw or (C,AL,HHI,OW) Slip No. Pad No.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0151_fig_01.webp",
+      "title": "Census of India 1971 Individual Slip",
+      "description": "A census form for an individual, used in the 1971 Census of India, requesting demographic and economic data.",
+      "tags": [
+        "census",
+        "India",
+        "form",
+        "demographics",
+        "economy"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:55:27"
+}

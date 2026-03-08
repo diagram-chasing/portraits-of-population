@@ -1,0 +1,182 @@
+<script lang="ts">
+	import './layout.css';
+	import favicon from '$lib/assets/favicon.svg';
+	import collageImg from '$lib/assets/images/final_collage.png';
+
+	let { children } = $props();
+</script>
+
+<svelte:head><link rel="icon" href={favicon} /></svelte:head>
+
+<section
+	class="hero relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 py-8 pb-4 md:px-8"
+	aria-labelledby="page-title"
+>
+	<img src={collageImg} alt="" class="hero-bg-img absolute mix-blend-multiply" aria-hidden="true" />
+
+	<div class="relative drop-shadow-xl">
+		<div
+			class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
+		>
+			<p class="mb-3 text-center font-sans text-xs tracking-widest text-foreground uppercase">
+				Diagram Chasing Presents
+			</p>
+
+			<h1
+				class="-gap-2 m-0 flex w-full max-w-[90%] flex-col items-center font-normal not-italic md:max-w-xs"
+				id="page-title"
+			>
+				<span
+					class="block font-heading-rough text-3xl leading-none tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+				>
+					Portraits
+				</span>
+				<span
+					class="-mt-2 shrink-0 self-center font-heading text-base tracking-wide text-foreground uppercase sm:text-lg"
+				>
+					〜 of 〜
+				</span>
+				<span class="-mt-4 flex items-baseline">
+					<span
+						class="font-heading-rough text-3xl leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+					>
+						Population
+					</span>
+				</span>
+			</h1>
+
+			<p
+				class="m-0 max-w-[220px] text-center font-serif text-sm leading-relaxed text-pretty text-foreground italic sm:max-w-xs sm:text-base md:max-w-md"
+			>
+				An archive of nearly 700 unique, hand-drawn charts from a brief experiment in state
+				messaging
+			</p>
+		</div>
+	</div>
+</section>
+
+<main>{@render children()}</main>
+
+<style>
+	/* ── Hero ────────────────────────────────────────────────────────────── */
+	.hero-bg-img {
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+
+		@media (max-width: 767px) {
+			top: 50%;
+			left: 50%;
+			right: auto;
+			bottom: auto;
+			height: 100svh;
+			transform: translate(-50%, -50%);
+			object-fit: cover;
+		}
+	}
+
+	.scooped-card {
+		--scoop-radius: 24px;
+		--border-width: 4px;
+		--border-color: var(--foreground);
+		--bg-color: var(--background);
+		--border-stop: calc(var(--scoop-radius) + var(--border-width));
+		--scoop-gradient:
+			transparent var(--scoop-radius), var(--border-color) calc(var(--scoop-radius) + 0.5px),
+			var(--border-color) var(--border-stop), var(--bg-color) calc(var(--border-stop) + 0.5px);
+
+		background-image:
+			/* straight edges */
+			linear-gradient(to bottom, var(--border-color), var(--border-color)),
+			linear-gradient(to left, var(--border-color), var(--border-color)),
+			linear-gradient(to top, var(--border-color), var(--border-color)),
+			linear-gradient(to right, var(--border-color), var(--border-color)),
+			/* scooped corners */ radial-gradient(circle at 0 0, var(--scoop-gradient)),
+			radial-gradient(circle at 100% 0, var(--scoop-gradient)),
+			radial-gradient(circle at 100% 100%, var(--scoop-gradient)),
+			radial-gradient(circle at 0 100%, var(--scoop-gradient)),
+			/* center fill */ linear-gradient(var(--bg-color), var(--bg-color)),
+			linear-gradient(var(--bg-color), var(--bg-color));
+
+		background-position:
+			top center,
+			right center,
+			bottom center,
+			left center,
+			top left,
+			top right,
+			bottom right,
+			bottom left,
+			top center,
+			left center;
+
+		background-size:
+			calc(100% - (var(--scoop-radius) + 1px) * 2) var(--border-width),
+			var(--border-width) calc(100% - (var(--scoop-radius) + 1px) * 2),
+			calc(100% - (var(--scoop-radius) + 1px) * 2) var(--border-width),
+			var(--border-width) calc(100% - (var(--scoop-radius) + 1px) * 2),
+			var(--border-stop) var(--border-stop),
+			var(--border-stop) var(--border-stop),
+			var(--border-stop) var(--border-stop),
+			var(--border-stop) var(--border-stop),
+			calc(100% - var(--border-stop) * 2) 100%,
+			100% calc(100% - var(--border-stop) * 2);
+
+		background-repeat: no-repeat;
+	}
+
+	.scooped-card::after {
+		content: '';
+		position: absolute;
+		inset: 10px;
+		pointer-events: none;
+		z-index: 10;
+
+		--inner-scoop-radius: 20px;
+		--inner-border-width: 2px;
+		--inner-border-stop: calc(var(--inner-scoop-radius) + var(--inner-border-width));
+
+		--inner-line-gap: calc(var(--inner-scoop-radius) + 0.5px);
+		--inner-corner-size: calc(var(--inner-border-stop) + 12px);
+
+		--inner-scoop-gradient:
+			transparent var(--inner-scoop-radius),
+			var(--foreground) calc(var(--inner-scoop-radius) + 0.5px),
+			var(--foreground) var(--inner-border-stop), transparent calc(var(--inner-border-stop) + 0.5px);
+
+		opacity: 0.9;
+
+		background-image:
+			linear-gradient(to bottom, var(--foreground), var(--foreground)),
+			linear-gradient(to left, var(--foreground), var(--foreground)),
+			linear-gradient(to top, var(--foreground), var(--foreground)),
+			linear-gradient(to right, var(--foreground), var(--foreground)),
+			radial-gradient(circle at 0 0, var(--inner-scoop-gradient)),
+			radial-gradient(circle at 100% 0, var(--inner-scoop-gradient)),
+			radial-gradient(circle at 100% 100%, var(--inner-scoop-gradient)),
+			radial-gradient(circle at 0 100%, var(--inner-scoop-gradient));
+
+		background-position:
+			top center,
+			right center,
+			bottom center,
+			left center,
+			top left,
+			top right,
+			bottom right,
+			bottom left;
+
+		background-size:
+			calc(100% - var(--inner-line-gap) * 2) var(--inner-border-width),
+			var(--inner-border-width) calc(100% - var(--inner-line-gap) * 2),
+			calc(100% - var(--inner-line-gap) * 2) var(--inner-border-width),
+			var(--inner-border-width) calc(100% - var(--inner-line-gap) * 2),
+			var(--inner-corner-size) var(--inner-corner-size),
+			var(--inner-corner-size) var(--inner-corner-size),
+			var(--inner-corner-size) var(--inner-corner-size),
+			var(--inner-corner-size) var(--inner-corner-size);
+
+		background-repeat: no-repeat;
+	}
+</style>

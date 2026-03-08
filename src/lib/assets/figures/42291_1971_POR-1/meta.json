@@ -1,0 +1,639 @@
+{
+  "source_pdf": "pdfs/42291_1971_POR-1.pdf",
+  "total_figures": 35,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.713,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is the national emblem and is used by the union government, many state governments, and other government agencies. The emblem is an adaptation of the Lion Capital of Ashoka.",
+      "tags": [
+        "national emblem",
+        "government",
+        "lions"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 2,
+      "figure_index": 1,
+      "filename": "page_0002_fig_01.png",
+      "confidence": 0.934,
+      "caption": "MYSORE FLATE MO. PHYSIOGRAPHY ALTITUDEIN HETRES GOA 74EsttofGirewith75 Tha tr fld tttdnef ntuticalmemure fro th sppropruta bu in",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0002_fig_01.webp",
+      "title": "Physiography of Mysore",
+      "description": "A map of the Mysore region showing the altitude of the region. ",
+      "tags": [
+        "Mysore",
+        "physiography",
+        "altitude"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 17,
+      "figure_index": 1,
+      "filename": "page_0017_fig_01.png",
+      "confidence": 0.96,
+      "caption": "72\u00b0 76\u00b0 8 8\u00b0 88\u00b0 92\u00b0 96\u00b0 PLATE NO.2 Z ADMINISTRATIVE DIVISIONS,197I BOUNDARYINTERNATIONAL BOUNDARYSTATEUNION TERRITORY CAPITALOF INDIA \u4e2d CAPITAL OF STATE UNION TERRITORY AFGHANISTAN I00OICO3OOSOOKILOMETRES 36 CHINA 36 JAMMU ? Srinagar 32 32 2 MACI PRADESH Chc SUNJA B 28 SIKKIM k iA UTTAR indlor PRADESH PBHUTAN Q RAJASTHAN ALAND ehimo Pataa BIHAR MEGHALAYA LAJIPUR hal 24 BANGLAY AMGORAM 24 Gandhnod WEST Bhopal BENGAL {DESH MADHYA PRADESH Cgicutiog GUJARAT TAIPURA Agortoic ysilvasso ORISSA BURMA 20 MAHARASHTRA C Shubaneswar 20 HAVELI NAGAR Bombay ARABIAN SEA BAY OF BENGAL 16 Hyderobod ANDHRA GOA (G.0D) PRADESH p=Pondicherry MYSORE GDD=G, Do & Diu The State copltal of Loccodm, Madros Haryona and Punjob ls ot 12 Chandlgarh gnd thot ot MinicoyB\u00b7Apindive Pondicherry Asson,eghaloya ond Portbloir Islonds INDIA NADU Aunochotprodesh ot BuolINS REGISTRAR GENERALAND CENUS COMMISSIONER.INDIA. NAUTICAL MILES MEASURED FROM THE APPROPRATE BASE LINE, BHUTAN ISA STATE IN SPECIAL TREATY RELATIONS WITH NDA, THEBOUNDARYOF MEGHALAYA SHOWN ONTHISMAPSASINTERPRETEDFROMTHE MEGHALAYA ISANAUTONOMOUS STATE WITHIN THE STATE OF ASSAM Piepored in the offlce ot the Dkccior et Ctnsus operation MyBore, BANGALOE \u4e00 E OF GREENWICH 769 80\u00b0 84\u00b0 88\u00b0 920",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0017_fig_01.webp",
+      "title": "India Administrative Divisions, 1971",
+      "description": "A map of India showing administrative divisions in 1971, including international boundaries, state/union territory boundaries, capitals, and a distance scale.",
+      "tags": [
+        "India",
+        "Administrative Divisions",
+        "Map",
+        "1971"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 27,
+      "figure_index": 1,
+      "filename": "page_0027_fig_01.png",
+      "confidence": 0.932,
+      "caption": "PLATE NO4 ONE IN EVERY SEVEN IN THE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0027_fig_01.webp",
+      "title": "Global Population Distribution",
+      "description": "Illustration depicting the global population distribution, suggesting that one in every seven people are distributed around the globe, represented by figures surrounding the earth.",
+      "tags": [
+        "population",
+        "global distribution",
+        "demographics",
+        "illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 39,
+      "figure_index": 1,
+      "filename": "page_0039_fig_01.png",
+      "confidence": 0.65,
+      "caption": "UTTAR PRADESH 88,341,144 BIHAR 56,353,369 PLATE NO.5 MAHARASHTRA 50,412,235 WESTBENGAL 44,312,011 ANDHRAPRADESH 43,502,708 MADHYAPRADESH 41,654,119 TAMIL NADU 41,199,168 MYSORE 29,299.014 GUJARAT 26,697,475 DISTRIBUTIONOF POPULATION RAJASTHAN ACOMPARATIVEPICTURE 25,765,806 OF STATES,1971 ORISSA 21,944,615 EACH SYMBOL=5.OOOOOMALES/FEMALES 7 KERALA 21,347,375 14,957,542 HARYANA 10.036,808 UNION TERRITORIES 6,341,051 JAMMU&KASHMIR 4,616,632 HIMACHAL PRADESH 3.460.434 INDIA TRIPURA EACH SYM8OL=3OO0O.OOOMALES/FEMALES 1,556.342 MANIPUR 547,949,809 1,072,753 MEGHALAYA ,011,699 NAGALAND",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0039_fig_01.webp",
+      "title": "Distribution of Population in India, 1971",
+      "description": "A pictogram chart illustrating the distribution of population across various states in India in 1971, using symbols to represent population sizes.",
+      "tags": [
+        "population",
+        "pictogram",
+        "India",
+        "1971"
+      ],
+      "category": "Pictogram"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.967,
+      "caption": "PLATE NO.6 JAPAN ? ?  SIZES CHINA TOPOPULATION MAP OF THE WORLD A NDI ? U.S.S.R ACCORDING 2 ? IN THE LIST. PLEASE SEE LIST FOR NAMES OF COUNTRIES. ? ? ? ? (89) ? POPULATION COUNTRY AREAS DRAWN + BRAZI 6) STATES UNITED",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "World Population Map",
+      "description": "A map of the world where country sizes are drawn according to population sizes.",
+      "tags": [
+        "population",
+        "world map",
+        "cartogram",
+        "population size"
+      ],
+      "category": "Cartogram"
+    },
+    {
+      "page": 51,
+      "figure_index": 1,
+      "filename": "page_0051_fig_01.png",
+      "confidence": 0.976,
+      "caption": "MYSORE 24 48 72 MILES 200204060BOIO0KILOMETRES DISTRIBUTION OF POPULATION, STATE BOUNDARY- DISTRICTBOUNOARY- 1971 PLATE NO.8 CLAS61TOWNS 109,000 ABOVE 7MAHARASHTRA CLASS IHI TOWNS 0,0008,0 POPULATION EACH DOT REPRE- SENTS1O,O00 POPULATION GOA DIU ANDHRAPRADESH ARABIAN SEA KERAL TAMIL NADU S.RAMAN 749 E.OF GREENWICH. 7 59 77\u00b0 7e\u00b0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0051_fig_01.webp",
+      "title": "Mysore Population Distribution Map, 1971",
+      "description": "A dot density map showing the distribution of population in Mysore (now Karnataka), India in 1971. The map uses dots to represent population density and circles to indicate town sizes.",
+      "tags": [
+        "population",
+        "density",
+        "map",
+        "India"
+      ],
+      "category": "Dot Density Map"
+    },
+    {
+      "page": 57,
+      "figure_index": 1,
+      "filename": "page_0057_fig_01.png",
+      "confidence": 0.973,
+      "caption": "MYSORE 24 2 24 48 72 M1LES 20020406080IO0KILOMETRES DENSITY OF POPULATION, 1971 STATEBOUNDARY- DISTRICT \u201d PLATE NO.9 BIOAR 151 NUMBER OF PERS- ONS PER SQ KM IOO&BELOW MAHARASHTRA I01=150 15-200 STATE AVERAGE 15 3 201-250 ABOVE 250 DELGAUM 181 AGOA DAMAN & DIU DHARWAR- 170 1130 NOR'TH' KANARA ANDHRAPRADESH CHITRADURGA SHIMOGA 123 CHIKMAEALUR TUMKUR 102 153 KOLAR. 184 SOUTH KANARA HASSAN. 162 BANGALORE 230 421 ANDY ARABIANSEA COORG 92, MYSORE TAMIL NADU N.V.RAO E. OF GREENWICH7S 76\u00b0 77\u00b0 78",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0057_fig_01.webp",
+      "title": "Mysore Density of Population, 1971",
+      "description": "A choropleth map displaying the population density of Mysore in 1971, with density ranges indicated by different shading patterns and district names and density shown.",
+      "tags": [
+        "population density",
+        "Mysore",
+        "1971",
+        "choropleth map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 75,
+      "figure_index": 1,
+      "filename": "page_0075_fig_01.png",
+      "confidence": 0.834,
+      "caption": "\uff08+24220 PLATE No I1 DECADE VAAIATION GROWTH OF POPULATION WX WX WX YZ WX YX YX TX HA \u7af9XWE WX YX YX Y (s12+) MYSORE 1L61-1061 PERCENTA WA Wx Wx Tx Wx Wx wx1 (+) S 000,000 Wx \u7af9x 9x wz wx rx 11 =10gWA 1061 1161 1931 194 1951 1961 1461",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0075_fig_01.webp",
+      "title": "Population Growth of Mysore, 1901-1971",
+      "description": "Pictorial chart showing the population growth of Mysore, India from 1901 to 1971. Each figure represents 1,000,000 people, with percentage change noted for each decade.",
+      "tags": [
+        "population growth",
+        "Mysore",
+        "pictorial chart",
+        "demographics"
+      ],
+      "category": "Pictogram"
+    },
+    {
+      "page": 83,
+      "figure_index": 1,
+      "filename": "page_0083_fig_01.png",
+      "confidence": 0.978,
+      "caption": "74\u00b0 75\u00b0 76\u00b0 7 ML.S MYSORE KMS. GROWTHOFPOPULATION STATEBOUNDARY DISTAICT 1961-71 ATE NO.12 PERCENTAGE INCREASE MAHARASHTRA BELOW19 00 00-21.99 GULBARGA 66-00 STATE AVERAGE 6-00 OOABOVE NOIE:-FIGURES AT THE TOP OF GOA YH CIRCLES INDICATF THE DAMAN TOTALPOPULAT1ON, 1971 DIU 849,105 ANDHRAPRADESH 14.94% SOUTH KANARA ARABIAN SEA TOTAL POPULAT:ON,I97! 3,60,000 GCR AYSODE 2540,000 440,000 160,000 TAMILNADU PERCENTAGEADOITION OFI POPULA71ON,1961-71 AVARGHESE[ E.OF CREENWICH",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0083_fig_01.webp",
+      "title": "Mysore Growth of Population 1961-71",
+      "description": "A choropleth map of Mysore (now Karnataka), India, showing population growth from 1961 to 1971, with pie charts indicating the percentage increase by district and total population figures.",
+      "tags": [
+        "population growth",
+        "choropleth map",
+        "Mysore",
+        "1960s"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 91,
+      "figure_index": 1,
+      "filename": "page_0091_fig_01.png",
+      "confidence": 0.82,
+      "caption": "INDIA PLATE NO.13 DISTRibUTIon Of rUraL And URban POpULATIOn, 1971 RURAL URBAN IN MILLIONS 8O 6 40 20 20 ANDHRAPRADESH 8,402,527 ASSAM 13,630,561 !,326,981 BIHAR 50,719,403 633,966 GUJARAT 19,200,975 7,496,500 HARYANA 8,263,849 ,772,959 HIMACHAL PRADESH 3,218,544 241,890 JAMMU&KASHMIR 3,758,411 858,221 KERALA 17,880,926 3,466,449 MADHYAPRADESH 34,869,352 784,767 MAHARASHTRA 34,701,024 15,711,211 INDIA MANIPUR RURAL 438,855,500 931,261 141,492 URBAN 109,094,309 N MEGHALAYA TOTAL 547,949,809 864,529 147,170 N MYSORE N=NEGLICIBLE 22;76,921 7,122,093 NAGALAND 465,055 51,394 ORISSA 20,099,220 845,395 PUNJAB 1O,334,881 RAJASTHAN 21,222,045 ,543,761 TAMIL NADU 28,734,334 12,464,834 TRIPURA ,393,982 162,360 N UTTAR PRADESH 75,952,548 12,388,596 WEST BENGAL 33,344,978 10,967,033 UNIONTERRITORIES ,992,520 4,348,531",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0091_fig_01.webp",
+      "title": "India: Distribution of Rural and Urban Population, 1971",
+      "description": "A bar chart showing the distribution of rural and urban populations in India by state in 1971. States are listed on the vertical axis, and horizontal bars display the population figures for each state.",
+      "tags": [
+        "population",
+        "India",
+        "rural",
+        "urban",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 103,
+      "figure_index": 1,
+      "filename": "page_0103_fig_01.png",
+      "confidence": 0.965,
+      "caption": "MYSORE PLATENO.14 DISTRIBUTION OF RURAL AND URBAN POPULATION,I971 URBAN \u53e3 RURAL 200 I5O 100 50 50 IN LAKHS 22,176,921 7,122,093 MYSORESTATE IN LAKHS 2O 15 5 5 10 15 17-5 BANGALORE 1,499,761 1,865,754 BELGAUM ,925,549 497,793 BELLARY 817,914 304,772 BIDAR 704,928 11611 B1JAPUR 1,564416 421,175 CHIKMAGALUR 69929 115,078 CHITRADURGA ,114,504 282,952 COORG 319,600 58,691 DHARWAR 1,604,240 737,973 GULBARGA 1,429,944 309,276 HASSAN 952,959 149,411 KOLAR 1,203,531 313,115 MANDYA 995,586 158,788 MYSORE 1,548,(20 529,118 NORTH KANARA 698,608 150,497 RAICHUR 217,471 SHIMOGA 994,172 307,313 SOUTHKANARA 1,546,137 393,178 TUMKUR ,437,114 190,607",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0103_fig_01.webp",
+      "title": "Mysore Rural and Urban Population Distribution in 1971",
+      "description": "A bar chart showing the distribution of rural and urban populations in various regions of Mysore (now Karnataka) in 1971, measured in lakhs.",
+      "tags": [
+        "population",
+        "rural",
+        "urban",
+        "Mysore"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 107,
+      "figure_index": 1,
+      "filename": "page_0107_fig_01.png",
+      "confidence": 0.817,
+      "caption": "MYSORE DISTRIBUTION OF URBAN POPULATION BY CLASS SIZE, 1971 CLASSI51O6%o- \u4e00\u7c73\u2192 CLASS\u21618-24% CLASSV19\u00b735% CLASS\u216215\u00b738%\u2190 CLASSV4749 ol",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0107_fig_01.webp",
+      "title": "Mysore Distribution of Urban Population by Class Size, 1971",
+      "description": "An illustration showing the distribution of urban population in Mysore by class size in 1971, represented through different modes of transportation and buildings.",
+      "tags": [
+        "urban population",
+        "Mysore",
+        "class size",
+        "transportation"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 113,
+      "figure_index": 1,
+      "filename": "page_0113_fig_01.png",
+      "confidence": 0.978,
+      "caption": "77 780 MYSORE 24120 24 48 72 MILES GROWTHOFURBANISATION 20\u2018020406080100KILOMETRES STATEBOUNDRY 1261-1061 7,122,093 7,000,000 ATE NO.16 6,500,000 6,000,000 CLASS IV,V V1 TOWNS LESS 5,266,493 POPULATION 5,500,000 CLASS I11 TOWNS 000,000 4,453,480 20,000-49,999 POPULATION ,500,000 CLASS II TOWNS 50,000-8,99 4,000,000 POPULATION 3,500,000 CLASS I TOWNS 100,000 2,753,967 ABOVE POPULATION 000000 2,239,134 2,500,000 40,687 000000 ,639, 1,500,000 1,000,000 500,000 1061 21 S.RAMAN E.OF GREENWICH 78",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0113_fig_01.webp",
+      "title": "Mysore Growth of Urbanisation, 1901-1971",
+      "description": "The image shows the growth of urbanization in Mysore from 1901 to 1971, presented as a stacked bar chart overlaid on a map of the region. The chart visualizes the population distribution across different town classes over time, while the map provides a geographical context.",
+      "tags": [
+        "urbanization",
+        "population",
+        "Mysore",
+        "historical data"
+      ],
+      "category": "Stacked Bar Chart"
+    },
+    {
+      "page": 141,
+      "figure_index": 1,
+      "filename": "page_0141_fig_01.png",
+      "confidence": 0.961,
+      "caption": "74\u00b0 75\u00b0 76 78\u00b0 48 72 MLS MYSORE 6BO1OOKMS. SEX RATIO, 1971 STATEBOUNDARY DISTRICT (NUMBER OF FEMALES PER IOOO MALES) PLATE NO.17 BIDAR 263 EMALESPERIOOOMALES BELOW 925 MAHARASHTRA GULBARGA 981 025-949 46-056 BTATE AVERAGE BIJAPUR 957] 00ABOVE RAICHUR GOA LDAMAN DHARWAR DiU & 46 BELLARY 967 NORTH KANARA 957 ANDHRAPRADESH CHITRADURGA SHIMOGA 1E6 CHIKMASALUR TUMKUR 6 9 5 7 961 SOUTH KANARA TASSAN BANGALORE 1056 MANDYA 960 ARABIAN SEA COORG .910 TAMIL NADU A.VARGHESE 74E.OF GREENWICH 75\u00b0 76a 77\u00b0 76",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0141_fig_01.webp",
+      "title": "Mysore Sex Ratio, 1971",
+      "description": "A map of Mysore, India in 1971, showing the sex ratio (number of females per 1,000 males) by district. Different fill patterns indicate different sex ratio ranges, as shown in the legend.",
+      "tags": [
+        "sex ratio",
+        "Mysore",
+        "1971",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 143,
+      "figure_index": 1,
+      "filename": "page_0143_fig_01.png",
+      "confidence": 0.943,
+      "caption": "MYSORE DISTRICTWISE SEX RATIO, 1971 (FEMALES PER RIOOO MALES) 250 500 750 1,00 MYSORE STATE 957 BANGALORE 606 BELGAUM 947 BELLARY 967 BIDAR 963 BIJAPUR 975 CHIKMAGALUR 937 CHITRADURGA 939 COORG 016 DHARWAR 946 GULBARGA 186 HASSAN 974 KOLAR 961 MANDYA 960 MYSORE 942 NORTH KANARA 957 RAICHUR 981 SHIMOGA 156 SOUTH KANARA 1,058",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0143_fig_01.webp",
+      "title": "Districtwise Sex Ratio, Mysore, 1971",
+      "description": "A bar chart showing the sex ratio (females per 1000 males) in various districts of Mysore (now Karnataka), India, in 1971.",
+      "tags": [
+        "sex ratio",
+        "Mysore",
+        "1971",
+        "Karnataka"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 151,
+      "figure_index": 1,
+      "filename": "page_0151_fig_01.png",
+      "confidence": 0.955,
+      "caption": "MYSORE DEPENDENCY RAT1O, 1971 AGE GROUP6O 6\u00b710 % AGEGROUPO-I4 42.44% DEPENDENCY RATIO 94 % AGE GROUR 15-",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0151_fig_01.webp",
+      "title": "Mysore Dependency Ratio, 1971",
+      "description": "An illustration showing the dependency ratio for Mysore in 1971, broken down by age groups (0-14, 15-59, 60+).",
+      "tags": [
+        "dependency ratio",
+        "age groups",
+        "Mysore",
+        "1971"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 157,
+      "figure_index": 1,
+      "filename": "page_0157_fig_01.png",
+      "confidence": 0.938,
+      "caption": "PLATE NO.20() FEMALES PERCENT 5 AGE PYRAMID INDIA,1971 +OL 65-69 60-64 55-59 50-54 45-49 40-44 35-39 DE-O0 25-29 20-24 15-19 10-14 6-5 0-4 PERCENT 5 MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0157_fig_01.webp",
+      "title": "India Age Pyramid, 1971",
+      "description": "An age pyramid showing the distribution of the population of India in 1971 by age and sex, with males on the left and females on the right.",
+      "tags": [
+        "population",
+        "age",
+        "sex",
+        "India"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 159,
+      "figure_index": 1,
+      "filename": "page_0159_fig_01.png",
+      "confidence": 0.935,
+      "caption": "PLATE NO.20 FEMALES PERCENT AGE PYRAMID 1261 MYSORE STATE, 70+ 65-69 60-64 55-59 50-54 45-49 40-44 6E-SE 30-34 25-29 20-24 15-19 5-9 1-O PERCENT 5 MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0159_fig_01.webp",
+      "title": "Mysore State Age Pyramid, 1971",
+      "description": "Age pyramid of Mysore State, India from 1971, showing population distribution by age and gender.",
+      "tags": [
+        "age pyramid",
+        "population",
+        "Mysore",
+        "1971"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 161,
+      "figure_index": 1,
+      "filename": "page_0161_fig_01.png",
+      "confidence": 0.943,
+      "caption": "MYSORE PLATE NO.22 EFfECTIVE LITERACY RateS, 1971 PERCENT 10 2.0 30 40 50 MYSORE STATE 36.83% BANGALORE 49.41 %% BELGAUM 36.06% BELLARY BIDAR 23.97% BIJAPUR 32.34 % CHIKMAGALUR 40.68% CHITRADURGA 36.61 % COORG 021-19 DHARWAR 45-13 % GULBARGA 22\u00b729 % HASSAN 35.73 % KOLAR 31\u00b730 % MANDYA 26\u00b734 % MYSORE 29.71 % NORTH KANARA 47.32% RAICHUR 23.84% SHIMOGA 42.98% SOUTH KANARA 50.63% TUMKUR",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0161_fig_01.webp",
+      "title": "Mysore Effective Literacy Rates, 1971",
+      "description": "A horizontal bar chart showing effective literacy rates in Mysore (now Karnataka) in 1971.",
+      "tags": [
+        "literacy",
+        "India",
+        "Mysore",
+        "1971",
+        "horizontal bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 165,
+      "figure_index": 1,
+      "filename": "page_0165_fig_01.png",
+      "confidence": 0.874,
+      "caption": "PLATE NO.2O FEMALES 5 PERCENT AGE PYRAMID JAPAN, 1969 +0 65-69 60-64 55-59 50-54 45-49 40-44 5-55 25-29 20-24 15-19 6-5 t-O PERCENT MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0165_fig_01.webp",
+      "title": "Population Pyramid for Japan in 1969",
+      "description": "An age pyramid showing the percentage of the population of Japan in 1969, separated by gender. The pyramid displays the distribution of various age groups in a population, forming the shape of a pyramid when the population is growing.",
+      "tags": [
+        "Population",
+        "Age Distribution",
+        "Japan",
+        "1969"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 167,
+      "figure_index": 1,
+      "filename": "page_0167_fig_01.png",
+      "confidence": 0.914,
+      "caption": "PLATE NO.2O \uff084) FEMALES PERCENT 5 PYRAMID MEXIC0,1970 +OL 65-69 60-64 55-59 50-54 45-49 40-44 35-39 30-34 25-29 20-24 15-19 10-14 5-9 0-4 AGE PERCENT MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0167_fig_01.webp",
+      "title": "Age Pyramid of Mexico, 1970",
+      "description": "An age pyramid (population pyramid) visualizing the distribution of various age groups in a population (typically that of a country or region of the world), from Mexico in 1970. The x-axis represents percent and the y-axis age groups. Males are shown on the left and females on the right.",
+      "tags": [
+        "population",
+        "age groups",
+        "gender",
+        "demographics"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 168,
+      "figure_index": 1,
+      "filename": "page_0168_fig_01.png",
+      "confidence": 0.971,
+      "caption": "PLATE NO.2O FEMALES PERCENT AGE PYRAMID SWEDEN,1969 70+ 65-69 60--64 55~59 50-54 45-49 40-44 35-39 30-34 25-29 20-24 6151 5-9 #-O PERCENT 5 MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0168_fig_01.webp",
+      "title": "Age Pyramid of Sweden, 1969",
+      "description": "An age pyramid showing the distribution of the population of Sweden in 1969, broken down by age and sex.",
+      "tags": [
+        "population",
+        "age",
+        "Sweden",
+        "pyramid"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 169,
+      "figure_index": 1,
+      "filename": "page_0169_fig_01.png",
+      "confidence": 0.956,
+      "caption": "PLATE NO.20 FEMALES PERCENT AGE PYRAMID WEST GERMANY,i968 70+ 65-69 60-64 55-59 50-54 45-49 40-44 35-39 30-34 25-29 20-24 15-19 10-14 5-9 0-4 O PERCENT MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0169_fig_01.webp",
+      "title": "Age Pyramid for West Germany, 1968",
+      "description": "An age pyramid showing the population distribution by age and sex in West Germany in 1968. Males are represented on one side, and females on the other, with age groups shown along the vertical axis.",
+      "tags": [
+        "population pyramid",
+        "age distribution",
+        "demographics",
+        "West Germany"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 172,
+      "figure_index": 1,
+      "filename": "page_0172_fig_01.png",
+      "confidence": 0.97,
+      "caption": "75\u00b0 MYSORE 24 46 72 MILES Literacy, 1971 204O6OBOIOOKILOMETRES STATE BOUNDARY PERCENTAGE OF LITERATES TO DISTRICT TOTAL POPULATION,1971 PLATE NO.21 (GENERALLITERACY) BIDAR PERCENTAGEOF LITE- MAHARASHTRA GULBARGA RATES TO TOTAL 18\u00b774 % POPULATION, 971 BELOW 24.00 B1JAPUR 24.00-29-99 27.48% 66-90-00-00 STATE AVERAGE 31-53 BELSAUM 30\u00b773% 36-00-41-99 RAiCHUR 20\u00b720% 42-OO&ABOVE GOA DAMAN & DIU DHARWAR %15-8 BELLARY NORTH KANARA 25\u00b712 % 40.65% ANDHRA PRADESH CHITRADURGA SHIMOGA 31\u00b745% 36.61% CHIKMAGALUR 34.93 % TUMKUR 29\u00b736% KOLAR 27-06 SOUTH KANARA HASSAN BANGALORE 43.45% 3056% 42.72% ARABIAN SEA 22\u00b751% COORG 44\u00b730% MYSORE 25\u00b762 % TAMIL NADU A.VARGHESEL 76 77\u00b0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0172_fig_01.webp",
+      "title": "Mysore Literacy, 1971: Percentage of Literates to Total Population",
+      "description": "A choropleth map of Mysore (now Karnataka) in 1971, showing the percentage of literates to the total population by district. The map uses different fill patterns to represent different literacy rate ranges.",
+      "tags": [
+        "literacy rates",
+        "Mysore",
+        "1971",
+        "population"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 192,
+      "figure_index": 1,
+      "filename": "page_0192_fig_01.png",
+      "confidence": 0.814,
+      "caption": "PLATE N MYSORE ISTRIBUTION OF POPULATI BY MAJOR MOTHER TONGUES, I971 983,952 ,735,924 1,041,746 >OTHERS GTAMIL 186, 2,394,274 TULU 8.17 % TELUGU MARAT A na D 0\u00b76 > % 20 KANNA 19,320,",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0192_fig_01.webp",
+      "title": "Mysore Population Distribution by Major Mother Tongues, 1971",
+      "description": "A circular chart illustrating the distribution of population in Mysore by major mother tongues in 1971. The chart includes data on Kannada, Urdu, Telugu, Marathi, Tamil, Tulu, and others, with corresponding percentages and population figures.",
+      "tags": [
+        "population distribution",
+        "mother tongues",
+        "Mysore",
+        "1971"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 218,
+      "figure_index": 1,
+      "filename": "page_0218_fig_01.png",
+      "confidence": 0.928,
+      "caption": "PLATE NO.24 DISTRIBUTION OF POPULATION  RELIGIONS, 197! BUBDHIST: %50.0 MYSORE JAINS 0-75% CHRISTIANS BY MAJOR  2.09% MUSLIMS 10-63% SOONIH 86-46% 86.46% 10.63% %00- -2.00%",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0218_fig_01.webp",
+      "title": "Mysore Population Distribution by Major Religions, 1971",
+      "description": "Bar chart with illustrations depicting the distribution of population by major religions in Mysore, 1971.",
+      "tags": [
+        "population",
+        "religion",
+        "Mysore",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 233,
+      "figure_index": 1,
+      "filename": "page_0233_fig_01.png",
+      "confidence": 0.916,
+      "caption": "These 8 Scheduled Castes together account for than .75% of the total Scheduled Castes in the State, the largest being theAdikarnatakas.",
+      "caption_source": "layout",
+      "web_filename": "page_0233_fig_01.webp",
+      "title": "Population of Eight Numerically Strongest Scheduled Castes in 1971",
+      "description": "Horizontal bar chart showing the population in thousands of the eight numerically strongest scheduled castes in India in 1971.",
+      "tags": [
+        "India",
+        "Population",
+        "Scheduled Castes",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 236,
+      "figure_index": 1,
+      "filename": "page_0236_fig_01.png",
+      "confidence": 0.944,
+      "caption": "These five Scheduled Tribes account for more than 60% ofthetotalScheduledTribes spopulation in theState.",
+      "caption_source": "layout",
+      "web_filename": "page_0236_fig_01.webp",
+      "title": "Numerically Strongest Scheduled Tribes in 1971",
+      "description": "A bar chart showing the five numerically strongest scheduled tribes in India in 1971. The tribes listed are Soligaru, Hasalaru, Yerava, Marati, and Naikda or Nayaka.",
+      "tags": [
+        "tribes",
+        "scheduled tribes",
+        "demographics",
+        "india"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 238,
+      "figure_index": 1,
+      "filename": "page_0238_fig_01.png",
+      "confidence": 0.581,
+      "caption": "Among Scheduled Tribes Females (10) 7.67 6\u00b732 19\u00b726 2\u00b781 2.48 8\u00b787 Males 21\u00b771 19.44 39.62 13\u00b724 12\u00b726 31\u00b710 ? Proportion  of literates  in  per cent All persons 14.69 12\u00b799 30\u00b703 8\u00b715 7.49 20\u00b723 Among Scheduled Castes Females E 6.74 3\u00b791 21\u00b700 3\u00b704 1\u00b770 10\u00b701 AllMales 20.73 16\u00b732 42\u00b721 14\u00b787 11\u00b744 32\u00b724 (9) TABLE 8\u00b73 persons 21\u00b744 13.88 10\u00b723 31.98 9.06 6\u00b765 (s) 1971 1961 In the total population Females 20\u00b797 14\u00b754 41.61 14\u00b719 9\u00b719 32.17 (4) 41\u00b762 35.40 60\u00b740 36\u00b715 30\u00b749 55.22 All Males (3) persons 31\u00b752 25\u00b713 51\u00b743 25.39 19\u00b799 44.22 Jrbanareas Ruralareas Jrbanareas E uralareas llareas llareas",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0238_fig_01.webp",
+      "title": "Literacy Rates of Scheduled Castes and Tribes in Mysore State in 1961 and 1971",
+      "description": "A table showing the proportion of literates among scheduled castes and scheduled tribes in Mysore State (now Karnataka) during the census years of 1961 and 1971. The data is broken down by gender and area (all areas, rural areas, and urban areas).",
+      "tags": [
+        "literacy",
+        "scheduled castes",
+        "scheduled tribes",
+        "Mysore"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 252,
+      "figure_index": 1,
+      "filename": "page_0252_fig_01.png",
+      "confidence": 0.662,
+      "caption": "WORKERS NON-WORKERS 7 OB 2330 WORKERS 6.94% NON-WORKERS 41 96 %",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0252_fig_01.webp",
+      "title": "Pie Chart of Workers and Non-Workers",
+      "description": "A pie chart illustrating the proportion of workers and non-workers, with segments indicating percentage values.",
+      "tags": [
+        "pie chart",
+        "workers",
+        "non-workers",
+        "employment"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 261,
+      "figure_index": 1,
+      "filename": "page_0261_fig_01.png",
+      "confidence": 0.976,
+      "caption": "MYSORE PLATE NO 26 DISTRIBUTIONOFWORKERSBYCATEGORIES,1971 RURAL URBAN 152025 3035 4045 50% CULTIVATORS 4,072,879 40.02% 3,004,613 48.38% 168,266 7.98% IIAGRICULTURAL 2,717,537 LABOURERS 26.70% 2,534,748 3141% 182,789 8.67% HILIVESTO HUNTING& HARDS 419,820 AND ALLIED 4\u00b712% 378,380 4.69% 41,440 197 %] {V MINING ANDQUARRYING 51,888 0-51% 32,635 0\u00b740% 19,253 %16:0 V(O)MANUFACTURING,PROCESSING SERVICINGAND REPAIRSAT HOUSEHOLDINDUSTRY 438,555 4 31 % 295,764 3.67% 142.791 6.77%",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0261_fig_01.webp",
+      "title": "Mysore Worker Distribution by Category, 1971",
+      "description": "Horizontal bar chart showing the distribution of workers in Mysore, India by categories and whether they are in rural or urban areas, in 1971.",
+      "tags": [
+        "employment",
+        "rural",
+        "urban",
+        "Mysore"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 262,
+      "figure_index": 1,
+      "filename": "page_0262_fig_01.png",
+      "confidence": 0.908,
+      "caption": "187 MYSORE PLATE NO26 DISTRIBUTION OF WORKERS BY CATEGORIES,I97I TOTAL RURAL URBAN VN.MANUFACTURING.PROCESSING,SERVICING 15 20% AND REPAIRS OTHER THAN HOUSEHOLD INDUSTRY 606\u00b0665 173,459 2.15%o VICONSTRUCTION 182,162 1.79%/ 94,747 1.17% 87,415 4.15% VIITRADEANDCOMMERCE 568% 203,360 2.52% 395,222 11875% VIITRANSPORT STORAGE AND COMMUNICATIONS 272,920 2680/ 53,353 O.66% 219,567 10.41% OTHERSERVICES 824,862 8.10 4.95% 425,032 20.16% CONCLUDED",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0262_fig_01.webp",
+      "title": "Distribution of Workers by Categories in Mysore, 1971",
+      "description": "A bar chart showing the distribution of workers in Mysore by categories, distinguishing between rural and urban areas in 1971.",
+      "tags": [
+        "Mysore",
+        "employment",
+        "rural",
+        "urban",
+        "workforce"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 263,
+      "figure_index": 1,
+      "filename": "page_0263_fig_01.png",
+      "confidence": 0.892,
+      "caption": "23\u00b741 49\u00b700 4\u00b753 0\u00b746 6\u00b744 3\u00b761 1\u00b727 2.58 1\u00b722 7\u00b748 100 % Female Workers 476,269 997,089 92,060 9,286 131,009 73,360 25,883 52,559 24,827 152,107 2,034,449 6 44\u00b716 21\u00b712 4\u00b702 0\u00b752 3\u00b778 6\u00b747 1\u00b792 6\u00b770 3\u00b705 8\u00b726 100 % 5 Distribution of Workers by categories Male Workers 3,596.610 1,720,448 327,760 42,602 307,546 526.549 156,279 546,023 248,093 672,755 8,144,665 Number TABLE9.3 40\u00b702 26\u00b770 4\u00b712 0\u00b751 4\u00b731 5\u00b789 1\u00b779 5.88 2\u00b768 8\u00b710 100 % 3 Total Workers 4,072,879 2,717,537 419,820 51,888 438,555 599.909 182,162 598,582 272,920 824,862 10,179,114 Number 2 Transport, Storage and Com- XunsnpuI PIoqasnoH-uoN Livestock, Forestry etc. Agricultural Labour Mining & Quarrying Trade & Commerce Household Industry Category Other Services Construction munications Cultivators X",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0263_fig_01.webp",
+      "title": "Distribution of Workers by Categories",
+      "description": "Table showing the distribution of workers by category, with a breakdown of total workers, male workers, and female workers.",
+      "tags": [
+        "labor statistics",
+        "employment",
+        "gender",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 282,
+      "figure_index": 1,
+      "filename": "page_0282_fig_01.png",
+      "confidence": 0.97,
+      "caption": "MYSORE PLATENO 27 DISTRIBUTION OF NON-WORKERS,1971 10 15 52 35 4D 4 5 50\u00b0 1.HOUSEHOLD DUTIES nn 6,567,000 34.3.% 5,030,000 357 2.STUDENTS 3,608,000 2,137,000 151% 471,00C 3.DEPENDENTS AND INFANTS 8089,000 454% 6,821,000 48.4% \u540d6\uff1a 000 4.RETIRED,RENTIER AND PERSONS OF INDEPENDENT MEANS 90,000 05% 33,000 02% 00015 TOTAL 11% 5.BEGGARS, VAGRANTSETC RURAL 52,000 0.3% 38,000 URBAN O.3% N NEGLIGIBLE 15,090 03% 6.1NMATES OF PENAL\u3001MENTAL AND ,000 CHARITABLE INSTITUTIONS N 3,000 N 6,000 01% 7.OTHERS 104,000 \u25cb6% 44,000  3 % 50,000 12.%",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0282_fig_01.webp",
+      "title": "Distribution of Non-Workers in Mysore, 1971",
+      "description": "A horizontal bar chart with illustrations showing the distribution of non-workers in Mysore, India, in 1971, categorized by household duties, students, dependents and infants, retired individuals, beggars, inmates of institutions, and others. The chart breaks down the total, rural, and urban populations within each category, also showing negligible values.",
+      "tags": [
+        "Mysore",
+        "Non-Workers",
+        "1971",
+        "Demographics"
+      ],
+      "category": "Bar Chart"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 09:02:15"
+}

@@ -1,0 +1,889 @@
+{
+  "source_pdf": "pdfs/28774_1981_POR.pdf",
+  "total_figures": 49,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.785,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "This image shows the state emblem of India with the motto Satyameva Jayate written at the bottom.",
+      "tags": [
+        "emblem",
+        "state emblem of India",
+        "satyameva jayate"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 2,
+      "figure_index": 1,
+      "filename": "page_0002_fig_01.png",
+      "confidence": 0.983,
+      "caption": "TAMILNADU ADMINISTRATIVE DIVISIONS 1981 $4Em BAY OF BE N G A L Palk TAn/O! epter. SALUK IAI DIETRRC TALUR SRI LANKA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0002_fig_01.webp",
+      "title": "Tamil Nadu Administrative Divisions 1981",
+      "description": "Map showing the administrative divisions of Tamil Nadu in 1981, including state/UT boundaries, taluk boundaries, state headquarters, district headquarters, and ascending bar-talur.",
+      "tags": [
+        "Tamil Nadu",
+        "Administrative Divisions",
+        "1981",
+        "Map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 25,
+      "figure_index": 1,
+      "filename": "page_0025_fig_01.png",
+      "confidence": 0.938,
+      "caption": "PERCENTAGE OF FOPULATION IS SHOWN N BETWEEN THE CIRCLES",
+      "caption_source": "layout",
+      "web_filename": "page_0025_fig_01.webp",
+      "title": "Indian Population Distribution by State",
+      "description": "A pie chart depicting the population distribution across various states and union territories of India. The central circle displays the total population figure for India, which is 685,184,692.",
+      "tags": [
+        "population distribution",
+        "pie chart",
+        "indian states",
+        "census data"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 26,
+      "figure_index": 1,
+      "filename": "page_0026_fig_01.png",
+      "confidence": 0.959,
+      "caption": "PERCENTAGE OF POPULATION IS.SHOWN INBETWEEN THE CIRCLES",
+      "caption_source": "layout",
+      "web_filename": "page_0026_fig_01.webp",
+      "title": "Population of Tamil Nadu Districts",
+      "description": "Circular chart showing the population distribution across various districts of Tamil Nadu, India, with Tamil Nadu's total population at the center.",
+      "tags": [
+        "population",
+        "districts",
+        "Tamil Nadu",
+        "circular chart"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 27,
+      "figure_index": 1,
+      "filename": "page_0027_fig_01.png",
+      "confidence": 0.561,
+      "caption": "Populationrange Districtsunder therange 1.Districtswithover4millionpopulation 1NorthArcot\u3001South Arcot, MaduraiandThanjavur. 2.Districtswith3to 4millionpopulation Madras,Chengalpattu,Salem Coimbatore,Tiruchchirappalli, Ramanathapuram andTirunel- veli. 3.Districtswith1to3millionpopulation Dharmapuri,Periyar,Pudukkot- tai,and Kanniyakumari. 4. Districtswith less than amillionpopu- Nilgiri. lation.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0027_fig_01.webp",
+      "title": "Districts by Population Range",
+      "description": "A table showing districts categorized by population range in Tamil Nadu.",
+      "tags": [
+        "population",
+        "districts",
+        "Tamil Nadu",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 31,
+      "figure_index": 1,
+      "filename": "page_0031_fig_01.png",
+      "confidence": 0.981,
+      "caption": "TAMILNADU DEN8ITY OF POPULATION 1981 IADRAS 59214 5R1 LANKA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0031_fig_01.webp",
+      "title": "Tamil Nadu Population Density, 1981",
+      "description": "A choropleth map of Tamil Nadu, India, showing population density by district in 1981.",
+      "tags": [
+        "population density",
+        "Tamil Nadu",
+        "choropleth map",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.932,
+      "caption": "190119111921193119411951196119711981",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Population Growth in India, 1901-1981",
+      "description": "A bar chart showing the population growth in India from 1901 to 1981, measured in millions.",
+      "tags": [
+        "population",
+        "growth",
+        "India",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.962,
+      "caption": "MALES L 80080 GROWTH OF POPULATION BY SEX 20000 EACH SYMOL FEPRESENTS 1,00.00 FEA3ONS 0660 1901-81 YEAR 1981 1971 1961 1951 1941 1931 1921 1911 1901 11111 EED F FE FEMALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Population Growth by Sex in India, 1901-1981",
+      "description": "A pictogram chart illustrating the growth of the Indian population by sex from 1901 to 1981. Each figure represents 1,000,000 people, showing the increasing number of males and females over the decades.",
+      "tags": [
+        "population growth",
+        "sex ratio",
+        "India",
+        "pictogram chart"
+      ],
+      "category": "Pictogram"
+    },
+    {
+      "page": 45,
+      "figure_index": 1,
+      "filename": "page_0045_fig_01.png",
+      "confidence": 0.848,
+      "caption": "Decennia! 25.00 popula- 23.10 18-146 36.05 24.06 27.67 28.75 23.71 29.69 26.75 19.24 25.27 32.46 growth 32.04 rate of 9 tion, Rank UI area 9 7 7 8 \u4e00 Perccnt:ge to all India 100.00 8.37 2.39 5.29 96 t'1 1.69 6.76 81'1 13 .49 9.36 0.68 0.68 rea Area in 000s of 3,287 275 278 4 196 S 222 39 443 308 Km\u00b2 2 2 Percentage Rank in popu- lation 3 2 10 8 \u4e8c 5 8 2 3 -endod 100.00 to all India 7.82 2.90 10.20 1.89 0.62 0.87 5.42 3.71 7.62 9.16 0.21 0.19 tion 685,184,692 Persons 53,549.673 19,896,843 69,914,734 34,085,799 12,922,618 4,280,818 5,987,389 37,135,714 25,453,680 52,178,844 62,784,171 1,420,953 1,335.819 Himachal Pradesh Jammu&Kashmir Territory Andhra Pradesh Madhya Pradesh India/State/ Maharashtra Karnataka Meghalaya 2 Gujarat Haryana Manipur Union Assam* Bihar Kerala STATES NDIA 'ON 2i m. 6 c 9 0 \u4e8c 2",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0045_fig_01.webp",
+      "title": "Area and population of states and union territories, 1981",
+      "description": "This table shows the area and population of states and union territories in India in 1981, including population, percentage of total population, rank, area in square kilometers, percentage of total area, and decennial growth rate.",
+      "tags": [
+        "population",
+        "area",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 46,
+      "figure_index": 1,
+      "filename": "page_0046_fig_01.png",
+      "confidence": 0.711,
+      "caption": "33 50.05 20.17 23.89 32.97 50.77 17.50 31.92 25.49 23.17 63.93 35.15 75.55 39.78 53.00 26.69 26.53 28.15 21 0 2 \u4e8c 2 4 C 3 30 2 7 3 % 0.50 4.74 1.53 10.41 0.22 3.96 0.32 8.96 2.70 0.25 2.55 Z 0.01 0.05 0.12 Z 0.64 0.02 15 342 7 130 294 8 0.11 0.49 0.03 0.49 \u4e8c 6 2 7 + 3 2 3 15 3.85 2.45 5.00 0.05 7.06 0.30 16.18 7.97 0.03 0.09 0.07 0.02 16'0 0.16 0.01 0.07 0.09 26,370,271 16,788,915 34,261,862 316,385 48,408,077 2,053,058 110,862,013 54,580.647 88,741 631,839 451,610 103,676 6,220,406 1,086,730 40,249 493,757 604,471 Andaman&NicobarIslands Dadra & Nagar Haveli ArunachalPradesh Goa,Daman&Diu NIONTERRITORIES Tamil Nadu Uttar Pradesh Lakshadweep West Bengal Chandigarh Pondicherry Nagaland Rajasthan Mizoram Orissa Punjab Sikkim Tripura Delhi 20 2 22. C 7 6",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0046_fig_01.webp",
+      "title": "1981 Population Statistics for Indian States and Union Territories",
+      "description": "A table presents the projected population for 1981 along with other relevant statistics for each Indian state and union territory.",
+      "tags": [
+        "population",
+        "India",
+        "statistics",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 47,
+      "figure_index": 1,
+      "filename": "page_0047_fig_01.png",
+      "confidence": 0.896,
+      "caption": "Rank in popula- tion 5 2 3 3 S 2 \u4e8c 6 5 9 7 Percentage population 1o the 100.00 6.77 7.47 9.12 8.68 4.13 11' 4.27 6.32 1.30 9.37 7.46 8.4) 2.39 68'9 7.38 $6'7 Females 23,920,453 1,582,515 1,768,384 2,183,765 2,071,425 977,698 1,675,895 1,010,863 ,490,614 308,174 2,239,283 1,792,652 2,019,821 580,478 1,825,430 706,441 S POPULATION IN THE DISTRICTS OF TAMIL NADU, 1981 Males 24,487,624 1,694,107 1,848,124 2,230,559 2,130,444 1,019,362 1,765,822 1,057,599 ,569,570 321,995 2,296,614 1,319,668 2,043,724 576,335 Popuiation 1,648,422 1,748,321 716,958 48,408,077 3,276,622 3,616,508 4,414,324 4,201,869 1,997,060 3,441,717 2,068,462 3,060,184 630,169 4,535,897 3,612,320 4,063,545 1,156,813 3,335,437 3,573,751 ,423,399 Total 3 State/District 2 Tiruchchirappalli Ramanathapuram Kanniyakumari Chengalpattu North Arcot South Arcot Dharmapuri Coimbatore Pudukkottai Thanjavur Tirunelveli TAMILNADU Madras Periyar Madurai Salem SI. No. \u4e8c 2i 7 9 \u4e8c 2 3 14. 5",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0047_fig_01.webp",
+      "title": "Population in the Districts of Tamil Nadu, 1981",
+      "description": "This is a table showing the population in the districts of Tamil Nadu in 1981, broken down by total population, males, and females. The table also includes the percentage of the population and the rank in population for each district.",
+      "tags": [
+        "Tamil Nadu",
+        "Population",
+        "Districts",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 57,
+      "figure_index": 1,
+      "filename": "page_0057_fig_01.png",
+      "confidence": 0.702,
+      "caption": "totalpo- 659 687 503 405 4 10 493 740 2,286 873 795 7.46 560 009 9 pulation 538 Popula- tionper lakliof 7 Institutional Popula- 318,796 22,524 98 22,211 4,205 15,130 10,20 1 22,649 14,407 39,595 28,725 30,302 6,475 20,000 32,851 7,664 1ion House- 11,292 59t 463 529 00\u00b01 171 L.L9 697 ,189 511 1,136 953 1,176 355 559 1,025 429 population 611 1.43 2 2 \" \u4e09 281 6 7 Popula- nduon lakh of \u5bf8 total 57,461 5,168 4,970) 5,033 2,436 2,528 2,912 626 3,139 4,026 Popula- 11,428 947 3,193 1,836 390 Houseless fion 17,245 1,668 1,439 8 207 1,211 1,39! 3,559 336 762 827 5 House- 2 holds Tiruchchirappalli Ramanathapuram Kanniyakumari Chengalpattu State/District North Arcot South Arcot Dharmapuri Coimbatore Pudukkottai Thanjavur Tirunelveli TAMILNADU Madras Periyar Nilgiri Madurai Salem 2 3 5 7 .6 \u4e8c 2 6",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0057_fig_01.webp",
+      "title": "Homeless and Institutional Households and Population in Tamil Nadu",
+      "description": "This table provides data on homeless and institutional households and their population across various districts in Tamil Nadu, offering a statistical overview of housing and population distribution.",
+      "tags": [
+        "Tamil Nadu",
+        "households",
+        "population",
+        "institutional"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 70,
+      "figure_index": 1,
+      "filename": "page_0070_fig_01.png",
+      "confidence": 0.903,
+      "caption": "1981 1971 1961 1951 1941 YEAR 1931 HURAL URBAN 1921 N 1911 1901 55 3 2 \u2103 5 2 POPULATION",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0070_fig_01.webp",
+      "title": "Population in Rural and Urban Areas, 1901-1981",
+      "description": "A bar chart comparing the population in millions in rural and urban areas of India from 1901 to 1981.",
+      "tags": [
+        "population",
+        "rural",
+        "urban",
+        "India"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 71,
+      "figure_index": 1,
+      "filename": "page_0071_fig_01.png",
+      "confidence": 0.782,
+      "caption": "RUR",
+      "caption_source": "layout",
+      "web_filename": "page_0071_fig_01.webp",
+      "title": "Tamil Nadu Rural vs. Urban Population by District",
+      "description": "This bar chart displays the percentage of rural versus urban population in various districts of Tamil Nadu.",
+      "tags": [
+        "population",
+        "urban",
+        "rural",
+        "Tamil Nadu"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 76,
+      "figure_index": 1,
+      "filename": "page_0076_fig_01.png",
+      "confidence": 0.939,
+      "caption": "NIIMBEROFTOWNS BY SIZECLASS.1901-81",
+      "caption_source": "layout",
+      "web_filename": "page_0076_fig_01.webp",
+      "title": "Growth of Towns by Size Class, 1901-1971",
+      "description": "A chart showing the growth of towns by size class in India from 1901 to 1971, visualized as both pie charts and a stacked area chart.",
+      "tags": [
+        "population",
+        "urbanization",
+        "towns",
+        "India"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 92,
+      "figure_index": 1,
+      "filename": "page_0092_fig_01.png",
+      "confidence": 0.517,
+      "caption": "10,000 above 10 182 4 7 4 3 6 9 9 8 3 6 2 1 6 3 and 5 5,000- 9,999 1,000 4 7 3 79 8 140 9 6 7 100 2 9 Number ofvillagesin thepopulation size 2,000- 4,999 4,381 251 3 506 320 336 213 9 316 498 469 146 6 1,000- 1,999 4,570 462 634 789 183 205 811 9 3 216 198 700 272 7 500- 666 3,172 545 439 628 206 \u5fc6 3 12 2 343 I53 279 149 2 6 1,732 405 150 200- 239 198 109 2 3 2 101 5 104 130 154 7 2 499 5 Less than 200 4 794 6 109 5 6 \uff1a 2 9 4 8 3 villages Total JO'ON inha- 15,831 1,856 1,873 2,280 1,065 972 4 1,000 894 1,728 747 947 bited 3 State/District Tiruchchirappalli Ramanathapuram Kanniyakumari Chengalpattu North Arcot South Arcot Dharmapuri Coimbatore Pudukkottai 2 Thanjavur Tirunelveli AMILNADU Madurai Salem Periyar No. 2 3 4 5 6 7 9 1 12 13 5",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0092_fig_01.webp",
+      "title": "Number of Villages in Different Size Classes of Population, 1981",
+      "description": "This table shows the distribution of villages in Tamil Nadu, India, based on their population size in 1981. It presents the number of villages falling into different population ranges, from less than 200 to 10,000 and above, for various districts within Tamil Nadu.",
+      "tags": [
+        "population distribution",
+        "Tamil Nadu",
+        "village size",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 93,
+      "figure_index": 1,
+      "filename": "page_0093_fig_01.png",
+      "confidence": 0.531,
+      "caption": "PercentagePercentage PercentagePercentage Percentage Percentage population 20.30 29.28 26.58 31.28 14.75 12.04 10.29 68.6 1.26 10.84 11.53 1,000-1,999 32.44 30.62 29.11 17.44 of 0.10 7 PERCENTAGE OF VILLAGES AND POPULATION BY SIZE-CLASS OF VILLAGES, 1981 28.87 24.89 33.85 34.61 17.18 21.09 24.53 22.15 6.98 21.60 22.15 40.51 28.25 33.95 28.72 1.15 of 7.24 17.77 9.50 13.29 8.12 of 4.25 2.97 1.13 0.70 3.43 1.78 1S'8 f0.97 8.56 4.95 0.15 500-999 20.04 29.37 23.44 27.54 19.34 \u5bf8 14.71 13.31 5.37 6.98 13.20 6.93 58:6 20.48 19.77 15.74 2.30 Less than 500 2.16 7.34 1.75 2.65 4.53 1.84 0.57 0.41 0.22 1.43 0.25 1.35 5.45 3 2.68 1.45 0.05 tion of villages 2 15.95 30.17 11.16 13.16 28.83 16.87 6.02 5.15 4.65 16.30 3.47 $8'8 29.72 17.15 12.25 5.74 State/District Tiruchchirappalli Ramanathapuran Kanniyakumari Chengalpattu AMILNADU North Arcot South Arcot Dharmapuri Coimbatore Pudukkottai Thanjavur Tirunelveli Periyar Madurai Salem Nilgiri",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0093_fig_01.webp",
+      "title": "Percentage of Villages and Population by Size-Class of Villages in Tamil Nadu, 1981",
+      "description": "This table shows the percentage of villages and population in different districts of Tamil Nadu, categorized by the size class of villages in 1981.",
+      "tags": [
+        "Tamil Nadu",
+        "Villages",
+        "Population",
+        "1981 Census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 94,
+      "figure_index": 1,
+      "filename": "page_0094_fig_01.png",
+      "confidence": 0.709,
+      "caption": "population villages population 8.54 2.20 2.33 1.67 1.89 8.50 15.49 9.01 43.00 15.70 2.65 0.83 1.00 3.66 7.50 84.33 10,000+ 13 of 1.15 0.22 0.37 0.17 0.28 1.65 3.95 2.01 18.60 3.30 0.67 0.12 0.13 0.43 1.37 58.62 12 of 20.41 10.33 14.48 9.47 15.58 29.70 39.33 33.86 44.68 32.79 24.61 12.10 8.90 15.04 28.84 13.71 \u4e8c 5,000-9,999 JO 6.32 1.83 4.11 2.33 4.32 11.11 19.13 17.67 41.86 14.00 11.07 3.53 1.87 4.04 10.56 25.29 villages 01 of population 41.35 33.08 45.36 41.64 55.13 43.67 31.35 45.70 10.14 35.81 59.18 44.77 43.06 40.95 39.82 1.66 9 of 2,000-4,999 27.67 13.52 27.07 22.19 30.05 34.57 33.06 47.65 20.93 31.60 55.71 27.14 19.55 24.66 31.36 6.90 villages 8 Tiruchchirappalli Ramanathapuram Kanniyakumari State/District AMILNADU Chengalpattu North Arcot South Arcot Dharmapuri Coimbatore Pudukkottai Thanjavur Tirunelveli Periyar Nilgiri Madurai Salem",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0094_fig_01.webp",
+      "title": "Percentage of Villages and Population by Size-Class of Villages in Tamil Nadu, 1981",
+      "description": "A table showing the percentage of villages and population by size-class in various districts of Tamil Nadu in 1981. The size classes of villages are grouped into three categories based on their population: 2,000-4,999, 5,000-9,999, and 10,000+.",
+      "tags": [
+        "Tamil Nadu",
+        "village size",
+        "population",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 98,
+      "figure_index": 1,
+      "filename": "page_0098_fig_01.png",
+      "confidence": 0.767,
+      "caption": "0.25 0.92 1.89 1.20 1.15 1.38 1.22 2.29 8 1.28 12.97 15.35 16.51 16.87 15.92 10.18 7.95 5.76 4.04 PERCENTAGE OF URBAN POPULATION BY THE SIX CLASSES OF TOWNS, 1901-1981 > 29.80 26.77 26.26 22.19 N 22.71 18.60 18.07 13.51 11.07 6 17.68 21.04 17.57 20.75 20.10 23.37 20.85 20.86 17.29 12.87 11.27 14.84 13.60 12.36 10.97 14.15 13. 78 17.22 4 26.43 24.65 22.93 25.39 27.76 35.50 37.76 43.80 49.10 3 All classes 100.00 00.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 2 CensusYear 1061 1911 1921 1931 1941 1561 196] 1971 1981",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0098_fig_01.webp",
+      "title": "Percentage Distribution of Urban Population by Class of Towns, 1901-1981",
+      "description": "This table shows the percentage distribution of urban population by class of towns in India from 1901 to 1981.",
+      "tags": [
+        "urban population",
+        "towns",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 99,
+      "figure_index": 1,
+      "filename": "page_0099_fig_01.png",
+      "confidence": 0.535,
+      "caption": "Percen- decade 37.50 \u20149.10 45.76 18.47 64.82 9.36 38.73 6.07 tage vari- ation NUMBER OF TOWNS WITH THEIR POPULATION IN EACH CLASS AND THE PERCENTAGE DECADE 13 No.of Popula- 481,813 662,487 602,171 877,721 1,039,805 1,713,802 1,874,234 2,600,185 2,757,964 tion 12 ClassII1 towns 11 7 2 3 5 6 19 79 Percen- decade tage vari- ation 0 1.17 43.36 13.15 11.15 25.74 58.22 34.97 59.93 No.of Popula- 350,650 354,747 508,557 575,447 639,637 804,294 1,272,589 1,717,651 2,747,071 Class II 6 VARIATION,1901-1981 \u221e 6 6 9 9 \u4e8c 19 2 41 Percen- decade 3.12 tage -A ation 7.81 1.28 36.64 33.69 81.28 7 30.38 60.84 43.44 ABLE Popula- 720,051 776,302 786,227 1,074,270 1,436,241 2,603,552 uo! 3,394,541 5.459,942 217,831,844 9 No.of towns 3 4 7 9 17 Percen- decade 15.57 98:8 23.40 22.30 41.75 22.59 38.64 27.98 tage vari- + Total Urban population No.of Popula- 2,724,781 3,149,137 3,428,079 4,230,382 5,173,682 7,333,525 8,990,528 439 12,464,834 434 15,951,875 uo! 3 towns 133 162 2 189 222 257 297 339 Year 901 [16] 1921 16 1941 1951 196 1971 981",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0099_fig_01.webp",
+      "title": "Town Population Variation in India, 1901-1981",
+      "description": "This table shows the number of towns in each population class (I, II, III) in India from 1901 to 1981, along with the percentage decade variation in population.",
+      "tags": [
+        "population",
+        "urbanization",
+        "India",
+        "historical data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 100,
+      "figure_index": 1,
+      "filename": "page_0100_fig_01.png",
+      "confidence": 0.716,
+      "caption": "Percen- tage decade 321.59 123.70 -22.11 17.83 69.59 8.92 159.37 \u201428.27 vari- ation 2 Class VI Popula- 6,879 29,001 64,875 50,528 59,536 996'001 109,976 285,243 204,594 No.of towns 20 2 7 2 6 100 10 Percen- tage, decade vari- ation 36.83 17.10 26.06 15.41 9.38 4.23 0.42 --10.13 61 Class V No.of Popula- 353,351 483,475 566,135 713,656 823,654 746,420 714,812 717,820 645,126 81 VARIATI0N,1901-1981 towns TABLE 3.12 7 4 3 8 7 7 90 Percen- tage decade -A ation 3.83 6.76 4.29 25.14 16.15 19.05 3.67 4.83 16 Popula- ClassIV 812,037 843,125 900,114 938,760 1,174,809 1,364,491 1,624,376 1,683,993 1,765,276 tion 15 NUMBEROFTOWNSWITHTHEIR No.of suMo1 14 9 9 611 118 123 Year 981. 106 3",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0100_fig_01.webp",
+      "title": "Population in Each Class and Percentage Decade Variation, 1901-1981",
+      "description": "Table showing the number of towns, population, and percentage decade variation for different classes of towns in India from 1901 to 1981.",
+      "tags": [
+        "population",
+        "towns",
+        "decade variation",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 119,
+      "figure_index": 1,
+      "filename": "page_0119_fig_01.png",
+      "confidence": 0.922,
+      "caption": "+09 55-59 50-54 45 -49 40 - 44 MALES 35-39 FEMALES 30-34 25-29 20-24 15 -19 !0 14 5- 9 0 20 10 0 0 01 20 30 IN'00000 PERSONSIN'OOCO0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0119_fig_01.webp",
+      "title": "Population Pyramid",
+      "description": "Population pyramid showing age group distribution for males and females.",
+      "tags": [
+        "population",
+        "age",
+        "gender",
+        "pyramid chart"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 133,
+      "figure_index": 1,
+      "filename": "page_0133_fig_01.png",
+      "confidence": 0.76,
+      "caption": "Urban 9S6 953 972 932 716 686 6:06 970 816 SEXRATIOAMONG THEDIFFERENr RELIGIOUS GROUPSASALSOSCS/STSINTAMILNADU Rural 987 984 ,063 ,007 812 ,010 ,032 1861 929 983 L96 Total 7 ,005 997 726 767 906 920 686 086 896 Urban 949 5 590 \u5bf8 790 2,333 1/6 096 1971 Rural 066 987 90 1,002 552 1,350 1,039 870 10 L86 950 m 978 976 S66 2 586 01*1 t86 1S6 Religion/Scheduled Castes,Scheduled Tribes Other religions&pcrsuasions not stated ScheduledCastes Scheduled Tribes TotalPopulation Christians Muslims Buddhists Religion Hindus Sikhs Jains",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0133_fig_01.webp",
+      "title": "Sex Ratio among Religious Groups in Tamil Nadu, 1971 and 1981",
+      "description": "This table shows the sex ratio (number of females per 1000 males) among different religious groups in Tamil Nadu, for both rural and urban areas, in the years 1971 and 1981. The data is broken down by religion and whether the population belongs to Scheduled Castes or Scheduled Tribes.",
+      "tags": [
+        "sex ratio",
+        "Tamil Nadu",
+        "religion",
+        "census data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 144,
+      "figure_index": 1,
+      "filename": "page_0144_fig_01.png",
+      "confidence": 0.9,
+      "caption": "58.26 51.78 MALES PERSONS 44.54 46.76 FEMALES 39.46 34.99 31.41 25.61 26.86 8661 18.55 20.35 14.52 16.19 18.17 {1.34 10.38 9.18 7.64 10.06 6.68 1.02921.532.43 2.94 1901191119211931 19411951196119711981",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0144_fig_01.webp",
+      "title": "Population Census Chart of India (1901-1981)",
+      "description": "A 3D bar chart showing the population of males, females, and persons in India from 1901 to 1981.",
+      "tags": [
+        "population",
+        "census",
+        "India",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 147,
+      "figure_index": 1,
+      "filename": "page_0147_fig_01.png",
+      "confidence": 0.97,
+      "caption": "TAMIL NADU PERCENTAGE OF LITERATES AMONG THE POPULATION 1981 4 12 K MADRAS (68.40) KOUNCAMB: STATE/UT CF B E N G A L Keskal 3b P &\\ x S t+s i t $0,01 - 60 . 00 0,01 ~ 50.00\u2192 Suce Avesge 46 ,75 .01 00 5R1 LANKA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0147_fig_01.webp",
+      "title": "Tamil Nadu Literacy Rates by District, 1981",
+      "description": "A choropleth map displaying literacy rates across districts in Tamil Nadu, India, in 1981. The map uses different patterns to represent varying literacy levels, with darker patterns indicating higher literacy.",
+      "tags": [
+        "literacy rates",
+        "Tamil Nadu",
+        "India",
+        "choropleth map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 167,
+      "figure_index": 1,
+      "filename": "page_0167_fig_01.png",
+      "confidence": 0.796,
+      "caption": "Percentage of literates to Females 58.80 53.87 48.66 47.15 43.41 38.83 53.99 10 totalpopulation Males 75.25 73.02 69.38 68.06 64.98 62.27 72.50 9 67.27 63.62 59.18 57.73 54.30 50.85 63.45 8 -- * . 2,234,924 726,616 660,649 138,675 38,718 4,210,559 Females --r Literates -- + - 3,033,352 1,020,968 971,401 608,198 211,636 65,322 5,910,877 Males < - r 1,747,584 1,632,050 1,019,175 350,311 104,040 7,798,482 10,121,436 Total 1,348,898 1,357,755 871,712 319,444 99,699 Females Population 2,747,071 1,398,173 1,400,209 893,564 325,682 104,895 8,153,393 Males ....\u2026. - . . 2,757,964 1,765,276 645,126 204,594 15,951,875 2 Size-Classoftowns > V All towns",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0167_fig_01.webp",
+      "title": "Proportion of Literates by Sex and Size-Class of Towns",
+      "description": "Table showing population, number of literates, and percentage of literates in towns of different size classes in India, broken down by sex.",
+      "tags": [
+        "literacy",
+        "population",
+        "India",
+        "towns"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 180,
+      "figure_index": 1,
+      "filename": "page_0180_fig_01.png",
+      "confidence": 0.927,
+      "caption": "CHRISTIANS OTHERS0.15 5.78/ MUSLIMS 5.21% HINDUS 188.86",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0180_fig_01.webp",
+      "title": "Religious Composition of India",
+      "description": "Pie chart showing the religious composition of India, with Hindus making up the vast majority.",
+      "tags": [
+        "religion",
+        "India",
+        "demographics",
+        "pie chart"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 187,
+      "figure_index": 1,
+      "filename": "page_0187_fig_01.png",
+      "confidence": 0.791,
+      "caption": "167 1,397,207 1.849 319 23,553 8,132 Females 930 MILADU 148001 808612 114908 1808118 2,546 46 2,011 8,840 940 Males 4,395 735 49,564 16,972 1,870 n 6,957,8916,120,255 Females 2,416,8242,303,076 1,644,578 1,547,994 1,376,106 1,390,179 28,206 *INDIA 32,011 Males 3 16,174,498 13,078,146 4,719,900 .3,192,572 .2,766,285 .60,217 Total Assam Other religions &pcrsuasions TOTALPOPULATION Religion not stated Religion Christians Buddhists Hindus Muslims Sikhs Jains.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0187_fig_01.webp",
+      "title": "Population under Major Religions in India and Tamil Nadu",
+      "description": "This table displays the population of major religions in India and Tamil Nadu, broken down by total, male, and female counts.",
+      "tags": [
+        "population",
+        "religion",
+        "India",
+        "Tamil Nadu"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 190,
+      "figure_index": 1,
+      "filename": "page_0190_fig_01.png",
+      "confidence": 0.569,
+      "caption": "Religion Z Z Z 0.01 Z 0.01 Z Z Z Z Z Z Z Z Z 0.01 Z not 0 religions and per- Suoisens Other 10 0.02 0.02 0.02 0.03 0.02 0.04 0.01 Z 0.01 0.01 0.01 0.01 0.02 Z 0.03 0.01 0.01 0.02 9 0.01 Z 0.04 0.01 \uff1a 0.05 Z Z 0.02 0.05 Z 0.09 0.18 0.01 0.37 0.01 0.01 Buddhists 8 \uff1a Z Z Z +* \uff1a Z Z \uff1a Z Z \uff1a Z Sikhs 7 Z Z Z Z Z 0.01 Z Z 0.01 0.01 Z 0.03 0.05 Z 0.09 Z Z Z Christians 1.82 1.76 2.43 1.36 1.05 2.12 2.02 1.62 3.45 3.73 1.36 6 6.05 12.17 8.32 16.20 4.48 3.52 6.17 Muslims 3.87 2.49 17.27 2.22 0.89 5.49 2.43 1.00 7.49 4.62 1.36 7.83 9.31 5.10 13.72 4.57 2.41 8.35 5 Hind!s 94.28 95.73 80.24 96.37 98.04 92.28 95.54 97.38 89.02 85'16 97.27 85.99 78.27 86.57 69.58 90.93 506 85.45 4 Total Urban 3 T R D T R D T R U T R T R T R D Dharmapuri Coimbatore. State/District Salem. Madurai 2 Periyar s 6 9 10. 1 7",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0190_fig_01.webp",
+      "title": "Percentage of Population Under Each Religion to Total Population in the Districts",
+      "description": "This table shows the percentage of population under each religion (Hindus, Muslims, Christians, Sikhs, Buddhists, Jains) to total population in the districts of Tamil Nadu, India. The data is disaggregated by total, rural and urban areas of Dharmapuri, Salem, Periyar, Coimbatore, Nilgiri, and Madurai districts.",
+      "tags": [
+        "religion",
+        "population",
+        "districts",
+        "Tamil Nadu"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 192,
+      "figure_index": 1,
+      "filename": "page_0192_fig_01.png",
+      "confidence": 0.634,
+      "caption": "Religion 10 00.00 11.44 3.21 16.31 15.56 1.87 7.59 0.64 5.94 2.30 12.03 10.59 0.43 1.39 5.29 3.16 2.25 stated religions andper- suasions Other 100.00 9.56 4.35 9.80 14.02 2.27 5.14 0.77 1.83 0.64 2.80 9.76 30.06 4.68 1.92 1.87 0.53 9 Jains 8 100.00 46.03 10.36 19.97 13.46 0.29 0.97 0.19 2.86 2.36 0.47 0.64 1.93 Z 0.07 0.37 0.03 Buddhists 100.00 43.13 12.11 24.90 1.50 2.99 \uff1a 5.03 0.82 1.50 3.13 2.72 1.22 0.27 0.68 Sikhs AMONGTHEDISTRICTS 100.00 6 29.08 32.42 4.37 4.55 0.73 2.62 1.61 10.31 6.78 0.39 2.46 2.36 0.48 0.54 1.16 0.14 Christians 5 100.00 7.87 5.86 4.15 5.46 1.30 1.67 1.50 4.07 2.74 7.26 7.69 6.03 1.97 7.02 15.68 19.73 Muslims 100.00 10.55 4.43 12.09 6.40 3.07 3.04 1.99 5.61 2.33 8.22 6.77 11.26 3.02 9.05 9.78 2.39 Hindus 100.00 6.43 7.75 9.25 9.02 4.38 7.71 4.59 6.51 1.15 9.59 7.49 8.38 2.38 6.77 6.71 1.89 3 popula- Total 2 100.00 6.77 7.47 9.12 8.68 4.13 7.11 4.27 6.32 1.30 9.37 7.46 8.40 2.39 6.89 7.38 2.94 tion Tiruchchirappalli Ramanathapuram TAMILNADU. Kanniyakumari Chengalpattu North Arcot South Arcot Dharmapuri Coimbatore Pudukkottai Thanjavur Tirunelveli ate/District Madras Periyar Nilgiri Madurai Salem",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0192_fig_01.webp",
+      "title": "Religious Demographics in Tamil Nadu Districts",
+      "description": "Table showing percentage distribution of population of each major religious community among the districts of Tamil Nadu.",
+      "tags": [
+        "Tamil Nadu",
+        "religion",
+        "demographics",
+        "districts"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 196,
+      "figure_index": 1,
+      "filename": "page_0196_fig_01.png",
+      "confidence": 0.54,
+      "caption": "Religion 10 Z 0.01 Z Z Z 0.01 Z Z Z 0.01 stated jou religions Other persua- and 9 0.04 0.08 0.06 0.01 0.01 0.01 0.01 0.05 0.02 sions 0.01 Sikhs 8 0.06 0.03 0.02 0.02 0.01 0.04 Z 0.01 Z 0.01 Jains 7 0.59 0.29 0.09 0.03 0.02 0.14 0.03 0.05 0.05 ChristiansBuddhists 6 0.01 Z Z \uff1a Z Z Z Z Z TABLE7. 5 7.14 5.24 2.31 3.60 3.03 6.04 5.49 11.22 24.23 8.24 Muslims 4 7.35 17.92 6.87 7.29 5.77 7.64 6.61 12.83 4.02 18.02 Hindus 3 84.81 76.43 90.65 89.05 91.16 86.12 87.86 75.84 71.73 73.66 population Total 2 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 UrbanAgglomeration Tiruchchirappalli Coimbatore Tiruppur Tuticorin. Tirunelveli Madras Madurai Vellore Salem Erode 8 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0196_fig_01.webp",
+      "title": "Percentage Distribution of Population by Religion in Urban Agglomerations in 1981",
+      "description": "Table showing the percentage distribution of population by religion in urban agglomerations having a population of 200,000 and above in 1981.",
+      "tags": [
+        "religion",
+        "population",
+        "urban",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 203,
+      "figure_index": 1,
+      "filename": "page_0203_fig_01.png",
+      "confidence": 0.968,
+      "caption": "TAMIL NADU PERCENTAGE OF SCHEDULED CASTES AND SCHEDULED TRIBES AMONG THE POPULATI0N 1961 48-406 077 CHENGAL PATTU\\ KADRAS 3616500 TAMILMADU (kiopetd Cereihg! COIME THANJAVUA MADURAI 1nAuvs pshucT S R\u2193 LANKA RUNELVELE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0203_fig_01.webp",
+      "title": "Tamil Nadu: Percentage of Scheduled Castes and Tribes (1961)",
+      "description": "A map of Tamil Nadu from 1961 showing the percentage of scheduled castes and scheduled tribes in each district using pie charts.",
+      "tags": [
+        "Tamil Nadu",
+        "Scheduled Castes",
+        "Scheduled Tribes",
+        "1961"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 230,
+      "figure_index": 1,
+      "filename": "page_0230_fig_01.png",
+      "confidence": 0.968,
+      "caption": "MARGINAL WORKERS 4.16/ 23920453 FEMAL.ES MAIN WORKERS, MARGINAL WORKERS AND NON-W0RKERS BY SEX, 1981 24487624 MALES MARGINAL WORKERS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0230_fig_01.webp",
+      "title": "Main, Marginal and Non-Workers by Sex in 1981",
+      "description": "Pie charts comparing the proportion of Main workers, Marginal workers and Non-workers between Males and Females in India in 1981.",
+      "tags": [
+        "employment",
+        "sex",
+        "India",
+        "1981 Census"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 237,
+      "figure_index": 1,
+      "filename": "page_0237_fig_01.png",
+      "confidence": 0.933,
+      "caption": "MAIN WORKERS BY INDUSTRIAL CATEGORIES 1981",
+      "caption_source": "layout",
+      "web_filename": "page_0237_fig_01.webp",
+      "title": "Industrial Category of Workers Pie Chart",
+      "description": "Pie chart showing the distribution of workers across different industrial categories with percentage values for each category.",
+      "tags": [
+        "pie chart",
+        "industrial workers",
+        "percentage distribution",
+        "economic sectors"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 245,
+      "figure_index": 1,
+      "filename": "page_0245_fig_01.png",
+      "confidence": 0.777,
+      "caption": "Workers Percentage 3.83 7.80 3.26 0.39 7.27 26.04 4.04 21.77 8.20 17.40 100.00 Urban 191,850 390,078 163,062 19,645 363,722 1,303,009 202,178 1,089,470 410,498 870,606 100.00 5,004,118 DISTRIBUTIONOFMAINWORKERSBYNINEINDUSTRIALCATEGORIESINTOTAL 6 Workers Percentage 5 38.28 40.27 2.44 0.23 3.81 4.96 0.98 3.70 1.02 4.31 Rural 25,367,253 5,647,523 342,506 32,230 534,555 695,183 137,311 518,499 143,125 604,090 100.00 14,022,275 \u5bf8 RURALANDURBANAREASOFTHESTATE Percentage 29.22 31.73 2.66 0.27 4.72 10.50 1.79 8.45 2.91 7.75 Total Workers 5,559,103 6,037,601 505,568 51,875 898,277 1,998,192 339,489 1,607,969 553,623 1,474,696 19,026,393 2 Manufacturing, Processing, Servicing and Repairs : /11Transport, Storage and Communications IndustrialCategoryofworkers Livestock, Forestry, Fishing, elc. (b\uff09Non-Household Industry (a)Household Industry Agricultural Labourers Mining & Quarrying . /llTrade andCommcrce Total Workers Other Services\uff0c Construction Cultivators > X > >",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0245_fig_01.webp",
+      "title": "Distribution of Main Workers by Nine Industrial Categories",
+      "description": "A table showing the distribution of main workers in India by nine industrial categories, broken down by rural and urban areas, with total workers and percentage of total workers given for each category and area.",
+      "tags": [
+        "workers",
+        "industrial categories",
+        "rural",
+        "urban"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 251,
+      "figure_index": 1,
+      "filename": "page_0251_fig_01.png",
+      "confidence": 0.797,
+      "caption": "Females 10 55.07 24.09 15.24 5.60 100.00100.00100.00100.00100.00100.00100.00100.00100.00 URBAN Persons Males 18.39 49.12 26.16 6.33 PERCENTAGEDISTRIBUTIONOFWORKERSBYEDUCATIONALLEVEL 24.69 44.83 24.28 8 6.20 Females 83.96 14.24 1.60 0.20 RURAL Males 45.82 45.41 7.99 0.78 Persons 58.03 35.43 5.95 0.59 Females 6 79.32 15.82 3.79 1.07 49.2637.51 TOTAL Males 37.9046.53 13.50 2.46 Persons 10.77 2.07 2 (Includingthosewithouteducationallevel) Matriculation,HigherSecondaryandTech- Literate uptoPrimary andMiddlelevels nicalandnon-technicaldiplomas orcerti- Educational Levcl ficatesnotequaltodegree Graduate and above Illiterate Total",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0251_fig_01.webp",
+      "title": "Percentage Distribution of Workers by Educational Level",
+      "description": "This table shows the percentage distribution of workers by educational level, broken down by total, rural, and urban areas, and further divided by persons, males, and females.",
+      "tags": [
+        "employment",
+        "education",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 256,
+      "figure_index": 1,
+      "filename": "page_0256_fig_01.png",
+      "confidence": 0.966,
+      "caption": "40 INDIA 35- 30 TAMIL NADU POPULATION 25 20 RATES PER I000 OF ENDIA t0 TAMIL NADU 5 1970 71 72 73 75 76 77 78 3 03 81 82 23 8 198 YEAR BIRT",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0256_fig_01.webp",
+      "title": "Birth and Death Rates in India and Tamil Nadu, 1970-1985",
+      "description": "A line chart comparing birth and death rates per 1000 of population for India and Tamil Nadu from 1970 to 1985.",
+      "tags": [
+        "birth rate",
+        "death rate",
+        "India",
+        "Tamil Nadu",
+        "time series"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 257,
+      "figure_index": 1,
+      "filename": "page_0257_fig_01.png",
+      "confidence": 0.969,
+      "caption": "40 35 RURAL 30 POPULATION URBAN 25 PERLOOU OF 20 RURAL RATES UREAN 1970 71 72 73 74 75 80 81 82 83 84 198 YEAR BIRTIH RATE DIA7Y RATE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0257_fig_01.webp",
+      "title": "Urban and Rural Birth and Death Rates in India, 1970-1985",
+      "description": "Line chart showing the birth and death rates per 1000 of the population in India from 1970 to 1985 for both urban and rural areas. The chart illustrates the trends in these rates over time, with the birth rate generally higher than the death rate in both areas.",
+      "tags": [
+        "birth rate",
+        "death rate",
+        "urban",
+        "rural"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 260,
+      "figure_index": 1,
+      "filename": "page_0260_fig_01.png",
+      "confidence": 0.76,
+      "caption": "-49 T-TOTAL R-RURAL UURBAN 40-44 ,198! 35-39 RATE, R FERTILITY 30-34 AGE-GROUP AGE SPECIFIC 25-29 D 20-24 R -19",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0260_fig_01.webp",
+      "title": "Age Specific Fertility Rate, 1981",
+      "description": "This bar chart shows the age-specific fertility rate in 1981, broken down by total, rural, and urban populations for different age groups of women.",
+      "tags": [
+        "fertility rate",
+        "age groups",
+        "rural",
+        "urban"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 275,
+      "figure_index": 1,
+      "filename": "page_0275_fig_01.png",
+      "confidence": 0.573,
+      "caption": "\u2192- = . - Urban 55.37 1.40 11.73 36.07 56.57 68.92 75.25 76.68 70.27 3 Christians Rural 61.33 0.56 22.89 43.42 67.20 77.82 80.07 79.60 72.55 12 59.13 0.88 18.61 49.46 62.99 74.62 78.36 Total 78.58 71.76 11 Urban 57.37 2.39 21.13 53.68 71.45 78.14 75.92 76.28 10 67.45 RELIGION IN TAMIL NADU Muslims Rural 58.04 2.06 19.37 54.66 70.66 77.53 75.03 74.47 65.94 9 8 57.63 2.27 20.49 54.03 71.14 77.90 75.55 75.54 66.83 Urban 52.12 001 39.50 59.72 70.74 71.89 72.20 64.34 ABLE Hindus Rural 6 53.34 1.10 11.42 41.34 61.72 70.98 70.96 70.84 63.87 52.98 1.07 11.71 40.75 61.12 Total 70.91 71.22 71.21 5 64.01 Urban & 52.85 1.21 13.09 40.71 60.64 71.54 72.50 72.90 65.01 AllReligions 53.87 1.12 9:11 41.83 Rural 61.78 71.07 71.54 71.39 \uff0964.42 2 53.55 S1'1 12.12 41.44 'Total 61.41 71.22 71.82 71.84 099 AgeGroup AllAges. 5\u201419 2024 25-\u201429 30\u201434 35-39 40--44 45\u201449 409",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0275_fig_01.webp",
+      "title": "Percentage of Ever Married Females with Three Children or More by Age Groups and Religion in Tamil Nadu",
+      "description": "This table shows the percentage of ever-married females with three or more children, broken down by age group and religion (All Religions, Hindus, Muslims, and Christians) in Tamil Nadu. The data is further divided by rural and urban areas.",
+      "tags": [
+        "Tamil Nadu",
+        "fertility",
+        "religion",
+        "age groups"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 288,
+      "figure_index": 1,
+      "filename": "page_0288_fig_01.png",
+      "confidence": 0.962,
+      "caption": "PERIODNOTSTATED rLESS THAN ONE YEAR 0.30/ 4.68/ 20+YEARS -4YEARS 29.46 [23.61 5-9YEARS 10-19YEARSI 17.48% 24.47:",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0288_fig_01.webp",
+      "title": "Pie Chart of Work Experience",
+      "description": "A pie chart showing the distribution of work experience, categorized by duration. The largest segment represents individuals with 20+ years of experience (29.46%), followed by those with 10-19 years (24.47%) and 1-4 years (23.61%).",
+      "tags": [
+        "work experience",
+        "pie chart",
+        "distribution",
+        "years"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 289,
+      "figure_index": 1,
+      "filename": "page_0289_fig_01.png",
+      "confidence": 0.925,
+      "caption": "TOTAL MIGRANTS Migrantswithin the district of Enumeration Migrants fromdistricts other than that of Enumeration Migrants from other States/Union Territories Migrantsfrom other countries 10203040506070809010 PERCENTAGE EMPLOYMENT MARRIAGE EDUCATION OTHERS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0289_fig_01.webp",
+      "title": "Migrant Distribution by Reason",
+      "description": "A stacked bar chart showing the distribution of migrants by reason, categorized by origin (within district, from other districts, from other states/union territories, and from other countries). Reasons include employment, marriage, education, and other.",
+      "tags": [
+        "migration",
+        "employment",
+        "education",
+        "marriage"
+      ],
+      "category": "Stacked Bar Chart"
+    },
+    {
+      "page": 294,
+      "figure_index": 1,
+      "filename": "page_0294_fig_01.png",
+      "confidence": 0.804,
+      "caption": "Females 92.72 67.53 25.19 5.69 1.59 88.45 52.48 Males 35.97 8.61 2.94 1981 6 Persons 91.24 62.30 28.94 6.70 2.06 5 Females 4 93.50 71.56 21.94 5.31 1.06 197! 88.66 56.88 31.78 9.43 1.84 Males Persons 91.76 66.29 25.47 6.79 1.34 2 Migrants born within the State of onumeration to (i)Migrantsbornelsewhere in districtofenume- (i)Migrantsborn in other districts of the State to Migrants born in other States of India to total mig- ration tototalmigrants totalmigrants totalmigrants PlaceofBirth rants A B",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0294_fig_01.webp",
+      "title": "Proportion of Migrants by Place of Birth, India, 1971-81",
+      "description": "This table shows the proportion of migrants by place of birth in India for the years 1971 and 1981, broken down by persons, males, and females. It provides insights into migration patterns within the state of enumeration, other districts, other states of India, and other countries.",
+      "tags": [
+        "migration",
+        "demographics",
+        "India",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 297,
+      "figure_index": 1,
+      "filename": "page_0297_fig_01.png",
+      "confidence": 0.847,
+      "caption": "Females 93.34 69.51 23.83 5.31 1.35 6 89.03 55.02 34.01 827 2.70 1861 Males Persons 91.84 64.47 27.37 6.34 1.82 Females 93.64 72.23 21.41 5.16 .03 MIGRANTSBYPLACEOFLASTRESIDENCE 1 88.39 57\u00b747 30.92 9.23 2.25 1971 Males 3 Persons 91.75 66.90 24.85 6.63 1.47 2 Migrants within the state of enumeration to total (i) Migrantswho have resided in other districts of Migrantswhohave resided in other States ofIndia Migrantswho have resided in other countries to total of enumeration to total migrants.. Place of lastresidence the state to total migrants. 1 tototalmigrants migrants. migrants A C",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0297_fig_01.webp",
+      "title": "Migrants by Place of Last Residence in India (1971 and 1981)",
+      "description": "A table showing the percentage of migrants by place of last residence in India for the years 1971 and 1981, broken down by gender.",
+      "tags": [
+        "migration",
+        "India",
+        "census data",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 298,
+      "figure_index": 1,
+      "filename": "page_0298_fig_01.png",
+      "confidence": 0.744,
+      "caption": "Females 94.62 5.38 98.65 91.50 8.50 97.30 1981 Males DISTRIBUTIONOFINTERNALMIGRANTSBYPLACEOFLASTRESIDENCE Persons 93.54 6.46 98.18 Females 94.78 5.22 98.80 90.55 9.45 97.62 1971 Males Persons 93.26 6.74 98.38 MigrantsfromotherStates inIndiato total internal Migrantswithin theState tototalinternalmigrants Migrantsbyplaceoflastresidencc migrants B",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0298_fig_01.webp",
+      "title": "Distribution of Internal Migrants by Place of Last Residence in India - 1971 and 1981",
+      "description": "Table showing the distribution of internal migrants by place of last residence in India, with data from 1971 and 1981, broken down by persons, males, and females.",
+      "tags": [
+        "internal migration",
+        "India",
+        "1971",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 299,
+      "figure_index": 1,
+      "filename": "page_0299_fig_01.png",
+      "confidence": 0.867,
+      "caption": "(Persons in lakhs) 49.68 (38.56) 24.68 (91'61) 25.00 (19.41) 6.40 (71.93) 1.97 (22.13) 4.43 (49.79) Urban 8 RURAL-URBAN COMPOSITION OF INTERNAL MIGRANTS BY PLACE OF LAST RESIDENCE 79.14 (61.44) 66.62 (51. 72) 12.52 (9.72) 2.50 (28.07) 1.35 (15.17) 1.15 (12.89) 1861 Rural 128.82 (100.00) 91.30 (70.87) 37.52 (29.12) 8.89 (100.00) 3.32 (37.31) Place of Enumeration 5.57 (62.67) Total 6 38.55 (35.13) 22.22 (20.25) 16.33 (14.88) 5.57 (70.24) 2.04 (25.77) 3.52 (44.41) Urban 71.19 (64.87) 61.10 (55.68) 10.03 (9.14) 2.36 (29.76) 1.26 (68'51) 1.08 (13.61) 1971 Rural Note:Figureswithinbracketsindicatepercentagesto the totalmigrants. 4 109.74 (100.00) 83.32 (75.93) 26.36 (24.02) 7.93 (00'001) 3.30 (41.66) 4.60 (58.02) Total 3 Rural Urban Rural Urban Rura! Urban Total Total Total 2 In other States of India Place of last Residence With in the State \u4e00 2i",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0299_fig_01.webp",
+      "title": "Rural-Urban Composition of Internal Migrants by Place of Last Residence",
+      "description": "Table showing the rural-urban composition of internal migrants by place of last residence in India, for the census years 1971 and 1981. Data is presented in terms of the number of persons in lakhs.",
+      "tags": [
+        "migration",
+        "urbanization",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 300,
+      "figure_index": 1,
+      "filename": "page_0300_fig_01.png",
+      "confidence": 0.811,
+      "caption": "(Persons in lakhs) 48.57 (38.63) 25.55 (20.32) 23.02 (18.31) 6.64 (71.90) 2.25 (24 .33) 4.40 (47.56) Urban 8 77.17 (61.37) 64.73 (51.48) 12.44 (9.89) 2.60 (28.10) 1.49 (16.10) 1.11 (12.00) 1981 Rural Place of Enumeration 125.74 (100.00) 90.28 (71.80) 35.46 (28.20) 9.24 (100.00) 3.74 (40.42) 5.50 (59.56) Total 6 37.36 (34.60) 22.81 (21.13) 14.55 (13.47) 5.71 (71.46) 2.30 (28.82) 3.40 (42.58) Urban 70.61 (65.40) 61.18 (56.66) 9.38 (8.69) 2.28 (28.54) 1.32 (16.50) 0.95 (0811) 1971 Rural 4 107.97 (100.00) 83.99 (77.79) 23.93 (22.16) 7.99 (100.00) 3.62 (45.32) 4.35 (54.38) Total 3 Urban 2 Rura! Rural Urban Total Rural Urban Total Total In other States of India Place of birth Within theState Note",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0300_fig_01.webp",
+      "title": "Rural-Urban Composition of Internal Migrants by Place of Birth in India (1971 and 1981)",
+      "description": "Table showing the rural-urban composition of internal migrants in India for the years 1971 and 1981, categorized by place of birth (within the state vs. other states of India). The data is given in lakhs and shows the total, rural, and urban migration figures.",
+      "tags": [
+        "migration",
+        "rural-urban",
+        "India",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 301,
+      "figure_index": 1,
+      "filename": "page_0301_fig_01.png",
+      "confidence": 0.834,
+      "caption": "PERCENTAGE DISTRIBUTION OF MIGRANISBYDURATIONOF RESIDENCE INPLACEOFENUMERA- 0.30 0.29 0.27 0.34 0.41 0.30 Period stated 8 jou 7 29.46 30.02 32.45 24.31 25.95 13.22 20-+ Years Duration ofResidence 6 10\u201419 24.47 24.31 24.22 24.51 26.32 26.44 Years TIONINTAMILNADU 17.48 17.22 16.61 18.67 18.18 28.00 6S Years 4 23.61 23.48 22.22 26.43 24.16 28.66 -! Years Less than 4.68 4.68 4.23 5.74 4.98 3.38 1Year Migrants 100.00 100.00 100.00 100.00 100.00 100.00 Total 2 Within the State but outside the place OtherStates/UnionTerritoriesinIndia Elsewhereindistrictofenumeration In other districts of the State. Place of lastresidence Outside thecountry ofenumeration TOTAL. \u4e8c 2i m s",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0301_fig_01.webp",
+      "title": "Percentage Distribution of Migrants by Duration of Residence in Tamil Nadu",
+      "description": "Table showing the percentage distribution of migrants by duration of residence in Tamil Nadu, India.",
+      "tags": [
+        "migration",
+        "Tamil Nadu",
+        "residence duration",
+        "percentage distribution"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 302,
+      "figure_index": 1,
+      "filename": "page_0302_fig_01.png",
+      "confidence": 0.614,
+      "caption": "PERCENTAGEDISTRIBUTIONOFMIGRANTSBYPLACEOFLASTRESIDENCEBYREASONSFORMIGRATION Others 8 15.70 25.95 10.50 16.44 19.84 13.63 38.12 41.81 34.18 Marriage 44.34 2.40 65.66 27.49 1.22 49.29 7.04 0.51 14.02 Reason forMigration Family moved 23.73 31.37 19.84 29.47 27.76 6 30.88 45.37 43.37 47.50 Educa- 2.42 4.73 1.24 2.83 4.09 1.78 1.44 1.71 1.16 tion S Employ- 13.81 35.55 2.76 23.77 47.09 4.42 8.03 12.60 3.14 ment Migrants 100.00 100.00 100.00 100.00 100.00 8 100.00 100.00 100.00 Total 3 100. Persons Females Males Persons Females Persons Females Persons Females 2 Males Males Males Other States/UnionTerritories in India LastResidence WithintheState Othercountries 2 3",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0302_fig_01.webp",
+      "title": "Percentage Distribution of Migrants by Place of Last Residence and Reasons for Migration",
+      "description": "A table showing the percentage distribution of migrants by their place of last residence (Within the State, Other States/Union Territories in India, Other countries) and the reasons for migration (employment, education, family moved, marriage, others), broken down by gender (Persons, Males, Females).",
+      "tags": [
+        "migration",
+        "gender",
+        "India",
+        "table"
+      ],
+      "category": "Table"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:33:16"
+}

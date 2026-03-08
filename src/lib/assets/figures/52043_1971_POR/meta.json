@@ -1,0 +1,711 @@
+{
+  "source_pdf": "pdfs/52043_1971_POR.pdf",
+  "total_figures": 40,
+  "figures": [
+    {
+      "page": 13,
+      "figure_index": 1,
+      "filename": "page_0013_fig_01.png",
+      "confidence": 0.933,
+      "caption": "CENSUS COMMISSIONER FORINDIA DIRECTOR OF CENSUS OPERATIONS FOR STATE DISTRICT CENSUS OFFICER FOR DISTRICT CHARGE OFFICER EXECUTIVE DIVISIONAL MILITARY Dy CHIEF TAHSILDAR COMMISSIONER OFFICER FOREST CENSUS ENGINEER FOR FOR FOR OFFICER OFFICER (CIYIL) RURAL CORPORATION CANTON. FOR FOR FOR AREA AND MENT FOREST STRICTLY AND MUNICIPAL AND NOISIAIG MILITARY PORT OTHER TOWN TOWNSHIP AREA TRUST CENSUS TOWN SUPERVISOR FOR CENSUS CIRCLE ENUMERATOR FOR CENSUS BLOCK CENSUS HOUSE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0013_fig_01.webp",
+      "title": "Census Hierarchy in India",
+      "description": "A diagram illustrating the hierarchy involved in conducting the census in India, from the Census Commissioner to the enumerators and census houses.",
+      "tags": [
+        "census",
+        "hierarchy",
+        "India",
+        "organization"
+      ],
+      "category": "Organogram"
+    },
+    {
+      "page": 19,
+      "figure_index": 1,
+      "filename": "page_0019_fig_01.png",
+      "confidence": 0.825,
+      "caption": "lousing more thanhalfofahundredthofhumanity in bouta quarter of athousandth part of the earth 1S ndeed a herculian task,",
+      "caption_source": "layout",
+      "web_filename": "page_0019_fig_01.webp",
+      "title": "World Population by Region in 1971",
+      "description": "A bar chart showing the population of various regions in 1971, with Asia having the largest population and Oceania the smallest.",
+      "tags": [
+        "population",
+        "region",
+        "1971",
+        "world"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 20,
+      "figure_index": 1,
+      "filename": "page_0020_fig_01.png",
+      "confidence": 0.977,
+      "caption": "5 & 76\u00b0 KERALA MYSORE ADMINISTRATIVEDIVISIONS 1971 30 r3 0  0 6C r,ct-5 Canngvore C ANN&NO RE @Man StATEBOUNDARY DISTRICT BOUNDARY NAHE TALUK BCUNOARY (53)040) CAJaRA 50/T= 42 KOZHIKODE x61Eobt Coltute ERNaE MALAPPUAAM @aerger: Malapsurem tA LR ARABIAN PALG HAT 1010 SEA fiL4peg,+ S siar S) ke TAMIL Trher ADU ITf=p TF1CHUR DECu gen i Ne EFNAKLLAM \u201cCPUPL2MA MEEha: n L hxg KOTTAYAM. Alepper(e~) Kare MAELAURy Moor Feuu \u54c1 LEGENO CAPITAL p@ $ CISTRICT ME4DSUAATERS TRIVANDRUM- TALUK EADQUARTEPS TRIVANDRUI EAST OP GBCEFWCH 75\u00b0 76\u00b0 7 7",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0020_fig_01.webp",
+      "title": "Kerala Administrative Divisions, 1971",
+      "description": "A map depicting the administrative divisions of Kerala, India in 1971, showing state, district, and taluk boundaries along with locations of capitals and headquarters.",
+      "tags": [
+        "Kerala",
+        "Administrative Divisions",
+        "1971",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 21,
+      "figure_index": 1,
+      "filename": "page_0021_fig_01.png",
+      "confidence": 0.9,
+      "caption": "POPULATION OF KERALA COMPARED TC OTHER STATES AND OB UNION TERRITORIES 60 55 50 45 POPULATION IN MILLION 20 tpunpt] qo2N puo tnanpu HaH Jo5o pn nJpoq nqpuo u'o Jaanu and Kashmir Aruhgchal Prqdesh L.M. end A islands Andhro Frodesh yespoid oupoy Himgchal Prcdesh Uttar Prqdesh Moharoshtra West Bcngol Tamil Nadu Nagaland Pondicherry Chcndlgarh Rajasthan 0 Kerclo Punjab Bhar Dandil Manipur",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0021_fig_01.webp",
+      "title": "Population of Kerala Compared to Other States and Union Territories",
+      "description": "A bar chart showing the population of Kerala compared to other states and union territories in India.",
+      "tags": [
+        "population",
+        "Kerala",
+        "India",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 23,
+      "figure_index": 1,
+      "filename": "page_0023_fig_01.png",
+      "confidence": 0.969,
+      "caption": "rdy gives much thought to the unscientific surama tradition. But 1t certainly supports the S that the sea once reachedthe footofihe Western ats and that Kerala was formed due to some seis- .plogical upheaval in the distant past.",
+      "caption_source": "layout",
+      "web_filename": "page_0023_fig_01.webp",
+      "title": "Illustration of Parashurama",
+      "description": "A black and white illustration depicting Parashurama, an avatar of Vishnu, with an axe in his hand and a determined expression, standing against a mountainous landscape.",
+      "tags": [
+        "Parashurama",
+        "Hindu Mythology",
+        "Illustration",
+        "Avatar"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 25,
+      "figure_index": 1,
+      "filename": "page_0025_fig_01.png",
+      "confidence": 0.924,
+      "caption": "2-1 Census/Kerala/73",
+      "caption_source": "layout",
+      "web_filename": "page_0025_fig_01.webp",
+      "title": "Population Density by State in India, 1971",
+      "description": "A bar chart showing the density of population in different Indian states in 1971, measured as persons per square kilometer.",
+      "tags": [
+        "population density",
+        "Indian states",
+        "1971",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 28,
+      "figure_index": 1,
+      "filename": "page_0028_fig_01.png",
+      "confidence": 0.954,
+      "caption": "DISTRIBUTIONOF AREA BY DISTRICTS,I971 PERCENTAGE 5.64 14.68 11 .90 TRIVANDRUM CANNANORE QUILON 58 ALLEPPEY KOZHIKODE MALAPPURAM 16.44 KOTTAYAM 9.36 PALGHAT ERNAKULAM TRICHUR 8.42 7.80",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0028_fig_01.webp",
+      "title": "Distribution of Area by Districts, 1971",
+      "description": "A pie chart showing the distribution of area by districts in 1971, displayed as percentages.",
+      "tags": [
+        "area",
+        "districts",
+        "pie chart",
+        "1971"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 31,
+      "figure_index": 1,
+      "filename": "page_0031_fig_01.png",
+      "confidence": 0.978,
+      "caption": "75\u00b0 76\u00b0 < KERALA MYSORE DENSITY OF POPULATION,1971 20 20 401L2S CANNANORE KILOMETRES 20 2 40 09 MAHE KOZHIKODE: STATEBOUNDARY 565 DISTRICT BOUNDARY MALAPPURAM TAMIL NADU 510 ARABIAN \u65e5 SEA ETRICHUR 20 10 ERNAKULAMY 10 729 NUMBEA OF PERSONS PERSQUARE KILOMETRE ALLEPPE Y 200-349 1128 350\u2014499 QUILON 522 500\u2014649 050-799 BOOAND ABOVE TRIVANDRUM 1003 STATE AVERAGE 549 EAST GREENWICH 76",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0031_fig_01.webp",
+      "title": "Kerala Density of Population, 1971",
+      "description": "A choropleth map showing the density of population in Kerala districts in 1971.",
+      "tags": [
+        "Kerala",
+        "Population Density",
+        "1971",
+        "Choropleth Map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 35,
+      "figure_index": 1,
+      "filename": "page_0035_fig_01.png",
+      "confidence": 0.967,
+      "caption": "HOUSE TYPES IN KERALA THE TRADITIONAL NALUKET TREE HOUSE IN FOREST AREAS HUT OF A HILL TRIBE HUT ON STILTS_IN PORESTIAREAS HAY MIDDLE CLASS HOUSE MQDERN HHGH CLASS HOUSE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0035_fig_01.webp",
+      "title": "House Types in Kerala",
+      "description": "An illustration showing different types of traditional houses in Kerala, India, ranging from tribal huts to modern high-class houses.",
+      "tags": [
+        "Kerala",
+        "House Types",
+        "Architecture",
+        "Traditional Houses",
+        "India"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 37,
+      "figure_index": 1,
+      "filename": "page_0037_fig_01.png",
+      "confidence": 0.934,
+      "caption": "TRENDS IN POPULATION,I90I-I97I +30 +20 NTAG W KERALA ERCE 10 JINDIA =10 1061 1911 1921 161 1941 1951 1961 1261",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0037_fig_01.webp",
+      "title": "Population Trends in India and Kerala, 1901-1971",
+      "description": "A line chart showing the percentage change in population for India and Kerala from 1901 to 1971.",
+      "tags": [
+        "population",
+        "India",
+        "Kerala",
+        "demographics"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.923,
+      "caption": "3.47 Milllon",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Comparison of Village and Town Dwellers",
+      "description": "An illustration contrasting life in Indian villages with life in towns, showing population numbers and scenes from each.",
+      "tags": [
+        "India",
+        "village life",
+        "town life",
+        "population"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 46,
+      "figure_index": 1,
+      "filename": "page_0046_fig_01.png",
+      "confidence": 0.933,
+      "caption": "STATE RURAL URBAN VILLAGE SPECIAL FOREST COUPORATION HUNICIPAL OTHER AREA DIVISION SPECIAL TOWN/ CENSUS AREA CANTONMENTI TOWN TOWNSHIP KARA! FOREST DIVISION MURI! RANGE WARD WARD DESOM (KARA} MURI/ DESOM) CENSUS CENSUS CENSUS CENSUS BLOCK CENSUS CENSUS CENSUS BLOCK BLOCK BLOCK BLOCK BLOCK BLOCK",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0046_fig_01.webp",
+      "title": "Hierarchy of Administrative Units in India",
+      "description": "A hierarchical diagram depicting the administrative structure in India, branching from the state level into rural and urban divisions, further subdivided into various areas and blocks.",
+      "tags": [
+        "India",
+        "Administrative Units",
+        "Hierarchy",
+        "Governance"
+      ],
+      "category": "Organogram"
+    },
+    {
+      "page": 48,
+      "figure_index": 1,
+      "filename": "page_0048_fig_01.png",
+      "confidence": 0.966,
+      "caption": "RURAL-URBAN POPULATION 250 1261-1061 INDEX 200 URBAN RURAL 051- LAKHS N1 100 POPULATION 50 1901 1911 1921 1931 194] 1951 1961",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0048_fig_01.webp",
+      "title": "Rural-Urban Population in India, 1901-1971",
+      "description": "A column chart illustrates the growth of rural and urban populations in India from 1901 to 1971, showing a significant increase in both, with a marked acceleration in urban population growth in later decades.",
+      "tags": [
+        "population",
+        "urbanization",
+        "India",
+        "historical data"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 51,
+      "figure_index": 1,
+      "filename": "page_0051_fig_01.png",
+      "confidence": 0.967,
+      "caption": "URBANPOPULATION BY DISTRICTS,I97! PERCENTAGE L5.6 6 CANNANORE TRIVANDRUM 2 QUILON KOZHIKODE 2 m ALLEPPEY MALAPPURAM 8.60 PALGHAT KOTTAYAM <1. TRICHUR 6 6.15 FRNAKULAM 2 18.05",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0051_fig_01.webp",
+      "title": "Urban Population by Districts, 1971",
+      "description": "A pie chart illustrating the urban population distribution by districts in 1971.",
+      "tags": [
+        "population",
+        "districts",
+        "pie chart",
+        "1971"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.975,
+      "caption": "KErALA MYSORE CENSUS TOWNS RAMMANGAD 1971 KE SHWAR >APPS4A, * VALAPATT SMAM FELLIEME MAHE AExG\u00b1 B4 STATE BOUNDARY DISTRICTBOUNDARY MOEK&M+ GALAV cacitorp TAMIL NADU +UANUER +EEE PATTAMPI ARABIAN APAL MH OPAL5HAT CH:TTUA * ChtiA2 AWD CHEREY3 SEA @*ICHUR Ana  0,LVR DAMJALATIDA weeiAR e MJERAIEK Crw DTATTVPUR AROOR OKDT TaIAN +IyMDARa OUILON @CORPORATION/MUNICIPALTOWN VMAL C BAYx OCANTONMENT/TOWNSHIP AIHATUTTSM \u00b7OTHER CENSUSTOWN",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "Kerala Census Towns, 1971",
+      "description": "A map depicting the census towns of Kerala in 1971, differentiating between corporation/municipal towns, cantonment/townships, and other census towns. The map includes state and district boundaries and shows the geographic distribution of towns along the coast and inland.",
+      "tags": [
+        "Kerala",
+        "Census",
+        "Towns",
+        "1971"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 55,
+      "figure_index": 1,
+      "filename": "page_0055_fig_01.png",
+      "confidence": 0.951,
+      "caption": "Class II, and between 10 and 20 thousand are in Class IV.1 In addition, small towns with a population ibetween 5and 10thousand are included in Class V and 1those with below5,000 are included in Class VI. In1 Kerala there are 5 Class I towns, 7 Class II towns,40 Class s III",
+      "caption_source": "layout",
+      "web_filename": "page_0055_fig_01.webp",
+      "title": "Town Classification by Population in India",
+      "description": "This graphic depicts the distribution of towns based on their classification by total urban population percentage in India, presented through a combination of bar and pie charts.",
+      "tags": [
+        "urban population",
+        "town classification",
+        "India",
+        "chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 59,
+      "figure_index": 1,
+      "filename": "page_0059_fig_01.png",
+      "confidence": 0.946,
+      "caption": "CHINESE FISHING NETS",
+      "caption_source": "layout",
+      "web_filename": "page_0059_fig_01.webp",
+      "title": "Chinese fishing nets in Kochi, India",
+      "description": "A black and white photograph shows a landscape with Chinese fishing nets in Kochi, India.",
+      "tags": [
+        "fishing",
+        "Kochi",
+        "Kerala",
+        "Chinese Fishing Nets"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 62,
+      "figure_index": 1,
+      "filename": "page_0062_fig_01.png",
+      "confidence": 0.951,
+      "caption": "BOLGIIATTY PALACE--ATOURIST RESORT",
+      "caption_source": "layout",
+      "web_filename": "page_0062_fig_01.webp",
+      "title": "Kerala Backwaters",
+      "description": "A black and white photograph of Kerala backwaters featuring boats and houses amidst lush greenery.",
+      "tags": [
+        "Kerala",
+        "backwaters",
+        "boats",
+        "houses"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 65,
+      "figure_index": 1,
+      "filename": "page_0065_fig_01.png",
+      "confidence": 0.971,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0065_fig_01.webp",
+      "title": "Temple with water body",
+      "description": "A photograph of a temple and its surrounding buildings next to a large water body.",
+      "tags": [
+        "temple",
+        "water",
+        "India",
+        "architecture"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 67,
+      "figure_index": 1,
+      "filename": "page_0067_fig_01.png",
+      "confidence": 0.949,
+      "caption": "KERALA GOVERNMENTS SECREJARLAr",
+      "caption_source": "layout",
+      "web_filename": "page_0067_fig_01.webp",
+      "title": "Kerala University buildings",
+      "description": "Black and white photograph of the Kerala University administrative buildings.",
+      "tags": [
+        "Kerala",
+        "University",
+        "Buildings",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 70,
+      "figure_index": 1,
+      "filename": "page_0070_fig_01.png",
+      "confidence": 0.923,
+      "caption": "APIER MIU CSE EUM",
+      "caption_source": "layout",
+      "web_filename": "page_0070_fig_01.webp",
+      "title": "Traditional Indian Architecture",
+      "description": "A black and white photograph showing an example of traditional Indian architecture, likely a building or temple, surrounded by lush vegetation.",
+      "tags": [
+        "architecture",
+        "India",
+        "traditional",
+        "building"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 74,
+      "figure_index": 1,
+      "filename": "page_0074_fig_01.png",
+      "confidence": 0.956,
+      "caption": "The s1ze JO anaverage household in Calicut city is 7.20 as against 6.44 in Cochin and 6.06 in Trivandrum",
+      "caption_source": "layout",
+      "web_filename": "page_0074_fig_01.webp",
+      "title": "Rafts of Logs on a River",
+      "description": "A black and white photograph shows logs floating down a wide river towards a wooden structure, with houses and trees along the riverbank.",
+      "tags": [
+        "logs",
+        "river",
+        "transport",
+        "forestry"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 77,
+      "figure_index": 1,
+      "filename": "page_0077_fig_01.png",
+      "confidence": 0.948,
+      "caption": "SNAKE BO T RACE",
+      "caption_source": "layout",
+      "web_filename": "page_0077_fig_01.webp",
+      "title": "Snake boat race",
+      "description": "A long boat with many people participating in a snake boat race.",
+      "tags": [
+        "boat race",
+        "Kerala",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 78,
+      "figure_index": 1,
+      "filename": "page_0078_fig_01.png",
+      "confidence": 0.977,
+      "caption": "COIR IN KING",
+      "caption_source": "layout",
+      "web_filename": "page_0078_fig_01.webp",
+      "title": "Indian Village Scene",
+      "description": "A black and white photograph depicts a village scene in India, featuring people amongst palm trees and simple structures.",
+      "tags": [
+        "Indian village",
+        "rural life",
+        "palm trees",
+        "black and white",
+        "community"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 84,
+      "figure_index": 1,
+      "filename": "page_0084_fig_01.png",
+      "confidence": 0.98,
+      "caption": "PROCESSING OF CASHEW",
+      "caption_source": "layout",
+      "web_filename": "page_0084_fig_01.webp",
+      "title": "Salt pan workers in India",
+      "description": "A photograph showing people working in salt pans in India.",
+      "tags": [
+        "salt production",
+        "labor",
+        "India",
+        "salt pan"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 89,
+      "figure_index": 1,
+      "filename": "page_0089_fig_01.png",
+      "confidence": 0.952,
+      "caption": "SEX RATIO, 190I-1971 t040 MALES 1020 KERALA 1000 FEMALES 980 960 NUMBER INDIA 940 920- 1061 1161 1921 161 1941 1951 1961 1261",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0089_fig_01.webp",
+      "title": "Sex Ratio in India and Kerala, 1901-1971",
+      "description": "Line chart comparing sex ratio (females per 1000 males) in India and Kerala from 1901 to 1971.",
+      "tags": [
+        "sex ratio",
+        "India",
+        "Kerala",
+        "demographics"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 91,
+      "figure_index": 1,
+      "filename": "page_0091_fig_01.png",
+      "confidence": 0.95,
+      "caption": "1100 BY DISTRICTS 1971 MALES 1050 1.00 3 1000 FEMALES 056 NUMBER OF TRICHUR MALAPPURAM CANNANORE QUILON ERNAKULAM IPEY",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0091_fig_01.webp",
+      "title": "Sex Ratio by Districts in Kerala, 1971",
+      "description": "Bar chart showing sex ratio (females per 1,000 males) across districts of Kerala in 1971.",
+      "tags": [
+        "sex ratio",
+        "Kerala",
+        "districts",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 95,
+      "figure_index": 1,
+      "filename": "page_0095_fig_01.png",
+      "confidence": 0.939,
+      "caption": "population ofI Kerala vere children under 15 yearsof age,53.51 per cent were in the working age g groupand",
+      "caption_source": "layout",
+      "web_filename": "page_0095_fig_01.webp",
+      "title": "Indian Population Pyramid, 1971",
+      "description": "Population pyramid from 1971 shows the age distribution of males and females in India.",
+      "tags": [
+        "population",
+        "age distribution",
+        "pyramid chart",
+        "India"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 101,
+      "figure_index": 1,
+      "filename": "page_0101_fig_01.png",
+      "confidence": 0.971,
+      "caption": "3Y1117 vS-C by the status accorded towomen in society. Women can occupy. positions of responsibility in\uff1a social and public life only if they haye thesameopportunities as men for",
+      "caption_source": "layout",
+      "web_filename": "page_0101_fig_01.webp",
+      "title": "Percentage of Literacy by States in 1971",
+      "description": "A horizontal bar chart showing the percentage of literacy by state in India, as of 1971. Kerala has the highest literacy rate while Jammu & Kashmir has the lowest.",
+      "tags": [
+        "literacy",
+        "India",
+        "states",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 102,
+      "figure_index": 1,
+      "filename": "page_0102_fig_01.png",
+      "confidence": 0.948,
+      "caption": "fiterateas females. in Bihar, ammu and Kashmir and Rajasthan about 90 per cent of the females cannot read and write. In Tamil Nadu, which stands second both in male and female literacy, only 26.86 per cent ofthe",
+      "caption_source": "layout",
+      "web_filename": "page_0102_fig_01.webp",
+      "title": "Literacy Rates by State in India",
+      "description": "A diverging bar chart comparing literacy rates for males and females across various states in India, as well as All India, using literate and illiterate percentages. The chart is from an older publication, showing literacy status in each state.",
+      "tags": [
+        "literacy",
+        "gender",
+        "state",
+        "India"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 104,
+      "figure_index": 1,
+      "filename": "page_0104_fig_01.png",
+      "confidence": 0.941,
+      "caption": "The rate of literacy is not uniform 1n the districts between 70.44percent inAlleppey ranoes district \u4e8e",
+      "caption_source": "layout",
+      "web_filename": "page_0104_fig_01.webp",
+      "title": "District-wise ranking of a metric in Kerala, India",
+      "description": "Bar chart showing the ranking of different districts of Kerala based on a particular metric, with Alleppey having the highest value and Palghat the lowest. A horizontal line indicates the state average.",
+      "tags": [
+        "Kerala",
+        "Districts",
+        "Ranking",
+        "Bar Chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 106,
+      "figure_index": 1,
+      "filename": "page_0106_fig_01.png",
+      "confidence": 0.973,
+      "caption": "75 76\u00b0 77\u00b0 KERALA MYSORE RURAL LITERACY BY DISTRICTS,I971 20 10 20 MILES <CANNANORE KILOMETRES 2.0 54.00 40 MAHE KOZHIKODE STATE BOUNDARY 55.08 DISTRICT BOUNDARY JMALAPPURAM TAMIL NADU 47.55 -PALGHAT ARABIAN 44.66 SEA RICHUR 60:58 RNAKULAM 10 3.68 6-97 PERCENTAGE OF RURAL LITERATES TO TOTAL ALLEPPEY RURALPOPULATION . BELOW50\u00b700 QUILON 500059.99 60-00-69-99 70OOANDABOVE TRIVANDRUM 60. STATE AVERAGE 59\u00b728 75 EASTOFGREENWICH76\u00b0 77",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0106_fig_01.webp",
+      "title": "Kerala Rural Literacy by Districts, 1971",
+      "description": "This is a choropleth map of Kerala in 1971, showing rural literacy by districts. The map uses different shading patterns to represent different literacy levels, with a legend indicating the percentage of rural literates to the total rural population for each district.",
+      "tags": [
+        "literacy",
+        "Kerala",
+        "districts",
+        "1971"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 107,
+      "figure_index": 1,
+      "filename": "page_0107_fig_01.png",
+      "confidence": 0.974,
+      "caption": "75\u00b0 76\u00b0 77 KERALA MYSORE URBANLITERACY BY DISTRICTS,1971 f0 20 MILES CCANNANORE 60-11 KILOETRES 20 MAHE KOZHIKODE STATE BOUNDARY DISTRICT BOUNDARY.. A TAMIL NADU ARADLAN SEA TRICHUR 69:43 ERNAKULAM 69.52 KOTTAYAM 74.34 PERCENTAGE OF URBAN ALLEPPEY 70\u00b715 LITERATES TO TOTAL URBAN POPULATION QUILON 67-17 BEL0W6O-00 66.69-00.09 70\u00b7OOANDABOVE TRIVANDRUM STATE AVERAGE 66\u00b731 75 EAST OF GREENWICH 76\u00b0 77",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0107_fig_01.webp",
+      "title": "Kerala Urban Literacy by Districts, 1971",
+      "description": "A choropleth map illustrating the urban literacy rates in Kerala districts in 1971, categorized into three ranges: below 60.00, 60.00-69.99, and 70.00 and above. It shows district boundaries and notes the state average literacy rate as 66.31.",
+      "tags": [
+        "literacy rates",
+        "Kerala",
+        "districts",
+        "1971"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 128,
+      "figure_index": 1,
+      "filename": "page_0128_fig_01.png",
+      "confidence": 0.591,
+      "caption": "Malappuram are Christians. In addition to Malappu ram district Muslims are also well represented in Kozhi kode,( Cannanore and Palghat districts With a strength of more ethan 20 per cent of the total population. The",
+      "caption_source": "layout",
+      "web_filename": "page_0128_fig_01.webp",
+      "title": "Religious Composition of Districts in Kerala",
+      "description": "A stacked bar chart showing the proportion of Hindus, Christians, Muslims, and other religious groups in different districts of Kerala, India.",
+      "tags": [
+        "Kerala",
+        "Religion",
+        "Demographics",
+        "Stacked Bar Chart"
+      ],
+      "category": "Stacked Bar Chart"
+    },
+    {
+      "page": 130,
+      "figure_index": 1,
+      "filename": "page_0130_fig_01.png",
+      "confidence": 0.969,
+      "caption": "GROWTHOF MAJOR RELIGIONS 161-1061 2 36 MUSLIMS CHRISTIANS 30 \u300a 24 z 18 HINDUS 2 106[ 191 1921 1931 194 1561 1961 1L61",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0130_fig_01.webp",
+      "title": "Growth of Major Religions in India, 1901-1971",
+      "description": "A line chart comparing the percentage growth of Christians, Muslims, and Hindus in India between 1901 and 1971.",
+      "tags": [
+        "religion",
+        "India",
+        "growth",
+        "percentage"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 138,
+      "figure_index": 1,
+      "filename": "page_0138_fig_01.png",
+      "confidence": 0.963,
+      "caption": "TEN NUMERICALLY PALLAN STRONG SCHEDULED PANAN CASTES VETTUVAN 1971 VELAN THANDAN KANAKKAN OR PADANNA PARAIYAN, PARAYAN (SAMBAVAR) KURAVAN, SIDHANAR\u00b7 CHERUMAN PULAYAN OR CHERAMAR BO 160 240 320 400 480 560 64 POPULATION IN THOUSANDS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0138_fig_01.webp",
+      "title": "Ten Numerically Strong Scheduled Castes in 1971",
+      "description": "A bar chart showing the population size of the top ten scheduled castes in India in 1971. Population is shown in thousands.",
+      "tags": [
+        "India",
+        "Scheduled Castes",
+        "Population",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 142,
+      "figure_index": 1,
+      "filename": "page_0142_fig_01.png",
+      "confidence": 0.943,
+      "caption": "population of Cannanore districtis 90,464,that of Alle ppey is only 435. As much as 65.14 percentof thetotal tribal population of Kerala live in t two districts Canna nore and Kozhikode. They are also puno in fairly large numbers in Palghat and Kottayam districts. Only",
+      "caption_source": "layout",
+      "web_filename": "page_0142_fig_01.webp",
+      "title": "Ten Numerically Strong Scheduled Tribes, 1971",
+      "description": "A bar chart showing the population in thousands of the ten numerically strongest scheduled tribes in 1971.",
+      "tags": [
+        "tribes",
+        "population",
+        "India",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 148,
+      "figure_index": 1,
+      "filename": "page_0148_fig_01.png",
+      "confidence": 0.923,
+      "caption": "50 40 N 30 TA Z 20 wf 10 1061 1911 1921 1931 1941 1951 1961 197",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0148_fig_01.webp",
+      "title": "Percentage of agricultural labourers to total population in India, 1901-1971",
+      "description": "Line chart showing the percentage of agricultural labourers to total population in India from 1901 to 1971. Data unavailable for 1941.",
+      "tags": [
+        "agriculture",
+        "labour",
+        "population",
+        "percentage"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 153,
+      "figure_index": 1,
+      "filename": "page_0153_fig_01.png",
+      "confidence": 0.956,
+      "caption": "WORKERS,I97! .PERCENTAGE 17.80 13.58 3.89 01\u00b76 11.45 69 30 4.28 O.487.00 INdEX CULTIVATORS OTHER THAN HOUSE HOLD INDUSTRY AGRICULTURAL CONSTRUCTION LABOURERS LIVESTOCK,FORESTRY, TRADE AND ISHING,HUNTING etC. COMMERCE MINING AND TRANSPORT,STORACE QUARRYING ANDCOMMUNICATIONS HOUSEHOLD OTHER INDUSTRY SERVICES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0153_fig_01.webp",
+      "title": "Distribution of Workers in India, 1971",
+      "description": "This is a pie chart showing the distribution of workers across various sectors in India in 1971. The chart segments represent different occupations like cultivators, agricultural laborers, household industry, and other services, with corresponding percentage values.",
+      "tags": [
+        "India",
+        "employment",
+        "pie chart",
+        "1971"
+      ],
+      "category": "Pie Chart"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 14:06:29"
+}

@@ -1,0 +1,981 @@
+{
+  "source_pdf": "pdfs/47965_1971_POR.pdf",
+  "total_figures": 56,
+  "figures": [
+    {
+      "page": 8,
+      "figure_index": 1,
+      "filename": "page_0008_fig_01.png",
+      "confidence": 0.979,
+      "caption": "Andaman And NiCObaR IslandS, IndiA 24 12 24MILES KILOMETRES 40 20 0 40 93 941 BOUNDARY,TAHSIL. U.T.ADMINISTRATIVE HEADQUARTERS NARCONDAM I. 0 931 3 MAYABUINDER ARNICOBAR G Z E RANGAT B BARREN I. A o SOUTH 2 Z ANDAMAN E B PORT BLAIR NANCOWRY M o A D Z Eastof Greenwich 93 93 INDIAN OCEAN",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0008_fig_01.webp",
+      "title": "Map of Andaman and Nicobar Islands",
+      "description": "A map of the Andaman and Nicobar Islands, India, showing the layout of the islands and their location in the Bay of Bengal and Indian Ocean.",
+      "tags": [
+        "Andaman and Nicobar Islands",
+        "India",
+        "Map",
+        "Geography"
+      ],
+      "category": "Line Map"
+    },
+    {
+      "page": 40,
+      "figure_index": 1,
+      "filename": "page_0040_fig_01.png",
+      "confidence": 0.841,
+      "caption": "BRITISH VIRGIN ISLANDS MARINO SAN SAMOA MERICAN GUIANA FRENCH BERMUOA FRENCH TERRITORY OF THE AFARS ANO THE fSSACS MALDIVES ISLANDS CHANNEL HONDURAS BRITISH SAMOA WESTERN BRITISH SOLOMON ISLANDS BAHAMAS MACAU NVWO TRUCIAL CAPE VERDE ISLANDS ISLANDS COMORO EQUATORIAL\u3001GUINEA GAMBIA AURITIUS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0040_fig_01.webp",
+      "title": "Relative population sizes of island nations",
+      "description": "A bar chart comparing the population size of the Andaman and Nicobar Islands (India) to a number of other island countries. The chart utilizes data from 1971.",
+      "tags": [
+        "population",
+        "islands",
+        "india",
+        "comparison"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.91,
+      "caption": "Rank in popu- lation 5 3 2 9 5 8 6 2 6 3 2 2 8 2 ratio 6 977 897 954 934 867 958 878 1,016 941 930 980 942 957 871 886 865 Females 21,494,045 7,072,478 27,506,425 12,894,981 4,659,550 1,693,477 2,158,317 10,759,524 20,198,785 24,295,884 531,078 490,732 14,327,114 240,365 10,903,532 6,284,545 5 Males 22,008,663 7,885,064 28,846,944 13,802,494 5,377,258 1,766,957 2,458,315 10,587,851 21,455,334 26,116,351 541,675 520,967 14,971,900 276,084 11,041,083 7,266,515 Table 2\u00b72 Persons 13,502,703 14,957,542 56,353,369 26,697,475 10,036,808 3,460,434 4,616,632 21,347,375 41,654,119 50,412,235 1,072,753 1,011,699 29,299,014 516,449 21,944,615 13,551,060 3 nowconsti- tuted as Union Territory of Mizoram . Assam including Mzodistrict. State/Unfon Territory 2 Jammu & Kashmir* Himachal Pradesh Andhra Pradesh Madhya Pradesh Maharashtra Meghalaya Haryana Manipur Mysore Nagaland Gujarat Bihar Kerala Orissa Punjab 2 3 9 1 2 3 4 5",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Indian State Population Statistics",
+      "description": "A table showing the population statistics of various Indian states and union territories, including the number of persons, males, females, sex ratio, and rank in population.",
+      "tags": [
+        "population",
+        "India",
+        "census",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.914,
+      "caption": "f area under the illegal occupation of Pakistan and China since no Census was possible 10 7 19 1 4 2 28 7 2 2 \u5fc6 911 978 943 6-14 8 749 1,007 801 989 978 636 6 12,281,423 20,371,147 755,216 41,324,723 20,876,024 45,106 216,20 110,171 37,206 1,808,'83 426,557 15,732 234,595 5 13,484,383 20,828,021 801,126 47,0i6,421 23,435,987 70,027 251,231 147,080 36,964 2,257,515 431,214 16,078 237,112 Table 2.2--Concld. 25,765,806 41,199,168 1,556,342 88,341,144 44,312,011 115,133 467,511 257,251 74,170 4,065,698 857,771 31,810 471,707 3 Lacza five, Minicoy and Amindivi Islands , Anlamanand NicobarIslands 2 Dadra & Nagar Haveli Goa, Daman & Diu *Excludes population af Arunachal Pradesh Uttar Pradesh West Bengal npeN Iwe,L Chanfigarh Pondicherry Rajasthan Tripura Delhi 7 8 7 2 2 2 7 28 there.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Population Statistics of Indian States",
+      "description": "A table showing population statistics for various Indian states and territories, including total population, rural population, urban population, and sex ratio. The data excludes areas under the illegal occupation of Pakistan and China where census data is unavailable.",
+      "tags": [
+        "India",
+        "population statistics",
+        "census data",
+        "states",
+        "territories"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 44,
+      "figure_index": 1,
+      "filename": "page_0044_fig_01.png",
+      "confidence": 0.971,
+      "caption": "CHART SHOWING THE COMPARATIVE POPULATION SIZE OFTHE STATES/UNIONTERRITORIESI971 HIMACHAL PRADESH* TRIPURA 3,460,434 1,556,342 %90 0 2 8% MANIPUR \u00b7JAMMU ANO KASHMIR 4,616,632 1,072,753 084g HARYANA OELHI 6691101 10,036,808 4,065698 0'10% 183% 6,74% PUNJAS. 3,551,060 88,341,144 OTHERUNIONTEORITORIES 2 47% INCLUDING NAGALAND 20816 052% 2.73% 3.90% 4.70% ORISSA RAJASTHAN UTTAR PRADESH 10.26% D 25,765,806 N 26,697,475 'BIHAR 4.8 7% GUJARAT 547,949,809 MAHARASHTRA 1066262 MYSORE 5.35% BENGAL %o2r6 ADU PRADESH NA TAMIL 7.52% PRADESH ANDHRA + $0,412,235 9,168 MADHYA 7.60% 41,654,119 44,312,01 43,502,708",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0044_fig_01.webp",
+      "title": "Population Size of States/Union Territories in India, 1971",
+      "description": "A radial chart illustrating the comparative population size of the states and union territories of India in 1971. Each slice represents a state or union territory, with its area proportional to its population size. The chart also includes the population numbers and percentages for each region.",
+      "tags": [
+        "population",
+        "India",
+        "radial chart",
+        "census"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 46,
+      "figure_index": 1,
+      "filename": "page_0046_fig_01.png",
+      "confidence": 0.949,
+      "caption": "35 Average popula- district 2,071,558 1,495,754 3,314,904 1,405,130 1,433,830 346,043 461,663 2,134,738 968,700 1,938,932 214,551 505,850 1,542,053 172,150 Least populous district Popula- 1,288,348 76,047 1,466,417 94,185 639,610 tion 23,538 105,291 1,685,342 255,267 779,562 44,975 406,615 378,291 168,242 North Cachar Hills Lahuland Spiti Manipur West Mokokchung Name The Dangs Garo Hills 3,037,262 Adilabad Dhanbad 81000 Ladakh Palghat Datia Wardha Jind Most populous district Popula- 2,854,183 5,233,904 2,910,307 2,132,948 1,327,211 832,280 2,412,821 2,613,531 5,970,575 763,260 605,084 3,365,515 175,204 Table 2.3 Greater Bombay Manipur Central United Khasi& East Godavari JaintiaHills Name Darbhanga Ahmedabad 3 Anantnag Quilon. Raipur . Bangalore Kamrup Kangra Hisar Kohima Assam (including Mizoram Union State/Union Territory 2 Himachal Pradesh Jammu &Kashmir Andhra Pradesh Madhya Pradesh Territory) Maharashtra Meghalaya . STATES Haryana Manipur Gujarat Nagaland Bihar Kerala Mysore 2 6 8 9 2 3",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0046_fig_01.webp",
+      "title": "State and District Population Statistics, India",
+      "description": "This table presents data on the most and least populous districts within various states and union territories of India, along with the average population per district.",
+      "tags": [
+        "India",
+        "population",
+        "districts",
+        "statistics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 47,
+      "figure_index": 1,
+      "filename": "page_0047_fig_01.png",
+      "confidence": 0.971,
+      "caption": "b 1,688,047 1,231,915 990,993 2,942,798 518,781, 1,635,947 2,769,501 115,133 93,502 257,251 74,170 4,065,698 285,924 31,810 117,927 621,675 429,514 166,761 494,015 399,728 147,805 781,777 115,133 62,865 257,251 74,170 4,065,698 23,912 31,810 8,291 6 Baudh Khondmals Ni- Nagar Minicoy and Amindivi Is- South Tr ipura Uttar Kashi. Andaman and cobar Islands. 5 Kapurthala Darjeeling Chandigarh Laccadivc, Jaisalmcr Nilgiris Haveli. Lohit Dadra Delhi lands. Diu 3,827,678 1,905,833 2,482,385 4,373,178 751,605 3,366,953 8,449,482 115,133 121,936 257,251 74,170 4,065,698 795,120 31,810 340,240 2.3-Contd. 4 -!N Laccadive, Minicoy and Amindivi Is- Nagar cobar Ilands. VestTripura pueuuepny Table Coimbatorc 24-Parganas Chandigarh Pondicheiry 3 Firozpur Dadra& Haveli. Cuttack Meerut Siang Delhi lands Goa Lacca live, Minicoy anI Amindivi Andaman and Nicobar Islandst UNION TERRITORIES Dadra & Nagar Haveli Goa, Dama and Diu 2 ArunachalPradesh UttarPradesh West Bengal Chandigarh' Tamil Nadu Pondicherry Rajasthan Tripura Islands Orissa Punjab Delhi1 5 6 8 19 2 3 5 6 8",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0047_fig_01.webp",
+      "title": "Table of District Data",
+      "description": "A table showing information for different districts within states and union territories of India, including numerical data across several categories.",
+      "tags": [
+        "district data",
+        "indian statistics",
+        "table",
+        "numerical information"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 49,
+      "figure_index": 1,
+      "filename": "page_0049_fig_01.png",
+      "confidence": 0.972,
+      "caption": "38 Areain 40 4,891 2,994 6t9 2,691 1,167 1,658 1,884 2,034 09 3,417 8,084 4,104 3,852 6,394 1,633 Km\u00b2 Smallest districts North Cachar Hills Greater Bombay 4 Manipur North Name Gandhinagar Mokokchung Hyderabad Garo Hills Kapurthala Dhanbad Bilaspur Ailleppey Balasore Punch Datia Coorg Jind 19,125 Area in 21,087 18,331 45,612 13,982 12,015 95,876 6,389 39,060 25,641 5,605 14,405 17,056 7,20) 27,020 10,145 Kma 3 districts United Khasi and Jaintia Table2.4 Largest Lahul and Spiti Manipur Central 2 Anantapur Chandrapur Kottayam Ladakh Bijapur Kohima Koraput Firozpur Ranchi Bastar Hills. Terri--'Mizo Kutch Hisar Assam\u00b2(including Miz)ram Uaion State/Union Territory Jammu&Kashmir, Himacha!Pradesh. ArdhraPradesh MadhyaPradesh1 Maharashtra Manipura Meghalayal Haryana. Mysorel Nagaland1 tory). Gujarati Biharl Keralal Orissa Punjab1",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0049_fig_01.webp",
+      "title": "Area of Largest and Smallest Districts of Indian States/Union Territories",
+      "description": "This table shows the area in square kilometers of the largest and smallest districts for various states and union territories in India. It lists the names of both districts.",
+      "tags": [
+        "districts",
+        "area",
+        "India",
+        "states"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 50,
+      "figure_index": 1,
+      "filename": "page_0050_fig_01.png",
+      "confidence": 0.967,
+      "caption": "3,770 128 3,359 2,372 104 8,293 6,90 4 49 1,485 4 3. 9 and Nicobar Dadra and Nagar Haveli Minicoy WestTripura and Dungarpur Madras. Chand igarh Laccadive, Andaman Calcutta Islands Rampur Tirap Delhi Diu Mahe 24,427 38,401 15,673 3,577 11,301 13,796 8,293 114 491 1,485 3,701 3 290 Dadra and Nagar Haveli Minicoyand Twenty four Parganas Aiimaan ani Nicobar Amindivi Islands. Coimbatore. SouthTripura Chandigarh Pondicherry Lohit. Laccajive, Jaisalmer Mirzapur Islands. Delhi Goa Laccadive,Minicoyand Aninjivi Islanis,5 Has only one district. Dadra and Nagar Haveli3,5 Goa,DamanandDiua runachalPraieshi UttarPradesh1 Chandigarh3,s TamilNadui WestBengal Ponlicherrya Rajasthan Tripura. Delhi3,",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0050_fig_01.webp",
+      "title": "Area and Population Data for India, 1971",
+      "description": "A list showing the area (in square kilometers) and population data for various states, union territories and districts of India as of 1971. Includes notes regarding provisional data and areas under illegal occupation.",
+      "tags": [
+        "India",
+        "census",
+        "population",
+        "area"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.965,
+      "caption": "DIGLIPUR 'NANCOWRY 9,470 NICOBAR 8,161 8,443 CAR RANGAT 15,243 115,133 60,312 SOUTH ANDAMAN",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "Andaman and Nicobar Islands Population Distribution",
+      "description": "A radial diagram showing the population distribution across various regions in the Andaman and Nicobar Islands. The diagram shows the populations of Car Nicobar, Nancowry, Diglipur, Maya Bunder, Rangat, and South Andaman, with the total population of the islands displayed at the center.",
+      "tags": [
+        "population distribution",
+        "radial diagram",
+        "Andaman and Nicobar Islands",
+        "demographics"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 61,
+      "figure_index": 1,
+      "filename": "page_0061_fig_01.png",
+      "confidence": 0.931,
+      "caption": "resi- households per 1,c00 occupied residential 1,C08 1,006 1,002 1,033 1,003 1,000 1,003 No.of houses for individual tahsils based on the houselisting operation : 8. 0.5 4\u00b76 3.8 4\u00b77 7\u00b73 thehouse- 5\u00b72 Average sizeof hold 9 103,073 8,636 7,903 14,044 51,296 13,449 7,745 Nc.of members Total households 21,482 1,740 1,720 3,708 10,965 1,851 1,498 No.of consus + Table 2.7 residential No.of occupied houses 21,306 1,729 1,716 3,590 10,927 1,851 1,493 Total No. ofcansus 25,903 1,971 2,004 4,341 13,404 2,327 1,856 2 the The following table presents the islands as a whole and Nama of Union Territory/Tahsil Andaman&Nicobar Islands South Andaman Tahsil dential houses, MayabunderTahsil Car Nicobar Tahsil Diglipur Tahsil Nancowry Tahsil Rangat Tahsil",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0061_fig_01.webp",
+      "title": "Census Data for Andaman & Nicobar Islands",
+      "description": "This table presents census data for the Andaman & Nicobar Islands, including the total number of census houses, occupied residential houses, households, average household size, and the number of households per 1,000 occupied residential houses.",
+      "tags": [
+        "census data",
+        "Andaman & Nicobar Islands",
+        "housing statistics",
+        "population"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 65,
+      "figure_index": 1,
+      "filename": "page_0065_fig_01.png",
+      "confidence": 0.585,
+      "caption": "Here& again thereisa decrease int the numberofhouseholds occupying a house from decadeto decade. Both thethesets offigures namelyperson-houseandhousehold-houseratio fron 1951 onwardsindicate less congestion successively. Thesesets off figures by.themselves will not,however,give1 us any1 realidea of housing congestionunlessweascertain ithe person-room ratic as well. This we will.dosubsequently",
+      "caption_source": "layout",
+      "web_filename": "page_0065_fig_01.webp",
+      "title": "Number of households per occupied house in India, 1951-1971",
+      "description": "This table shows the number of households per occupied house in India for the census years 1951, 1961, and 1971.",
+      "tags": [
+        "housing",
+        "census",
+        "India",
+        "households"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 74,
+      "figure_index": 1,
+      "filename": "page_0074_fig_01.png",
+      "confidence": 0.954,
+      "caption": "120 GROWIH OF POPULATION 1901.71 1to 100 06 80 PUPULAIION 70 50 50 40 30 20 1901 1911 1921 1931 1941 1951 1961 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0074_fig_01.webp",
+      "title": "Indian population growth 1901-1971",
+      "description": "An illustration of a bar chart showing Indian population growth from 1901 to 1971. The y axis represents the population, and the x axis represents the years. The bars are filled with human figures",
+      "tags": [
+        "population",
+        "census",
+        "India",
+        "Growth"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 82,
+      "figure_index": 1,
+      "filename": "page_0082_fig_01.png",
+      "confidence": 0.942,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0082_fig_01.webp",
+      "title": "Indian Village Scene",
+      "description": "A black and white photograph depicting a typical village scene in India, featuring thatched-roof houses, people, and livestock.",
+      "tags": [
+        "rural life",
+        "village",
+        "India",
+        "traditional architecture"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 83,
+      "figure_index": 1,
+      "filename": "page_0083_fig_01.png",
+      "confidence": 0.569,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0083_fig_01.webp",
+      "title": "A Hut in India",
+      "description": "A black and white photograph of a traditional hut in India, possibly from a rural area.",
+      "tags": [
+        "India",
+        "rural",
+        "hut",
+        "traditional"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 86,
+      "figure_index": 1,
+      "filename": "page_0086_fig_01.png",
+      "confidence": 0.929,
+      "caption": "\u52a1",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0086_fig_01.webp",
+      "title": "Street scene in India",
+      "description": "A black and white photograph of a street scene in an Indian town, with buildings on either side of the street and people and vehicles moving about.",
+      "tags": [
+        "street",
+        "India",
+        "town",
+        "buildings"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 86,
+      "figure_index": 2,
+      "filename": "page_0086_fig_02.png",
+      "confidence": 0.925,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0086_fig_02.webp",
+      "title": "Indian Street Scene with Bus",
+      "description": "A black and white photograph of a bustling street scene in India, featuring people, buildings, and a bus in the center.",
+      "tags": [
+        "India",
+        "Street Scene",
+        "Bus",
+        "People",
+        "Vintage"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 106,
+      "figure_index": 1,
+      "filename": "page_0106_fig_01.png",
+      "confidence": 0.736,
+      "caption": "Sex Year Ratio 1 2 1901 972 1911 964 1921 955",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0106_fig_01.webp",
+      "title": "Sex Ratio in India",
+      "description": "This table shows the sex ratio (females per 1000 males) in India for the years 1901, 1911, and 1921.",
+      "tags": [
+        "sex ratio",
+        "census",
+        "India",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 110,
+      "figure_index": 1,
+      "filename": "page_0110_fig_01.png",
+      "confidence": 0.978,
+      "caption": "8 000 8 IRL MAYABUNDER SOUTH ANDAM",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0110_fig_01.webp",
+      "title": "Sex Ratio 1971 (Tehsilwise) Pictogram",
+      "description": "A pictogram displaying the sex ratio in different tehsils in India in 1971. The graphic uses male and female figures to visually represent the ratio of males to females in each area.",
+      "tags": [
+        "sex ratio",
+        "pictogram",
+        "1971 census",
+        "demographics"
+      ],
+      "category": "Pictogram"
+    },
+    {
+      "page": 116,
+      "figure_index": 1,
+      "filename": "page_0116_fig_01.png",
+      "confidence": 0.937,
+      "caption": "HGE.GROUP 0-14 15-59 60ANDADOVE 60000 S5000- 50000 45000 40000- 35000 OPDLATION 30000 25000 20000 10000 5000- DIGLIPUR MAYABUNDER RANGAI SOUTHANDAMAN CAR NICOBAR NANCOWRY",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0116_fig_01.webp",
+      "title": "Population Distribution by Age Group in Andaman and Nicobar Islands",
+      "description": "A bar chart visualizing the population distribution by age group (0-14, 15-59, and 60 and above) across different locations in the Andaman and Nicobar Islands. The chart is overlaid on an illustration of a man carrying scales, adding a symbolic element to the visualization.",
+      "tags": [
+        "population distribution",
+        "age groups",
+        "Andaman and Nicobar Islands",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 120,
+      "figure_index": 1,
+      "filename": "page_0120_fig_01.png",
+      "confidence": 0.592,
+      "caption": "109 popula- groups. ratio 15 598 000 G[ 60 years&above Females of age 1,225 171 12 448 186 9 divisions Males 1,806 231 178 244 804 215 494 8 main 493 652 559 458 419 895 494 Sex ratio 7 three Population in age group 15-59years Females 22,581 1,879 1,629 2,755 11,213 3,378 1,727 in the ratio 4:7 Males 45,815 2,882 2,913 6,014 26,732 3,775 3,499 Table the ratio 951 987 96 964 096 913 889 Let us now examinc 4 0\u2014i4years Females 21,300 2,:39 1,754 2,973 10,340 2,839 1,255 3 Different Males 22,06 2,168 1,855 3,085 10,775 3,111 7!t'! 2 tion in this Chapter. Sex Diferentials in  &Nicobar UnionTerritoryl SouthAndaman Tahsil Mayabunder CarNicobar Andaman Islands. Diglipur. Nancowry Rangat",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0120_fig_01.webp",
+      "title": "Sex Differentials in Different Age Groups in Andaman & Nicobar Islands",
+      "description": "This table presents data on sex differentials in different age groups (0-14 years, 15-59 years, and 60 years & above) for various regions within the Andaman & Nicobar Islands.",
+      "tags": [
+        "sex ratio",
+        "age groups",
+        "Andaman & Nicobar Islands",
+        "population data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 125,
+      "figure_index": 1,
+      "filename": "page_0125_fig_01.png",
+      "confidence": 0.91,
+      "caption": "Table5.2 Percentage of literates to Rank in totalpopula- literacy Country/State/UnionTerritory tion (inclu- rate ding.popula- cioninage group 0-4) 2 3 INDIA 29.45 1 Chandigarh 61\u00b756 2 Kerala. 60\u00b742 3 Delhi 50\u00b761 4 Pondicherry 46-02",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0125_fig_01.webp",
+      "title": "Literacy Rates in India",
+      "description": "Table showing the rank of literacy rates for India and its states/union territories, along with the percentage of literates to the total population (including population in age group 0-4).",
+      "tags": [
+        "literacy",
+        "India",
+        "states",
+        "population"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 127,
+      "figure_index": 1,
+      "filename": "page_0127_fig_01.png",
+      "confidence": 0.96,
+      "caption": "60 GROWTH OF LITERACY 1901-1971 50 TOTALLTERATES MALELITERATES FEMALELITERATES PERCENTAGE OF LITERATES OE 20 1061 ;911 1921 1931 1941 1951 1961 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0127_fig_01.webp",
+      "title": "Growth of Literacy in India, 1901-1971",
+      "description": "A bar chart showing the growth of literacy in India from 1901 to 1971, broken down by total literates, male literates, and female literates, represented as percentages.",
+      "tags": [
+        "literacy",
+        "India",
+        "gender",
+        "time-series"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 129,
+      "figure_index": 1,
+      "filename": "page_0129_fig_01.png",
+      "confidence": 0.739,
+      "caption": "Literate population and their within Females  asmn a ue aih dno se sn un is on s unod a o 6,232 (48\u00b053) (54\u00b799) 1,353 (17\u00b703) intheage the proportion Among males (31\u00b712) percentages shown brackets (57\u00b713) 3,686 (76\u00b724) 5,982 (70\u00b727) 9,714 Males (58\u00b739) 8,861 (50\u00b724) 6 the males,  5-14 is, however, the second highest. Persons 14,149 (52\u00b799) 5,800 (66\u00b783) 8,040 (60\u00b781) 11,988 (50\u00b707) 10,214 (39\u00b792) 5 Females 12,842 3,844 7,308 7,945  Unlike that among 4,709 20-24 Total population 13,857 4,835 8,513 16,635 17,638 Males 3 Persons 26,699 8,679 13,222 23,943 25,583 35+. Literacy among t highest Agegroup literates 15-19 20-24 25-34 5-14 35+ dno",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0129_fig_01.webp",
+      "title": "Literacy Rates by Age Group in India",
+      "description": "This table presents literacy rates in India, broken down by age group, with data on total population, male population, female population, and literate population, along with percentages within brackets. It offers insights into literacy trends across different age segments.",
+      "tags": [
+        "literacy rates",
+        "Indian demographics",
+        "age group analysis",
+        "statistical table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 130,
+      "figure_index": 1,
+      "filename": "page_0130_fig_01.png",
+      "confidence": 0.568,
+      "caption": "119 Literate population and their percentages shownwithin Females 2,052 (32\u00b795) 583 (29\u00b758) 681 (28\u00b714) 850 (20\u00b731) 531 (12\u00b725) brackets Males 3,050 (46\u00b714) 1,359 (57\u00b725) 2,954 (55\u00b767) 5,256 (50\u00b767) .4,056 (42.54) Persons 5,102 (39\u00b774) 1,942 (44:70) 3,635 (47\u00b705) 6,106 (41\u00b794) 4,587 (33\u00b707) Females 6,228 1,971 2,420 4,185 4,334 Total population 6,611 2,374 Males 5,306 10,373 9,535 1 5-14 and above. 3 Persons 12,839 4,345 Table 5.4 7,726 14,558 13,869 2 o is snna st ro  i s are literate only in the age group 15-19. Age group ing table: 20-24 2534 5-14 35+",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0130_fig_01.webp",
+      "title": "Table 5.4: Population and Literacy Rates by Age Group",
+      "description": "This table presents total population and literate population figures, along with percentages, for various age groups in India. It highlights the differences in literacy rates between males and females.",
+      "tags": [
+        "population",
+        "literacy rates",
+        "age groups",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 133,
+      "figure_index": 1,
+      "filename": "page_0133_fig_01.png",
+      "confidence": 0.897,
+      "caption": "(000) 2 LITERACY 1971(TAHSILWISE ) MALE FEMALE RANGAT MAYABUNDER DIGLPUR CABNCOBAR HANCOWRY.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0133_fig_01.webp",
+      "title": "Literacy Rate in Andaman and Nicobar Islands - 1971",
+      "description": "This bar chart shows the male and female literacy rates (per thousand) in different regions of the Andaman and Nicobar Islands in 1971. The regions include South Andaman, Rangat, Mayabunder, Diglipur, Car Nicobar, and Nancowry.",
+      "tags": [
+        "literacy",
+        "Andaman and Nicobar Islands",
+        "1971",
+        "gender"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 134,
+      "figure_index": 1,
+      "filename": "page_0134_fig_01.png",
+      "confidence": 0.853,
+      "caption": "LIteracy percentageof popula- persons! 01 38\u00b729 31\u00b720 33\u00b775 34\u00b744 50\u00b759 19-07 12.63 andabove 58\u00b782 57\u00b725 62\u00b751 56\u00b779 65\u00b722 38\u00b736 38\u00b778 M 9 51\u00b715 46\u00b707 51\u00b724 48.57 60\u00b718 29\u00b729 29\u00b725 \u7684 14,031 1,056 914 1,609 9,118 1,010 324 Numberofjiteratesand educatedpersons 36,160 2,579 2,625 4,563 22,368 2,289 1,736 6 Table5-5 50,191 3,635 3,539 6,172 31,486 3,299 2,060 45,106 4,189 3,497 5,900 22,001 6,403 3,116 + Total population 70,027 5,281 4,946 9,343 38,311 7,101 5,045 W 115,133 9,470 8,443 15,243 60,312 13,504 1918 P 2 ndaman&Nicobar Uafon Territory/ uthAndaman Tahsil Mayabunder CarNicobar iglipur. Rangat. Nancowry",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0134_fig_01.webp",
+      "title": "Literacy Rates in Andaman & Nicobar Islands",
+      "description": "Table showing literacy rates in the Andaman & Nicobar Islands by region, with data on total population, number of literates, and literacy percentage for males and females.",
+      "tags": [
+        "literacy",
+        "Andaman & Nicobar",
+        "population statistics",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 143,
+      "figure_index": 1,
+      "filename": "page_0143_fig_01.png",
+      "confidence": 0.955,
+      "caption": "6s-61+ **To make the figures c)mpar5le to 1951, the population for Jammu & Kashmir, Pondicherry, NEFA (now Percentage glowth +23\u00b769 $8.05-t -+32\u00b760 +32\u00b728 +17\u00b720 +28\u00b748 1961\u201471 COthers'include the population of \"Other Rsligions and Persuasions\"\u2019 and \"Religion not stated\". 547,482,298 453,189,254 61,417,092 14,219,698 10,377,542 3,750,925 2,604,607 1,923,180 1971 6 Population 438,736,024 366,393,102 46,938,584 10,723,560 7,845,098 3,200,333 2,027,248 1,608,099 1961 5 Percentage -+20\u00b730 growth 195161 +25\u00b761 -+27\u00b735 +25\u00b713 +2,128\u00b769 -25\u00b717 13\u00b701 rate 4 Arunachal Pradesh) and Sikkim has been excluded from 1961. 134,805,969 365,068,686 44,483,047 10,686,766 7,782,015 3,151,948 2,025,745 1,607,762 1961** SikkimandNEFA(nowArunachalPradesh). 3 Population 357,110,658 303,477,611 35,414,160 8,391,734 6,219,116 141,426 1,618,387 1,848,224 1951* whichreligionbreak-upisnot available. 2 Religion from 1971. +Excludes Religions Christians Hindus\u00b7 Buddhists Muslims Jains Sikhs",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0143_fig_01.webp",
+      "title": "Population by Religion in India, 1951-1971",
+      "description": "Table showing the population of India broken down by religion for the years 1951, 1961, and 1971, along with percentage growth rates between 1951-1961 and 1961-1971.",
+      "tags": [
+        "population",
+        "religion",
+        "India",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 144,
+      "figure_index": 1,
+      "filename": "page_0144_fig_01.png",
+      "confidence": 0.966,
+      "caption": "Percentage [00}0] population +2\u00b735 +2*44 02.7+ Percentage tototal Population +0\u00b752 +0\u00b737 +0\u00b740 religion 8 Others@ Christians Populatlon Populaticn 8,391,734 10,725,273 14,223,382 ,848,224 ,611,916 2,220,639 5 Percontage population +9\u00b792 +10\u00b770 Percentage tototal Population +0\u00b745 +0.46 +0\u00b748 +11\u00b721 Jains Mslims Population Populatlon +84\u00b798-35,414,160 46,939,592 61,417,934 ,027,262 2,604,646 5 2 Percentage population +82\u00b772 Percentage Population t0.0+ +0\u00b773 001 +0\u00b770 tototal 2 Buddhists Population 303,477,611 366,418,701 453,292,086 Population 141,426 ,206,142 3,812,325 3 break-up is not avaflable. 3 of this populationisnot available. Population 357,110,658 438,774,729 517,949,809 Percentage Population L.i+ +1.79 68.1+ tototal 10 2 Sikhs Population ,845,843 10,378,797 9 which religicn abridged an Year 1951* 1961+ 1951* \u21931961 971 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0144_fig_01.webp",
+      "title": "Indian Population by Religion (1951-1971)",
+      "description": "A table showing the population of India broken down by religion (Hindu, Muslim, Christian, Sikh, Buddhist, Jain, Other) for the census years 1951, 1961 and 1971.",
+      "tags": [
+        "population",
+        "religion",
+        "census",
+        "india"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 148,
+      "figure_index": 1,
+      "filename": "page_0148_fig_01.png",
+      "confidence": 0.922,
+      "caption": "Percentage Percentage ()39\u00b723 ()41\u00b736 during the 54\u00b767 57\u00b754 duringthe increase decade and religion not stated ncrease decade 9 Muslims Otherreligions 7 Percentagt population 11\u00b764 Percentage 18\u00b730 15\u00b744 10\u00b712 population 5\u00b742 1\u00b776 tototal tototal 8 91 Percentage duringthe 89\u00b731 68\u00b782 Percentage duringthe 200\u00b700 366\u00b767 increase decade increase decade Christians 5 Jains Percentage population 30\u00b766 28\u00b728 26\u00b735 Perciatage ppulation 10.0 10.0 01 4 6 Percentage 252\u00b771 113\u00b795 duringthe 6\u00b742 L6-6() increase Percentage Table 7.4 decade increase decade 3 5 Buddhists Hindus population 30\u00b701 51\u00b758 60\u00b792 Percentage tototal population 5\u00b718 2\u00b769 0\u00b709 01 2 Percentage populatfon isujnp 105\u00b719 81\u00b717 Perczntage during the 91\u00b727 258\u00b792 increase tototal decade Increase decade 3 Sikhs population 30,971 63,548 115,133 Percsntage population 0\u00b741 8.0 0\u00b775 00 2 10 year Census year 1561 196 971 1951 1961 974",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0148_fig_01.webp",
+      "title": "Population by Religion in India, 1951-1971",
+      "description": "A table showing the total population of India and the percentage increase in population by religious group (Hindus, Sikhs, Buddhists, Christians, Jains, and Muslims) between 1951 and 1971.",
+      "tags": [
+        "India",
+        "population",
+        "religion",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 151,
+      "figure_index": 1,
+      "filename": "page_0151_fig_01.png",
+      "confidence": 0.971,
+      "caption": "NIL NL 00S 00O' TIN NIL 0 1971 RELIGIONS NOT STATED RELIGIONS 2000 1000 HIO NVIS HXIS9 MAJOR BUDDHIST CHRISTIAN PORT BLAIR HINDU 4ISLAM Z HIROS NYHVONY 00",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0151_fig_01.webp",
+      "title": "Major Religions in Andaman and Nicobar Islands, 1971",
+      "description": "A radial bar chart showing the distribution of major religions across different regions of the Andaman and Nicobar Islands in 1971. Each region has a central polygon from which bars extend, representing the number of people belonging to different religions.",
+      "tags": [
+        "religion",
+        "Andaman and Nicobar Islands",
+        "census",
+        "radial chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 152,
+      "figure_index": 1,
+      "filename": "page_0152_fig_01.png",
+      "confidence": 0.931,
+      "caption": "Religion 3 (0\u00b702) 01 (0\u00b702) 743 (9\u00b711) 9 (20.0) 00 stated 9 (10.0) 20 (0\u00b713) 114 (0\u00b719) 2 (10.0) 1,127 (13\u00b781) 2 (10.0) Others 8 Sikh 5 (81.0) 18 (0\u00b712) 420 (0L-0) (0\u00b702) 409 (5\u00b701) 331 (1\u00b726) L 9 (90.0) 5 (0\u00b701) 5 (0\u00b702) Jain 9 85 (06.0) 322 (3\u00b781) 340 (2\u00b723) 10,356 (17\u00b717) 356 (2.64) 961 (2\u00b740) 5,135 (6S.61) Islam npu!H 8,823 (93\u00b717) 5,732 (67\u00b789) 12,415 (81\u00b745) 40,508 (67\u00b716) 857 (6\u00b735) 1,799 (22\u00b704) 17,997 (68\u00b764) Christian 195 (5\u00b792) 2,342 (27\u00b774) 2,434 (L6-S1) 8,832 (14\u00b764) 12,286 (86\u00b706) 3,887 (47\u00b763) 2,697 (10\u00b729) 3 Buldhist (8-0) (0\u00b702) 67 (11.0) 42 (0\u00b716) 2 Tahsil/Town Mayabunder Tahsil. uthAnlamanTahsil arNicobar Iahsil. Tahsil ortBlair Town lglipur Tahsil Tahsil Hancowry Langat",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0152_fig_01.webp",
+      "title": "Religion Statistics in Andaman and Nicobar Islands",
+      "description": "A table showing religion-wise population statistics for various tehsils/towns in the Andaman and Nicobar Islands, India. The religions included are Buddhist, Christian, Hindu, Islam, Jain, Sikh, and others.",
+      "tags": [
+        "religion",
+        "population statistics",
+        "Andaman and Nicobar Islands",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 161,
+      "figure_index": 1,
+      "filename": "page_0161_fig_01.png",
+      "confidence": 0.832,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0161_fig_01.webp",
+      "title": "Man and Woman",
+      "description": "A black and white photograph of a man and a woman, likely taken in India.",
+      "tags": [
+        "Indian",
+        "Photography",
+        "People",
+        "Vintage"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 162,
+      "figure_index": 1,
+      "filename": "page_0162_fig_01.png",
+      "confidence": 0.928,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0162_fig_01.webp",
+      "title": "Differences in Body Mass",
+      "description": "An early illustration showing how different diets can affect body mass. One man eats regular food and has normal weight and the other consumes more carbohydrates and has a higher BMI.",
+      "tags": [
+        "anthropology",
+        "body mass",
+        "diet",
+        "BMI"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 163,
+      "figure_index": 1,
+      "filename": "page_0163_fig_01.png",
+      "confidence": 0.556,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0163_fig_01.webp",
+      "title": "Embracing the Sari",
+      "description": "A photograph captures two women in saris embracing, showcasing the garment's elegance and cultural significance.",
+      "tags": [
+        "sari",
+        "women",
+        "culture",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 166,
+      "figure_index": 1,
+      "filename": "page_0166_fig_01.png",
+      "confidence": 0.975,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0166_fig_01.webp",
+      "title": "Andamanese couple",
+      "description": "A black and white photograph of an Andamanese couple with traditional body decorations and clothing.",
+      "tags": [
+        "Andaman Islands",
+        "Indigenous People",
+        "Traditional clothing",
+        "Anthropology"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 167,
+      "figure_index": 1,
+      "filename": "page_0167_fig_01.png",
+      "confidence": 0.965,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0167_fig_01.webp",
+      "title": "Andamanese People Portrait",
+      "description": "A portrait of four Andamanese people, showcasing their traditional attire and cultural presentation.",
+      "tags": [
+        "Andamanese",
+        "Indigenous People",
+        "Culture",
+        "Portrait"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 168,
+      "figure_index": 1,
+      "filename": "page_0168_fig_01.png",
+      "confidence": 0.968,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0168_fig_01.webp",
+      "title": "Tribal Couple from India",
+      "description": "A black and white photograph of a smiling tribal couple from India, dressed in traditional attire, likely from the Andaman Islands.",
+      "tags": [
+        "tribal people",
+        "India",
+        "photograph",
+        "Andaman Islands"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 172,
+      "figure_index": 1,
+      "filename": "page_0172_fig_01.png",
+      "confidence": 0.958,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0172_fig_01.webp",
+      "title": "Indian Family in Hut",
+      "description": "A photograph of an Indian family inside their hut, showcasing their living conditions.",
+      "tags": [
+        "Indian family",
+        "rural life",
+        "hut",
+        "poverty",
+        "traditional housing"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 173,
+      "figure_index": 1,
+      "filename": "page_0173_fig_01.png",
+      "confidence": 0.966,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0173_fig_01.webp",
+      "title": "Man with Bow and Arrow",
+      "description": "A black and white photograph features a man standing in a wooded area, holding a bow and arrow. He is bare-chested with a small cloth covering his lower body.",
+      "tags": [
+        "man",
+        "bow and arrow",
+        "forest",
+        "tribal"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 174,
+      "figure_index": 1,
+      "filename": "page_0174_fig_01.png",
+      "confidence": 0.962,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0174_fig_01.webp",
+      "title": "Portrait of Three Andamanese Men",
+      "description": "A black and white photograph of three men from the Andaman Islands, showcasing their traditional appearance and attire.",
+      "tags": [
+        "Andamanese",
+        "Indigenous People",
+        "Traditional Attire",
+        "Photography"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 175,
+      "figure_index": 1,
+      "filename": "page_0175_fig_01.png",
+      "confidence": 0.936,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0175_fig_01.webp",
+      "title": "Andaman Fisherman",
+      "description": "A photograph of an Andaman island fisherman in a boat with fishing equipment.",
+      "tags": [
+        "Andaman Islands",
+        "Fisherman",
+        "Boat",
+        "Fishing"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 178,
+      "figure_index": 1,
+      "filename": "page_0178_fig_01.png",
+      "confidence": 0.943,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0178_fig_01.webp",
+      "title": "Naga Tribe Members in Traditional Dress",
+      "description": "A black and white photograph showing four members of the Naga tribe in traditional attire. The group consists of two men and two women, each with distinct headdress and clothing.",
+      "tags": [
+        "Naga Tribe",
+        "Traditional Dress",
+        "India",
+        "Photograph"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 179,
+      "figure_index": 1,
+      "filename": "page_0179_fig_01.png",
+      "confidence": 0.976,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0179_fig_01.webp",
+      "title": "Women in Dresses near Palm Trees",
+      "description": "A black and white photograph features a group of women standing in front of palm trees, all wearing various styles of dresses.",
+      "tags": [
+        "women",
+        "palm trees",
+        "dresses",
+        "group portrait"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 180,
+      "figure_index": 1,
+      "filename": "page_0180_fig_01.png",
+      "confidence": 0.962,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0180_fig_01.webp",
+      "title": "Andamanese men in a line",
+      "description": "A photograph of Andamanese men standing in a row.",
+      "tags": [
+        "Andamanese",
+        "Men",
+        "Black and White Photo"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 181,
+      "figure_index": 1,
+      "filename": "page_0181_fig_01.png",
+      "confidence": 0.964,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0181_fig_01.webp",
+      "title": "Family Planning in India",
+      "description": "A black and white photograph showing a family planning intervention in India. It depicts a woman undergoing sterilization procedure.",
+      "tags": [
+        "Family Planning",
+        "Sterilization",
+        "Healthcare",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 184,
+      "figure_index": 1,
+      "filename": "page_0184_fig_01.png",
+      "confidence": 0.972,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0184_fig_01.webp",
+      "title": "Jarawa Men",
+      "description": "Photograph of three Jarawa men in their natural habitat, Andaman Islands.",
+      "tags": [
+        "Jarawa",
+        "Andaman Islands",
+        "Indigenous People"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 193,
+      "figure_index": 1,
+      "filename": "page_0193_fig_01.png",
+      "confidence": 0.62,
+      "caption": "11 3 3 3 Onges 10 M 99 9 9 112 112 \uff0c 1 112 P 9 8 7 Andamanese 5 M 3 2 3 \u4e00 2 6 \u5fc6 \u4ebf 3 19 5 2 3 P 5 8,782 8,781 7 5 $ 1 6,056 2,664 \u5c71 9,320 9,318 M 2 2 8 2 6,282 2,964 Total 18,102 18,099 117 12,338 3 ** 61 3 5,628 P Urban Rural Rural Urban Total Total Total Rural Urban Total Total Total Total 2 Andaman and Nicobar Islands Union Territory/Tahsil South Andaman Tahsil Car Nicobar Tahsil . Mayabunder Tahsil Diglipur Tahsil NancowryTahsil RangatTahsil",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0193_fig_01.webp",
+      "title": "Andaman and Nicobar Islands Population Table",
+      "description": "Table showing the population distribution of Andaman and Nicobar Islands by rural/urban area and sex for Andamanese and Onges ethnic groups.",
+      "tags": [
+        "population statistics",
+        "Andaman and Nicobar Islands",
+        "demographics",
+        "ethnic groups"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 194,
+      "figure_index": 1,
+      "filename": "page_0194_fig_01.png",
+      "confidence": 0.909,
+      "caption": "183 No Scheduled Tribes were found in Diglipur and Mayabunder Tahsils during the Census of 1971\u00b7 Break upof the total estimated population of theJarawas and Sentinelese by Tahsils is not available. population 61 8 \uff1a 8 ShomPens M 8 4 4 enumerated P 17 2 2 2 8,672 8,672 6,056 16 2,616 The estimatedpopulationgiveninbracketshasnotbeenadded to thetotal Car Nicobar and Nancowry Tahsils. Nicobarese 9,202 9,202 6,282 2,920 M 5 17,874 17,874 12,338 14 5,536 P \uff0c Sentinelese P 3 (82) (82) There are no urban areas in Rangat, Jarawas 2 (275) (275) P Tribes. Rural Urban Total Total Total Total Rural Urban Total Total Rural Urban 2 of the Scheduled AndamanandNicobarIslands Unlon Territory/Tahsil outhAndamanTahsil CarNicobarTahsil. MayabunderTahsil iglipurTahsil HancowryTahsil Rangat Tahsil 2 :SLON",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0194_fig_01.webp",
+      "title": "Population Data of Andaman and Nicobar Islands Tribes, 1971",
+      "description": "Table showing population statistics for various tribes in the Andaman and Nicobar Islands during the 1971 Census, including Jarawas, Sentinelese, Nicobarese, and Shom Pens, broken down by region (Union Territory/Tahsil) and gender.",
+      "tags": [
+        "population",
+        "census",
+        "tribes",
+        "Andaman and Nicobar Islands"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 204,
+      "figure_index": 1,
+      "filename": "page_0204_fig_01.png",
+      "confidence": 0.973,
+      "caption": "13.77% WOR A 01 45,53! 17.86% 4.06% 6.86% CATEGORIESOFWORKERS CATEGORIES OF WORKERS CULTIVATORS OTHEA THAN HOUSEHOLD INDUSTRY AGRICULTURAL LABOURERS CONSTRUCTION LIVESTOCK FORESTRYFISHING HUNTING ETC TRADE AND COMMERCE MINING AND QUARRYING TRANSPORT STORAGE AND COMMUNICATIC OUSEHOLD INDUSTRY OTHER SEAVICES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0204_fig_01.webp",
+      "title": "Distribution of Workers in India",
+      "description": "A pie chart showing the distribution of workers in India across different categories such as cultivators, agricultural laborers, household industry, and other services. The total number of workers is noted at the center of the chart.",
+      "tags": [
+        "employment",
+        "labor",
+        "India",
+        "pie chart"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 208,
+      "figure_index": 1,
+      "filename": "page_0208_fig_01.png",
+      "confidence": 0.867,
+      "caption": "19--1 R. G. India/76",
+      "caption_source": "layout",
+      "web_filename": "page_0208_fig_01.webp",
+      "title": "Proportion of workers and non-workers to the total population",
+      "description": "This table presents data on the proportion of workers and non-workers to the total population, broken down by gender and location (rural vs urban).",
+      "tags": [
+        "population",
+        "workers",
+        "gender",
+        "location"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 210,
+      "figure_index": 1,
+      "filename": "page_0210_fig_01.png",
+      "confidence": 0.912,
+      "caption": "WORKERS 0 NON-WORKERS PERCSNTAGE 30 20 DIGLPUR MAYABUNDER GA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0210_fig_01.webp",
+      "title": "Percentage of Workers and Non-Workers by Location",
+      "description": "A bar chart comparing the percentage of workers and non-workers across different locations in Andaman and Nicobar Islands. The locations include Diglipur, Mayabunder, Rangat, South Andaman, Car Nicobar, and Mancowry.",
+      "tags": [
+        "employment",
+        "labor force",
+        "Andaman and Nicobar Islands",
+        "demographics"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 213,
+      "figure_index": 1,
+      "filename": "page_0213_fig_01.png",
+      "confidence": 0.708,
+      "caption": "18\u00b771 10\u00b735 14\u00b785 9\u00b715 24.84 86-11 8\u00b743 VIIIIX \u4e8c 10 5\u00b725 0\u00b734 1\u00b729 1\u00b714 8\u00b718 1\u00b734 2\u00b753 6\u00b741 2\u00b775 4\u00b745 4\u00b756 7\u00b773 Percentage of workers ineach category to total workers 9 6\u00b711 5.03 VI 21\u00b774 15\u00b764 25\u00b770 20\u00b734 23\u00b752 8 13\u00b726 21\u00b776 v(b) 6.86 0.48 0\u00b717 11\u00b785 08.8 0\u00b759 2\u00b737 IVV(a) 4\u00b706 18.0 1\u00b719 66.0 0\u00b782 6 13\u00b783 25\u00b704 5 $9.0 Table 9.7 0\u00b778 +0.1 III 4 17\u00b786 6\u00b721 66.L 26\u00b725 11\u00b710 52\u00b789 32\u00b739 I 4\u00b769 16\u00b729 3 6\u00b722 4\u00b752 4\u00b758 0\u00b740 13\u00b777 47\u00b713 37\u00b736 21\u00b720 9\u00b739 2 2\u00b705 ANDAMANANDNICOBAR UnionTerritory/Tahsil Mayabunder Tahsfl CarNicobarTahsil Diglipur Tahsil Nancowry Tahsil RangatTahsil, ISLANDS South Tahsil",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0213_fig_01.webp",
+      "title": "Percentage of Workers in Andaman and Nicobar Islands",
+      "description": "A table showing the percentage of workers in each category to total workers in the Andaman and Nicobar Islands by Union Territory/Tahsil.",
+      "tags": [
+        "labor statistics",
+        "Andaman and Nicobar Islands",
+        "worker distribution",
+        "Indian demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 221,
+      "figure_index": 1,
+      "filename": "page_0221_fig_01.png",
+      "confidence": 0.635,
+      "caption": "210 proportion x 14 5.44 5:73 4\u00b717 8 (percentage to total workers) 55\u00b765 56\u00b704 54\u00b702 IIIA 0\u00b719 0\u00b723 3 7 90.0 L0-0 6 VII 2 6\u00b713 07.0 t0.0 $0.0 VI 1 404 4\u00b799 Table 9.10 Urban v(b) 1\u00b719 1.44 0:-0 10 Total workers Rural 5,314 4,307 1,007 M V(a) 28\u00b739 25\u00b732 5,315 4,308 1,007 9 Total 2 P.rsons/Males/Females Persons/Males/Females s Females Persons Fenales Males Males",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0221_fig_01.webp",
+      "title": "Categories of Workers and their Proportion",
+      "description": "A table showing the categories of workers and their proportion in rural and urban areas, along with total numbers and percentages.",
+      "tags": [
+        "workers",
+        "proportion",
+        "rural",
+        "urban"
+      ],
+      "category": "Table"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 09:17:43"
+}

@@ -1,0 +1,1057 @@
+{
+  "source_pdf": "pdfs/26039_1971_POR.pdf",
+  "total_figures": 58,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.884,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is the national symbol and features a representation of the Lion Capital of Ashoka.",
+      "tags": [
+        "State Emblem",
+        "India",
+        "Symbol"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 9,
+      "figure_index": 1,
+      "filename": "page_0009_fig_01.png",
+      "confidence": 0.889,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0009_fig_01.webp",
+      "title": "Indian Election Illustration",
+      "description": "An illustration showing an Indian woman voting, with the Parliament building in the background, symbolizing the democratic process in India.",
+      "tags": [
+        "election",
+        "democracy",
+        "india",
+        "voting"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 13,
+      "figure_index": 1,
+      "filename": "page_0013_fig_01.png",
+      "confidence": 0.934,
+      "caption": "L",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0013_fig_01.webp",
+      "title": "Illustration of Two Men Shaking Hands",
+      "description": "A simple black and white illustration depicting two men in shirts and trousers shaking hands, potentially representing a business deal or agreement.",
+      "tags": [
+        "illustration",
+        "handshake",
+        "agreement",
+        "business"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 17,
+      "figure_index": 1,
+      "filename": "page_0017_fig_01.png",
+      "confidence": 0.933,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0017_fig_01.webp",
+      "title": "Family Interview",
+      "description": "An illustration depicting a family being interviewed, possibly for a survey or census in India.",
+      "tags": [
+        "illustration",
+        "family",
+        "interview",
+        "India"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 21,
+      "figure_index": 1,
+      "filename": "page_0021_fig_01.png",
+      "confidence": 0.938,
+      "caption": "Onanarea of3,280\uff0c 483.0 km\u00b2 which 1S1 just 2.4%of the totalland 1ofthe world,India has to support a population equivalent to15%ofthat of the world. This adverse land-man rat1o has far reachingi implications s not only on the socio-economic lives of ourownt people, but in some respectsonthe countries the world at large \uff1atoo.",
+      "caption_source": "layout",
+      "web_filename": "page_0021_fig_01.webp",
+      "title": "People Climbing World",
+      "description": "An illustration depicting people walking toward a ladder leading up to the world, representing ambition and global opportunity.",
+      "tags": [
+        "illustration",
+        "world",
+        "ladder",
+        "people"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 21,
+      "figure_index": 2,
+      "filename": "page_0021_fig_02.png",
+      "confidence": 0.861,
+      "caption": "INDIA'SSHAREINWORLD'SAREA&POPULATION",
+      "caption_source": "layout",
+      "web_filename": "page_0021_fig_02.webp",
+      "title": "Area and Population Pie Charts",
+      "description": "Two pie charts comparing the area and population percentages, with area at 2.4% and population at 15%.",
+      "tags": [
+        "pie chart",
+        "area",
+        "population",
+        "percentages"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 23,
+      "figure_index": 1,
+      "filename": "page_0023_fig_01.png",
+      "confidence": 0.972,
+      "caption": "Pondicherry (471,707), Arunachal Pradesh (467,511) Chandigarh (257,251), Andaman &1 Nicobar rIslands (115,133),Dadra & Nagar Haveli (74,170) and Lacca- dive, Minicoy and Amindivi islands (now renamed as Lakshadweep islands) (31,810).",
+      "caption_source": "layout",
+      "web_filename": "page_0023_fig_01.webp",
+      "title": "Map of Goa, Daman, and Diu",
+      "description": "A map showing the positions of Goa, Daman, and Diu in India. The map also shows portions of Gujarat, Maharashtra and Mysore.",
+      "tags": [
+        "map",
+        "Goa",
+        "Daman",
+        "Diu"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 26,
+      "figure_index": 1,
+      "filename": "page_0026_fig_01.png",
+      "confidence": 0.906,
+      "caption": "In order that the true implication of the distri- bution of population in different talukas and districts 1S properly understood,itis necessary to examine the man-landratio or,in other words,the density  of popu- lation per km?. Generally thisdensityof population 1S workedinrelationtothe geographical and (ii) thecultivatedornetsownarea. Incaseof Goa.Daman",
+      "caption_source": "layout",
+      "web_filename": "page_0026_fig_01.webp",
+      "title": "Distribution of population in Goa, Daman, and Diu",
+      "description": "A pie chart showing the population distribution in Goa, Daman, and Diu. The chart indicates the total population is 857,771, with Goa District accounting for 93% and individual regions such as Salcete, Bardez, and others having specific percentage shares.",
+      "tags": [
+        "population distribution",
+        "pie chart",
+        "Goa",
+        "Daman",
+        "Diu"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 27,
+      "figure_index": 1,
+      "filename": "page_0027_fig_01.png",
+      "confidence": 0.953,
+      "caption": "& Diu, however, since the cadastral survey 1S not yet completed,the availabledataon the cultivated Or netsownareais very. old relating to 1904 or so. Hence the density of population on the basis of the total geographical area only is relevant and is presented in the following table",
+      "caption_source": "layout",
+      "web_filename": "page_0027_fig_01.webp",
+      "title": "Density of Population: Goa, Daman & Diu - 1971",
+      "description": "A choropleth map showing the density of population in Goa, Daman, and Diu in 1971, with different patterns representing different population density ranges.",
+      "tags": [
+        "population density",
+        "Goa",
+        "Daman",
+        "Diu",
+        "1971"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 31,
+      "figure_index": 1,
+      "filename": "page_0031_fig_01.png",
+      "confidence": 0.919,
+      "caption": "Density of Population perkm2 Union Territory/ District Rural Urban 1 2 3 Goa,Daman&Diu 172 1,654 Goa district 165 1,673 Daman district 323 3,092 Diu district 590 621",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0031_fig_01.webp",
+      "title": "Density of Population per km\u00b2 in Goa, Daman & Diu",
+      "description": "This table presents the density of population per square kilometer in rural and urban areas of Goa, Daman & Diu, as well as their respective districts.",
+      "tags": [
+        "population density",
+        "rural",
+        "urban",
+        "Goa",
+        "Daman",
+        "Diu"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 35,
+      "figure_index": 1,
+      "filename": "page_0035_fig_01.png",
+      "confidence": 0.796,
+      "caption": "MATERIAL OF WALL",
+      "caption_source": "layout",
+      "web_filename": "page_0035_fig_01.webp",
+      "title": "Composition of Housing Materials in Select Indian Regions",
+      "description": "A stacked bar chart showing the percentage breakdown of housing materials used in G. D. & D, Goa, Daman, and Diu. The materials are categorized as grass/leaves/reeds, mud, burnt bricks, stone, and others.",
+      "tags": [
+        "housing",
+        "materials",
+        "India",
+        "percentage"
+      ],
+      "category": "Stacked Bar Chart"
+    },
+    {
+      "page": 36,
+      "figure_index": 1,
+      "filename": "page_0036_fig_01.png",
+      "confidence": 0.555,
+      "caption": "M ATER F O",
+      "caption_source": "layout",
+      "web_filename": "page_0036_fig_01.webp",
+      "title": "Percentage Distribution Chart",
+      "description": "This is a percentage distribution chart for G.D. & C, Goa, Daman and Diu",
+      "tags": [
+        "distribution",
+        "percentage",
+        "Indian territories"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 38,
+      "figure_index": 1,
+      "filename": "page_0038_fig_01.png",
+      "confidence": 0.96,
+      "caption": "G.D.&D GOA DAMAN DIU 25 50 75 100 Percentage of Households \u7530\u7531 1Room HHUH2Rooms 3Rooms",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0038_fig_01.webp",
+      "title": "Household Rooms by Region",
+      "description": "A bar chart shows the percentage of households with 1, 2, or 3 rooms in G. D. & D., Goa, Daman, and Diu.",
+      "tags": [
+        "housing",
+        "household size",
+        "India",
+        "rooms"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.926,
+      "caption": "11061 1911 161161161 19611561 197",
+      "caption_source": "layout",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Population Growth of India, 1901-1971",
+      "description": "A line chart showing the growth of India's population in millions from 1901 to 1971.",
+      "tags": [
+        "population",
+        "India",
+        "line chart",
+        "growth"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 44,
+      "figure_index": 1,
+      "filename": "page_0044_fig_01.png",
+      "confidence": 0.943,
+      "caption": "GROWTHOFPOPULATIONOF GOA,DAMAN &DIU,1900-1971 POPULATION INLAKHS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0044_fig_01.webp",
+      "title": "Population Growth in Goa, Daman & Diu (1900-1971)",
+      "description": "A line chart depicting the population growth of Goa, Daman, and Diu from 1900 to 1971, measured in lakhs.",
+      "tags": [
+        "population",
+        "Goa",
+        "Daman & Diu",
+        "line chart"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 46,
+      "figure_index": 1,
+      "filename": "page_0046_fig_01.png",
+      "confidence": 0.937,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0046_fig_01.webp",
+      "title": "Indian Coastal Village Illustration",
+      "description": "A black and white illustration depicting a coastal village in India with palm trees and traditional boats.",
+      "tags": [
+        "Indian village",
+        "coastline",
+        "illustration",
+        "palm trees"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.779,
+      "caption": "PORTRAIT OF POPULATION",
+      "caption_source": "layout",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "Urban and Rural Population Percentages in India, 1901-1971",
+      "description": "A bar chart showing the percentages of urban and rural populations in India from 1901 to 1971. The chart illustrates a gradual shift from a predominantly rural to a more urban population distribution over the decades.",
+      "tags": [
+        "population",
+        "urbanization",
+        "rural",
+        "India"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 58,
+      "figure_index": 1,
+      "filename": "page_0058_fig_01.png",
+      "confidence": 0.933,
+      "caption": "R HO C S 1 S",
+      "caption_source": "layout",
+      "web_filename": "page_0058_fig_01.webp",
+      "title": "Rural vs Urban Houses Illustration",
+      "description": "An illustration contrasting rural and urban houses, showing the difference in architecture and environment.",
+      "tags": [
+        "rural",
+        "urban",
+        "houses",
+        "architecture"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 61,
+      "figure_index": 1,
+      "filename": "page_0061_fig_01.png",
+      "confidence": 0.712,
+      "caption": "Size class Number of Towns in oftown 1960 1971 1 2 3 All classes 13 13 Class I Class II . 1 (Panaji Urban Ag glomeration). Class III .1 (Panaji). 3 (i) MargaoUrban Ag glomeration (ii) Mor mugao &(iii) Ma pusa. Class IV .1 (Margao). 1 (Daman). Class V. 4(i) Mapusa (ii)Valpoi 4(i) Bicholim (ii)Ponda (ii) Daman & (iv) (ii) Sanguem &(iv Mormugao. Diu. Class VI (i) Bicholim (ii) 4 (i) Pernem, (ii Chauri (iii) Pernem Valpoi, (ii) Chauri (iv) Ponda (v) Que- & (iv) Quepem. pem (vi) Sanguem & (vii) Diu.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0061_fig_01.webp",
+      "title": "Number of Towns in 1960 and 1971 by Size Class",
+      "description": "A table showing the number of towns in India in 1960 and 1971, categorized by size class.",
+      "tags": [
+        "India",
+        "towns",
+        "population",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 63,
+      "figure_index": 1,
+      "filename": "page_0063_fig_01.png",
+      "confidence": 0.87,
+      "caption": "Very often nitis said that Ahmedabad,Bombay Calcutta, Kanpur, Sholapur, etc. are the industrial towns, or that Banaras, Nasik or Pandharpur are pilgrim centres or that Bhusawal, Itarsi or Mogul- sarai are the Railway transport towns, etc.ln order",
+      "caption_source": "layout",
+      "web_filename": "page_0063_fig_01.webp",
+      "title": "Towns in GD and D, 1960 and 1971",
+      "description": "A line chart comparing the percentages of towns in GD and D in 1960 and 1971.",
+      "tags": [
+        "line chart",
+        "towns",
+        "GD and D",
+        "1960",
+        "1971"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 69,
+      "figure_index": 1,
+      "filename": "page_0069_fig_01.png",
+      "confidence": 0.86,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0069_fig_01.webp",
+      "title": "Huts and boats in South Andaman",
+      "description": "Illustration of native huts and boats from South Andaman.",
+      "tags": [
+        "Andaman",
+        "Huts",
+        "Boats",
+        "Illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 78,
+      "figure_index": 1,
+      "filename": "page_0078_fig_01.png",
+      "confidence": 0.931,
+      "caption": "SEXRATIOININDIA&G.D &D.1901-197",
+      "caption_source": "layout",
+      "web_filename": "page_0078_fig_01.webp",
+      "title": "Trends in Sex Ratio in India",
+      "description": "This line chart compares trends in the sex ratio (number of females per 1,000 males) in India versus \"G.D. & D\" over time. The horizontal dotted line indicates \"equality\" at 1,000 females per 1,000 males. The India trend shows a declining sex ratio, whereas \"G.D. & D\" fluctuates but generally remains above the equality line.",
+      "tags": [
+        "sex ratio",
+        "India",
+        "demographics",
+        "gender"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 84,
+      "figure_index": 1,
+      "filename": "page_0084_fig_01.png",
+      "confidence": 0.972,
+      "caption": "161\u20140061 1350 1300 1250 sa ew 1200 Christlans 000* 1150 % !100- females 1050- Equality 1000 ber Numl 950 900- 850- 800",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0084_fig_01.webp",
+      "title": "Religious Sex Ratio in India 1900-1971",
+      "description": "Line chart showing the number of females per 1,000 males for Hindus, Muslims, and Christians in India from 1900 to 1971.",
+      "tags": [
+        "sex ratio",
+        "religion",
+        "India",
+        "time series"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 88,
+      "figure_index": 1,
+      "filename": "page_0088_fig_01.png",
+      "confidence": 0.971,
+      "caption": "SWEDEN FEMALE FEMALE 1965 G. D.& D. 1971&SWEDEN FRANCE1968 Percenteges MALE MALE 5 AGEPTRAMIUS 69-9 064 9 4 3 2 19 6-S + 69-59 60\u201464 3 M 6-5 0 -4 1 1 1 s 1 1 5 3 15 5 0 3 01 Age-group Age-group FEMALE FEMALE (Based on I% Sample) 1261VIONI JAPAN1965 MALE E 6S- 49 - 6\u4e00 15-19 \u2605 +9- 6S- 3 20-24 15-19 10-14 6-5 1 % \uff01 \uff01 0530154030 Age-group",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0088_fig_01.webp",
+      "title": "Age Pyramids for India, Japan, France, Great Britain and Sweden",
+      "description": "A chart showing age pyramids for India (1971), Japan (1965), France (1968), and Great Britain & Sweden (1971 & 1965). The pyramids are split by gender and show age groups from 0-4 to 70+.",
+      "tags": [
+        "demographics",
+        "population",
+        "age distribution",
+        "comparative analysis"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 89,
+      "figure_index": 1,
+      "filename": "page_0089_fig_01.png",
+      "confidence": 0.855,
+      "caption": "The age-pyramids sfor rural and urban -ndod lationif drawn for Goa, Daman & Diu on the basis of 1960 and 1971 Census Sdata,a disparity in thenumber of males and females int the young andold age-groups will be markedly seen.Impactof outmigration of males on 11960 census dataand that of in-migration of males on 1971C data may account for this marked disparity tosome extent,",
+      "caption_source": "layout",
+      "web_filename": "page_0089_fig_01.webp",
+      "title": "Age Group Distribution in India",
+      "description": "A bar chart showing the percentage distribution of different age groups in India, with illustrations representing each age range.",
+      "tags": [
+        "demographics",
+        "age distribution",
+        "India",
+        "population"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 91,
+      "figure_index": 1,
+      "filename": "page_0091_fig_01.png",
+      "confidence": 0.94,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0091_fig_01.webp",
+      "title": "Man Carrying Baskets of People",
+      "description": "Illustration of a man carrying two baskets of people on a shoulder pole.",
+      "tags": [
+        "illustration",
+        "people",
+        "carrying",
+        "baskets"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 102,
+      "figure_index": 1,
+      "filename": "page_0102_fig_01.png",
+      "confidence": 0.948,
+      "caption": "G.D.&D.1991-1971 30 G.D.D 20 INDIA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0102_fig_01.webp",
+      "title": "Literacy Rates in India, 1901-1971",
+      "description": "Line chart showing the percentage of literates in India from 1901 to 1971, compared with the combined rates in \"G.D. & D.\"",
+      "tags": [
+        "literacy",
+        "India",
+        "line chart",
+        "time series"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 104,
+      "figure_index": 1,
+      "filename": "page_0104_fig_01.png",
+      "confidence": 0.913,
+      "caption": "The literacy rates in urban areas are generally higher than thoseofthe rural places. The following table showstheliteracy rates in urbantownsof Goa, Daman &Diu as perthe 1971 Census.",
+      "caption_source": "layout",
+      "web_filename": "page_0104_fig_01.webp",
+      "title": "Literacy Rates in Goa, 1960 and 1971",
+      "description": "Bar chart comparing literacy rates in different districts of Goa, Daman, and Diu in 1960 and 1971.",
+      "tags": [
+        "literacy",
+        "Goa",
+        "India",
+        "1960s"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 106,
+      "figure_index": 1,
+      "filename": "page_0106_fig_01.png",
+      "confidence": 0.914,
+      "caption": "The Government of Goa, 1 Daman &Diu has done considerable work in the last one decade efor spreading primary education in the nook and corner of the territory. In Goa district 84% of villages have at leastone primary school each. In Daman district 86% villages are served withthis s facility,while 111 Diu districtthe epercentage eis s80.",
+      "caption_source": "layout",
+      "web_filename": "page_0106_fig_01.webp",
+      "title": "Literacy Rates Among Towns in 1971",
+      "description": "A line chart showing the literacy rates among towns in 1971. The x-axis represents time, and the y-axis represents literacy rates.",
+      "tags": [
+        "literacy rates",
+        "line chart",
+        "towns",
+        "1971"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 108,
+      "figure_index": 1,
+      "filename": "page_0108_fig_01.png",
+      "confidence": 0.911,
+      "caption": "&ALLAGES.G.D.&D.1960&1971 0961 Age-groups 1971 15 -19 10 ~14 5 - All Ages 100 50 50 100 Percentages -Rura! Percentages Urban",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0108_fig_01.webp",
+      "title": "Mortality differences in rural and urban India between 1960 and 1971",
+      "description": "A population pyramid that illustrates the differences in mortality rates between rural and urban India across different age groups in 1960 and 1971.",
+      "tags": [
+        "population",
+        "mortality",
+        "India",
+        "rural-urban divide"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 111,
+      "figure_index": 1,
+      "filename": "page_0111_fig_01.png",
+      "confidence": 0.717,
+      "caption": "Female literacy rates in Year India Goa, Daman and Diu 2 3 1901 0.7 5 1911 1 6 1921 2 7 1931 3 11 1941 14 1951 8 17 1961 13 23 1971 19 35",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0111_fig_01.webp",
+      "title": "Female Literacy Rates in India and Goa, Daman and Diu",
+      "description": "A table showing the female literacy rates in India and Goa, Daman and Diu from 1901 to 1971.",
+      "tags": [
+        "literacy",
+        "female literacy",
+        "India",
+        "Goa",
+        "Daman and Diu"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 112,
+      "figure_index": 1,
+      "filename": "page_0112_fig_01.png",
+      "confidence": 0.926,
+      "caption": "PORTRAIT OF POPULATION",
+      "caption_source": "layout",
+      "web_filename": "page_0112_fig_01.webp",
+      "title": "Literacy Rates in India",
+      "description": "A line chart showing the literacy rates in India and G.D. & D. from 1901 to 1971.",
+      "tags": [
+        "literacy",
+        "India",
+        "time series",
+        "line chart"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 114,
+      "figure_index": 1,
+      "filename": "page_0114_fig_01.png",
+      "confidence": 0.871,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0114_fig_01.webp",
+      "title": "Island Illustration",
+      "description": "An illustration of a small island with a dwelling and vegetation.",
+      "tags": [
+        "island",
+        "vegetation",
+        "dwelling",
+        "illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 120,
+      "figure_index": 1,
+      "filename": "page_0120_fig_01.png",
+      "confidence": 0.908,
+      "caption": "PORTRAITOF POPULATION",
+      "caption_source": "layout",
+      "web_filename": "page_0120_fig_01.webp",
+      "title": "Indian Religious Demographics",
+      "description": "A bar chart depicts religious percentages in India, represented by stylized figures for Hindus, Muslims, Christians, and 'Others'.  The chart compares two data sets, labeled 'India' and 'G.D. & D.'",
+      "tags": [
+        "religion",
+        "demographics",
+        "India",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 122,
+      "figure_index": 1,
+      "filename": "page_0122_fig_01.png",
+      "confidence": 0.958,
+      "caption": "usinpuiH Hindus constitute 64.187 of the total population of the territory as per 1971 Census and obyiously form the predominant group. The",
+      "caption_source": "layout",
+      "web_filename": "page_0122_fig_01.webp",
+      "title": "Indian Architecture Illustration",
+      "description": "A black and white illustration of a traditional Indian building with elephant statues.",
+      "tags": [
+        "architecture",
+        "India",
+        "illustration",
+        "elephants"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 124,
+      "figure_index": 1,
+      "filename": "page_0124_fig_01.png",
+      "confidence": 0.891,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0124_fig_01.webp",
+      "title": "Illustration of a Colonial Indian Church",
+      "description": "A black and white illustration showing a church building with palm trees. The image could represent a colonial Indian church.",
+      "tags": [
+        "church",
+        "colonial architecture",
+        "illustration",
+        "india"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 125,
+      "figure_index": 1,
+      "filename": "page_0125_fig_01.png",
+      "confidence": 0.878,
+      "caption": "OPOWAIONOFHINDOS&CHRR AMONGTOTALPOPULATION, G.D.&D.,1900-1971 60 Hiodus Percentages 50- Chrhstlans OE 1901521 1959",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0125_fig_01.webp",
+      "title": "Population Trends of Hindus and Christians in India, 1900-1971",
+      "description": "A line chart depicting the changing percentages of Hindus and Christians in the total population of India between 1900 and 1971.",
+      "tags": [
+        "population",
+        "religion",
+        "India",
+        "demographics"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 126,
+      "figure_index": 1,
+      "filename": "page_0126_fig_01.png",
+      "confidence": 0.968,
+      "caption": ": Islam : Muslims form 3 .76% ofthetotal p population of Goa, Daman &Diu 1971, 82% in of whom were enumerated in Goa District, 14% in Daman District and4\u00b0 ln Diu District. In the earlier censuses also",
+      "caption_source": "layout",
+      "web_filename": "page_0126_fig_01.webp",
+      "title": "Illustration of a Structure",
+      "description": "A detailed black and white illustration of a traditional Indian structure with steps and architectural details.",
+      "tags": [
+        "Indian architecture",
+        "illustration",
+        "building",
+        "traditional"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 129,
+      "figure_index": 1,
+      "filename": "page_0129_fig_01.png",
+      "confidence": 0.895,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0129_fig_01.webp",
+      "title": "Goan Architecture Illustration",
+      "description": "An illustration of Goan architecture, featuring a church and surrounding buildings with palm trees.",
+      "tags": [
+        "Goa",
+        "architecture",
+        "illustration",
+        "church"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 134,
+      "figure_index": 1,
+      "filename": "page_0134_fig_01.png",
+      "confidence": 0.863,
+      "caption": "Castc Synonym 1.Bhangi Hadi 2.Chambhar 3.Mahar 4.Mahyavanshi Vankar 5.Mang",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0134_fig_01.webp",
+      "title": "Castes and Synonyms",
+      "description": "A table showing a list of castes with their synonyms. This appears to be information about lower castes in India.",
+      "tags": [
+        "caste",
+        "synonym",
+        "India",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 135,
+      "figure_index": 1,
+      "filename": "page_0135_fig_01.png",
+      "confidence": 0.947,
+      "caption": "Before attempting an anaiysis of the data uo Scheduled Castes and Scheduled Tribes collected forthe first time under the 1971-Census, it  will be better to note the limitations of the data. In the",
+      "caption_source": "layout",
+      "web_filename": "page_0135_fig_01.webp",
+      "title": "Illustration of a Woman Grinding Grain",
+      "description": "A sketch depicting a woman kneeling and grinding grain inside a small structure with a tiled roof, typical of rural India.",
+      "tags": [
+        "rural life",
+        "grain",
+        "grinding",
+        "illustration",
+        "India"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 137,
+      "figure_index": 1,
+      "filename": "page_0137_fig_01.png",
+      "confidence": 0.73,
+      "caption": "1971 Populationof State/UnionTerritory Population Scheduled Scheduled ofScheduled Castes Tribes Castes/ Scheduled Tribesasa % of Tota! population of thearea 1 2 3 4 Nagaland No Schedu- 457,602 89 led Castes Andaman&Nicobar Islands Do- 18,102 16",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0137_fig_01.webp",
+      "title": "1971 Population of Scheduled Castes and Tribes by State/Union Territory",
+      "description": "This table shows the population of Scheduled Castes and Scheduled Tribes, as well as the percentage of Scheduled Castes/Scheduled Tribes as a percentage of the total population of the area for various states and union territories in 1971. An excerpt showing Nagaland and Andaman & Nicobar Islands.",
+      "tags": [
+        "population",
+        "scheduled castes",
+        "scheduled tribes",
+        "1971"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 139,
+      "figure_index": 1,
+      "filename": "page_0139_fig_01.png",
+      "confidence": 0.954,
+      "caption": "Ihe distributionof poputationofeachScheduled Caste and Scheduled Tribe in the three districts of Goa,I Daman & Diu is shown in Table3below.",
+      "caption_source": "layout",
+      "web_filename": "page_0139_fig_01.webp",
+      "title": "Percentage Distribution of Scheduled Caste Population Among Talukas of Goa, Daman & Diu - 1971",
+      "description": "A choropleth map showing the percentage distribution of Scheduled Caste population among talukas of Goa, Daman, and Diu in 1971. It uses different patterns to represent varying percentage ranges.",
+      "tags": [
+        "Goa",
+        "Scheduled Caste",
+        "Population Distribution",
+        "1971 Census"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 144,
+      "figure_index": 1,
+      "filename": "page_0144_fig_01.png",
+      "confidence": 0.897,
+      "caption": "LITERACYRATES,G.D& (TOTAL/SC/ST.) 55 Persons 50 Males Females iteracyRates 30- 20 10 Total Pop. Sch.Castes Sch.Tribes",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0144_fig_01.webp",
+      "title": "Literacy Rates in G.D. & D - 1971",
+      "description": "This bar chart compares the literacy rates of persons, males, and females in G.D. & D in 1971, broken down by total population, scheduled castes, and scheduled tribes.",
+      "tags": [
+        "literacy rates",
+        "India",
+        "1971",
+        "gender"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 145,
+      "figure_index": 1,
+      "filename": "page_0145_fig_01.png",
+      "confidence": 0.705,
+      "caption": "Percentage ofworkers among Category Total Males Females 2 3 4 GeneralPopulation 32 48 15 Scheduled CastePopulation 36 50 21 ScheduledTribePopulation 41 55 27",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0145_fig_01.webp",
+      "title": "Percentage of workers in India by social group and gender",
+      "description": "This table shows the percentage of workers among the general population, scheduled caste population, and scheduled tribe population in India, broken down by total, males, and females.",
+      "tags": [
+        "India",
+        "workers",
+        "social group",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 146,
+      "figure_index": 1,
+      "filename": "page_0146_fig_01.png",
+      "confidence": 0.787,
+      "caption": "(TOTAL/S C./S.T.) 55. 50 Percentages 30 20- 10 Total Pop. Sch.Castes Sch.Tribes",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0146_fig_01.webp",
+      "title": "Percentage of Total Population, Scheduled Castes and Scheduled Tribes",
+      "description": "Bar chart comparing the percentages of total population, scheduled castes and scheduled tribes, visualizing their respective proportions.",
+      "tags": [
+        "population",
+        "Scheduled Castes",
+        "Scheduled Tribes",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 150,
+      "figure_index": 1,
+      "filename": "page_0150_fig_01.png",
+      "confidence": 0.927,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0150_fig_01.webp",
+      "title": "Kerala Ferry",
+      "description": "Monochrome sketch of a ferry boat in Kerala, India.",
+      "tags": [
+        "Kerala",
+        "India",
+        "Ferry",
+        "Monochrome Sketch"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 156,
+      "figure_index": 1,
+      "filename": "page_0156_fig_01.png",
+      "confidence": 0.833,
+      "caption": "ININDIA&G.D.&D.BYSEX1975",
+      "caption_source": "layout",
+      "web_filename": "page_0156_fig_01.webp",
+      "title": "Comparison Bar Chart of Percentages for India and G.D. & D.",
+      "description": "A vertical bar chart compares percentages between India and G.D. & D., with three categories represented by differently patterned bars for each location.",
+      "tags": [
+        "bar chart",
+        "percentages",
+        "India",
+        "G.D. & D."
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 156,
+      "figure_index": 2,
+      "filename": "page_0156_fig_02.png",
+      "confidence": 0.571,
+      "caption": "ININDIA&G.D.&D.BYSEX1975",
+      "caption_source": "layout",
+      "web_filename": "page_0156_fig_02.webp",
+      "title": "Proportion of workers by sex for India and Goa, Daman & Diu, 1971",
+      "description": "Table showing the proportion of economically active population by sex for India and Goa, Daman & Diu in 1971.",
+      "tags": [
+        "India",
+        "employment",
+        "sex",
+        "1971"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 157,
+      "figure_index": 1,
+      "filename": "page_0157_fig_01.png",
+      "confidence": 0.602,
+      "caption": "A ABL E",
+      "caption_source": "layout",
+      "web_filename": "page_0157_fig_01.webp",
+      "title": "Rural and Urban Population Data for India and Goa, Daman & Diu",
+      "description": "A table showing the population distribution of India and Goa, Daman & Diu across rural and urban areas, broken down by gender.",
+      "tags": [
+        "population",
+        "India",
+        "Goa",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 158,
+      "figure_index": 1,
+      "filename": "page_0158_fig_01.png",
+      "confidence": 0.952,
+      "caption": "Side- by side with government employment there has been increased employment opportunities in n thefield d of construction works where a consider- ably large number offemalesise employed.",
+      "caption_source": "layout",
+      "web_filename": "page_0158_fig_01.webp",
+      "title": "Female Government Employees in India, 1966-1971",
+      "description": "A step chart showing the increase in the number of female government employees in India from 1966 to 1971, with an illustration of an Indian woman incorporated into the chart's design.",
+      "tags": [
+        "employment",
+        "women",
+        "government jobs",
+        "India"
+      ],
+      "category": "Step Chart"
+    },
+    {
+      "page": 161,
+      "figure_index": 1,
+      "filename": "page_0161_fig_01.png",
+      "confidence": 0.901,
+      "caption": "OA. DAMAN&DIU196|-1970",
+      "caption_source": "layout",
+      "web_filename": "page_0161_fig_01.webp",
+      "title": "Tonnage Production from 1961-1970",
+      "description": "A bar chart displaying tonnage production from 1961 to 1970. Tonnage consistently rises, with 1970 having the highest tonnage at 9,355 units.",
+      "tags": [
+        "tonnage",
+        "production",
+        "bar chart",
+        "time series"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 169,
+      "figure_index": 1,
+      "filename": "page_0169_fig_01.png",
+      "confidence": 0.94,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0169_fig_01.webp",
+      "title": "Indian Farmer Tilling Land",
+      "description": "An illustration of an Indian farmer using oxen to till land, likely in a rural agricultural setting.",
+      "tags": [
+        "agriculture",
+        "farming",
+        "India",
+        "rural"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 170,
+      "figure_index": 1,
+      "filename": "page_0170_fig_01.png",
+      "confidence": 0.965,
+      "caption": "Canacona taluka has a large area under forest nd as suchit tisnaturalthatforest provideswork nany of the labourers in this taluka.",
+      "caption_source": "layout",
+      "web_filename": "page_0170_fig_01.webp",
+      "title": "Fishing in India",
+      "description": "An illustration of traditional fishing practices in India, showing fishermen and women in boats filled with fish, with a village in the background.",
+      "tags": [
+        "fishing",
+        "India",
+        "traditional",
+        "illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 171,
+      "figure_index": 1,
+      "filename": "page_0171_fig_01.png",
+      "confidence": 0.945,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0171_fig_01.webp",
+      "title": "Construction Site Illustration",
+      "description": "A black and white illustration depicting a construction site with various trucks and machinery.",
+      "tags": [
+        "construction",
+        "illustration",
+        "trucks",
+        "machinery"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 172,
+      "figure_index": 1,
+      "filename": "page_0172_fig_01.png",
+      "confidence": 0.973,
+      "caption": "The \"\"household industry' category isimportant in Pernem (8%), Bardez 8 Canacona (10%), Salcete (8%) and 1 Diu(8%) talukas. The production of country liquor, basket weaving, pottery, gold- smithy, bakery etc.aresome  of the important industries of thesetalukas.",
+      "caption_source": "layout",
+      "web_filename": "page_0172_fig_01.webp",
+      "title": "Traditional Indian Village Scene",
+      "description": "A black and white illustration depicting a traditional Indian village scene with people cooking.",
+      "tags": [
+        "Indian village",
+        "cooking",
+        "traditional",
+        "illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 180,
+      "figure_index": 1,
+      "filename": "page_0180_fig_01.png",
+      "confidence": 0.574,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0180_fig_01.webp",
+      "title": "Diagram of a River Transportation System",
+      "description": "Illustration depicting a system for transporting goods along a river, featuring a barge, loading equipment, and a truck, possibly showing an inland waterway logistics chain.",
+      "tags": [
+        "river transportation",
+        "logistics",
+        "infrastructure",
+        "illustration"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 189,
+      "figure_index": 1,
+      "filename": "page_0189_fig_01.png",
+      "confidence": 0.823,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0189_fig_01.webp",
+      "title": "Indian Fishing Boat",
+      "description": "A pen and ink drawing of a fishing boat pulled ashore on a river in India.",
+      "tags": [
+        "India",
+        "fishing boat",
+        "river",
+        "pen and ink"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:27:51"
+}

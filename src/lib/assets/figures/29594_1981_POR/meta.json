@@ -1,0 +1,762 @@
+{
+  "source_pdf": "pdfs/29594_1981_POR.pdf",
+  "total_figures": 43,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.69,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is an adaptation from the Sarnath Lion Capital of Ashoka. It features four lions standing back to back, mounted on an abacus with a frieze carrying sculptures of an elephant, a horse, a bull, and a lion separated by intervening wheels over a bell-shaped lotus.",
+      "tags": [
+        "State Emblem of India",
+        "National Symbol",
+        "Ashoka",
+        "Lion Capital"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 3,
+      "figure_index": 1,
+      "filename": "page_0003_fig_01.png",
+      "confidence": 0.97,
+      "caption": "69 7\" GUJARAT INTERNATIONAL STATE /UNON TERRITORY ADMINISTRATIVE DIVISIONS TALILA 1981 Strs Cepia Dasnel +Telks senpe GOACANAN DIUI Wherp the Teiuks nime diHam from DAHAN lceheedguoer town nm the fcn (GCA,DAMAN SDIU  ly veg 1ndNNd DADRAAND NAGAR HAELI East of Greennch ot 69 70 74",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0003_fig_01.webp",
+      "title": "Gujarat Administrative Divisions 1981",
+      "description": "A map of Gujarat, India showing administrative divisions as of 1981, including district and taluka boundaries, headquarters, and the locations of state capitals. The map also shows neighboring regions of Pakistan and other Indian states. Boundaries are marked differently for international, state/union territory, district, and taluka levels.",
+      "tags": [
+        "Gujarat",
+        "Administrative Divisions",
+        "1981",
+        "Map"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 4,
+      "figure_index": 1,
+      "filename": "page_0004_fig_01.png",
+      "confidence": 0.986,
+      "caption": "YNYS3HYR CHIMATNAGAR SASOHKANTHA) GANCHNAGAR OYEYOYARY GODHRA HEDL ADODARA BHAVNAGAR DIU THEDANGS VALSAD [GOA,DAMAN&DIU) DAMAN (GOA.DAMAN&DIU) DADRAAND NAGARHAVELI 68East ofGreewich 69 70 73 edpnuyfhhsihSure",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0004_fig_01.webp",
+      "title": "Gujarat Handicrafts Map",
+      "description": "Map of Gujarat, India, showcasing various handicrafts from different regions. The map highlights the geographical distribution of traditional crafts like carpets, pottery, and textiles across the state.",
+      "tags": [
+        "Gujarat",
+        "handicrafts",
+        "India",
+        "map"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 5,
+      "figure_index": 1,
+      "filename": "page_0005_fig_01.png",
+      "confidence": 0.983,
+      "caption": "BOUNDARIES: GUJARAT INTERNATIONAL STATE/JUNIONTERITORY. DISTRICT. IMPORTANT HANDICRAFTS TALUKA DISTRICTHEADQUATERS CRAFTCENTRES Km40 20 88km 64Mles PALANPUR VAHESANA BHIMATNAGAR [SABARKANTIAT GANDHINAGAR OEOYRHY GODHRA NORANAGAR YA NADODARA BHAINAGAR UNAGAD",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0005_fig_01.webp",
+      "title": "Gujarat Important Handicrafts Map",
+      "description": "A map of Gujarat, India, showing the locations of important handicrafts centers. The map includes illustrations of the handicrafts themselves, such as pottery, textiles, and metalwork. The map also displays boundaries for International, State/Union Territory, District, Taluka, and District Headquarters.",
+      "tags": [
+        "Gujarat",
+        "Handicrafts",
+        "Map",
+        "India"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 22,
+      "figure_index": 1,
+      "filename": "page_0022_fig_01.png",
+      "confidence": 0.976,
+      "caption": "S0N15: 36 */ 0 41/ 0.50 #/eNAGAL ANO RAJASTHAN 032#/TRIPUAA 9490/\u3002 MAHARASHTRA UTTAk POSITION OF GUJARAT STATE IN 1NDIA, CENSUS-1981 ANDHRA PRADESH JAMMU&KASHMIR AREA KERALA MIZORAMQ64\u00b0% MEGHALAYA O.68% HARYANA 6.760/ 89 1340/% PUNJAB ASSAM KARNATAKA HMACHAL PRADESH- BIHAA TAMIL NADU 5.980/o 4 74010 5.8300 0/062 5 O.r60/oGOA,DAMANDIU 10.20% BIHAR O.I9o/MEGHALAYA \u3002 UTTAR PRADESH 16 18 % MAHARASHTRA BENGAL WESY ANDHRA PRADESH POPULATION PRADESH HARYANA TRIPURAO3O% HMACHALPRAOESHO62% DELHI PUNJAB ASSAM RARNATAKA A RAJASTHAN KERALA ORISSA 060/ fe 5.00 5.42",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0022_fig_01.webp",
+      "title": "Position of Gujarat State in India, Census 1981",
+      "description": "Two pie charts showing the relative area and population for each of the Indian states, with Gujarat being highlighted.",
+      "tags": [
+        "Gujarat",
+        "population",
+        "area",
+        "census"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 39,
+      "figure_index": 1,
+      "filename": "page_0039_fig_01.png",
+      "confidence": 0.968,
+      "caption": "0/a 12% GUJARAT. 196, 024 S\u03b1.Kms JAMNAGAR AG.3 KACHCHH KANTHA OF POPULATION AND AREA 2/s 69 *5 SMVNAGAN AREA JCAAGADH 5. 4:/ f VALS.40 .MAELI GUJARAT PASH MHALS BHARUCH AHADAE xD 3.67 VACOT-ARA SABAR CENSUS-1981 SURAI DISTRICTS OF 4,60 4.44\u00b0 DISTRISUTION 7 51 %/o 85% VADODARA ofett  PERCENTAGE MAHESANA GUJaRat:34, 085, 799 PersonS THE DANGS /0190 POPULATION MAMALS PANCH GANOHINAGAROBS% SURENCRANAGAR KACHCHH RAJKOT AMRELI BANAS KANTHA BHAYNAGAR 14 0/e BHARUCH CVS1VA %60 JAMNAGAR SABAR KANTHA 51/ 4 4% 4 B9 % 5 21%/",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0039_fig_01.webp",
+      "title": "Percentage Distribution of Population and Area: Districts of Gujarat, Census 1981",
+      "description": "Two pie charts showing the percentage distribution of population and area of Gujarat districts based on the 1981 census.",
+      "tags": [
+        "Gujarat",
+        "Population Distribution",
+        "Area Distribution",
+        "Census 1981"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.94,
+      "caption": "Average population sizeofdis- 1,663,069 2,328,247 1,989,684 2,255,314 1,793,989 1,076.885 356,735 427,671 1,954,511 2,121,140 1,159,530 2,414,776 236,826 267,164 trict 8 No.of Districts 412 23 10 3 19 12 2 4 19 2 4 6 5 as % of na- population as % ofnational population 100.00 7.82 2.90 10.20 4.97 1.89 0.62 0.87 State 5.42 3.71 7.62 9.16 0.21 0.19 6 State area tionalarea 100.00 8.37 2.39 5.29 5.96 1.34 1.69 6.76 5.83 1.18 13.49 9.36 0.68 0.68 5 STATEMENT 11.2 area and population 19,896,843** Population 685,184,692 53,549,673 69,914,734 34,085,799 12,922,618 4,280,818 5,987,389 37,135,714 25,453,680 52,178,844 62,784,171 1,420,953 1,335,819 3,287,263 275,068 78,438 173,877 196,024 44,212 55,673 222,236 191,791 38,863 443,446 307,690 22,327 22,429 Area in Kma 3 Name of State or Union Territory 2 Himachal Pradesh Jammu&Kashmir Andhra Pradesh Madhya Pradesh Maharashtra India *(@) Assam** Karnataka Manipur Meghalaya Gujarat Haryana STATE Bihar Kerala CN 4 6 7 8 9 2 3",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Area and Population of All States and Union Territories in India",
+      "description": "This table shows the area, population, and percentage of national area and population for each state and union territory in India. It also includes the number of districts and the average population size of each district.",
+      "tags": [
+        "India",
+        "Population",
+        "Area",
+        "States"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.939,
+      "caption": "1 79,096 3,025,505 1,979,679 3,411,290 70,204 451,610 103,676 40,249 164,586 151,118 where 110,704 2,028,482 1,399,076 1,317,764 684,353 94,371 6,220,406 362,243 China Pakistan and( 7 3 2 4 3 6 9 2 9 3 4 0.11 3.85 2.45 5.00 0.05 7.06 0.30 16.18 7.97 0.03 60'0 0.07 0.02 0.91 0.16 0.01 0.07 0.09 0.50 4.74 1.53 10.41 0.22 3.96 0.32 8.96 2.70 0.25 2.55 N 0.01 0.05 0.12 Z 0.64 0.02 5 774,930 26,370,271 16,788,915 34,261,862 316,385 48,408,077 2,053,058 110,862,013 54,580,647 188,741 631,839 451,610 103,676 6,220,406 1,086,730 40,249 493,757 604,471 16,579 155,707 50,362 342,239 7,096 130,058 10,486 294,411 88,752 8,249 83,743 114 491 1,483 3,814 32 21,081 492 M Projectedfiguresfor 1981. betaken. Andanun&Nicb.rIslnds 1104 Haveli 1 Diu ArunchalPridesh 1 wseN 8 epa Union Territories Goa. Damn & 1 Uttar Pradesh West Bengal Lakshadweep there. Tamil Nadu Chandigarh Pondicherry pu\"N Raj sthan Mizoram Punjab Sikkim Tripura Delhi C 6 8 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Indian Census Data",
+      "description": "A table showing population data for Indian states and union territories from a census. Includes figures, area, and other statistics.",
+      "tags": [
+        "census",
+        "population",
+        "India",
+        "statistics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 62,
+      "figure_index": 1,
+      "filename": "page_0062_fig_01.png",
+      "confidence": 0.512,
+      "caption": "Distribution of talukas by populatior size ranges Name ofDistrict/Taluka 100,000 to200,000 199,999 andabove 1 2 3 VALSADDISTRICT 3 5 1 Valsad 278,033 2 Pardi 205,538 3 Umergaon 143,727 4 Gandevi 190,049 5 Navsari 359,797 6 Chikhli 214,128 7 Bansada 145,791 Dharanpur 237,073",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0062_fig_01.webp",
+      "title": "Distribution of Talukas by Population Size Ranges in Valsad District",
+      "description": "A table showing the distribution of talukas by population size ranges within the Valsad District.",
+      "tags": [
+        "population",
+        "talukas",
+        "Valsad District",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 68,
+      "figure_index": 1,
+      "filename": "page_0068_fig_01.png",
+      "confidence": 0.967,
+      "caption": "69 05F 51 GOA NVAYO IGOADAND 201 - 600 PERSOWNS PER Km DENSITY OF POPULATION1981 DISTRICT. GUJARAT INTERNATIONAL BOUNDARIES: 74 #9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0068_fig_01.webp",
+      "title": "Gujarat Density of Population, 1981",
+      "description": "Choropleth map of Gujarat, India, showing population density by region in 1981.",
+      "tags": [
+        "Gujarat",
+        "Population Density",
+        "1981",
+        "Choropleth Map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 77,
+      "figure_index": 1,
+      "filename": "page_0077_fig_01.png",
+      "confidence": 0.933,
+      "caption": "Efluert Treatment Plant, CSCL at Nandesari (VadodaraDistrict)",
+      "caption_source": "layout",
+      "web_filename": "page_0077_fig_01.webp",
+      "title": "Effluent Treatment Plant",
+      "description": "A photograph of an Effluent Treatment Plant facility.",
+      "tags": [
+        "industrial",
+        "water treatment",
+        "infrastructure",
+        "environment"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 78,
+      "figure_index": 1,
+      "filename": "page_0078_fig_01.png",
+      "confidence": 0.9,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0078_fig_01.webp",
+      "title": "Indian Factory",
+      "description": "Monochrome photograph of an Indian industrial factory.",
+      "tags": [
+        "factory",
+        "industrial",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 81,
+      "figure_index": 1,
+      "filename": "page_0081_fig_01.png",
+      "confidence": 0.867,
+      "caption": "2Panoramic view of Gujarat State Fertiliser (Vadodara District)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0081_fig_01.webp",
+      "title": "Panoramic view of Gujarat State Fertiliser (Vadodara District)",
+      "description": "Panoramic view of Gujarat State Fertiliser (Vadodara District) shows an aerial photograph of the factory and surrounding area.",
+      "tags": [
+        "factory",
+        "Gujarat",
+        "fertiliser",
+        "Vadodara"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 85,
+      "figure_index": 1,
+      "filename": "page_0085_fig_01.png",
+      "confidence": 0.898,
+      "caption": "Thermal Power Station Vanakbori (Kheda L",
+      "caption_source": "layout",
+      "web_filename": "page_0085_fig_01.webp",
+      "title": "Indian Industrial Complex",
+      "description": "An industrial complex in India, showing chimneys and industrial buildings.",
+      "tags": [
+        "India",
+        "Industry",
+        "Pollution",
+        "Industrial"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 86,
+      "figure_index": 1,
+      "filename": "page_0086_fig_01.png",
+      "confidence": 0.914,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0086_fig_01.webp",
+      "title": "Modern Indian Architecture",
+      "description": "Photograph of a modern building in India, showcasing the architectural style.",
+      "tags": [
+        "architecture",
+        "modern",
+        "building",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 101,
+      "figure_index": 1,
+      "filename": "page_0101_fig_01.png",
+      "confidence": 0.557,
+      "caption": "340 GUJARAT 320 GrOWTH OF pOPuLATION 1901 - 1981 300 280 260 240 220 200 180 AKHS 160 140 S3 R 120 GU 100 80 60 40 20 1061 1161 1921 19311941 951 1961 1971 1981 CYEARS)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0101_fig_01.webp",
+      "title": "Gujarat Population Growth 1901-1981",
+      "description": "A bar chart illustrating the population growth of Gujarat from 1901 to 1981, with data points every ten years.",
+      "tags": [
+        "population",
+        "Gujarat",
+        "growth",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 105,
+      "figure_index": 1,
+      "filename": "page_0105_fig_01.png",
+      "confidence": 0.714,
+      "caption": "// 1981 - 27.67 -25.35 28.88 -22.32 33.73 i- 27.14 26.80 -23.58 --31.81 26.49 21.81 144.08 33.17 1-22.99 25.58 29.19 -16.84 - 39.53 + 24.17 --20.68 1 !. .  29.39 :-34.15 34.39 27.51 25.54 27.09 33.00 22.02 7.03 29.29 3.14 46.39 2. 2396 25.86 29.64 -- 24.40 36.01 -25.57 31.60 1971 100 2 36. \u2193, . 26.88 I 34.29 29.94 3097 26.40 24.01 26.13 22.70 28.72 34.29 -21.63 -- 14.51 32.55 \u00b722.64 29.85 26.02 24.31 -25.72 21.38 -- 51.36 1961 9 1951 18.69 1- 19.13 16.27 17.99 15.88 14.78 13.66 11.76 26.90 19.39 19.08 24.39 28.66 20.66 19.55 -15.92 10.40 -. 18.66 :-18.66 --17.51 Districtwise growth rate since 1901  19.25 21.71 - 17.83 12.32 21.68  20.57 26.24 2.42 - 14.96 + 17. 15 -1- 13.38 \u219026.16 138.70 18.97 15.06 1941 19.02 19.41 20.64 -20.64 20.13 STATEMENT II.34 Ratc of Growth  12.92 18.31 15.73 9.92 ! 14.13 14.40 18.13 -7.42 8.27 - 18.69 10.64 10.81 10.98 - 8.79 19.01 \u219316.38 13.33 9.94 +9.94 38.74 1931 6 1921 -- 3.79 +0.01 0.65 \u21932.12 1.85 0.47 +7.90 5.63 -\u00b7 5.36 +10.23 +8.22 +7.50 -6.80 -1.57 16.35 78'8i -- 1. 53 --0.33 +0.38 ~16.54 1911 7.79 2.12 17.92  12.39 7.83 7.57 - 10.68 :5.21 - 4.26 -13.32 0.37 +2.38 5.20 ~2.00 \u00f729.29 -- 18.05 14.60 +6.94 6.94 +57.78 4 1901 3 GUJARAT STATE Name of State! Surendranagar Banas Kantha Sabar Kantha Panch Mahals District Gandhinagar Mahesana Ahmadabad Bhavnagar Vadodara, The Dangs 2 Jamnagar peseung Rajkot Amreli Kachchh Kheda Bharuch Valsad",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0105_fig_01.webp",
+      "title": "Districtwise Growth Rate in Gujarat, 1901-1981",
+      "description": "Table showing districtwise growth rate in Gujarat, India, for the years 1901-1981. The table includes data for various districts such as Jamnagar, Rajkot, Surendranagar, Bhavnagar, and others.",
+      "tags": [
+        "Gujarat",
+        "Growth Rate",
+        "Districtwise Data",
+        "Historical Data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 115,
+      "figure_index": 1,
+      "filename": "page_0115_fig_01.png",
+      "confidence": 0.71,
+      "caption": "Literacy 49.31 57.14 60.75 54.63 50.45 30.94 48.75 62.95 58.39 58.17 \u300d1 Ratio 912 924 976 923 880 961 986 934 942 880 Sex 10 Density perKm 1,058 13 13 1 138 848 937 1,084 634 9 Males Females 12,773 8,561 8,778 7,893 7,693 7,943 8,013 7,678 7,262 6,719 Population 14,007 9,266 8,994 8,556 8,744 8,269 8,123 8,218 7,712 7,631 Ten Largest Villages in the State \u2014\u2014\u2192\u2014\u2014 Persons 25.3126,780 17,827 16,4491 16,437 16,212 16,136 15,896 14,974 22.62 14,350 6 II1.1 Village 32.98 93.75 21.27 21.32 21.54 19.02 16.97 13.81 Area inKm STATEMENT of Panch Mahals Junagadh District Kheda Kheda Rajkot Kheda Kheda Kheda Kheda Kheda 4 Taluka Nadiad Anand Upleta Anand Borsad Malia Jhalod Anand Nadiad Anand Name of Village Bhayavadar Samarkha. 2 Chaklasi Chorwad Karamsad Mahudha Anklao Jhalod Sarsa. o.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0115_fig_01.webp",
+      "title": "Ten Largest Villages in the State",
+      "description": "A table showing the ten largest villages in the state, with data on population, area, density, sex ratio, and literacy.",
+      "tags": [
+        "villages",
+        "population",
+        "literacy",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 117,
+      "figure_index": 1,
+      "filename": "page_0117_fig_01.png",
+      "confidence": 0.717,
+      "caption": "Vilages Occupied dentiai res1- houses 3 200010 12 \u5fc6 Districtwise distribution of villages by size class of rural orcupied residential 10001o 1999 303 houses 5 3 4 9 \u2192 \u4e8c 3 5001o 666 10 residential 1,2f.3 4 \u5bfc 3 19 4 3 40010 499 9 S18 4 7 3 4 30 2 2 9 99 ofoccupied 3000 399 8 1,473 \u5b55 4 90 00 SIATEMENT IHI.2 \u4e8c y 200fo 299 2,894 120 173 Size class 112 891 123 176 9 241 171 216 5 bouses 100to 5.252 661 237 292 213 300 362 212 474 374 276 170 Talukas Villages* Less than 100 6,089 222 205 307 438 459 3 n 13 No.of Total + 18418,114 693 58 866 595 1,071 887 1,368 1,359 1,089 5 653 Tota' No.of 3 100 3 9 2 0 5 9 \u4e00 GUJARATSTATE State/District Surendranagar Banas Kantha Sabar Kantha Gandhinagar 2 Bhavnagar Mahesana Ahmadabad Jamnagar Rajkoi. Amreli. Junagadh Kachchh No.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0117_fig_01.webp",
+      "title": "Districtwise distribution of villages by size class of rural occupied residential houses in Gujarat",
+      "description": "This table shows the district-wise distribution of villages in Gujarat, classified by the size of rural occupied residential houses. The data includes the number of villages with different ranges of house sizes, from less than 100 to over 2000, as well as the number of villages without occupied residential houses.",
+      "tags": [
+        "villages",
+        "size class",
+        "rural houses",
+        "Gujarat"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 118,
+      "figure_index": 1,
+      "filename": "page_0118_fig_01.png",
+      "confidence": 0.603,
+      "caption": "2 *Excluding uninhabitedvillagesand those givenUrban status orforrmingparts ofUrban agglomeration. 72 2 10 249294860 STATEMENTII1.2-Contd. 8 122 2 8 7 2 130 2 181 3 12 4 116 17 266 $96 1,895 1,651 1,123 1,190 821 311 PanchMahals The Dangs Vadodara Bharuch Kheda Valsad. Surat 3 4 5 6 7",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0118_fig_01.webp",
+      "title": "Statement III.2 - Villages and Urban Status",
+      "description": "This table presents data on villages and urban status for various regions, excluding uninhabited villages and urban agglomerations.",
+      "tags": [
+        "villages",
+        "urban status",
+        "statistical data",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 133,
+      "figure_index": 1,
+      "filename": "page_0133_fig_01.png",
+      "confidence": 0.723,
+      "caption": "105 1901 161 \uff0118.28 41.96 99: \u201422.20 -2.29 18'S -- 7.09 wrserm 1911 1921 18.03 '- -0.13 - 16.15 4.94 10.52 :8.67 8 V 1921-- 1931 7.20 51.87 45.36 08 11.21 --30.61 14.86 Growth rate of population in towns by size class, 19011981 1931 142.56 3.53 -31.06 14.81 11.47 4.31 38.42 1941 6 \uff0c 56.93 3.89 44.10 1941 LS's 59.78 0.61 35.83 1951 STATEMENTIII\u00b75 5 (inpercentage) \u2014  - r 41.20 --127.26 26.35 24.21 -46.57 -71.21 20.07 -1561 1961 4 49.88 109.16 3.25 46.94 17.23 \uff1a41.92 41.00 1961-. 1971 -61.94- 57.25 53.51 34.21 15.47 -16.45 1971 1861 41.42 2 Class All Clusses = >",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0133_fig_01.webp",
+      "title": "Growth Rate of Population in Towns by Size Class (1901-1981)",
+      "description": "This table presents the growth rate of population in Indian towns, categorized by size class, from 1901 to 1981.",
+      "tags": [
+        "population",
+        "growth rate",
+        "towns",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 162,
+      "figure_index": 1,
+      "filename": "page_0162_fig_01.png",
+      "confidence": 0.961,
+      "caption": "GUJARAT OE PERCENTAGE FEMALE  Age- structure, CENSUS-1981 A.-N.-S. + \"6S- 6 6 2 \u3002 I 02 AND MALE PERCENTAGE 02 SEX OE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0162_fig_01.webp",
+      "title": "Sex and Age Structure in Gujarat, 1981",
+      "description": "A bar chart showing the sex and age structure of the population in Gujarat, India, from the 1981 census. The chart displays the percentage of males and females in different age groups.",
+      "tags": [
+        "demographics",
+        "Gujarat",
+        "age structure",
+        "census data"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 166,
+      "figure_index": 1,
+      "filename": "page_0166_fig_01.png",
+      "confidence": 0.641,
+      "caption": "1 \u5c71 .00 0.02 0.02 0.01 Z Z Z Z * * Z 0.40 Unspecified Status M 2 0.01 0.01 0.02 0.01 0.01 0.01 0.01 0.03 0.58 Z Z Z 11 0.36 0.05 0.81 0:87 0.79 0.70 0.64 0.48 0.47 0.32 0.26 1.08 Divorced or distribution of population by quinquennial Separated M 100 0.26 0.01 0.44 0.62 0.64 0.61 0.53 0.50 0.45 0.41 0.29 0.49 7.03 0.02 0.37 0.94 2.14 4.38 8.74 13.58 26.42 26.92 62.04 10.66 1981 Widowed \u2014\u2014\u2014\u2014\u2014\u2014 \u5c71 6 Status 2.01 0.24 0.59 2.63 88 6.53 8.47 19.14 3.69 status, M 0.01 1.00 1.54 IV\u00b75 Marital 8 44.97 6.13 83.02 95.13 95.93 90.08 85.60 72.79 72.51 37.42 94.25 41.43 STATEMENT  age-group and marital \u5c71 Marricd 41.80 1.97 47.07 82.85 93.26 94.94 94.58 93.75 91.15 89.53 78.89 52.57 M 6 Never married 47.63 93.78 15.78 3.05 1.14 0.67 0.54 0.34 0.32 0.25 0.28 46.43 \u5c71 Sexwise percentage 5 55.92 98.00 52.23 15.93 5.09 2.90 2.26 1.87 1.86 1.58 1.65 42.67 M + 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00100.00 100.00100.00 \u2014\u2014\u2014\u2014\u2014\u2014\u2014 100.00 100.00 100.00 Population A.N.S.= Age not stated. 100.00 M 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 100.00 2 Age-group AllAges 6i -0 0-24 5-29 0-34 5-39 0-44 549 S-0 59 .N.S. 0+",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0166_fig_01.webp",
+      "title": "Sexwise Percentage Distribution of Population by Quinquennial Age-group and Marital Status, 1981",
+      "description": "This table presents the sexwise percentage distribution of the population, categorized by age group and marital status, as recorded in 1981.",
+      "tags": [
+        "population distribution",
+        "marital status",
+        "age groups",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 172,
+      "figure_index": 1,
+      "filename": "page_0172_fig_01.png",
+      "confidence": 0.962,
+      "caption": "68\u00b0 69\u00b0 7 72\u00b0 74 BUNDARIES: GUJARAT INTERNATIONAL STATE /URION TERRITORY DISTRICT. LITERACY 1981 Kn40 40 80Km 08-0 PANCHMAHALS GULp VADODARA PERCENTAGE OF LITERATES BHARU TO THE TOTAL POPULATION AVNAGA 50.47 0 EXCLUDING AGE 0-4 UNAGAD 47.46\u00b0 60-01AND ABOVE 55-01 60\u00b700 45\u00b70155\u00b70051aleaweroge 49\u00b790 GOADAHANDIU} 35\u00b701 45\u00b700 DAMAN IGOA\uff0cAN &DIU 35-00 AND BELOW DADRA AND 67Eost ot Grech 58 69 7 72 74 ado Gosemtot IntioCopyrigt,9 Edtros tht aproprlote bese lint.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0172_fig_01.webp",
+      "title": "Gujarat Literacy Map, 1981",
+      "description": "A choropleth map of Gujarat, India showing the literacy rates of different districts in 1981. Different shading patterns represent different literacy rate ranges.",
+      "tags": [
+        "literacy",
+        "Gujarat",
+        "map",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 178,
+      "figure_index": 1,
+      "filename": "page_0178_fig_01.png",
+      "confidence": 0.891,
+      "caption": "150 +6.36 +6.34: +5.46 t'S+ +7.84 +7.69 +5.72 +9.45 +7.12 \u21937.88 +12.02 11 : 4.66 +4.41 +3.67 +5.32 +4.08 +5.79 +5.80 -4.65 46.89 +.6.21 80\u00b09\u00f7 +10.75 Urban M 10  Change in Literacy percentages during 1971-81 5.41 +4.97 +4.95 5.46 +4.58 +6.61 +5.26 +8.18 +6.71 I5:9+ +6.88 +11.34 P 9 --6.87 +8.91 +11.43 +6.24 +6.86 +9.03 +11.41 +4.67 +.4.18 \u2018-7.64 7.12 8 48.93 +10.53 +11.36 +9.20 18.75 +8.71 +13.75 +7.13 +10.61 +9.66 +8.53 +7.61 Rural M 7 districts during 1971\u201481 V\u00b73 +7.87 +9.69 +11.40 +7.79 \u00b17.76 +8.76 +12.50 -+5.91 +\u00b77.46 \u00b7-8.59 +7.84 \u00b7+7.32 *STATEMENT P +7.73 +8.20 +10.20 +6.49 +6.76 +8.86 +10.55 +5.10 +4.42 +7.90 \u21927.65 i-10.00 5 +8.33 +8.82 +8.94 +8.59 +7.50 +8.22 11.60 6.74 +10.01 +-9.54 '+8.26 +9.37 Total M + Change in +7.91 +8.48 +9.55 +7.61 +7.06 +8.43 +10.99 +5.98 +7.28 +8.66 +9.68 P 3 State/District GUJARATSTATE. Surendranagar Banas Kantha Sabar Kantha Gandhinagar Jamnagar. 2 Bhavnagar Junagadh Kachchh. Mahesana Rajkot Amreli \u54c1 1 2 3 4 6 7 8 9 1",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0178_fig_01.webp",
+      "title": "Change in Literacy Percentages in Gujarat, 1971-1981",
+      "description": "A table showing changes in literacy percentages for rural and urban areas of districts in Gujarat during 1971-1981, broken down by gender.",
+      "tags": [
+        "literacy",
+        "Gujarat",
+        "1970s",
+        "gender"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 190,
+      "figure_index": 1,
+      "filename": "page_0190_fig_01.png",
+      "confidence": 0.512,
+      "caption": "StatementVI.1--PARTB--Contd. 02 1 24 Manipuri/Meithei 2 25 Munda. 26 Mundari 3 27 Persian. 41 28 Santhali 3 29 Tai 31 30 Tibetan 172 31 Tulu 6 32 OtherLanguages 2 Outof 4 38",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0190_fig_01.webp",
+      "title": "Statement VI.1-PART B Languages Table",
+      "description": "Table listing languages with associated numbers.",
+      "tags": [
+        "languages",
+        "table",
+        "indian languages"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 191,
+      "figure_index": 1,
+      "filename": "page_0191_fig_01.png",
+      "confidence": 0.968,
+      "caption": "GULF RADRA Wo",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0191_fig_01.webp",
+      "title": "Map of Gujarat with Tourist Sites",
+      "description": "A map of Gujarat, India, from 1981, displaying district boundaries and locations of tourist sites.",
+      "tags": [
+        "Gujarat",
+        "tourism",
+        "district boundaries",
+        "India"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 192,
+      "figure_index": 1,
+      "filename": "page_0192_fig_01.png",
+      "confidence": 0.981,
+      "caption": "2S IMPORTANTPILGRIMAGE/TOURISTCENTRES GuJaraT OAMAAMA GULE DADRA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0192_fig_01.webp",
+      "title": "Gujarat Important Pilgrimage/Tourist Centres Map",
+      "description": "A map illustrating important pilgrimage and tourist centers in Gujarat, India, with marked locations and a key for state capitals and district headquarters.",
+      "tags": [
+        "Gujarat",
+        "Pilgrimage",
+        "Tourist Centres",
+        "Map"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 194,
+      "figure_index": 1,
+      "filename": "page_0194_fig_01.png",
+      "confidence": 0.917,
+      "caption": "5 Somnath Temple, Patan-Veraval Junagadh District)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0194_fig_01.webp",
+      "title": "Somnath Temple, Patan-Veraval",
+      "description": "An old photograph of the Somnath Temple in Patan-Veraval, Junagadh District, showing the temple complex and surrounding area.",
+      "tags": [
+        "Somnath Temple",
+        "Indian Architecture",
+        "Historical Site",
+        "Gujarat"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 199,
+      "figure_index": 1,
+      "filename": "page_0199_fig_01.png",
+      "confidence": 0.912,
+      "caption": "10 Distribution of Major Religion 1981(Chart)",
+      "caption_source": "layout",
+      "web_filename": "page_0199_fig_01.webp",
+      "title": "Distribution of Major Religions, Census-1981",
+      "description": "A bar chart showing the distribution of major religions in India and Gujarat, according to the 1981 census. Symbols representing each religion are included to the right of the barchart.",
+      "tags": [
+        "religion",
+        "census",
+        "India",
+        "Gujarat"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 233,
+      "figure_index": 1,
+      "filename": "page_0233_fig_01.png",
+      "confidence": 0.945,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0233_fig_01.webp",
+      "title": "Port View",
+      "description": "Overhead photograph of a port with a ship docked.",
+      "tags": [
+        "port",
+        "shipping",
+        "infrastructure",
+        "trade"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 239,
+      "figure_index": 1,
+      "filename": "page_0239_fig_01.png",
+      "confidence": 0.93,
+      "caption": "PERCENTAGE DISTRIBUTION OF MAIN WORKERS, GUJARAT CENSUS-1981 40 MAIN WORKERS 1981 30 NON-WORKERS 32.23% 62.73 0% PERCENTAGE MARGINAL WORKERS 20 5.04% Distribution 10 CULTIVATORS LABOURERS Livestock, fishing, hunting etc. QUARRYING HOUSEHOLDINDUSTRY MANUFACTURINGOTHER INDUSTRY CONSTRUCTION COMMERCE TrAnSPORt, SrORAce And COMMUNICATIONS OTHER SERViCES HOUSEHOLD N AND AGRICULTURAL ONINING TRADE NYHI",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0239_fig_01.webp",
+      "title": "Percentage Distribution of Main Workers, Gujarat, Census-1981",
+      "description": "This graphic depicts the percentage distribution of main workers in Gujarat according to the 1981 census. It features a combination of a bar chart showing the distribution of workers across different sectors, and a pie chart illustrating the proportion of main workers, marginal workers, and non-workers.",
+      "tags": [
+        "census",
+        "Gujarat",
+        "employment",
+        "India"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 247,
+      "figure_index": 1,
+      "filename": "page_0247_fig_01.png",
+      "confidence": 0.673,
+      "caption": "214 13 8\u00b781 9\u00b749 10\u00b72 7\u00b783 69.L 6\u00b761 7.68 $9\u00b76 5\u00b705 L9\u00b79 90.8 22\u00b736 15\u00b715 XI IIA 3\u00b783 5\u00b774 4\u00b790 2 3\u00b718 4\u00b753 2\u00b729 09. 7\u00b712 2\u00b710 2\u00b752 4\u00b701 3\u00b704 6\u00b776 IIA 7\u00b765 8\u00b777 10\u00b702 6\u00b752 7.81 5\u00b765 8\u00b742 7\u00b759 5\u00b754 6\u00b717 10.8 5\u00b776 11 14\u00b786 Percentage to Total Main Workers and the State, 1981 IA 1\u00b752 1\u00b777 1\u00b752 1\u00b731 \uff0c1\u00b704 1\u00b701 1\u00b717 2\u00b761 680 1\u00b707 1\u00b713 3\u00b746 10 2\u00b726 V(a)v(b) 12\u00b793 12\u00b732 14\u00b726 11\u00b737 11\u00b741 5\u00b741 $0-8 61\u00b79 4\u00b736 4\u00b714 8\u00b756 11\u00b740 31\u00b730 9 2\u00b744 2\u00b757 2\u00b737 4\u00b738 3\u00b733 3\u00b701 2\u00b756 3\u00b714 2\u00b750 2\u00b737 2\u00b752 2\u00b715 2\u00b756 IX.5 8 IV STATEMENT 0\u00b734 9.0 0\u00b720 9S\u00b70. 0\u00b710 0--46 IL-0 0\u00b737 0\u00b707 0\u00b752 0\u00b738 0\u00b778 0\u00b717 7 III 2.37 3.29 2\u00b756 3\u00b760 2\u00b748 3\u00b732 3\u00b754 6\u00b720 2\u00b776 2\u00b743 3\u00b725 2\u00b727 1\u00b765 6 22\u00b765 13\u00b723 15\u00b749 25 \u00b776 24\u00b721 23\u00b714 20\u00b771 22\u00b797 18\u00b757 21\u00b779 25\u00b769 25\u00b781 13 \u00b774 37\u00b746 42\u00b746 38\u00b748 35\u00b749 37\u00b740 49\u00b710 43\u00b756 34\u00b716 58\u00b716 52\u00b732 38\u00b739 22\u00b797 11\u00b755 Total Main Workers 100\u00b700 100\u00b700 100\u00b700 100\u00b700 100\u00b700 100\u00b700 00-001 00-001 100\u00b700 100\u00b700 100\u00b700 100\u00b700 100\u00b700 3 Stare/District GUJARATSTATE Surendranagar Banas Kantha Sabar Kantha Jamnagar. Mahesana. Gandhinagar Ahmadabad Bhavnagar 2 Rajkot. Junagadh Kachchh Amreli 10 1 12 2 6 8 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0247_fig_01.webp",
+      "title": "Percentages of Main Workers by Industrial Category, Gujarat, 1981",
+      "description": "A table showing percentages of main workers to the total main workers by industrial categories in Gujarat districts and the state in 1981.",
+      "tags": [
+        "labor",
+        "Gujarat",
+        "industry",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 253,
+      "figure_index": 1,
+      "filename": "page_0253_fig_01.png",
+      "confidence": 0.857,
+      "caption": "220 -UoN Workers 63\u00b795 49\u00b785 62\u00b773 Total: 8 Percentageto Population Marginal Workers 4\u00b762 09\u00b76 5\u00b704 andNon-Workers and their percentages to their respective total population, 1981 Workers Main 31\u00b743 40\u00b755 32\u00b723 1,559,348 2,417,058 21,383,327 Workers 'Non- 5 112,675 465,343 1,718,430 STATEMENTIX.6 ;MarginalWorkers Marginal workers + 766,274 1,966,185 Workers 10,984,042 Main 3 underMainWorkers, 2,438,297 Population 4,848,586 34,085,799 Total 2 Type of Population GeneralPopulation. SchedulcdCastes ScheduledTribes",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0253_fig_01.webp",
+      "title": "Population Distribution of Scheduled Castes and Tribes in India, 1981",
+      "description": "Table showing the distribution of population of Scheduled Castes and Scheduled Tribes under Main Workers, Marginal Workers and Non-Workers in India, along with percentages to the total population, as of 1981.",
+      "tags": [
+        "population",
+        "scheduled castes",
+        "scheduled tribes",
+        "employment"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 255,
+      "figure_index": 1,
+      "filename": "page_0255_fig_01.png",
+      "confidence": 0.913,
+      "caption": "Percentage 100\u00b700 45\u00b794 40\u00b710 0\u00b783 13\u00b713 ST Workers Absolute 1,966,185 903,200 788,506 16,282 258,197 Broad category-wise distribution of main workers of General, Scheduled 6 Percentage 100\u00b700 15\u00b799 41\u00b721 5\u00b726 37\u00b754 SC Workers 5 tage to Total Main Workers, 1981 Absolute 766,274 122,518 315,761 40,316 287,679 4 STATEMENT IX.7 Percentage 00.001 37\u00b746 22\u00b765 37\u00b745 Genera!Workers 2 Absolute 10,984,042 4,114,744 2,488,300 267,280 4,113,718 2 Category of Workers OTALMAINWORKERS AgriculturalLabourers HouseholdIndustry Other Workers Cultivators",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0255_fig_01.webp",
+      "title": "Distribution of Main Workers by Category, 1981",
+      "description": "A table showing the distribution of main workers in India by general category, scheduled castes, and scheduled tribes, with absolute numbers and percentages, for the year 1981.",
+      "tags": [
+        "labor",
+        "india",
+        "demographics",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 276,
+      "figure_index": 1,
+      "filename": "page_0276_fig_01.png",
+      "confidence": 0.631,
+      "caption": "8Uria Plant of IFFCO,Kalol (Mahesana District)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0276_fig_01.webp",
+      "title": "Uria Plant of IFFCO, Kalol (Mahesana District)",
+      "description": "Photograph of the Uria Plant of IFFCO in Kalol, Mahesana District.",
+      "tags": [
+        "industry",
+        "manufacturing",
+        "IFFCO",
+        "Kalol"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 277,
+      "figure_index": 1,
+      "filename": "page_0277_fig_01.png",
+      "confidence": 0.918,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0277_fig_01.webp",
+      "title": "Industrial Complex",
+      "description": "A photograph of an industrial complex with various structures and pipes, possibly an oil refinery or chemical plant.",
+      "tags": [
+        "industrial",
+        "complex",
+        "oil refinery",
+        "chemical plant"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 278,
+      "figure_index": 1,
+      "filename": "page_0278_fig_01.png",
+      "confidence": 0.977,
+      "caption": "DADRA MDAMAN ANCIENT MONUMENTS GUJARAT IMPORTANT",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0278_fig_01.webp",
+      "title": "Gujarat Important Ancient Monuments Map",
+      "description": "A map of Gujarat, India, highlighting the locations of important ancient monuments. The map includes a detailed view of Ahmedabad City Taluka and labels for major cities and geographical features.",
+      "tags": [
+        "Gujarat",
+        "Ancient Monuments",
+        "Map",
+        "India"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 279,
+      "figure_index": 1,
+      "filename": "page_0279_fig_01.png",
+      "confidence": 0.949,
+      "caption": "RADAR KHANSF J0 109",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0279_fig_01.webp",
+      "title": "Map of Gujarat State, India",
+      "description": "A map showing the districts of Gujarat State in India with tourist attractions represented by small illustrations.",
+      "tags": [
+        "Gujarat",
+        "India",
+        "Map",
+        "Tourist Attractions"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 288,
+      "figure_index": 1,
+      "filename": "page_0288_fig_01.png",
+      "confidence": 0.773,
+      "caption": "100\u00b70 99\u00b737 93\u00b719 51\u00b74768\u00b745 24\u00b774 6\u00b718 F 10 Percentage to total Migrants 100\u00b700100\u00b700 SS-8611-66 83\u00b757 32\u00b710 14\u00b798 M 6 90\u00b713 63\u00b705 27\u00b708 86.8 P 8 47\u00b743 47\u00b713 44\u00b720 32\u00b747 11\u00b773 Percentage to total pupulation 2.93 7        20\u00b786 20\u00b756 17\u00b743 10\u00b774 69.9 3.13 M 6 33\u00b775 33\u00b745 30\u00b742 21\u00b728 9.14 3\u00b703 STATEMENT XI.3 5 d 7,842,963 7,793,172 7,308,185 5,368,221 1,939,964 484,987 4 3,661,075 3,607,973 3,059,606 1,884,551 1,175,055 5,48,367 Absolute M 3 11,504,038 11,401,145 10,367,791 7,252,772 3,115,019 1,033,354 P 2 ofEnumerationbut Elsewhere inIndia Within theState TOTALMIGRANTS outside theplace in Enumeration In otherDis- trictofState ofEnumera- Inother States Last Residence ofEnumeration Elsewhere Description District tion ofIndia 2 L '\u2161 A.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0288_fig_01.webp",
+      "title": "Migrants by Place of Last Residence, 1981",
+      "description": "Table showing the absolute number and percentage of migrants by place of last residence in India, based on the 1981 census.",
+      "tags": [
+        "migration",
+        "census",
+        "India",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 298,
+      "figure_index": 1,
+      "filename": "page_0298_fig_01.png",
+      "confidence": 0.937,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0298_fig_01.webp",
+      "title": "Dam View",
+      "description": "A view of a dam, showing the water flowing through the spillways. The surrounding landscape is visible.",
+      "tags": [
+        "dam",
+        "water",
+        "infrastructure",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 299,
+      "figure_index": 1,
+      "filename": "page_0299_fig_01.png",
+      "confidence": 0.904,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0299_fig_01.webp",
+      "title": "Bargi Dam Overview",
+      "description": "An overview of Bargi Dam in Madhya Pradesh, India, showcasing its structure and surrounding landscape.",
+      "tags": [
+        "Bargi Dam",
+        "Madhya Pradesh",
+        "Infrastructure",
+        "Water Resources"
+      ],
+      "category": "Photography"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:54:07"
+}

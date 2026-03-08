@@ -1,0 +1,814 @@
+{
+  "source_pdf": "pdfs/47080_1971_POR-1.pdf",
+  "total_figures": 47,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.789,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is the national emblem of the Republic of India and is used by the union government, and many state governments, in their official correspondence.",
+      "tags": [
+        "India",
+        "Emblem",
+        "Government Symbol"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 12,
+      "figure_index": 1,
+      "filename": "page_0012_fig_01.png",
+      "confidence": 0.961,
+      "caption": "Union Territory of INDL PONdiCHerry ADMINISTRATIVE DIVISIONS 1971 PONDICHERRY YANAM PRADESH VILLIA AHOUE KARAIKAL MAHE Boundarles :- State/Unlon Territory Commune U. T. Headqusrters \u4e2d KERALA Area Headquarters TAMIL NADU RERR Commune Hendquarters oc. KPRALA ARASIAN SEA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0012_fig_01.webp",
+      "title": "Pondicherry Administrative Divisions 1971",
+      "description": "A map of the Union Territory of Pondicherry and its administrative divisions in 1971, including Pondicherry, Yanam, Karaikal, and Mahe.",
+      "tags": [
+        "Pondicherry",
+        "Administrative Divisions",
+        "1971",
+        "Map"
+      ],
+      "category": "Dot Map"
+    },
+    {
+      "page": 31,
+      "figure_index": 1,
+      "filename": "page_0031_fig_01.png",
+      "confidence": 0.949,
+      "caption": "UNIONTERRITORIES 1.17% 7.94% 8.08% 2.73% WEST BENGAL 10.28% WASS 16.11% UTTARPRADESH ANDHRA PRADESH BIHAR 4.87% GUJARAT TRIPURA 0.28% HARAYANA 1.83% HIMACHA 7.52% TAMILNADU MADHYA PRADESH KERALA PRADESH 0.63% %68 JAMMU& MAHARASHTRA KASHMIR 0.84% RAJASTHAN MYSORE SIKKIM 4.70% 0.04% PUNJA ORISSA 7.60% 4.00% 5.34% 9.20% NAGALAND 0.09% MEGHALAYA MANIPUR 0.19% 0.20%",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0031_fig_01.webp",
+      "title": "Indian States and Union Territories Percentage Contribution",
+      "description": "A pie chart showing the percentage contribution of each Indian state and union territory. The slices are labeled with the state or territory name and its corresponding percentage.",
+      "tags": [
+        "India",
+        "States",
+        "Union Territories",
+        "Percentage Contribution"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 32,
+      "figure_index": 1,
+      "filename": "page_0032_fig_01.png",
+      "confidence": 0.927,
+      "caption": "2.99% 8.42% 2.67% 3.03% 8. %96\u00b0 WEST BENGAL PRADESH 5.29% TRIPURA 0.32% PRADESH IKXIM 3.96% TAMIL NADU ASSAM 5.96% 0.22% BIHAR GUIARAT 10.41% HARYANA 11.35% HIMACHA PRADESH JAMMU&KASHMIR 1.69 % 6.76% PUNAB .53% MAHARASHTRA 4.748 JKERALA 1.18% MYSORE 3.83% 0.50% 13.47% MEGHALATA 9.36% 0.68% MANHPUR",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0032_fig_01.webp",
+      "title": "Indian State Share Pie Chart",
+      "description": "Pie chart showing percentage share of various Indian states and Union territories.",
+      "tags": [
+        "India",
+        "states",
+        "pie chart",
+        "percentage share"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 35,
+      "figure_index": 1,
+      "filename": "page_0035_fig_01.png",
+      "confidence": 0.96,
+      "caption": "S     N  N AREA MAHE 1.87%- KARAIKAL POPULATION YANAM 1.76% MAHE4.90% ARAIKA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0035_fig_01.webp",
+      "title": "Distribution of Population and Area by Four Areas (Pondicherry, Karaikal, Mahe, Yanam)",
+      "description": "Two pie charts showing the distribution of population and area across four areas: Pondicherry, Karaikal, Mahe, and Yanam. The population chart shows Pondicherry having 72.13% of the population, while the area chart indicates Pondicherry covering 60.42% of the total area.",
+      "tags": [
+        "population distribution",
+        "area distribution",
+        "pie chart",
+        "indian regions"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 39,
+      "figure_index": 1,
+      "filename": "page_0039_fig_01.png",
+      "confidence": 0.969,
+      "caption": "Union Territory of MA<THERNINDIA PONDICHERRY ADEYA DENSITY OF POPULATION,1971 PRADESH PONDICHERRY feekcy YANAM ANDHRA PRADESH KARAIKAL Pondicherry Ares:1173 MAHE State /U.T. Boundary Commune Bouadary Density of Popuratlon, 1971. (Per Square Kirometre) Below 500 U.T. KERALA 666  005 58.3 TAMIL NADU \u544a 1000  \u2193499 1500 1999 KERALA Above 2000 Karaikal Ares: 621",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0039_fig_01.webp",
+      "title": "Pondicherry Population Density, 1971",
+      "description": "A choropleth map showing the population density of Pondicherry, India in 1971, broken down by commune.",
+      "tags": [
+        "population density",
+        "Pondicherry",
+        "1971",
+        "choropleth map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 43,
+      "figure_index": 1,
+      "filename": "page_0043_fig_01.png",
+      "confidence": 0.715,
+      "caption": "25 Below Less than 10-19% 20\u201449 % 5075% 76% + 10% 7 8 9 10 11 Mannadipet Tirunallar (505) (481) GENERA Villianur Nedungadu TRAR (591) (410) Bahour Kottucherry LIBRARY (550) (426) Nettapakkam Yanam (673) (415) Neravy (643) Doihi Tirumalairayan- pattinam (598)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0043_fig_01.webp",
+      "title": "Table of Location and Population Data in India",
+      "description": "A table showing location names and corresponding population numbers, categorized by percentage ranges (Less than 10%, 10-19%, 20-49%, 50-75%, and 76%+). The table is from the Registrar General of India.",
+      "tags": [
+        "population",
+        "location data",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 59,
+      "figure_index": 1,
+      "filename": "page_0059_fig_01.png",
+      "confidence": 0.953,
+      "caption": "30 GROWTH RATE OF 25- POPULATON 20 PERCENTAGE 15 10 INCREASE 9 +4.39 DECREASE 1061 1911 1921 1931 1941 1948 1961 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0059_fig_01.webp",
+      "title": "Population Growth Rate in India",
+      "description": "A line chart depicting the growth rate of the Indian population from 1901 to 1971, showing both periods of increase and a decrease.",
+      "tags": [
+        "population growth",
+        "India",
+        "line chart",
+        "historical data"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 61,
+      "figure_index": 1,
+      "filename": "page_0061_fig_01.png",
+      "confidence": 0.797,
+      "caption": "39  Neither the increase in the Union Territory nor its four arcas had shown  of population for the Union 1921 to1911 to1901 to  + 01- 1 + 001 1-1 91+ 18 8 . 1  1 +5\u00b795 80:0 - 66-1 69-9 + 15-9 + 64-91+ 80-61 01-61+ 11-94+ 99.0 + 10-8- 6:11+ 08.8 + 6.7 + 1:07+ 06-11+ 59-59+ 1911 9 1921 8 1931 01 1861 01 1461 018061 01 1961 01 1061 Percentage variation in population, 190i-71 1941 6 1948 3 TABLE II-14 1961 1971 3 an inicrease of more than 6 per cent. 1971 2 Union Territory/Area Pondicherry Area Karaikal Area ordinary. Yanam Area Mahe Area",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0061_fig_01.webp",
+      "title": "Percentage variation in population for the Union Territory and its four areas for the period 1901-71.",
+      "description": "This is a table showing the percentage variation in population in the Union Territory and its four areas for the period 1901-71",
+      "tags": [
+        "population",
+        "Union Territory",
+        "percentage variation",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 62,
+      "figure_index": 1,
+      "filename": "page_0062_fig_01.png",
+      "confidence": 0.884,
+      "caption": "the 56-9 + 895 - 87-9 + 60.11+ 99-8 + 11-91+ 69-11+ 20-56 For this table, the variation of population during 1948-61 in the four areas of Pondicherry -1061 1911 -1.80 +12\u00b719  0\u00b703 5\u00b725 4\u00b719 7.53 6\u00b791 95\u00b70+ The table given below  presents \u5341 \u5341 + 3\u00b793 1\u00b753 16\u00b70+ 3\u00b749 2\u00b781 --8\u00b701 ssp upo pun saan inof oy uoun uondod un uouna anuiad 1921-1911- 1921 8 \u5341 \u5341 5\u00b779 5\u00b759 + 2\u00b740 +14\u00b781 +16\u00b782 -+15\u00b721 +13\u00b737 1931 Union Territory has been assumed to be the same as for 1951-61. \u5341 \u5341 1931- 0 +18.69 + 9.77 + 6\u00b744 + 6\u00b728 +5\u00b751 +7.44 +13\u00b737 +12\u00b722 +12\u00b764 1941 +8\u00b780 Percentage variation  growth rates of the four areas as well as their neighbours. 1941- +16\u00b749\uff0c +27\u00b759 +22\u00b744 .+ 1001+ 99-59 + +16\u00b736 +29\u00b781 1951 5 +19\u00b708- +8\u00b782 +6\u00b752 1951- +29\u00b756 +29\u00b747 TABLE II-15 1961 States. Growth compared with neighbouring districts +19\u00b710- +18\u00b733 +18.73- +32\u00b760 +32\u00b785 1961- 1971 other -+71\u00b780 +76\u00b777 +70\u00b785 +124\u00b765 +219\u00b773 +200\u00b739 their neighbouring districts of 1901- 1971 2 East Godavari District Pondicherry Area South Arcot District Thanjavur District Kozhikode District Cannanore District Area/District Karaikal Area Yanam Area Note.\u2014 Mahe Area",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0062_fig_01.webp",
+      "title": "Population Growth in Four Indian Areas, 1901-1971",
+      "description": "Table showing percentage variation in population in Pondicherry, South Arcot, Karaikal, Thanjavur, Mahe, Kozhikode, Cannanore, Yanam and East Godavari areas and adjacent districts in India from 1901 to 1971.",
+      "tags": [
+        "population growth",
+        "historical data",
+        "Indian districts",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 71,
+      "figure_index": 1,
+      "filename": "page_0071_fig_01.png",
+      "confidence": 0.966,
+      "caption": "8,291 8,972 4.18% 4.53% 26,080 anam 13.15% Karaikal 45.71% 90,637 Pondicherry 10.78% Ozhu 21.65% 42,933",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0071_fig_01.webp",
+      "title": "Pondicherry Region Composition",
+      "description": "A pie chart showing the percentage composition of regions in Pondicherry, including Pondicherry, Karaikal, Mahe, Yanam, Ozhukarai, and Mudaliarpet.",
+      "tags": [
+        "pie chart",
+        "indian region",
+        "Pondicherry",
+        "regional data"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 83,
+      "figure_index": 1,
+      "filename": "page_0083_fig_01.png",
+      "confidence": 0.771,
+      "caption": "6,480 14,162 shown Popu- 7,682 lation 9 Mahe Area No. of villages is 8 2 3 SOZiS The distribution of rural population among villages of various : Popu- lation 4,148 12,588 15,134 15,974 18,657 7,461 11773,962 Karaikal Area villages No.of istribution of rural population among villages of different sizes 6 9 4 2 6 1 azis uoodod a paisnpo  sas Pondicherry Popu- lation 19,547 42,936 63,181 50,214 6,333 213 185,295 3,084 Area No.of villages 4 28 8 1 TABLE III-9 Union Territory Popu- lation 7,232 32,135 58,070 79,155 76,553 20,274 333273,419 Pondicherry No. of villages 2 8 7 3 Less than 200 1,0001,999 2,000\u20144,999 5,000\u20149,999 Size of village 200\u2014499 500-999 TOTAL elow:-",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0083_fig_01.webp",
+      "title": "Distribution of Rural Population Among Villages of Different Sizes in Pondicherry",
+      "description": "Table showing the distribution of rural population among villages of different sizes across Pondicherry Union Territory, Pondicherry Area, Karaikal Area, and Mahe Area.",
+      "tags": [
+        "population distribution",
+        "rural villages",
+        "Pondicherry",
+        "population size"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 101,
+      "figure_index": 1,
+      "filename": "page_0101_fig_01.png",
+      "confidence": 0.711,
+      "caption": "sdnoa-ae peoq u uogendod jo uoiodoid au 9,165,000 (18\u00b771) 9,334,028 (18\u00b780) 1,587,922 (99.61) 28,682,286 (14\u00b712) 2,718,341 (5\u00b762) 2,485,900 (11\u00b747) 60+ Population in the agc-group 28,243,500 (57\u00b765) 28,529,568 (57\u00b746) 4,807,100 (59\u00b752) 116,629,588 (57\u00b739) 23,301,781 (48\u00b716) 12,793,700 (59\u00b701) 15-59 saunoo ouos u sdnos-osn poouq <q uoindod fo uouodoid 11,579,500 (23\u00b764) 11,790.960 (23\u00b774) 1,681,881 (20\u00b782) 57,900,052 (28\u00b749) 22,361,425 (46\u00b722) 6,401,400 (29\u00b7 52) 0\u201414 TABLE IV-6 Year 1970 1968 1970 1970 1971 2 in some of the countries :--- Name of the country United Kingdom France\u00b7 Sweden U.S.A. Mexico Canada",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0101_fig_01.webp",
+      "title": "Population Proportion by Age Group in Some Countries",
+      "description": "This table shows the proportion of population in broad age groups in some countries during the late 1960s and early 1970s. The data is broken down into age categories of 0-14, 15-59, and 60+ for countries like the United Kingdom, France, Sweden, USA, Mexico, and Canada.",
+      "tags": [
+        "population",
+        "age groups",
+        "countries",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 102,
+      "figure_index": 1,
+      "filename": "page_0102_fig_01.png",
+      "confidence": 0.894,
+      "caption": "78 1,537,729 (12.25) 347,590 11,038,200 (10\u00b767) 5,386,821 (5\u00b797) 1,486,000 (4\u00b714) 1,578,033 (L0\u00b79) 28,514,000 (11\u00b780) 331,516 (4\u00b793) 32,692,765 (46 :s) (12\u00b73 5 7,394,061 (58.91) 1,559,340 (7S : Ss) 67,566,200 (65\u00b738) 44,717,335 (49\u00b753) 17,592,000 (49\u00b703) 13,296,320 (Ll:1s) 138,227,000 (57\u00b718) 3,398,793 (50\u00b753) 284,886,839 (51\u00b799) 3,619,917 (28.84) 901,660 (32-10) 24,751,300 (23\u00b795) 40,178,518 (44\u00b7 50) 16,805,000 (46\u00b783) 11,109,748 (42\u00b776) 74,710,000 (30\u00b791) 2,996,506 (44\u00b754) 230,253,987 (42\u00b702) TABLE IV-6 (Contd.)  Bangala Desh. 1970 6961 1970 8961 1960 1970 1960 1971 2 *Includes the population constituting NewZealand Philippines Australia Pakistan* U.S.S.R. U.A.R. Ghana Japan India",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0102_fig_01.webp",
+      "title": "Population Data Table",
+      "description": "A table showing population data for various countries at different time points.",
+      "tags": [
+        "population",
+        "table",
+        "data",
+        "countries"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 105,
+      "figure_index": 1,
+      "filename": "page_0105_fig_01.png",
+      "confidence": 0.915,
+      "caption": "DEPENDENCY RATIO",
+      "caption_source": "layout",
+      "web_filename": "page_0105_fig_01.webp",
+      "title": "Indian Age Group Distribution Pie Chart",
+      "description": "A pie chart depicting the age group distribution in India with segments for age groups 0-14, 15-59, and 60 & over. The chart also includes illustrative figures of people within the age ranges.",
+      "tags": [
+        "India",
+        "age distribution",
+        "pie chart",
+        "demographics"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 106,
+      "figure_index": 1,
+      "filename": "page_0106_fig_01.png",
+      "confidence": 0.919,
+      "caption": "S AGE-GROUP 70+ 69 -- 59 60 --64 55 -- 59 50 -- 54 45 -- 49 40 -- 44 6C--S --OE 25 - 29 20 -- 24 61 --51 10 -- 14 161 6--S *= MALES UNION TERRITORY OF PONDICHERRY AGE - PYRAMID S PERCENTAGE AGE-GROUP 1961 65 --69 60--64 55 -- 59 50 -- 54 45 -- 49 40 --44 35 -39 --OE 25 -- 29 -0Z 61 --51 10 -- 14 5 --9 0 -- 4",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0106_fig_01.webp",
+      "title": "Age Pyramid of Pondicherry, 1961 and 1971",
+      "description": "A back-to-back pyramid chart showing the age distribution of males and females in the Union Territory of Pondicherry for the years 1961 and 1971.",
+      "tags": [
+        "population",
+        "age distribution",
+        "gender",
+        "India"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 109,
+      "figure_index": 1,
+      "filename": "page_0109_fig_01.png",
+      "confidence": 0.906,
+      "caption": " and Sex ratio 1,006 974 1,059 1,019 Sex ratio 0 8 964 1,099 1,152 128,123 90,760 28,238 6,913 2,212 Females 14,392 9,922 3,306 922 242 Females +09 9 15-59 6 127,335 93,203 26,658 5,304 2,170 15,522 11,042 3,431 Males Males 8 5 1971 Sex ratio 8 1,025 1,015 'sdno8-a8n ppoiq Aq o1pu xas Females 92,066 66,652 19,039 4,634 TABLE IV-9 0-14 94,241 68,637 19,368 4,520 1,716 Males 2 Pondicherry Union Territory Union Territory/Area Union Territory/Area Pondicherry Area Pondicherry Area its four areas. Karaikal Area Karaikal Area Mahe Area YanamArea Mahe Area\u00b7 YanamArea",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0109_fig_01.webp",
+      "title": "Sex Ratio by Broad Age-Groups in Union Territory Areas, 1971",
+      "description": "This table presents the sex ratio (males per 1000 females) across different age groups (0-14, 15-59, 60+) in various Union Territory areas in India in 1971.",
+      "tags": [
+        "sex ratio",
+        "age groups",
+        "Union Territory",
+        "1971"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 115,
+      "figure_index": 1,
+      "filename": "page_0115_fig_01.png",
+      "confidence": 0.889,
+      "caption": "INDIA ANDHRA PRADESH ASSAM BIHAR GUJARAT HARYANA HIMACHAL PRADESH JAMMU AND KASHMIR KERALA MADHYA PRADESH MAHARASHTRA MANIPUR MEGHALAYA MYSORE NAGALAND ORISSA PUNJAB RAJASTHAN SIKKIM TAMIL NADU TRIPURA UTTAR PRADESH WEST BENGAL ADAMAN & NICOBAR ISLANDS ARUNACHAL PRADESH CHANDIGARH DADRA & NAGAR HAVELI DELH1 GOA,DAMAN &DIU L, M & A 1SLANDS PONDICHERRY 10 20 30 40 50 60 76",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0115_fig_01.webp",
+      "title": "Literacy Rate by State in India",
+      "description": "A bar chart displaying literacy rates across various states and territories in India, alongside a cartoon illustration of children.",
+      "tags": [
+        "literacy",
+        "india",
+        "education",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 124,
+      "figure_index": 1,
+      "filename": "page_0124_fig_01.png",
+      "confidence": 0.577,
+      "caption": "96 Females 10 65\u00b78346\u00b760 45\u00b785 47.62 63\u00b791 37\u00b743 70\u00b728 65\u00b792 68\u00b773 43\u00b79250\u00b756 Urban Males 9 Females Persons 56\u00b723  Percentage of literate and educated persons 56\u00b700 57\u00b788 66\u00b787 (b-0 dnois-sse supnpou) snain unqin puo panu u sainu (onu 8 25\u00b787 22\u00b711 27.79 t0-19 09.5L 34\u00b76238\u00b76051\u00b714 Rural Persons Males 48\u00b759 53\u00b739 35\u00b761 40\u00b752 67\u00b771 5 Females 32\u00b797 33\u00b705 62\u00b714 37\u00b743 + 57\u00b729 50\u00b756 Persons Males 56\u00b744 57\u00b732 73\u00b752 Total 3 46\u00b702 44\u00b790 45\u00b705 67\u00b739 43\u00b792 2 Union Territory/Area Pondicherry Union Pondicherry Area Karaikal Area Yanam Area Mahe Area Territory",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0124_fig_01.webp",
+      "title": "Literacy Rates in Rural and Urban Areas in India",
+      "description": "This table shows literacy rates in rural and urban areas of India, including age group 0-4. The table presents data on the percentage of literate and educated persons in various Union Territories/Areas, broken down by total, rural, and urban categories, with further breakdowns by persons, males, and females.",
+      "tags": [
+        "literacy rates",
+        "rural areas",
+        "urban areas",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 125,
+      "figure_index": 1,
+      "filename": "page_0125_fig_01.png",
+      "confidence": 0.811,
+      "caption": "RURAL URBAN LITE 51.1% %8'59 PONDICHERRY U.T. ILLITE 48.6% 59 PONDICHERRY AREA 68 KARAIKALAREA 75.6% 70.3% MAHEAREA MALE LITERATES 50.6% FEMALE LITERATES YANAMAREA ntlreYanam areais Urban",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0125_fig_01.webp",
+      "title": "Literacy rates in Pondicherry",
+      "description": "Donut charts showing the literacy rates for male, female, and total population in Pondicherry, India, broken down by rural and urban areas.",
+      "tags": [
+        "literacy",
+        "india",
+        "pondicherry",
+        "demographics"
+      ],
+      "category": "Donut Chart"
+    },
+    {
+      "page": 130,
+      "figure_index": 1,
+      "filename": "page_0130_fig_01.png",
+      "confidence": 0.831,
+      "caption": "100 The literate Rural  For purposes of comparison, the data have been combined and 63\u00b791 63\u00b791 37.43 37\u00b743 0 70\u00b728 70\u00b728 50\u00b756 50\u00b756 9 L8\u00b7990\u00b71909\u00b7SL1L\u00b7L9 43\u00b792 43\u00b792 population of this Union Territory are literate and educated persons. 18.99 0.19 09.9 8 areas. urban 6 TABLE V-5 (contd.) 67\u00b771 5 62\u00b714 62\u00b714 37.43 50\u00b75637\u00b743 4 Educational levels of the population 73\u00b752 73\u00b752 50\u00b756 3 67\u00b739 67\u00b739 43\u00b792 1. Yanam Commune 43\u00b792 2 1. Mahe Commune fied in 13 levels. nresentedfor Area MaheArea Yanam",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0130_fig_01.webp",
+      "title": "Literacy rates by Union Territory",
+      "description": "This table shows literacy rates across various levels in different areas of the Union Territory, based on census data.",
+      "tags": [
+        "literacy rates",
+        "census data",
+        "Union Territory",
+        "education levels"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 131,
+      "figure_index": 1,
+      "filename": "page_0131_fig_01.png",
+      "confidence": 0.699,
+      "caption": "Females 01 98,959 100 52,840 53\u00b740 17,930 18\u00b712 15,850 10.91 7,667 7.75 4,130 4\u00b717 Urban Females Persons Males 99,329 100 33,943 34\u00b717 19,660 19\u00b779 20,317 20\u00b745 13,830 13\u00b792 9,205 9\u00b727 9 198,288 100 86,783 43\u00b777 37,590 18\u00b796 36,167 18\u00b724 21,497 10\u00b784 13,335 6.72 8 Distribution of Population by educational levels 9137,783 135,636 100 100,548 74\u00b713 17,653 13\u00b702 13,257 9.77 3,222 2\u00b738 888 0\u00b765 Rural Males 001 67,318 48\u00b786 26,840 19\u00b748 23,206 16\u00b784 16,180 11\u00b774 3,691 2.68 6 Males Females Persons 471,707 237,112 234,595 273,419 100 101,261 153,388 167,866 61\u00b740 44,493 16\u00b727 36,463 13\u00b733 19,402 7\u00b710 4,579 1\u00b767 TABLE V-6 100 65\u00b738 35,583 15\u00b717 29,107 12\u00b741 10,889 4.64 5,018 2\u00b714 Total 100 42\u00b771 46,500 19\u00b761 43,523 18\u00b735 30,010 12\u00b766 12,896 5.44 3 Persons 100 254,649 53\u00b798 82,083 17\u00b740 72,630 15\u00b740 40,899 8\u00b767 17,914 3\u00b780 2 Educational Literate(without educational level) Higher Secondary Matriculationor Levels All levels Illiterate Primary Middle",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0131_fig_01.webp",
+      "title": "Distribution of Population by Educational Levels in India",
+      "description": "This table displays the distribution of the Indian population across various educational levels, broken down by total, rural, and urban areas, as well as by gender. The data is presented in absolute numbers and percentages.",
+      "tags": [
+        "education",
+        "population",
+        "india",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 132,
+      "figure_index": 1,
+      "filename": "page_0132_fig_01.png",
+      "confidence": 0.817,
+      "caption": "77 0\u00b702 3Z 522 0\u00b753 0\u00b703 297 0\u00b730 2,052 9 2.07 4 0\u00b702 300 0\u00b715 2.574 1\u00b730 8 8 10\u00b70 9 0-04 6 8 90\u00b70 7 0\u00b705 394 0\u00b729 TABLE V-6 (contd.) 8 0\u00b703 0\u00b703 454 L1\u00b70 0.01 3N 582 0\u00b725 0\u00b716 2,446 0-1 (b) Percentage 105 0\u00b704 371 2 130 0.0 374 80\u00b70 3,028 0\u00b764 a6 (a) Absolute figures; Non-Technical Dip- loma or Certificate Technical diploma or Certifcate not equal to degree notequalto Graduate and degree ahove",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0132_fig_01.webp",
+      "title": "Table V-6: Education Levels",
+      "description": "A table showing the number and percentage of individuals with different levels of education in India, broken down by category.",
+      "tags": [
+        "education",
+        "statistics",
+        "India",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 134,
+      "figure_index": 1,
+      "filename": "page_0134_fig_01.png",
+      "confidence": 0.543,
+      "caption": "104 Males Females 46\u00b707 46\u00b760 50\u00b722 45\u00b785 37\u00b739 47.62 36\u00b785 63\u00b791 31\u00b702 37\u00b743 Urban 67.75 65\u00b783 70.74 65\u00b792 66\u00b727 68.73 70\u00b766 70\u00b728 47\u00b714 50\u00b756 0 Females Persons 56\u00b763 56\u00b723 60\u00b736 56\u00b700 51\u00b718 57.88 63\u00b728 66\u00b787 38\u00b799 43\u00b792 9 Percentage of literate and educated persons, 1961 and 1971 17.66 25.87 15\u00b723 22\u00b711 18\u00b760 27.79 52\u00b757 61\u00b704 8 Males 45.01 51\u00b714 42\u00b738 48\u00b759 49\u00b733 53\u00b739 72\u00b742 75.60 Rural 719\u00b7SE Persons 31\u00b733 38\u00b760 28\u00b795 33\u00b765 40\u00b752 61\u00b763 67\u00b771 6 Males Females 24.64 34\u00b762 22\u00b736 32\u00b797 23\u00b767 33\u00b705 54\u00b730 62\u00b714 31\u00b702 37\u00b743 5 Total 50\u00b739 57\u00b729 47\u00b796 56\u00b744 53\u00b773 57\u00b732 71\u00b769 73.52 47\u00b714 50\u00b756 4 Persons 37\u00b743 46\u00b702 35\u00b723 44\u00b790 38\u00b729 45\u00b705 62\u00b730 67\u00b739 38\u00b799 43\u00b792 3 1961 1971 1961 1971 1961 1971 1961 1971 1961 1971 2 Union Territory/ PondicherryArea Karaikal Area\u00b7 UnionTerritory Yanam Area Pondicherry Mahe Area Area",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0134_fig_01.webp",
+      "title": "Literacy and Education in Select Indian Union Territories, 1961 and 1971",
+      "description": "A table detailing the percentage of literate and educated persons in select Indian Union Territories for the years 1961 and 1971. It breaks down literacy rates by total population, and by rural and urban populations, further subdivided by males and females.",
+      "tags": [
+        "literacy rates",
+        "India",
+        "census data",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 135,
+      "figure_index": 1,
+      "filename": "page_0135_fig_01.png",
+      "confidence": 0.928,
+      "caption": "D R",
+      "caption_source": "layout",
+      "web_filename": "page_0135_fig_01.webp",
+      "title": "Literacy Proportions in the Union Territory and Four Areas by Sex (1961 and 1971)",
+      "description": "A bar chart comparing male and female literacy rates in the Union Territory and four areas in 1961 and 1971. Literacy rates are represented as percentages, with separate bars for males and females in each area for both years.",
+      "tags": [
+        "literacy",
+        "sex",
+        "India",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 142,
+      "figure_index": 1,
+      "filename": "page_0142_fig_01.png",
+      "confidence": 0.596,
+      "caption": "10 popula- 00 Percen- tage to 0\u00b710 0\u00b719 total YanamArea tion speakers No.of 9 8 9 Distribution of population by languages listed in the Constitution Percen- tage to popula- 8 + \uff1a 10\u00b70 N 99\u00b748 total tion Mahe Area No. of speakers 7 23,014 TABLE VI-3 Percen- tage to popula- 6 10.0 0\u00b701 0\u00b714 0\u00b729 0.41 60\u00b70 KaraikalArea total tion No. of speakers 5 9 2 Pondicherry Area Percen- tageto popula- 4 Z 0\u00b721 0\u00b722 0\u00b728 0\u00b712 0\u00b764 0\u00b708 tota! 0\u00b703 tion No.of speakers 3 3 130 138 4 2,187 languages I Malayalam Assamese Gujarati Kannada ansuoi Kashmiri Mother Bengali Marathi 2 !pu!H! 9. Oriya No. 1 2 3 4 5 6\u00b0 7 8",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0142_fig_01.webp",
+      "title": "Distribution of population by languages in Pondicherry Area",
+      "description": "Table showing the distribution of population by languages in the Pondicherry Area as listed in the Constitution.",
+      "tags": [
+        "Population",
+        "Languages",
+        "Pondicherry"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 143,
+      "figure_index": 1,
+      "filename": "page_0143_fig_01.png",
+      "confidence": 0.523,
+      "caption": "10 3 94.80 6 7,860 38 3 0\u00b704 L0\u00b70 0\u00b710 8 \u5fc6 0\u00b704 N Z 6 n 8 0\u00b705 97. 97,708 1,106 28 7 0 2 5 48 8 0\u00b742 94. 2 + 78 7 49 322,036 8,438 2,783 1,438 3 languages Punjabi Sanskrit  Sindhi Tamil Urdu Other 10 1 2 3 4 5 6",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0143_fig_01.webp",
+      "title": "Language Statistics Table",
+      "description": "Table showing statistics for different Indian languages, including Punjabi, Sanskrit, Sindhi, Tamil, Telugu, Urdu, and Other languages.",
+      "tags": [
+        "language",
+        "statistics",
+        "table",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 151,
+      "figure_index": 1,
+      "filename": "page_0151_fig_01.png",
+      "confidence": 0.89,
+      "caption": "06 80 70 60 Percentage 54 30 20 10 84.97 8.76 6.18 0.09 HINDUS CHRISTIANS MUSLIMS OTHER",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0151_fig_01.webp",
+      "title": "Religious Demographics in India",
+      "description": "A bar chart showing the percentage of Hindus, Christians, Muslims, and others in India, with corresponding religious architecture illustrations.",
+      "tags": [
+        "religion",
+        "demographics",
+        "India",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 159,
+      "figure_index": 1,
+      "filename": "page_0159_fig_01.png",
+      "confidence": 0.903,
+      "caption": "Percen- 100\u00b700 80\u00b772 3\u00b784 15\u00b719 tage 10\u00b70 10.0 0\u00b715 0\u00b704 0\u00b704 Urban Popula- Distribution ofpopulationby religions in the four areas by rurallurban sectors 154,945 125,066 5,956 23,544 8 tion 2 23 8 6 Percen- 100\u00b700 94\u00b743 1\u00b793 tage 3.64 \uff1a N Z Pondicherry Area Rural Popula- 185,295 174,965 3,568 6,750 tion 4 8 TABLE VII-5 Percen- 100\u00b700 88\u00b718 2\u00b780 tagc 8\u00b790 Z 0\u00b701 0\u00b707 0.02 0\u00b702 Total Popula- 340,240 300,031 9,524 tion 30,294 8 2 13 6 9. 2 ther religions and persuasions Name of Religion Total population eligionnotstated Christians suddhists Hindus Muslims ikhs\u00b7 lins",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0159_fig_01.webp",
+      "title": "Distribution of population by religions in the four areas by rural/urban sectors",
+      "description": "This table shows the distribution of population by religion in the four areas by rural/urban sectors of Pondicherry. Population and percentages are provided for the total, rural, and urban areas.",
+      "tags": [
+        "religion",
+        "population",
+        "Pondicherry",
+        "rural/urban sectors"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 160,
+      "figure_index": 1,
+      "filename": "page_0160_fig_01.png",
+      "confidence": 0.855,
+      "caption": "126 Percen- 3 00\u00b7001 54\u00b764 29\u00b765 15\u00b759 0\u00b712 N tage Urban Popula- 26,080 14,249 7,733 n 4,067 30 tion Percen- 00\u00b7001 83\u00b767 7.88 8\u00b740 0\u00b702 0\u00b70 tage Karaikal Area Rural Popula- 100 73,962 61,885 5,830 6,215 3 19 tion TABLE VII-5 (contd.) Percen- 100\u00b700 76\u00b710 13\u00b756 10\u00b728 0\u00b704 0\u00b702 tage 9 Total Popula- 100,042 76,134 13,563 10,282 3 \uff1a 20 tion 8 Name of Religion Total Population and persuasions Religion not stated Other religions. Christians Buddhists Muslims Hindus Sikhs Jains",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0160_fig_01.webp",
+      "title": "Population by Religion in Karaikal Area",
+      "description": "A table showing the population and percentage breakdown by religion in the Karaikal area, separated into total, rural, and urban categories.",
+      "tags": [
+        "population",
+        "religion",
+        "Karaikal"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 161,
+      "figure_index": 1,
+      "filename": "page_0161_fig_01.png",
+      "confidence": 0.876,
+      "caption": "127 Percen- 19 100\u00b700 67\u00b747 26\u00b749 5\u00b783 \u00b7* 0\u00b721 tage Urban Popula- 8,972 6,053 2,377 3 tion 8 Percen- 100\u00b700 76\u00b765 23\u00b715 0\u00b719 10.0 tage 7 Mahe Area Rural Popula- 14,162 10,855 3,278 6 7 2 tion TABLE VII\u20145 (Contd.) Percen- 100\u00b700 73\u00b709 24\u00b744 2\u00b738 60\u00b70 tage 5 Total Popula- 23,134 16,908 5,655 550 2 * tion 14 Name of Religion Religion not stated Fotal population Christians Buddhists Hindus Muslims Sikhs Jains",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0161_fig_01.webp",
+      "title": "Mahe Area Religion Statistics",
+      "description": "Table showing population and percentage statistics for different religions in the Mahe area, broken down by total, rural, and urban populations.",
+      "tags": [
+        "religion",
+        "population",
+        "census",
+        "Mahe"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 162,
+      "figure_index": 1,
+      "filename": "page_0162_fig_01.png",
+      "confidence": 0.913,
+      "caption": "Percentage 100\u00b700 93\u00b711 4\u00b784 2\u00b705 2 (Total & Urban) Yanam Area Population 2 8,291 7,720 0 10 TABLE VII-5 (contd.) Name of Religion Other religions and persuasions Religion not stated Total Population Christians Buddhists Muslims Hindus Sikhs Jains",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0162_fig_01.webp",
+      "title": "Yanam Area Religion Data",
+      "description": "Table showing the population and percentage distribution of different religions in the Yanam area.",
+      "tags": [
+        "population",
+        "religion",
+        "Yanam",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 165,
+      "figure_index": 1,
+      "filename": "page_0165_fig_01.png",
+      "confidence": 0.881,
+      "caption": "Percen- 100\u00b700 94\u00b728 1\u00b715 4.53 0\u00b702 0\u00b702 tage Ozhukarai (M) Popula- 21,375 20,152 968 5 5 tion Percen- 100\u00b700 84\u00b780 2\u00b730 12\u00b781 \u00b7 L0:0 0\u00b702 Z Mudaliarpet (M) tage 5 suon a u sdnoa sn fo ys Popula- 42,933 36,406 199 5,498 \uff1a 3 n 1 tion 4 TABLE VI1 6  Pondicherry (M) Percen- 100\u00b700 75\u00b759 5\u00b721 18\u00b784 Z 0\u00b702 0\u00b722 $0\u00b70 0.07 tage 3 Popula- 90,637 68,508 4,724 17,078 3 2 00 2 tion 2 Name of the Religion Religion not stated Christians Buddhists Muslims Hindus Total Sikhs ains",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0165_fig_01.webp",
+      "title": "Strength of Religious Groups in Towns",
+      "description": "Table showing the population and percentage of different religious groups in Pondicherry, Mudaliarpet, and Ozhukarai.",
+      "tags": [
+        "religion",
+        "population",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 166,
+      "figure_index": 1,
+      "filename": "page_0166_fig_01.png",
+      "confidence": 0.913,
+      "caption": "Percen- 100\u00b700 93\u00b711 4.84 2\u00b705 Yanam (M) tage 3 Popula- 8,291 7,720 10 tion 2 Percen- Mahe (M) 00\u00b7001 67\u00b747 26\u00b749 5\u00b783 tage 0.21 Popula- 00 8,972 6,053 2,377 23 tion 9 Percen- 100\u00b700 Karaikal (M) 54\u00b764 29\u00b765 15\u00b759 0\u00b712 tage \uff1a Z 9 Popula- 26,080 14,249 7,733 4,067 30 tion 8 'N' denotes Negligible fgures. Other religions and persuasions Name of the Religion Religion not stated Christians Muslims Buddhists snpu!H Total Sikhs Jains",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0166_fig_01.webp",
+      "title": "Population by Religion in Karaikal, Mahe, and Yanam",
+      "description": "This table presents the population and percentage of different religions in Karaikal, Mahe, and Yanam.",
+      "tags": [
+        "religion",
+        "population",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 171,
+      "figure_index": 1,
+      "filename": "page_0171_fig_01.png",
+      "confidence": 0.953,
+      "caption": "PERCENTAGE OF SCHEDULED CASTES",
+      "caption_source": "layout",
+      "web_filename": "page_0171_fig_01.webp",
+      "title": "Pondicherry Area Demographics Pie Charts",
+      "description": "A visualization showing pie charts for Pondicherry and its surrounding areas, including Karaikal, Mahe, and Yanam. Each chart depicts a percentage, likely representing a demographic breakdown within each area.",
+      "tags": [
+        "demographics",
+        "pie charts",
+        "Pondicherry",
+        "area statistics"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 173,
+      "figure_index": 1,
+      "filename": "page_0173_fig_01.png",
+      "confidence": 0.754,
+      "caption": "137 Percen- tage to Female popula- 15\u00b728 15.83 16.72 80.0 21\u00b707 101 tion Females 35,850 26,497 8,459 00 884 Scheduled Caste Population Percen- popula- tage to 15\u00b763 15\u00b789 17\u00b756 0\u00b714 21\u00b780 total Male 5 Scheduled Caste population and their percentages 37,071 27,477 8,686 15 893 Males TABLE VIII 1 15\u00b746 15\u00b786 17\u00b714 0\u00b711 21\u00b743 3 Percen- tage to popula- total tion 72,921 53,974 17,145 25 1,777 Persons 2 Union Territory/Area Pondicherry Union Territory Pondicherry Area : Karaikal Area Mahe Area\u00b7 Yanam Area",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0173_fig_01.webp",
+      "title": "Scheduled Caste Population by Union Territory, India",
+      "description": "Table showing the scheduled caste population and their percentages in various Union Territories of India.",
+      "tags": [
+        "population",
+        "scheduled caste",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 174,
+      "figure_index": 1,
+      "filename": "page_0174_fig_01.png",
+      "confidence": 0.67,
+      "caption": "138 Percen- tage to popula- Urban 7.72 7.94 4.64 0\u00b713 21\u00b743 tion Urban 15,305 12,305 1,211 12 1,777 6  Scheduled Caste Population Distribution of Scheduled Caste population in Rural and Urban Areas Percen- tage to popula- Rural 21\u00b707 22\u00b749 21\u00b754 60\u00b70 tion 5 Rural 57,616 41,669 15,934 3 4 TABLEVIII2 Percen- tage to popula- 15\u00b746 15\u00b786 17\u00b714 0\u00b711 21\u00b743 total tion 3 72,921 53,974 17,145 1,777 Total 2 Pondicherry Union Territory Union Territory/Area Pondicherry Area' Karaikal Area Mahe Area: Yanam Area",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0174_fig_01.webp",
+      "title": "Distribution of Scheduled Caste population in Rural and Urban Areas",
+      "description": "Table shows distribution of Scheduled Caste population in Rural and Urban Areas, categorized by Union Territory/Area, Total, Percentage to total population, Rural, Percentage to Rural population, Urban and Percentage to Urban population.",
+      "tags": [
+        "caste",
+        "population",
+        "rural",
+        "urban"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 176,
+      "figure_index": 1,
+      "filename": "page_0176_fig_01.png",
+      "confidence": 0.766,
+      "caption": "15.46 15\u00b786 17\u00b714 1971 0\u00b711 21\u00b743 Percentage to total 6 population 15\u00b740 15\u00b793 16\u00b767 0\u00b712 1961 23\u00b731 Scheduled Caste Population Scheduled Caste population and growth rate during 1961-1971 Growthrate 72,921 +28\u00b728 53,974 + 31\u00b707 \u534122\u00b743 +8\u00b770 1,777+8\u00b742 19611971 17,145 25 Popula- 1971 tion TABLE VIII 3 56,846 41,180 14,004 1961 2 1,639 UnionTerritory/Area Pondicherry Area Union Territory Karaikal Area Pondicherry.: Yanam Arca Mahe Area",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0176_fig_01.webp",
+      "title": "Scheduled Caste Population and Growth Rate in Pondicherry Union Territory (1961-1971)",
+      "description": "This table shows the scheduled caste population and growth rate during 1961-1971 for the Pondicherry Union Territory and its constituent areas. It includes population figures for 1961 and 1971, growth rates between those years, and the percentage of scheduled caste population to the total population for both years.",
+      "tags": [
+        "scheduled caste",
+        "population growth",
+        "census data",
+        "Pondicherry"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 178,
+      "figure_index": 1,
+      "filename": "page_0178_fig_01.png",
+      "confidence": 0.893,
+      "caption": "total S.C. 09.6 (34\u00b762) 9.78 (32\u00b797) 7\u00b752 (33\u00b705) 00\u00b705 (62\u00b714) 23\u00b776 (37.\u00b743) Percen- tage to females Females literate& educated No. of persons 3,442 2,591 9 210 6 Literacy rates among Scheduled Caste population by sex totar S.C. 27\u00b749 (57\u00b729) Percen- 27\u00b799 (56\u00b744) 25\u00b704 (57\u00b732) 66\u00b767 (73\u00b752) 35\u00b716 (50\u00b756) tage to males 5  Figures in brackets represent the literacy rates among the total population. Males literate& educated 10,191 7,692 persons 2,175 0 No.of 4 TABLE VIII.4 total S.C. 18\u00b770 (46\u00b702) 19.05 popula- (44\u00b790) 16\u00b740 (45\u00b705) 00\u00b709 (67\u00b739) 29\u00b749 Percen- (43\u00b792) tage to 3 tion Persons literate& educated 13,633 10,283 2,811 5 524 No.of persons 2 PondicherryUnionTerritory Union Territory/ PondicherryArea\u00b7 Area Karaikal Area YanamArea MaheArea",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0178_fig_01.webp",
+      "title": "Literacy rates among Scheduled Caste population by sex",
+      "description": "A table showing literacy rates among the Scheduled Caste population by sex for various Union Territories and Areas in India.",
+      "tags": [
+        "literacy rates",
+        "Scheduled Caste",
+        "population",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 187,
+      "figure_index": 1,
+      "filename": "page_0187_fig_01.png",
+      "confidence": 0.954,
+      "caption": "24.46",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0187_fig_01.webp",
+      "title": "Gender Distribution Pie Chart",
+      "description": "A pie chart showing the distribution of gender. The pie is divided into sections representing males and females with percentages.",
+      "tags": [
+        "gender",
+        "pie chart",
+        "distribution"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 194,
+      "figure_index": 1,
+      "filename": "page_0194_fig_01.png",
+      "confidence": 0.911,
+      "caption": "2\u00b714 68.19 1\u00b702 0\u00b702 2.17 5\u00b764 1\u00b712 8\u00b703 0\u00b712 17.85 100\u00b700 Percen- workers Fcmaie workers tage to total. female 15,883 262 5 557 1,447 287 2,061 30 4,582 25,663 No. C 0\u00b723 18\u00b744 3\u00b761 11\u00b773 3\u00b707 14.84 100\u00b700 workcrs 14\u00b701 26\u00b734 6\u00b702 Perccn- Male workers tage to totai malc 16,160 30,392 6,950 260 1,968 21,271 4,170 13,531 3,545 17,115 115,362 No. 11\u00b785 32\u00b781 0\u00b719 1\u00b779 16\u00b711 3.16 90.11 2\u00b753 15\u00b739 00\u00b7001 workers 5\u00b711 Total workers Percen- tage to TABLE IX-4 46,275 7,212 265 2,525 22,718 4,457 15,592 3,575 21,697 141,025 16,709 No. 2 Transport, Storage and Com- Agricultural Labourcrs Livestock, Forestry, etc. Mining and Quarrying Trade and Commcrcc HouseholdIndustry Catcgory Construction Other Services munications Cultivators V(a) 2 VIIl.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0194_fig_01.webp",
+      "title": "Industrial Classification of Workers in Pondicherry by Sex",
+      "description": "This table provides an industrial classification of workers in Pondicherry Union Territory, broken down by sex. It includes the number of total workers, male workers, and female workers, as well as the percentage of each group to the total number of workers.",
+      "tags": [
+        "employment",
+        "census",
+        "gender",
+        "Pondicherry"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 195,
+      "figure_index": 1,
+      "filename": "page_0195_fig_01.png",
+      "confidence": 0.951,
+      "caption": "PERCENTAGE OF WORKERS BY CATEGORIES1971 Percentage 10 20 30 40 50 60 I.CULTIVATORS I.AGRICULTURALLABOURERS .LIVESTOCK,FORESTRY,FISHING HUNTING AND PLANTATIONS, ORCHARDS AND ALLIED ACTIVITIES PERSONS IV.MININGANDQUARRYING MALES FEMALES V(e)MANUFACTURING,PROCESSING, SERVICINGANDREPAIRS (HOUSEHOLDINDUSTRY)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0195_fig_01.webp",
+      "title": "Percentage of Workers by Categories in India, 1971",
+      "description": "A bar chart illustrating the percentage of workers in various categories in India in 1971, disaggregated by gender. Categories include cultivators, agricultural laborers, livestock/forestry/fishing, mining, and manufacturing.",
+      "tags": [
+        "employment",
+        "India",
+        "labor",
+        "gender"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 196,
+      "figure_index": 1,
+      "filename": "page_0196_fig_01.png",
+      "confidence": 0.898,
+      "caption": "PERCENTAGE OF WORKERS BY CATEGORIES I971 Percentage 0 10 20 V(b).MANUFACTURING,PROCESSING SERVICINGANDREPAIRS(OTHER~ THANHOUSEHOLD INDUSTRY) VI.CONSTRUCTION YII.TRADEANDCOMMERCE VIII.TRANSPORTSTORAGEAND COMMUNICATIONS PERSONS MALES FEMALES IX.OTHER SERVICES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0196_fig_01.webp",
+      "title": "Percentage of Workers by Categories in India, 1971",
+      "description": "This graphic illustrates the percentage of workers in various categories in India in 1971, broken down by gender. It covers sectors like Manufacturing, Construction, Trade and Commerce, Transport, and Other Services.",
+      "tags": [
+        "employment",
+        "gender",
+        "India",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 213,
+      "figure_index": 1,
+      "filename": "page_0213_fig_01.png",
+      "confidence": 0.952,
+      "caption": "PERCENTAGEOFNQN BYCATEGORIES97! I.HOUSEHOLD DUTIES 01 20 OE 40 50 60 DEPENDENTS ANDIN RENTIER ANDPERS EPENDENT MEANS PERSONS MALES FEMALES NM OF PENAL AND BLE INS' 7.OTHERS",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0213_fig_01.webp",
+      "title": "Percentage of Non-Workers by Categories in India, 1971",
+      "description": "A horizontal bar chart depicting the percentage of non-workers in India categorized by household duties, students, dependents and infants, retired/rentier, beggars/vagrants, inmates of institutions, and others, with a breakdown by persons, males, and females.",
+      "tags": [
+        "India",
+        "Non-Workers",
+        "Demographics",
+        "Bar Chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 223,
+      "figure_index": 1,
+      "filename": "page_0223_fig_01.png",
+      "confidence": 0.905,
+      "caption": "CENSUS OF INDIA 1971 INDIVIDUAL SLIP CONRDENTAL CEDNSUS OF INDUA 10T1 Pad No. Ladlvtdual Stip Sllp No. toauon Code Household Na. r7 L 1, Name 16 MAN ACTVTY @Relatlonshlp to head. \uff08\uff09Warker (C, AL. (=)Broad HHI,OW chegory (H) Noe-(H. ST, R A Workar D,1,O) 8 Phariltal ststus, ACTVITY \u03b2. For twrr ntly marrltd women ondy (b)Place ef wonk (Name of Viltage / Town)  (} Age st marringe. NIVH () Nemg of Establiahment. (lb) Any chlid born in the last ena yeat (d) Naturg of lodusry,Tnde, r?. Profetlon or Service )Pacecfb1h (b) eqn/1ung (e)\u00b7Duarla () Dewerlptlon of Wock (a) Placn of lasc resldencs (\uff09Class of worker (b) Bural/Urban t Distrlct 17.SECONDARYWORK /a}Broad (C,At, HHI, OW) _\uff08d\uff09Stxe/Countr conegory \u8272Ountios of Resldaace a the Vulage (b)Place of work of sown of Enumtratian (Namu of Villaga/ Town). t0.Reigion \uff08r)Wsme of Enabllshment. 6. C (d) Narure of Industty, Trede. SECONDAR Professlon or Servks er Lneracy (orO) (a) Qecriptlon of Wqrk t\u54c1\u3001Educatlonal Hve!. 4. Mother Tongue. Ouher lungagtr Cissafworker 181--182 /R'N&P/76",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0223_fig_01.webp",
+      "title": "Census of India 1971 Individual Slip",
+      "description": "A form used in the 1971 Census of India for collecting individual data, including demographics, economic activity, and place of residence.",
+      "tags": [
+        "census",
+        "india",
+        "1971",
+        "form"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 09:11:58"
+}

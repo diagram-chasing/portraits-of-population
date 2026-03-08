@@ -1,0 +1,331 @@
+{
+  "source_pdf": "pdfs/46334_1981_POR.pdf",
+  "total_figures": 18,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.75,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India is an adaptation from the Sarnath Lion Capital of Ashoka. It represents the four lions standing back to back, symbolizing power, courage, confidence, and pride. It is used in official government contexts.",
+      "tags": [
+        "State Emblem",
+        "India",
+        "Government Symbol",
+        "Ashoka"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 2,
+      "figure_index": 1,
+      "filename": "page_0002_fig_01.png",
+      "confidence": 0.983,
+      "caption": "72 76 84 8 6\u00b0 AFGHANISTAN POSITION OF MIZORAM JAMMUANDKASHMIR IN INDIA, 1981 Srinagar Boundary,lnternationsl... Boundary, State/Unlon Territory.. Capitalof lndla........ Capital of State/Unlon Territory...... HIMACH PRADESH Kilometres Shimla 100 100200300400 PUNJABI Chandlgarh CHANDIGARH ARYANA N DELR Delhi E SIRKIM PRADESH p indier UTTAR PRADESH jeanagar Lucknow RAJASTHAN ASSAM NAGALAND Dispur Kohima) Shilonge Patna MEGHALAYA Imphal MANIPUR BANGLADESH TUPURA ala Bhopal WEST MIZORAM GUJARA BBNGAL MADHYA PRADESH Calcutta New Moore 1 R M G.D,D ORISSA {INDIA } DADRA&NAGAR HAVELI Silvassa MAHARASHTRA BA Y Bhubaneswar GreaterBombay BE N G ARABIAN SEA Hyderabad 6 ANDHRA PRADESH KARNATAKA Panajl GOA,DAMAN &DIU r The administrative hoadquarters of Chandigarh, AKSHAD Haryana and Punjab are at Chandigarh. Banga Macras G.D.&D.GOA,DAMAN& DIU Pondicherry PONDICHERAY ortBlair m TAMIL NADU PONDICHERAT m ANDAMAN SEA m Kavarattl 1. \" E SL Trivandrum SRI N A N LANKA E 71' East of Greenwich 76 84 ?2* INDIRA POINT",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0002_fig_01.webp",
+      "title": "Position of Mizoram in India, 1981",
+      "description": "A map of India in 1981 highlighting the position of Mizoram.",
+      "tags": [
+        "map",
+        "India",
+        "Mizoram",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 20,
+      "figure_index": 1,
+      "filename": "page_0020_fig_01.png",
+      "confidence": 0.55,
+      "caption": "NoTE : The ranking of Assam is oxcluded from the table as no CenisB w88 beld in 1981. *The_densitybal",
+      "caption_source": "layout",
+      "web_filename": "page_0020_fig_01.webp",
+      "title": "1981 Indian State and Union Territory Population Density",
+      "description": "A table showing the population density of Indian states and union territories, ranked by state, based on the 1981 census.",
+      "tags": [
+        "population density",
+        "census",
+        "Indian states",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 27,
+      "figure_index": 1,
+      "filename": "page_0027_fig_01.png",
+      "confidence": 0.784,
+      "caption": "1961--1971 1971- 1981 1961-- 1971 1971- 1981 +48\u00b755 +48\u00b776 +39\u00b723 +61\u00b744 Growth Rate +24\u00b793 09.7 ? District-wise growth rates of population and variation of Population for the period 1961-81 L6 Variation of population +161,367 +111,714 +24,375 +25,278 +66,327 +45,462 20,277 x TABLE 2.11 493,757 340,826 86,511 66,420 1981 Population 332,290 229,112 62,136 41,142 1971 266,063 183,650 82,413 1961 Chhimtuipui fo Population State/District Chhimtuipui Mizoram ? Aizawl",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0027_fig_01.webp",
+      "title": "District-wise Population Growth Rates in India, 1961-1981",
+      "description": "A table showing the district-wise population growth rates and population variations in India for the period 1961-1981, listing states/districts, population figures for 1961, 1971, and 1981, the variation of population between 1961-1971 and 1971-1981, and the growth rate for the same periods.",
+      "tags": [
+        "population growth",
+        "district-wise data",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 32,
+      "figure_index": 1,
+      "filename": "page_0032_fig_01.png",
+      "confidence": 0.659,
+      "caption": " each District as at 1981 Census. 5000 and above Percentage number of Bsepo siui u!  Percentage of villages by size of population to total number of villages at 1981 Census in this class to total in this class to total number of villages Percentage of 2000-4999 4.16 99.9 1\u00b786 6S\u00b70 Table 3.2 presents the percentage of villages of each group to total in number of villages number of villages number of villagesnumber of villages Percentage of 1000\u20141999 9.8 10\u00b777 8\u00b770 8 3 TABLE 3.2 in this class tototal Percentage of 500999 17\u00b761 21\u00b703 10\u00b756 16\u00b747 number of villages in this class to total number of villages Percentage of Less than 500 2 69.63 61 \u00b754 78 \u00b788 79 \u00b741 n CHHIMTUIPUI State/District MIZORAM AIZAWL. LUNGLEI",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0032_fig_01.webp",
+      "title": "Percentage of Villages by Population Size in India, 1981",
+      "description": "This table presents the percentage of villages in various districts of India, categorized by the size of their population, according to the 1981 Census.",
+      "tags": [
+        "India",
+        "Census",
+        "Villages",
+        "Population"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 37,
+      "figure_index": 1,
+      "filename": "page_0037_fig_01.png",
+      "confidence": 0.903,
+      "caption": "Percentage of population to total population urban 0 +1 \uff1a 4 Class II towns No. of Population 9 31,740 towns 8 Percentage of popula- population tionto total urban 6 Class II towns Population 74,493 3.6 ABLE No. of 1 Percentage  of popula- tion to total population urban All classes of towns \uff1a No. of Population 6,950 14,257 37,759 1,21,814 3 Town 2 6 Year 1901 1911 1931 1941 1951 1961 1971 1981 21.3 \u5ba4",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0037_fig_01.webp",
+      "title": "Urban Population Statistics in India",
+      "description": "This table presents population statistics for urban areas in India from 1901 to 1981, categorized by town class and showing population numbers and percentages.",
+      "tags": [
+        "population",
+        "urban",
+        "India",
+        "statistics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 38,
+      "figure_index": 1,
+      "filename": "page_0038_fig_01.png",
+      "confidence": 0.852,
+      "caption": "Population Percentage  of popula- tion to tota! population urban 9 Class VI towns 8 No.of towns No. of Poputation Percentage total urban popu- lation to population 16 100 16 2 of Class V towns 5 6,950 6,019 30,116 sumo1 C ABLE tion to total ur ban popu- Percentage of popula- lation 3 \uff1a \u5982 Class IV towns No. of Population 12 + 14,257 17,205 towns 1 1061 1981",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0038_fig_01.webp",
+      "title": "Population of Towns in India by Class, 1901-1981",
+      "description": "A table showing the number of towns in India classified by population size (Class IV, V, VI) and their percentage of the total urban population, from 1901 to 1981.",
+      "tags": [
+        "population",
+        "urbanization",
+        "town classification",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 45,
+      "figure_index": 1,
+      "filename": "page_0045_fig_01.png",
+      "confidence": 0.96,
+      "caption": "CENSUS OF INDIA 1981 AGE PYRAMID Miz0ram, 1981 AGE-GROUPS +0L 65-69 60-64 55-59 50-54 45-49 MALE 40-44 FEMALE 35-39 30-34 25-29 20-24 15-19 10-14 6 14.12 10 8 6 \u5973 2 0 2 4 6 10121416 P E R C E T",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0045_fig_01.webp",
+      "title": "Age Pyramid of Mizoram, India, 1981",
+      "description": "An age pyramid showing the population distribution by age groups for Mizoram, India in 1981, with male and female populations represented on opposite sides of the pyramid.",
+      "tags": [
+        "demographics",
+        "population",
+        "age distribution",
+        "census"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 50,
+      "figure_index": 1,
+      "filename": "page_0050_fig_01.png",
+      "confidence": 0.737,
+      "caption": "Sex-ratio 1,033 1,041 6 1,026 00 60years and above Sex-wise population in different age group with sex-ratios in the districts of Mizoram at per 1981 census 8,247 1,987 1,328 11,563 Females 9 7,986 1,909 1,375 11,270 Males 8 Sex-ratio 28 8 % Females 88,404 21,944 17,092 1,27,440 15-59 TABLE 4.7 1,00,006 27,018 20,080 1,47,104 Males Sex-ratio 966 99 987 4 Females 16,514 67,587 12,973 97,074 0-14 3 Ercluideage:notstated 67,836 16,992 13,504 98,332 Males 2 tate/District Chhimtuipui NoTE Mizoram [aez! unglei",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0050_fig_01.webp",
+      "title": "Sex-wise population in different age group with sex-ratios in the districts of Mizoram as per 1981 census",
+      "description": "Table showing the sex-wise population in different age groups with sex-ratios in the districts of Mizoram according to the 1981 census.",
+      "tags": [
+        "population",
+        "sex ratio",
+        "Mizoram",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 65,
+      "figure_index": 1,
+      "filename": "page_0065_fig_01.png",
+      "confidence": 0.919,
+      "caption": "Chhintuipui District Percen- tage to total po- 28\u00b734 66 \u00b728 pulation 90\u00b70 88.0 9 Popula- tion 18,825 44,023 2,850 8 4 583 8 Percen- 018 pulation Lunglei District 15.89 76\u00b741 7\u00b727 0\u00b729 80\u00b70 90\u00b70 District-wise distribution of religion-wise popuiation at 1981 census Popula- 13,748 66,103 6,287 \u5fc6 9 tion 6 Percen- tage to total po- pulation 2\u00b731 89\u00b711 7.66 0\u00b754 60\u00b70 0\u00b729 Aizawl District TABLE 7.3 Popula- 7,856 3,03,714 26,108 1 1,857 306 974 tion 4 Percen- tage to total po- pulation 61\u00b78 83\u00b781 7\u00b714 0\u00b745 60\u00b70 0\u00b732 3 Mizoram Popula- 40,429 4,13,840 35,245 1 2,205 1,606 tion 2  Persua-  Religion and uddhist hristian eligion m ther sidns npo] ikhs 1 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0065_fig_01.webp",
+      "title": "District-wise Distribution of Religion-wise Population in 1981 Census",
+      "description": "Table showing the distribution of population by religion across different districts in India, based on the 1981 census.",
+      "tags": [
+        "population",
+        "religion",
+        "census",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 67,
+      "figure_index": 1,
+      "filename": "page_0067_fig_01.png",
+      "confidence": 0.942,
+      "caption": "(in brackets) tage to total 810'L (1S5) (19.0) 1 Population & percen- population of Saiha (in brackets) ( Population tage to total of Champhai of Lunglei 17,205 15,013 (87-25)  2,040 (11.85) 105 (0 \u00b761) 16 (60. 0) population ++ m is6 u wrnoz jo sua xs  [ u u fq odod po opgn town (in brackets) (in brackets) (in brackets) (in brackets) ( tage to total population 7,487 2 (0\u00b702) 7,306 (97\u00b758) (66\u00b0 1) 2 (0 \u00b729) 4 (S0\u00b7 0) Population 4 & percen- 5 town tage to total Population popuiation ofSerchhip 7,392 8 (95 \u00b775) (3.91) 14 (61\u00b7 0) 2 (0\u00b702) & percen- town tage to total 74,493 8 65,943 (7S. 88) 7,376 (06:6) 10 Population *+ & percen- population of Aizawl 3 tage to total 8,282 7,508 ($9. 06) 8 (88'L) 2 (0 \u00b762) 4 (0:04) Population population to Kolasib 2 Other Religions & Persuasions Religion not stated -Negligibh Buddhist Christian, Religion' Muslim npuy I.N, ain",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0067_fig_01.webp",
+      "title": "Distribution of population by religion in all the six towns of Mizoram at 1981",
+      "description": "Table showing the distribution of population by religion in the six towns of Mizoram at 1981 census.",
+      "tags": [
+        "religion",
+        "population",
+        "Mizoram",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 75,
+      "figure_index": 1,
+      "filename": "page_0075_fig_01.png",
+      "confidence": 0.948,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0075_fig_01.webp",
+      "title": "Drawing of a Man Smoking",
+      "description": "A black and white illustration depicting an older man wearing a head covering and smoking a pipe.",
+      "tags": [
+        "man",
+        "smoking",
+        "illustration",
+        "traditional clothing"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 75,
+      "figure_index": 2,
+      "filename": "page_0075_fig_02.png",
+      "confidence": 0.647,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0075_fig_02.webp",
+      "title": "Illustration of Weaver",
+      "description": "An illustration of a woman weaving a patterned textile. The woman is shown in profile, working at a loom.",
+      "tags": [
+        "weaving",
+        "textile",
+        "illustration",
+        "India"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 76,
+      "figure_index": 1,
+      "filename": "page_0076_fig_01.png",
+      "confidence": 0.864,
+      "caption": "AMlzomotherginning cotton while the little onerests uneasily OD her baek.Mizo mothers are hardworking and fully exert themselvess iu day to_daylife",
+      "caption_source": "layout",
+      "web_filename": "page_0076_fig_01.webp",
+      "title": "Illustration of Basket Weaver with Child",
+      "description": "An illustration depicts a person weaving a large basket while carrying a child on their back, showing a traditional craft.",
+      "tags": [
+        "weaving",
+        "craft",
+        "illustration",
+        "traditional"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 76,
+      "figure_index": 2,
+      "filename": "page_0076_fig_02.png",
+      "confidence": 0.705,
+      "caption": "? Mizofathertakesthelittle oneonapick-a-backride.Abamboo cane hat with a leave thatch is a common thing for a Mizo farmer",
+      "caption_source": "layout",
+      "web_filename": "page_0076_fig_02.webp",
+      "title": "Indian Man Carrying Child",
+      "description": "A line drawing of an Indian man carrying a child in a cloth sling, standing in front of a hut.",
+      "tags": [
+        "India",
+        "child",
+        "man",
+        "hut"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 77,
+      "figure_index": 1,
+      "filename": "page_0077_fig_01.png",
+      "confidence": 0.697,
+      "caption": "Traditional drum; gun powder cBse and tobacco pip",
+      "caption_source": "layout",
+      "web_filename": "page_0077_fig_01.webp",
+      "title": "Illustration of an Instrument",
+      "description": "This is a hand-drawn illustration of what appears to be a musical instrument, possibly from the era of the East India Company.",
+      "tags": [
+        "illustration",
+        "instrument",
+        "historical"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 85,
+      "figure_index": 1,
+      "filename": "page_0085_fig_01.png",
+      "confidence": 0.635,
+      "caption": "Proportion (Per cent) of workexs Urban 100 :00 100 :00 00\u00b7 001 08: 61 22.79 14\u00b709 29.14 27.54 30.47 Total population of Mizoram by Rural / Urban and by sex and by workers and Nom-workers and their proportlons. andnon-workers Rural 100 :00 100\u00b700 100\u00b700 0L\u00b7 08 s\u6bd4\u00b7 L1 16\u00b7 S8 70.86 72\u00b746 69 .53 100 \u00b700 100\u00b700 100\u00b700 45:44 52\u00b754 37.72 54\u00b756 47\u00b746 62\u00b728 Urban 121,814 64,365 57,449 43,308 30,739 12,569 78,506 33,626 44,880 Total Number 371,943 192,874 179,069 181,059 104,402 76,657 190,884 88,472 102,412 Rural 493,757 257,239 236,518 224,367 135,141 89,226 269,390 122,098 147,292 Tota! Persons Female Persons Female Persons Female Persons Female Male Male Male Malc Particulars of population (+Marginal Workers) Total Non-Workers . Total Population Total Workers Main Workers",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0085_fig_01.webp",
+      "title": "Total population of Mizoram by Rural / Urban and by sex and by workers and Non-workers and their proportions",
+      "description": "This table presents the total population of Mizoram, broken down by rural and urban areas, sex, and worker status, along with corresponding proportions.",
+      "tags": [
+        "Mizoram",
+        "population",
+        "workers",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 86,
+      "figure_index": 1,
+      "filename": "page_0086_fig_01.png",
+      "confidence": 0.969,
+      "caption": "CENSUS OF NDIA 19B1, MIZORAM DISTRIBUTION OF WORKERS BY INDUSTRIAL CATEGORY Y(a) MANUFACTURNG,HH! VI TRADEAND COMMERCE (0.85) (2-67) (b!MANUFACTURING OTHER V TRANSPORT,STORAGE THAN HHI (1.30) (0.8B)  OTHER SERVICES (17.60) I CULTIVATORS (70-62) -AGRICULTURAL LABOUR  CONSTRUCTION (2.48) (2\u00b777) -\u8bc1LIVESTOCK.FORESTRY ETC  MINING AND QUARRYING- (0:73) (0-07)",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0086_fig_01.webp",
+      "title": "Distribution of Workers by Industrial Category in Mizoram, 1981",
+      "description": "A pie chart showing the distribution of workers by industrial category in Mizoram, India in 1981. The largest category is cultivators, followed by other services.",
+      "tags": [
+        "pie chart",
+        "employment",
+        "Mizoram",
+        "census 1981"
+      ],
+      "category": "Pie Chart"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 09:10:08"
+}

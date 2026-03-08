@@ -1,0 +1,369 @@
+{
+  "source_pdf": "pdfs/47552_1971_POR.pdf",
+  "total_figures": 20,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.733,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "Monochrome depiction of the State Emblem of India, which is adapted from the Lion Capital of Ashoka.",
+      "tags": [
+        "India",
+        "Emblem",
+        "Symbol"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.965,
+      "caption": "BIRTH AND DEATH RATES OF NE STATES OF INDIA-I971 ANNUAL RATE PER 1OOO POPULATION 40 40 DE OE 20 20m 10 10- BIRTH BIRTH DEATH ASSAM INCL.MEGHALAYA MANIPUR 30 30- 20 20 10 ~ 10 BIRTH Hanne' ARUNACHAL PRADESH TRIPURA SOURCEPSAMPLE REGISTRATION SCHEME",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Birth and Death Rates of NE States of India - 1971",
+      "description": "This bar chart displays birth and death rates per 1000 population in the northeastern states of India in 1971. The data is separated by rural and urban populations for Assam (including Meghalaya), Manipur, Arunachal Pradesh, and Tripura.",
+      "tags": [
+        "birth rate",
+        "death rate",
+        "India",
+        "1971",
+        "northeastern states"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.972,
+      "caption": "NOILISOd OF TRIPURA STATE IN INDIA 1971 POPULATION 0.8% JAMNU AND KASHMCA 0.63% HIMACHA, PRADESH Q.29% TRIPURA 0.20% MANIPUR 0.19% MECHALAYA 0.10% NAGALAND 16.12% HARYANA PUNJAB KERALA UTTAR PRADESH TRIPURA 15,56,342 GUIARAT MAHARASHTRA MYSORE WEST BENGAL. ANDHRA PRADESH NADU %5L TAMU %808 MADHYA PRADESH",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "Position of Tripura State in India, 1971",
+      "description": "A pie chart showing the population distribution of Tripura State in India relative to other states in 1971.",
+      "tags": [
+        "population",
+        "Tripura",
+        "India",
+        "1971"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 54,
+      "figure_index": 1,
+      "filename": "page_0054_fig_01.png",
+      "confidence": 0.962,
+      "caption": "DISTRIBUTION OF POPULaTION TRIPURA 1971 60kd NORTH TRIPURADISTRRC 751605 WESIIRIPURADISIRICT DISTRICT-WISE NLAKHS SOUTHTRIPURADISTRICT",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0054_fig_01.webp",
+      "title": "Tripura Population Distribution 1971",
+      "description": "A map of Tripura showing population distribution by district in 1971. The population size district-wise is indicated by bar plots, and the population is also split into rural and female. The population for each district is also provided.",
+      "tags": [
+        "Tripura",
+        "Population Distribution",
+        "1971",
+        "District-wise Data"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 58,
+      "figure_index": 1,
+      "filename": "page_0058_fig_01.png",
+      "confidence": 0.958,
+      "caption": "TRIPURA DENSITY OF POPULATION 197I amal ind Jdaipur Amarpur DEnsity per km2 240 AND ABOVE :80-239 +20 - 179 State Averege 149 60 = 119 BELOW 60",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0058_fig_01.webp",
+      "title": "Tripura Population Density Map, 1971",
+      "description": "A map of Tripura, India, showing population density by region in 1971, categorized into 5 levels and displayed with different hatchings. The State Average is 140 people per square kilometer.",
+      "tags": [
+        "population density",
+        "Tripura",
+        "map",
+        "1971",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 69,
+      "figure_index": 1,
+      "filename": "page_0069_fig_01.png",
+      "confidence": 0.966,
+      "caption": "PERCENTAGE 90 80 DECADAL GROWTH RATE OF POpulATI0n, TriPURa(1901-71) 70 60 50 RATE GROWTH 30 20 10 1 -1261 12-1161 11 -1061 1931-411941-511951-611961- 71 YEAR",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0069_fig_01.webp",
+      "title": "Decadal Growth Rate of Population, Tripura (1901-71)",
+      "description": "A line chart illustrating the decadal growth rate of the population of Tripura from 1901 to 1971. The chart shows the fluctuations in growth rate over the decades, with a significant peak in the 1951-61 decade.",
+      "tags": [
+        "population growth",
+        "Tripura",
+        "decadal data",
+        "line chart"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 76,
+      "figure_index": 1,
+      "filename": "page_0076_fig_01.png",
+      "confidence": 0.972,
+      "caption": "LanD-UTIlISatIOn PaTterN OF TrIPUra 1969 - 70 \u54c1 TRIPURA 10477KM2 3 AREAUNDER PRINCIPAL CROPS PLAINLAND RICE JUTE/MESTA SUGARCANE OTHERS 09 70 SOURCE: STATISTICAL DEPT. QOVT.OFTRIPURA",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0076_fig_01.webp",
+      "title": "Land Utilisation Pattern of Tripura 1969-70",
+      "description": "A visualization of land utilization patterns in Tripura, India during 1969-70, presented as a cube on a stand, showing area under principal crops (with a pie chart breakdown), the distribution of tillaland and plainland, and a map of Tripura.",
+      "tags": [
+        "land use",
+        "Tripura",
+        "agriculture",
+        "pie chart"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 104,
+      "figure_index": 1,
+      "filename": "page_0104_fig_01.png",
+      "confidence": 0.953,
+      "caption": "SEX raTIo in TownS of Tripura 1971 1000 FEMALESPERIOOO MALES 700 600 500- 400- 300- 200- 100 DHARMANAGAR RADHAKISHOREPU! XAILASAHAR AGARTALA YMOHY VINOTN",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0104_fig_01.webp",
+      "title": "Sex Ratio in Towns of Tripura, 1971",
+      "description": "A bar chart showing the sex ratio (females per 1000 males) in various towns of Tripura in 1971.",
+      "tags": [
+        "sex ratio",
+        "Tripura",
+        "demographics",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 110,
+      "figure_index": 1,
+      "filename": "page_0110_fig_01.png",
+      "confidence": 0.966,
+      "caption": "Age- pyraMid TRIPURA 126! 60& ABOVE 35-59 50.54 45.49 40 .44 6E-SE 30 -34 25-29 20 - 24 15-19 10-14 59 MALE AGE GROUP PEACENTAGE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0110_fig_01.webp",
+      "title": "Age-Pyramid Tripura 1971",
+      "description": "This chart shows the age distribution of the population of Tripura, India in 1971, displayed as a population pyramid.",
+      "tags": [
+        "population",
+        "demographics",
+        "age distribution",
+        "Tripura"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 112,
+      "figure_index": 1,
+      "filename": "page_0112_fig_01.png",
+      "confidence": 0.932,
+      "caption": "DEPENDENGY RAT!O TRIPURA 197! SO77IPERCENT AGEGRCUP15-S9 40'?J PERCENT Cenrus Oeurdlicnn 1",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0112_fig_01.webp",
+      "title": "Tripura Dependency Ratio in 1971",
+      "description": "A pie chart illustrating the dependency ratio in Tripura in 1971, dividing the population into age groups 0-14 and 60+ (50.77%) and 15-59 (49.23%).",
+      "tags": [
+        "demographics",
+        "pie chart",
+        "Tripura",
+        "1971"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 116,
+      "figure_index": 1,
+      "filename": "page_0116_fig_01.png",
+      "confidence": 0.626,
+      "caption": "102 TABLE- Percentage Distribution 01 Age Andhra A.ssam Bihar Gujarat Haryana HimachalJammu Kerale Madhya Maha- Group Pradesh Pradesh & Pradesh rashtra Kashmir 2 3 5 7 8 10 11",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0116_fig_01.webp",
+      "title": "Percentage Distribution Table",
+      "description": "Table showing the percentage distribution by age group across different Indian states, including Andhra Pradesh, Assam, Bihar, Gujarat, Haryana, Himachal Pradesh, Jammu & Kashmir, Kerala, Madhya Pradesh, and Maharashtra.",
+      "tags": [
+        "percentage distribution",
+        "age group",
+        "Indian states",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 124,
+      "figure_index": 1,
+      "filename": "page_0124_fig_01.png",
+      "confidence": 0.97,
+      "caption": "WEST BENGAL LteraCY In 1ndIa I97] UTTAR PRADESH TRIPURA. TAMIL NADU RAJASTHAN PUNJAB ORISSA NAGALAND MYSORE JMEGHALAYA MANIPUR MAHARASHTRA. MADHYAPRADESH Weres. JAMMUANDKASHMN HIMACHALPRADESH. AWHIS ASSAM ANDHBA PRADESH PERCENTAGE",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0124_fig_01.webp",
+      "title": "Literacy in India 1971",
+      "description": "A bar chart showing the literacy rate in India in 1971, broken down by state.",
+      "tags": [
+        "literacy",
+        "India",
+        "1971",
+        "bar chart"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 130,
+      "figure_index": 1,
+      "filename": "page_0130_fig_01.png",
+      "confidence": 0.951,
+      "caption": "OII Prof.& Tech. Education 9 7 e-List of Institutions for General Education in Tripura-Statistics Section of Education Directorate, 197). Colleges for General Education 01 Higher!Schoolsfor Secon-Prof.&Tech. Education 6 + NUMBEROFINSTITUTIONSFOR dary 120 3. 8 294 7 7 6 5 2 High 3 2 2 1 2 Junior High L1 6 00 8 r1 2 \u4e00 of Senior Basic 198 2 8 9 18 53. 19 2 3 2 2 8 10 Institutions 1,098 459 5 12 110 7 316 Junior 6 12 8 Basic Primary (Non- Rasic) 246 9 8 5 \u6bd4 16 3 2 8 1 18 bo 3 Total  Number State/District/ West Tripura Dist. . Sub-Division North Tripura Dist. South Tripura Dist. Dharmanagar 2 TRIPURA Sonamura Kailasahar Kamalpur Udaipur 13:Amarpur Khowai 14. Sabroom . Belonia epes mos No. Seriall 2 3 7 9 1 2",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0130_fig_01.webp",
+      "title": "Total Number of Institutions for General Education in Tripura as on 31-3-70",
+      "description": "A table showing the number of different types of educational institutions in Tripura as of March 31, 1970, broken down by district/sub-division.",
+      "tags": [
+        "education",
+        "Tripura",
+        "institutions",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 138,
+      "figure_index": 1,
+      "filename": "page_0138_fig_01.png",
+      "confidence": 0.917,
+      "caption": "POFULATION Mother tongues of tripura 1971 INLAKHSIN (1 percent and above to total populatlon) 10 LENGALI ondy. YWNH VLYW NndIN LEANG ION",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0138_fig_01.webp",
+      "title": "Mother Tongues of Tripura, 1971",
+      "description": "A bar chart illustrating the distribution of mother tongues in Tripura, India in 1971, showing languages with at least 1% of the total population.",
+      "tags": [
+        "Tripura",
+        "Mother Tongues",
+        "Linguistic Demographics",
+        "India"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 147,
+      "figure_index": 1,
+      "filename": "page_0147_fig_01.png",
+      "confidence": 0.689,
+      "caption": "Ipuas Mothertongue No.ot No. Speakers 93. Tripuri 264,702 '94. Turi 32 95. Uchai 511 96. Urdu 67",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0147_fig_01.webp",
+      "title": "Number of Speakers of Different Languages",
+      "description": "A table showing the number of speakers for Tripuri, Turi, Uchai, and Urdu languages.",
+      "tags": [
+        "language",
+        "speakers",
+        "table",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 157,
+      "figure_index": 1,
+      "filename": "page_0157_fig_01.png",
+      "confidence": 0.833,
+      "caption": "TABLE VIl.3 Year 1971 1961 India I'ripura India Tripura Religious Percen-Population Percen- Population Percen- Population Percen- community Population tugeto tugeto tageto 1age to total total lotal (ota) popula- popula- popula- popuia- tion tion tion tion 3 4 5 6 7 8 9 1 2 453,292,086 82.72 867.998 76.01 366,393,102 83\u00b751 Hindus 1,393,689 89\u00b755 11\u00b721 230,002 20\u00b714 46,938,584 10-70 Muslims 103,962 6\u00b768 61,417,934 3,812,325 0\u00b770 33,716 2\u00b795 1.200,333 0.73 Buddhists 42,285 2.72 14,223,382 2.60 10,039 88\u00b70 10,723,560 2.44 Christians 15,713 1\u00b701 2,604,646 0-47. 195 0-02 2,027,248 99-0 Jains 375 0-02 1\u00b789 49 N 7,845,098 1\u53d1 Sikhs 318 0\u00b702 10,378,797",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0157_fig_01.webp",
+      "title": "Religious community population in Tripura and India in 1961 and 1971",
+      "description": "This table presents the population and percentage of the total population for different religious communities in Tripura and India in 1961 and 1971.",
+      "tags": [
+        "population",
+        "religious communities",
+        "Tripura",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 162,
+      "figure_index": 1,
+      "filename": "page_0162_fig_01.png",
+      "confidence": 0.968,
+      "caption": "CHRISTIANS BUDOHISTS TRiPURA 197! 5wi7shW POPULATION INLAKHS -S1",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0162_fig_01.webp",
+      "title": "Population Under Major Religions in Tripura, 1971",
+      "description": "A bar chart illustrating the population distribution among major religions in Tripura in 1971, combined with a map of Tripura and illustrations of religious figures.",
+      "tags": [
+        "population",
+        "religion",
+        "Tripura",
+        "1971"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 178,
+      "figure_index": 1,
+      "filename": "page_0178_fig_01.png",
+      "confidence": 0.615,
+      "caption": "Serial Scheduled Caste No.of No. Persons. 26. Musahar 7 27. Namasudra 74,980 28. Patni 2,228 29. Sabar 2,094",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0178_fig_01.webp",
+      "title": "Scheduled Caste Population",
+      "description": "This table shows the number of persons belonging to different Scheduled Castes in a particular region or dataset. It includes specific castes like Musahar, Namasudra, Patni, and Sabar, along with the number of individuals identified for each.",
+      "tags": [
+        "caste",
+        "population",
+        "India",
+        "census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 194,
+      "figure_index": 1,
+      "filename": "page_0194_fig_01.png",
+      "confidence": 0.965,
+      "caption": "DIVISION OF POPULATION OF TRIPURA INTOWORKERS.197! CULTIVA AGRICULTURAL LABOURERS CATEGORY~1! CATEGORIESIIITOVIIT OTHERSERVICES CATEGORY-IX REPARB;COMSTRUCTION;TRADE& ETC",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0194_fig_01.webp",
+      "title": "Division of Population of Tripura into Workers 1971",
+      "description": "A pie chart showing the division of the population of Tripura into workers in 1971, categorized by occupation, with illustrations representing each category.",
+      "tags": [
+        "Tripura",
+        "Population",
+        "Workers",
+        "Employment"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 206,
+      "figure_index": 1,
+      "filename": "page_0206_fig_01.png",
+      "confidence": 0.562,
+      "caption": "CENSUS OF INDIA 197I Individual Slip Pad No. CONFIDENTIAL SHp No. Household No. Location Code.- 1. Name 16.MAIN ACTIVITY 2.Relationship {(0) worsuer tohead CC,AL,HHI,ON og() category (n) Non woricer 3. Sex (HSERURLO) 4.Age. s.Marlital status (b)Piace of work 6.For currcntly marrled women only (Nare ofVlloge/Towm (a) Age at marriage. (C) Name of EstabRshment. (b)Any child born in thelast one year. .MAIN Profession orService. 2(b)Rural/Urban (c)District (e) Description of wogk (d)State/ Country. (f) Closs of worker (b) Rural/ Urban. gc) District. I7.SECONDARY WORK (d)State/Country. (o) Broad category (C,AL,HHI,OW) 9. Duration of Residence ot the village ortownofEnumeration. (b)Place of work (Name of Viliage/Towr). 1o.Religion (c) Name of EstabHshment. (d) Nature of Industry, Trode. S.C. SECONDARY Profession orService S.T. 2.Literocy (LorG) (e) Description of Work 3.Educational level . Mother Tongue \u4f53Otherlang (f)Ciqss of warices",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0206_fig_01.webp",
+      "title": "Census of India 1971 Individual Slip",
+      "description": "Individual slip used in the 1971 Census of India, containing questions about personal information, birth place, main and secondary activities, religion, and education.",
+      "tags": [
+        "census",
+        "India",
+        "1971",
+        "form"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 09:13:55"
+}

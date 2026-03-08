@@ -1,0 +1,385 @@
+{
+  "source_pdf": "pdfs/29228_1981_POR.pdf",
+  "total_figures": 21,
+  "figures": [
+    {
+      "page": 2,
+      "figure_index": 1,
+      "filename": "page_0002_fig_01.png",
+      "confidence": 0.975,
+      "caption": "79* KARNATAKA ADMINISTRATIVE DIVISIONS 1981 [DISTRICTS] GOA, DAMAN' DIU ,the foN 5HiMOGA ADKER BCUNDART. STATEJUT SISTRCT HEADOUARTERS, STATE DISTRICT \u4e2d KLOMETRES 40 80 Fveyor Gengrolotrdio : 45Ado opui o au ",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0002_fig_01.webp",
+      "title": "Karnataka Administrative Divisions 1981",
+      "description": "A map depicting the administrative divisions (districts) of Karnataka in 1981, showcasing the boundaries and headquarters of each district.",
+      "tags": [
+        "Karnataka",
+        "Administrative Divisions",
+        "Districts",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 26,
+      "figure_index": 1,
+      "filename": "page_0026_fig_01.png",
+      "confidence": 0.761,
+      "caption": "1Birthplace 5 5Forallever-marriedwomenanly (a)Place of birth (a)Age at marriage (b)Rural (1)/Urban (2) (b)Number of children surviving at preser (c) District (d)State/Country. Male Female Total C Lastresidence (e)Place oflastresidence (b\uff09 Rural(1)/Urban (2). (c)Number of children ever born aliva {c\uff09 District. (d)State/Country Male Female Total Reasons formigrationfrom place oflastresidence(Code)* 6Forcurrentlymatriedwomenonly Duration ofresidenceatthevillage or Anychildborn aliveduring townofenumeration lastoneyear",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0026_fig_01.webp",
+      "title": "Census Data Collection Form",
+      "description": "Form used to collect census data on birth place, residence, migration, and women's reproductive history.",
+      "tags": [
+        "census",
+        "demographics",
+        "survey",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.98,
+      "caption": "KARNATAKA DENSITYOFPOPULATION1981 ERSONS ABOVE 24 0 DAMAN GOA 6 200 194 ABIANS DIU 21 160 1208ELOW BOUNOARY, STATE(U ? OtSTAC!",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Karnataka Population Density 1981",
+      "description": "A choropleth map of Karnataka, India, showing population density by district in 1981. Different patterns are used to represent different population density ranges.",
+      "tags": [
+        "population density",
+        "Karnataka",
+        "India",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 52,
+      "figure_index": 1,
+      "filename": "page_0052_fig_01.png",
+      "confidence": 0.98,
+      "caption": "75* KARNATAKA FCACA ARIAT-O GROWTHOFPOPULATION :971.81 270 21 60v. TO\"AfCPU!AON101 100 00 3   ) ) 7 30A KARN\"AA (CCAE RSSeC 2 T 37 125 714 :RC E3'> C  nk SA PNOG .* FIC F CV:TRES 40 40",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0052_fig_01.webp",
+      "title": "Karnataka Population Growth 1971-81",
+      "description": "Map showing the population growth and total population of Karnataka, India during 1971-1981.",
+      "tags": [
+        "population growth",
+        "Karnataka",
+        "India",
+        "1970s"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 59,
+      "figure_index": 1,
+      "filename": "page_0059_fig_01.png",
+      "confidence": 0.965,
+      "caption": "ffects otLarger Family size the Qualityof",
+      "caption_source": "layout",
+      "web_filename": "page_0059_fig_01.webp",
+      "title": "Impact of Larger Family Size",
+      "description": "A diagram illustrating the impacts of larger family size, including high infant and maternal mortality, lack of educational opportunity, inadequate nutrition, higher incidence of family illness, stunted physical growth, and retarded intellectual development.",
+      "tags": [
+        "family size",
+        "health",
+        "education",
+        "socioeconomic factors"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 59,
+      "figure_index": 2,
+      "filename": "page_0059_fig_02.png",
+      "confidence": 0.951,
+      "caption": "E!ects orPopulction hcrease O! tne Quality atthz Mccro ievzl",
+      "caption_source": "layout",
+      "web_filename": "page_0059_fig_02.webp",
+      "title": "Population Growth Diagram",
+      "description": "Diagram illustrating the relationship between population growth and various factors such as housing, environment, socio-economic status, food, unemployment, health, education, and social disintegration.",
+      "tags": [
+        "population growth",
+        "diagram",
+        "India",
+        "social factors"
+      ],
+      "category": "Network Graph"
+    },
+    {
+      "page": 60,
+      "figure_index": 1,
+      "filename": "page_0060_fig_01.png",
+      "confidence": 0.96,
+      "caption": "Food 1,100,000 Quintals 1 New jobs Houses 2,220,000 3,540,000 Fotevery 3 Millton dod Cloth 170,000,000 Schoo!s metres 130,000 Teochers",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0060_fig_01.webp",
+      "title": "Resources per 13 Million People",
+      "description": "A diagram showing the resources allocated for every 13 million people, including food, jobs, houses, cloth, schools, and teachers.",
+      "tags": [
+        "resource allocation",
+        "population",
+        "India",
+        "development"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 60,
+      "figure_index": 2,
+      "filename": "page_0060_fig_02.png",
+      "confidence": 0.928,
+      "caption": ">Poverty ncreasing opulation Poorhcaith Low production inefficiency Physicaiandmentc",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0060_fig_02.webp",
+      "title": "Poverty Cycle Diagram",
+      "description": "A diagram illustrating the cycle of poverty, showing the relationships between low income, poor health, low production, and increasing population.",
+      "tags": [
+        "poverty",
+        "economic cycle",
+        "diagram",
+        "social issues"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 64,
+      "figure_index": 1,
+      "filename": "page_0064_fig_01.png",
+      "confidence": 0.961,
+      "caption": "KARNATAKA URBANPOPULATION1981 PEACENTAGE OF UR9 TC FOTALPOPULAT:O 3001A3C'E 25.01 3020 Stats Aves? 2 GOA, DAMAN 20.81 25G RABIANSEA DIU & 15.01 20 C 150052LO",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0064_fig_01.webp",
+      "title": "Karnataka Urban Population 1981",
+      "description": "A choropleth map showing the percentage of urban to total population in Karnataka, India in 1981.",
+      "tags": [
+        "Karnataka",
+        "Urban Population",
+        "Choropleth Map",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 78,
+      "figure_index": 1,
+      "filename": "page_0078_fig_01.png",
+      "confidence": 0.977,
+      "caption": "75* KARNATAKA SEX RATIO1981 FEMALES PER 1000 MALES 1000ABOVE 75 999 GOA, DAMAN 950 974 ARABIANSEA & DIU 25 949 924 BELOW Tem. Farten ot fumker Oistrct ANGALORE 916 ECUNDAKY, STATE/U.1 QiSfRICT, KILOMETRE> 4O Gr",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0078_fig_01.webp",
+      "title": "Karnataka Sex Ratio 1981",
+      "description": "A choropleth map of Karnataka showing the sex ratio in 1981, categorized into five classes: 1000 & above, 975-999, 950-974, 925-949, and 924 & below.",
+      "tags": [
+        "Karnataka",
+        "sex ratio",
+        "1981",
+        "choropleth map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 83,
+      "figure_index": 1,
+      "filename": "page_0083_fig_01.png",
+      "confidence": 0.976,
+      "caption": "1981 Karnataka 1961 Years 1561 Census IE61 K 26 61 8 -1061 1061 086 096 056 066 016 006 PerlOoOMales Females Ratio xo s 26 Years India 1941 Census y 61 1921 096 056 1 r006 086 016 Females Per lOOO Males",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0083_fig_01.webp",
+      "title": "Sex Ratio in India and Karnataka, 1901-1981",
+      "description": "A bar chart showing the sex ratio (females per 1000 males) in India and Karnataka from 1901 to 1981.",
+      "tags": [
+        "sex ratio",
+        "India",
+        "Karnataka",
+        "census data"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 84,
+      "figure_index": 1,
+      "filename": "page_0084_fig_01.png",
+      "confidence": 0.941,
+      "caption": "KARNATAKA Sex Ratio By Age-Groups 1981 1600 1500 1400 1300 :200 Femaies Per IOOO Males [I00 000 900 008 700 600 500 400 300 200 100 ALL AGES' \u25cb-4 6-S t0-1\u25b3 61-1 20-24 -00 35-39 40-44 45-49 50-54 55-59 60-64 65-69 -0 75-79 80-84 85-89 6-06 66-96 +001 Age-Groups",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0084_fig_01.webp",
+      "title": "Karnataka Sex Ratio By Age-Groups 1981",
+      "description": "Bar graph showing the sex ratio (females per 1000 males) in Karnataka, India, by age group in 1981.",
+      "tags": [
+        "sex ratio",
+        "demographics",
+        "Karnataka",
+        "1981"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 95,
+      "figure_index": 1,
+      "filename": "page_0095_fig_01.png",
+      "confidence": 0.975,
+      "caption": "FEMALES JAPAN 6O-64 35-39 7C-O 25-29 2O-24 61- SI IO-14 7+ 65 -69 55-59 S OS 45-49 40-44 PERCENT  PYRAMIDS MALES 5 AGE FEMALES PERCENT MEXICO 55-59 40-44 30-34 25-29 20-24 61-S 6-S \u3002 45-49 6-S IO-14 0-4 N PERCENT MALES 0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0095_fig_01.webp",
+      "title": "Population Pyramids of Mexico and Japan",
+      "description": "A comparison of population age structures between Mexico and Japan, visualized as age pyramids showing the percentage of males and females in different age groups.",
+      "tags": [
+        "population pyramids",
+        "age structure",
+        "demographics",
+        "cross-country comparison"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 96,
+      "figure_index": 1,
+      "filename": "page_0096_fig_01.png",
+      "confidence": 0.965,
+      "caption": "FEMALES 5 SWEDEN 69-99 x-00 OS-9 50-54 45-49 40-44 60-SE 30-34 25-29 61-S 10-14 \u3002 70+ PERCENT  PYRAMIDS MALES FEMAL.ES AGEI PERCENT WEST GERMANY 55-S9 5O-54 45-49 OE-SE -0 61-51 5.9 o +O 65-69 60-64 40-44 DE-OE i-O1 MALES",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0096_fig_01.webp",
+      "title": "Age Pyramids for West Germany and Sweden",
+      "description": "A chart comparing the age pyramids of West Germany and Sweden, showing the population distribution by age groups for males and females.",
+      "tags": [
+        "population",
+        "age distribution",
+        "gender"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 97,
+      "figure_index": 1,
+      "filename": "page_0097_fig_01.png",
+      "confidence": 0.977,
+      "caption": "FEMALES PERCENT KARNATAKA 50-54 40-44 6E-SE D-OE -5 20-24 61-S1 IO-14 6- D 45-49 4 WN PERCENT MALES 5  PYRAMIDS AGE  FEMALES PERCENT INDIA 160-64 66-5S 45~49 40-44 6-SE Q: 3O-34 25-29 -0 61-5 PERCENT MAL.ES 5",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0097_fig_01.webp",
+      "title": "Age Pyramids for India and Karnataka",
+      "description": "This image presents two population pyramids, illustrating the distribution of males and females across different age groups for India and the state of Karnataka.",
+      "tags": [
+        "population",
+        "age distribution",
+        "demographics",
+        "India"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 102,
+      "figure_index": 1,
+      "filename": "page_0102_fig_01.png",
+      "confidence": 0.622,
+      "caption": "Percentageof Literates 20 3 40 50 60 Karnataka Bangalore Belgaum Bellary Bidar Bijapur Literacy Rates 197l And 198l Chikmagaiur Chitradurga KARNATAKA DakshinKannad Dharwad Districts Gulbarga Hassan Kodagu Kolar Mandya Mysore Raichur Shimoga 1861 1971 Tumkur UttarKannad",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0102_fig_01.webp",
+      "title": "Karnataka Literacy Rates 1971 and 1981",
+      "description": "Bar chart showing literacy rates in districts of Karnataka, India in 1971 and 1981.",
+      "tags": [
+        "literacy",
+        "Karnataka",
+        "districts",
+        "census"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 107,
+      "figure_index": 1,
+      "filename": "page_0107_fig_01.png",
+      "confidence": 0.982,
+      "caption": "75\u00b0 KARNATAKA LITERACY 1981 PERCENTAGEOFTOTALLITERATES TOTOTAL POPULATION EXCLUDING O-4 AGE GROUP 54.01 ABOVE 46.01 54.00 GOA. DAMAN 38.01 46.00 [State Average 43.92] 30.01 38.00 3000BELOW TumPortion olTumkur Dnt ECUNDARY, STATE/U.T, DIETRICT. Eeator@reonmich t of die. ?",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0107_fig_01.webp",
+      "title": "Karnataka Literacy Rates 1981",
+      "description": "A choropleth map of Karnataka, India, showing literacy rates by district in 1981. The map uses different shading patterns to represent different literacy rate ranges. The legend indicates the percentage of total literates to the total population, excluding the 0-4 age group.",
+      "tags": [
+        "literacy",
+        "Karnataka",
+        "choropleth map",
+        "India"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 132,
+      "figure_index": 1,
+      "filename": "page_0132_fig_01.png",
+      "confidence": 0.806,
+      "caption": "Proforion -.1 intheTotalopulation Ali Mal:s female Persons \uff01 2 3 1981 AHlAreas 38.46 x`sr 27.7 Rural Areas 31.05 42.06 19.77 Urban Areas 56.71 64.98 1971 Ail Areas 31.52 41.62 20.97 RuralAreas 25.13 35.40 14.54 UrbanAreas 51.43 60.40 41.61",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0132_fig_01.webp",
+      "title": "Proportion of Population in India by Area Type and Gender (1971 & 1981)",
+      "description": "Table showing the proportion of the population in different areas (All Areas, Rural Areas, and Urban Areas) split by gender (All Persons, Males, and Females) for the years 1971 and 1981 in India.",
+      "tags": [
+        "population",
+        "gender",
+        "rural",
+        "urban"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 140,
+      "figure_index": 1,
+      "filename": "page_0140_fig_01.png",
+      "confidence": 0.971,
+      "caption": "KARNATAKA MAIN WORKERS 1981 PERCENTAGE OF TOTALMA WORKERG IN AGE 15-59 T0T0 POPULATION IN AGE 15-69 6601ABOVE 01 G1-66.00 GOA, DAMAN 5661 State Averege59. 61.00 & DIU 5101 56.00 5100BELOW EOUNOAPY, STATE/U T CNSFAICY.. he Surveyor Gentrol of ndro",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0140_fig_01.webp",
+      "title": "Karnataka Main Workers 1981",
+      "description": "A choropleth map of Karnataka showing the percentage of total main workers in the age group 15-59 to the population in the same age group in 1981.",
+      "tags": [
+        "Karnataka",
+        "employment",
+        "demographics",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 163,
+      "figure_index": 1,
+      "filename": "page_0163_fig_01.png",
+      "confidence": 0.97,
+      "caption": "CHRISTIANS dnba6 ~ \u2192 URBAN..... RURAL TOTAL 002 081 091 140 001 09 Op 1000 J2d children CN RATES 151920-2425-2930343539404445-49 FERTILITY KARNATAKA oocdnou6s5 MUSLIMS SPECIFIC 002 091 14G- -001 09 \uff08 AGE nknbsy SNONIH 091 40 12O- 00r Ov WOM Jad children No",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0163_fig_01.webp",
+      "title": "Karnataka Age Specific Fertility Rates by Religion",
+      "description": "Line graphs comparing the age specific fertility rates for Hindus, Muslims, and Christians in Karnataka, India. The rates are shown separately for rural, urban, and total populations.",
+      "tags": [
+        "fertility rates",
+        "Karnataka",
+        "religion",
+        "demographics"
+      ],
+      "category": "Line Chart"
+    },
+    {
+      "page": 164,
+      "figure_index": 1,
+      "filename": "page_0164_fig_01.png",
+      "confidence": 0.971,
+      "caption": "pA:o RATES ASMFR AND RURAL URBAN TOTAL RATES 091 KARNATAKA 8 OQ (79 ov  SPECIFIC FERTILITY mcrr Ap 0201 per CG ON  SPECIFIC MARITAL Agqsroupso1wcmwn ASFR AGE 1 AGE 002 081 16O  40 -00 09 O women t000 per born chdren \u5fc3 ON",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0164_fig_01.webp",
+      "title": "Karnataka Age Specific Fertility Rates",
+      "description": "Two line charts comparing Age Specific Fertility Rate (ASFR) and Age Specific Marital Fertility Rate (ASMFR) for rural, urban, and total populations in Karnataka, India. The charts plot the number of children born per 1000 women against age groups.",
+      "tags": [
+        "fertility rates",
+        "age specific",
+        "Karnataka",
+        "India"
+      ],
+      "category": "Line Chart"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:43:11"
+}

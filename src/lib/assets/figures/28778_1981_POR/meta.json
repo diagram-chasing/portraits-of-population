@@ -1,0 +1,605 @@
+{
+  "source_pdf": "pdfs/28778_1981_POR.pdf",
+  "total_figures": 41,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.853,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "State Emblem of India",
+      "description": "The State Emblem of India, derived from the Lion Capital of Ashoka, is a national symbol representing the country's identity and heritage.",
+      "tags": [
+        "India",
+        "Emblem",
+        "Symbol",
+        "Government"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 8,
+      "figure_index": 1,
+      "filename": "page_0008_fig_01.png",
+      "confidence": 0.98,
+      "caption": "76\u00b0 78\u00b0 79\u00b0 HIMACHAL PRADESH ADMINISTRATIVEDIVISIONS 1981 Boundories: KALAA Interngtionol (PANGI1 Stote 3 District Tchsit/ Sub-Tahsil Km20 20 40 Km YCHAURAH) A SALUN. UDAIPUR H A MB A KYELANG CHAMBA (LAHUL) CHUARIRHAS N\u3001D (BHATTINAT> \u4e2d NURPUR ? DHARMSALA INDORA KANGRA PALAMPUR FATEHPUAKA .GRA LSO BHAROL DERA GOP(PUA- LAMBAGRAO SANDHOL KULLU KHINCIAN [HANG   E :MANDI PO BANGANA M AN D N.N A BARSAR CHACHYOT. UNA \u3002 MORANG s. O NICHAR KALPA. ARWIN NERMANO BLASPUR BILASPUR) NANKHAR KUH (NAINA DEVD SEONI ROHRU H T. M. RAMSANR R \u4e2d P SHIMLA 5 KANDAGHAT So A CHAUPAL KASAU /NEDUA 5 Q SQLAN SARAHAN PACH !f DADAHU NAHAN' Headquarters R M Stote Distrct 'Tahsil/Sub-Tohsil WHERE THE NAME OF TAHSILSUB-TANSIL DIFFERS FROM IT'S HEADGUARTEA'S NAME THE FORMER WAS BEEN WRITTEN WITHIN BRACKET 77\u00b0 78\u00b0 79\u00b0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0008_fig_01.webp",
+      "title": "Himachal Pradesh Administrative Divisions Map, 1981",
+      "description": "A map showing the administrative divisions of Himachal Pradesh in 1981, including international, state, district, and tahsil/sub-tahsil boundaries.",
+      "tags": [
+        "Himachal Pradesh",
+        "administrative divisions",
+        "map",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 11,
+      "figure_index": 1,
+      "filename": "page_0011_fig_01.png",
+      "confidence": 0.978,
+      "caption": "KANGRA2315 1 HAMIRPUR UNA POPULATION SZL CHAMBA AREA AND POPULATION BY DISTRICTS BILASPUR578 KINNAUR 139. LAHULAND SPITIO75 PERCENTAGE DISTRIBUTION OF 718 MANDI 15 06 SIRMAUR 709 KULLU 5-58 SOLAN SHIMLA 1193 1981 HAMIRPUR201 UNA 277 KANGRA MANOI7 CHAMBA 11 72 KULLU AREA LAHUL AND SPITI 24 85 1150 KINNAUR 5.07 SHIMLA 922 SIRMAUR SOLAN3\u00b748",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0011_fig_01.webp",
+      "title": "Area and Population Distribution by Districts, 1981",
+      "description": "Two pie charts illustrating the percentage distribution of area and population by districts in 1981. The top chart displays population distribution, while the bottom chart shows area distribution for different districts.",
+      "tags": [
+        "pie chart",
+        "area distribution",
+        "population distribution",
+        "districts"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 29,
+      "figure_index": 1,
+      "filename": "page_0029_fig_01.png",
+      "confidence": 0.89,
+      "caption": "PERCENTAGE OF RURAL AND URBAN P0PUL ATI0N 1981 100 PERCENTAGE TO TOTAL POPULATION CHAMBA KANGRA HAMIRPUR UNA BILASPUR MANDI KULLU LAHULANDSPITI SHIMLA SOLAN SIRMAUR KINNAUR DISTRICTS RURAL URBAN",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0029_fig_01.webp",
+      "title": "Percentage of Rural and Urban Population in Himachal Pradesh, 1981",
+      "description": "A stacked bar chart showing the percentage of rural and urban populations in various districts of Himachal Pradesh in 1981. Most districts are overwhelmingly rural.",
+      "tags": [
+        "demographics",
+        "population",
+        "rural",
+        "urban"
+      ],
+      "category": "Stacked Bar Chart"
+    },
+    {
+      "page": 32,
+      "figure_index": 1,
+      "filename": "page_0032_fig_01.png",
+      "confidence": 0.899,
+      "caption": "20 Percentage ofUrban 12\u00b747 31\u00b710 21\u00b788 7\u00b761 21\u00b705 28.89 18\u00b774 10\u00b729 20\u00b729 Populationtototal 1981 23\u00b731 23\u00b732 Number of Urban Areas, Population and its percentage to total population (1971\u2014 1981) Population 19\u00b731 8\u00b787 10\u00b700 28\u00b708 17\u00b766 66.9 18\u00b759 24\u00b731 16\u00b724 1971 19\u00b791 16\u00b729 6 4,029109,113,977 159,727,357* 12,487,576 2,047,186** 8,718,990 10,601,653 2,827,387 325,971 1,260,403 10,729,606 4,771,275 10,586,459 Urban Population 1981 5 8,402,527 1,289,222 5,633,966 7,496,500 1,772,959 241,890 858,221 7,122,093 3,466,449 6,784,767 1971 No. of Urban Areas 252 108 220 255 7 281 106 327 1981 3 1971 3,126 224 2 20 216 65 4$ 245 8 250 2 Country/States/UnionTerritories Himachal Pradesh Jammu&Kashmir Andhra Pradesh Madhya Pradesh Karnataka STATES Gujarat Haryana INDIA Assam Bihar Kerala 1 2 3 4 6 7 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0032_fig_01.webp",
+      "title": "Number of Urban Areas, Population and its percentage to total population (1971-1981)",
+      "description": "A table showing the number of urban areas, urban population, and percentage of urban population to total population for India and its states/union territories in 1971 and 1981.",
+      "tags": [
+        "urban areas",
+        "population",
+        "India",
+        "states"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 33,
+      "figure_index": 1,
+      "filename": "page_0033_fig_01.png",
+      "confidence": 0.807,
+      "caption": "35\u00b703 26\u00b742 18\u00b707 15\u00b752 11\u00b779 27\u00b768 21\u00b705 16\u00b715 32\u00b795 10\u00b799 17\u00b795 26\u00b747 26\u00b730 6\u00b756 93\u00b763 19.9 92\u00b773 32\u00b737 46\u00b728 24\u00b767 52\u00b728 t+Includes oneuninhabited town namelyBadrinathpuri. 31\u00b717 13\u00b719 14-55 $6.6 8\u00b741 23\u00b773 17-63 9\u00b737 30\u00b726 10\u00b743 14\u00b702 24\u00b775 22\u00b777 3\u00b770 90\u00b755 89\u00b770 26\u00b744 11\u00b736 42\u00b704 ** Projected population of Assam. 21,993,594 375,460 241,333 120,234 3,110,287 4,647,757 7,210,508 51,084 15,951,875 225,568 19,899,115 14,446,721 49,634 41,428 422,841 6,914 5,768,200 351,808 18,629 121,814 316,047 15,711,211 141,492 147,170 12,464,834 162,360 12,388,596 51,394 1,845,395 3,216,179 10,967,033 4,543,761 19,668 26,218 17,288 232,940 3,647,023 226,774 37,759 198,288 307 2 2 7 108 8 434 10 704 201 6 1 3 1 3 6 6 325t 289 8 6 3 81 108 157 7 439 6 223 4 2 3 3 2 6 * Ir.:ludes projected population of Assam. Andaman and NicobarIslands UNION TERRITORIES  Dadra and Nagar Haveli Goa, Daman and Diu Arunachal Pradesh Uttar Pradesh Maharashtra West Bengal Cha ndigarh Lakshadweep npeN wen Meghalaya Pondicherry Manipur Nagaland Rajasthan Mizoram Sikkim Tripura Orissa Punjab Delhi 3 4 8 9 2 2 6 6 8 9",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0033_fig_01.webp",
+      "title": "Population Statistics of Indian States and Union Territories",
+      "description": "A table showing population data for various states and union territories in India, including both current and projected figures.",
+      "tags": [
+        "population",
+        "India",
+        "statistics",
+        "demographics"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 35,
+      "figure_index": 1,
+      "filename": "page_0035_fig_01.png",
+      "confidence": 0.839,
+      "caption": "INHABITED VILLAGES BY DISTRICTS 1981 40 35 30 25 20 15 10 KANGRA MAND: SOLAN SHIMEA HAMIRPUR CHAMBA SIRMAUR BILASPUR UNA LAHULANDSPITI KULLU KiNNAUR",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0035_fig_01.webp",
+      "title": "Inhabited Villages by Districts in Himachal Pradesh, 1981",
+      "description": "A bar chart showing the number of inhabited villages in different districts of Himachal Pradesh in 1981.",
+      "tags": [
+        "villages",
+        "districts",
+        "Himachal Pradesh",
+        "1981"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 42,
+      "figure_index": 1,
+      "filename": "page_0042_fig_01.png",
+      "confidence": 0.549,
+      "caption": "OistributionofTowns by size class in 1971-1981",
+      "caption_source": "layout",
+      "web_filename": "page_0042_fig_01.webp",
+      "title": "Indian Urban Population Distribution by Town Class (1971-1981)",
+      "description": "Table showing the distribution of urban population across different town classes in India for the years 1971 and 1981, based on town size.",
+      "tags": [
+        "urbanization",
+        "population distribution",
+        "census data",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 47,
+      "figure_index": 1,
+      "filename": "page_0047_fig_01.png",
+      "confidence": 0.504,
+      "caption": "Class II V(a) III,1v,V(b)& of VI toIX Town P M F P M F P M F I 12 13 14 15 16 17 18 19 20 I I1 0\u00b711 0\u00b714 0.08 0\u00b710 0\u00b712 0\u00b708 40\u00b744 59\u00b798 11 \u00b731 I1I 0-16 0\u00b723 0.08 0.88 1\u00b747 0\u00b717 26\u00b777 43\u00b795 10\u00b79 IV 0-12 0\u00b717 90.0 0\u00b760 0\u00b792 0\u00b721 32\u00b779 50\u00b767 10\u00b721 V 0\u00b747 0\u00b779 0\u00b710 66\u00b70 1\u00b774 0\u00b714 26\u00b710 43 \u00b743 6\u00b721 VI 0\u00b782 1\u00b739 0\u00b713 16\u00b70 1\u00b746 0\u00b726 26\u00b782 24\u00b720 6 \u00b719",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0047_fig_01.webp",
+      "title": "Population Data Table by Town Class",
+      "description": "A table showing population data categorized by town class and gender (P, M, F) across different town categories.",
+      "tags": [
+        "population",
+        "town class",
+        "demographics",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 49,
+      "figure_index": 1,
+      "filename": "page_0049_fig_01.png",
+      "confidence": 0.87,
+      "caption": "SEX RATIO 1901-1981 000 OF fEMaLES pEr1000 malES 900 800 700 600 500 400 300 NUMBER 200 100 1901 116 1921 176 1951 1961 1971 1981 CENSUS YEARS 10N HIMACHALPRADESH",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0049_fig_01.webp",
+      "title": "Sex Ratio in India and Himachal Pradesh, 1901-1981",
+      "description": "A bar chart comparing the sex ratio (number of females per 1000 males) in India and Himachal Pradesh from 1901 to 1981, based on census data.",
+      "tags": [
+        "sex ratio",
+        "census",
+        "India",
+        "Himachal Pradesh",
+        "population"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 57,
+      "figure_index": 1,
+      "filename": "page_0057_fig_01.png",
+      "confidence": 0.915,
+      "caption": "SeX RatiO bY . AGE -GR0UPS 1981 AGE GROUPS MALE FEMALE +09 55-59 50-54 45.49 40-44 35-39 30-34 25-29 20-24 15 -19 10-14 5-9 0-4 30 20 10 0 0 10 20 30 POPULATIONIN'OOO0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0057_fig_01.webp",
+      "title": "Sex Ratio by Age Groups 1981",
+      "description": "A pyramid chart depicting the sex ratio by age groups in 1981, showing male and female populations in thousands across different age brackets.",
+      "tags": [
+        "sex ratio",
+        "population",
+        "age groups",
+        "1981"
+      ],
+      "category": "Pyramid Chart"
+    },
+    {
+      "page": 61,
+      "figure_index": 1,
+      "filename": "page_0061_fig_01.png",
+      "confidence": 0.948,
+      "caption": "LITERACY (BY STATES/UNION TERRITORIES) ARNAHAiHHA[  AJATHAN AIH& D)AORA & NArAR HAVF1i JAMMii& KASHMIR UTTAR PRADE^ MADHVA PRADESH ANDHRA PRADF'H SI\u00d7 K IM MEAI AvA CRI5SA HAR\u2192\u25b3NA AQNATAKA FI3N AB WES BENGAI MANIPUR TRIPURA HIMACHAL PRADESH NAG AL AN GlIIAAT 1AMIL NADU MAHARASHIRA ANDAMAN & NICOBAR 1SL ANDS LAKSHAOWEEP PONDICHERRV GOA. DAMAN & DIU MIZORAM DELHI CHANOIGARH E\u25b3LA \u4e2d T 1 0 40 4n .n 6n FENAF IIA\u3001RTE NATIONAL AVERAE U30xV1:",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0061_fig_01.webp",
+      "title": "Literacy Rate by States/Union Territories in India",
+      "description": "A bar chart showing the percentage literacy rate of various states and union territories in India, compared against the national average. Data excludes Assam.",
+      "tags": [
+        "literacy",
+        "India",
+        "states",
+        "union territories"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 69,
+      "figure_index": 1,
+      "filename": "page_0069_fig_01.png",
+      "confidence": 0.974,
+      "caption": "LiTeracy, 1971-1981 60 50 PERCENTAGE OF LITERATES 40 30 20 10 HIMACHAL PRADESH CHAMBA KANGRA HAMIRPUR UNA BILASPUR MANDI KULLU LAHUL AND SPITI SHIMLA SOLAN SIRMAUR KINNAUR DISTRICTS \u91cc 1981",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0069_fig_01.webp",
+      "title": "Literacy Rates in Himachal Pradesh, 1971-1981",
+      "description": "Bar chart comparing literacy rates across districts of Himachal Pradesh in 1971 and 1981.",
+      "tags": [
+        "literacy",
+        "Himachal Pradesh",
+        "districts",
+        "census"
+      ],
+      "category": "Bar Chart"
+    },
+    {
+      "page": 83,
+      "figure_index": 1,
+      "filename": "page_0083_fig_01.png",
+      "confidence": 0.976,
+      "caption": "(0)S1SIH0On8 _OTHERS(0 91/) /E9ESON INDIA \uff08/L6\u00b71)SHX1S ()SN11S1H RELIGIONS 1981 OTHERS{0 15%/) SIKHS{122/\u3002) HIMACHAL PRADESH Sn (%EZ1)SISIHOOn8 \uff08/-)SWSnW",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0083_fig_01.webp",
+      "title": "Religion in Himachal Pradesh and India in 1981",
+      "description": "Two pie charts compare the percentages of people in different religious groups in Himachal Pradesh and all of India, from data collected in 1981.",
+      "tags": [
+        "religion",
+        "pie chart",
+        "India",
+        "Himachal Pradesh"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 86,
+      "figure_index": 1,
+      "filename": "page_0086_fig_01.png",
+      "confidence": 0.656,
+      "caption": "not 0\u00b703 Z 10\u00b70 Z 10.0 0\u00b702 90.0 0-0 0\u00b748 70.0 0\u00b702 10.0 0\u00b701 religions and Per- 0\u00b701 10.0 10\u00b70 Z Z 10.0 0\u00b702 Z 0\u00b727 0-0 0\u00b702 0\u00b702 s 1-22 ES- 0 79\u00b70 CI-0 11-S 0\u00b766 SL-0 0\u00b747 0\u00b724 0\u00b776 2\u00b746 S\u00b70 Percentage to total pupulation 1981 Muslims 9-[ 9 96\u00b70 E9-0 60.7 1\u00b741 0\u00b772 77.0 0\u00b70 96\u00b70 99.I 4\u00b783 0\u00b712 Percentage distribution of population by Religion, Jaits 0\u00b702 Z 10\u00b70 0-0 0\u00b701 10\u00b70 0\u00b702 0\u00b701 0-0 0\u00b712 0\u00b704 0-0 5 92\u00b794 99 \u00b715 92\u00b776 98.6 98\u00b726 96\u00b724 40 \u00b724 9-16 L1.S6 92 \u00b701 75 \u00b718 Christ- ians 60.0 0\u00b721 11\u00b70 10\u00b70 0 \u00b701 0-0 0\u00b702 0\u00b715 0\u00b710 9T\u00b70 0\u00b719 0\u00b704 60\u00b70 3 -uppng 1 \u00b723 SS.0 8S\u00b70 10\u00b70 10.0 10\u00b70 91\u00b70 58\u00b762 0\u00b740 0\u00b704 6S\u00b70 24\u00b723 ists 2 egligible HIMACHALPRADESH State/District Lahul & Spiti Bilaspur Sirmaut Kinnaur Chamba Kangtd Mandi Kullu Shimla Solan Uoa",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0086_fig_01.webp",
+      "title": "Percentage distribution of population by religion in Himachal Pradesh, 1981",
+      "description": "This is a table showing the percentage distribution of population by religion in the districts of Himachal Pradesh, India, in 1981. The table includes the percentage of Buddhists, Christians, Hindus, Jains, Muslims, Sikhs, other religions, and those whose religion was not stated.",
+      "tags": [
+        "religion",
+        "population distribution",
+        "Himachal Pradesh",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 96,
+      "figure_index": 1,
+      "filename": "page_0096_fig_01.png",
+      "confidence": 0.717,
+      "caption": "total Population  of 95,726 persons. is at the tail end. -ndoa. q 1981 4.61 LL-0E 80\u00b70 .0\u00b702 10.0 2.67 1\u00b724 3\u00b710 74.04 0\u00b772. ranks second with 0\u00b757 1.61 74.87 percentage to. 11 1971-81 4\u00b709 27\u00b701 2.69 1\u00b711 78\u00b722 19.0 0\u00b760 1\u00b729 68\u00b741 1971 0  Tribe population in State/Districts during 1 1971--81 +39\u00b730 +41:08 00\u00b7001 + 00.001 + +100\u00b700 +26\u00b713 89.66+ +100\u00b700 +10\u00b722 +44\u00b723 89.02+ L9.95+ Growih district 9 197,263 95,726 5 6,604 8,022 7,400 23,766 3,672 1,719 4,943 44,583 Kinnaur  Scheduled Tribe 1981 Population Scheduled 141,610 67,852 5,236 5,743 21,563 2,546 1,425 3,155 34,090 1971  largest Scheduled Census. TABLE 8.1 24\u00b762 19.74 23\u00b760 22\u00b745 25\u00b799 28\u00b717 28\u00b741 2\u00b725 26\u00b776 31\u00b778 30\u00b702 20\u00b721 10\u00b763 Percentage to total 1981 Population 6 22\u00b724 15\u00b719 19.08 18\u00b738 24\u00b747 26\u00b711 25\u00b714 1\u00b728 26\u00b786 29.76 30\u00b718 16-84 19\u00b740 district has the 1971 Growth of Schedyled Caste/Scheduled T i np sss i  un 197181 +36\u00b795 +60\u00b794 48\u00b743 48\u00b727 +48\u00b735 +34.89 +40.26 +104\u00b724 4.21\u00b726 +36\u00b742 +24\u00b762 34\u00b752 Growth Rate 4 1981 Census as against 67,852 Chamba 1,053,958 61,408 200,195 74,978 71,265 64,284 181,668 67,831 723 136,738 96,382 92,155 6,331 Scheduled Caste 1981 Populaton .3 In absolute terms ( .\u00b71461' 2 769,572 38,156 134,871 50,567 48,040 47,655 134,531 48,361 354 112,767 70,652 73,949 9,669 2 State/District HIMACHAL PRADESH Lahul & Spiti Hamirpur Chamba Bilaspur Kinnaur Kangra Mandi Kullu Shimla",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0096_fig_01.webp",
+      "title": "Growth of Scheduled Caste/Scheduled Tribe population in State/Districts during 1971-81",
+      "description": "Table showing the growth of Scheduled Caste and Scheduled Tribe population in various states and districts of India between 1971 and 1981, including population numbers, growth rates, and percentages of total population.",
+      "tags": [
+        "population growth",
+        "scheduled caste",
+        "scheduled tribe",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 97,
+      "figure_index": 1,
+      "filename": "page_0097_fig_01.png",
+      "confidence": 0.986,
+      "caption": "77\u00b0 78\u00b0 79\u00b0 HIMACHAL PRADESH SCHEDULED CASTE POPULATION 1981 Boundories: Internationol State District 20 4OKm CHAMBA LAHUL AND SPIT1 63 .69 5331 KINNAUR MANDI 738 + HIMACHAL PRADESH SCHEDULED CASTE POPULATION 5361053958 20 000 000 06 10 000 URBAN RURAL FIURES AT THE TOP OF THE CIACLESI [NOT T0 SCALE) SCHEDULED CASTE POPULATION FIGURES INSIDE OR AGAINST THE SECTORS INDICATE PEACENTAGE WALUE SCALE FOR LAHUL S SPITI AND 77\u00b0 79\u00b0 76Eastot Greznwich",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0097_fig_01.webp",
+      "title": "Himachal Pradesh Scheduled Caste Population 1981",
+      "description": "A map of Himachal Pradesh showing the scheduled caste population distribution in 1981. Pie charts within each district show the proportion of urban versus rural population.",
+      "tags": [
+        "Himachal Pradesh",
+        "Scheduled Caste",
+        "Population",
+        "Map"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 98,
+      "figure_index": 1,
+      "filename": "page_0098_fig_01.png",
+      "confidence": 0.983,
+      "caption": "UPOS",
+      "caption_source": "layout",
+      "web_filename": "page_0098_fig_01.webp",
+      "title": "Himachal Pradesh Scheduled Caste Population 1981",
+      "description": "A map of Himachal Pradesh showing scheduled caste population by district using pie charts to represent percentage values and circle sizes to represent total population.",
+      "tags": [
+        "population",
+        "scheduled caste",
+        "Himachal Pradesh",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 111,
+      "figure_index": 1,
+      "filename": "page_0111_fig_01.png",
+      "confidence": 0.981,
+      "caption": "76\u00b0 78\u00b0 79\u00b0 HIMACHAL PRADESH MAIN WORKERS,MARGINAL WORKERS AND NON-WORKERS IN TOTAL POPULATION 1981 Boundaries: S H M Internationcl State District Km20100 20 40Km 32100 CHAMBA LAHUL AND SPITI 775 2.38 734 20 KULLU 59547 L9  KINNAUR HAMIRPUR J24739 MANDI JNA 510 932 OLAN HIMACHAL PRADESH 4 280 818 TOTAL POPULATION 1000 000 SIRMAUR 640 000 360 000 000 06 NON-WORKERS MAIN WORKERS (NOT TO SCALE) FIGURESATTHETOPOFTHECIPCLE5 NOICAT TOTALPOPULATION MARGINAL WORKERS FISURESINSIOECRAGANST THE SECTORSWPICATE PERCENTAGE OF WORKERS 77\u00b0 78\u00b0 79\u00b0 76 Eost ot Greenwich",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0111_fig_01.webp",
+      "title": "Himachal Pradesh Worker Demographics Map, 1981",
+      "description": "A map of Himachal Pradesh, India, from 1981, showing the distribution of main workers, marginal workers, and non-workers in the total population by district.",
+      "tags": [
+        "Himachal Pradesh",
+        "population",
+        "worker demographics",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 118,
+      "figure_index": 1,
+      "filename": "page_0118_fig_01.png",
+      "confidence": 0.978,
+      "caption": "76\u00b0 78\u00b0 79\u00b0 HIMACHAL PRADESH FERTILITY 1981 Boundaries: Internotionol State 33\u00b0 District 20 10 \u3002 20 40Km CHAMBA 146 LAHUL AND SPITI 103 KANGRA 123 KULLU 136 MANDI HAMIRPUR 142 UNA 126 KINNAUR 115 132 BILASPUR 127 SHiMLA 129 SOLAN 128 FERTILITY RATE ABOVE 144 SIRMAUR 135 35 1 4 4 134 STATE AVERAGE 130 115 12 4 BELOW115 76EostofGteenwlch 77 79\u00b0",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0118_fig_01.webp",
+      "title": "Himachal Pradesh Fertility Map, 1981",
+      "description": "A choropleth map of Himachal Pradesh, India, showing fertility rates by district in 1981. Different hatching patterns represent different fertility rate ranges. The map shows the boundaries of international, state, and district areas, with a legend indicating the fertility rates associated with each pattern.",
+      "tags": [
+        "fertility rate",
+        "Himachal Pradesh",
+        "choropleth map",
+        "1981"
+      ],
+      "category": "Choropleth Map"
+    },
+    {
+      "page": 121,
+      "figure_index": 1,
+      "filename": "page_0121_fig_01.png",
+      "confidence": 0.686,
+      "caption": "Currently Married 248,410 19,756 65,716 67,464 95,464 237,049 19,245 10 62,932 64,357 90,507 11,361 511 2,784 3,107 4,957 14-15 Married Ever. 300,960 19,974 66,873 70,730 143,369 287,023 e qa e e  e d q un p  p pr a 19,453 64,029 67,479 136,049 13,937 521 2,844 3,251 7,320 Currently Married 8 75,085 6,446 22,076 20,303 26,256 72,139 6,331 21,364 19,515 24,925 2,946 115 12 788 1,331 AgeatMarriage 12-13 Married 91,200 6,521 22,528 21,351 40,792 87,340 Ever 6,404 21,790 20,504 38,637 3,860 117 18 847 2,155 Currently Married 36,197 2,402 7,647 8,725 17,422 35,195 2,370 7,438 8,485 16,901 1,002 2 240 10-11 TABLE 10.3 Married 49,467 2,444 7,777 861'6 30,048 48,018 2,411 7,564 8,938 29,105 1,449 3 260 943 Ever Currently Married 933,463 73,840 317,436 236,481 305,624 869,999 71,412 293,776 218,440 286,302 63,464 2,428 23,660 18,041 19,322 All Ages Married 1,100,233 74,632 322,224 247,393 455,887 1,028,070 72,175 298,306 228,729 428,778 72,163 2,457 23,918 18,664 27,109 Ever 3 TRU 2 T R 5 Less than 20 2029 30-39 Less than 20 2029 30\u201439 Less than 20 20\u201429 30\u201439 PresentAge 40+ 40+ 40 All Ages All Ages All Ages",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0121_fig_01.webp",
+      "title": "Marriage Data by Age and Location (India)",
+      "description": "A table showing the number of ever-married and currently married women in India, categorized by age at marriage and total/rural/urban location. Data is presented in absolute numbers.",
+      "tags": [
+        "marriage",
+        "age",
+        "India",
+        "women"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 126,
+      "figure_index": 1,
+      "filename": "page_0126_fig_01.png",
+      "confidence": 0.837,
+      "caption": "Percentage 86.8 forthe The present tables processed on the computer were adjusted so as to conform Popula- 42\u00b758 26\u00b701 8\u00b712 8:14 10.74 4\u00b726 tototal tion 8 tabulation Urban 138,789 111,434 84,797 26,467 61,863 34,995 13,887 The processing of the1981 Census data consisted of two stages-first 100 percentmannual  break-up for the countries beyond India not collected during 1981 Census. Percentage Place of Enumeration to total Popula- 66\u00b731 29 \u00b776 28\u00b736 2.88 8.1 2 1\u00b705 1\u00b705 tion 6 Rural 2,622,415 1,176,925 1,121,766 54,151 113,907 72,008 41,347 41,598 Classified by place of Birth Percentage tototal Popula- 64\u00b750 30\u00b710 28\u00b719 1\u00b778 1 \u00b729 tion TABLE 11.1 2,761,204 1,288,358 1,206,561 80,618 175,771 98,541 76,342 55,483 Total 3 to the. earlier P.C.A. figures by applying Population TRU 2 TTRU TRU T Born elsewhere in district of Enumera- Born in other states in India beyond tion and other districts of state Born in place of Enumeration the state of Enumeration Rural/Urban Birth Place Beyond India \u2161 \u76ee >",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0126_fig_01.webp",
+      "title": "Population Classified by Place of Birth, India 1981",
+      "description": "This table presents the distribution of India's population in 1981, categorized by place of birth (within enumeration area, other districts, other states, or beyond India), broken down by rural and urban areas, along with corresponding percentages of the total population.",
+      "tags": [
+        "population",
+        "census",
+        "india",
+        "migration"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 151,
+      "figure_index": 1,
+      "filename": "page_0151_fig_01.png",
+      "confidence": 0.603,
+      "caption": "\u201c\u3002\u201d\u548c\u6709\u201c\u201d! 15.2\u53ef\uff09 11. 10.. 9.\uff1a B.\uff1a 7.\uff1f\uff08\uff08\uff09 3.\uff1f(1\uff092\uff09 14. 12. 4.. 2.f\u5e02. 1.f \uff1f(1\uff09(2 1981 \uff1f\uff081\uff09\uff082 (\uff09f\uff1a\uff08\uff09\uff082\uff09 \uff08\uff09\uff08\uff09\uff081\uff09 (\u03c0) (a) (\uff09a \u5230 fuet\uff081\uff09 Ret(4) \uff087) \uff0c\uff0c\uff0c\u53ef(1) \uff08\uff09(1 \uff09(2\uff09 /\uff082\uff09 \u6211\uff088\uff09 \uff0c\uff085\uff09 (2) ae a  (3\uff09 e(2) \uff089\uff09 (3\uff09 q. 13.2\u5e76\u201d\u65f6 (\uff09 (3\uff09 \uff080 \uff084\uff09 HTT:f ufarz 3gze! , (2) (\uff09\uff09(1\uff09(2) ,ooo,(7) \uff084\uff09 9(4) x\uff09 \uff086\uff09 arera (6) (3\uff09 (6) (1) \uff088\uff09 ()  (2) \uff08 \uff088\uff09 trssrr (7) \u3002.  fg \u65f6 (3) fT phle",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0151_fig_01.webp",
+      "title": "1981 Census Family Schedule",
+      "description": "A scanned form of the family schedule from the 1981 Census of India.",
+      "tags": [
+        "census",
+        "family",
+        "India",
+        "form"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 152,
+      "figure_index": 1,
+      "filename": "page_0152_fig_01.png",
+      "confidence": 0.818,
+      "caption": "bxlk : 11 llt 14\u4e07\u5ea6 3 12 LORLR 11 0 l E 8 E 7 \u00d7 1861 R   hll (\u9577",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0152_fig_01.webp",
+      "title": "India Census Form 1981",
+      "description": "A table from the 1981 Census of India, detailing information on families, individuals, and demographics.",
+      "tags": [
+        "census",
+        "India",
+        "demographics",
+        "table"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 154,
+      "figure_index": 1,
+      "filename": "page_0154_fig_01.png",
+      "confidence": 0.875,
+      "caption": "\u4e0a 22 4te Dlab $ leht 14 by tek l Pe12 S Elha bhe ezh hie t he  hllk LelalEe \u5176(2r\u751fe)\u957fb-y2b\u751fa\uff1a h 1\u4e0a \u4e0a\u751fh2K\u5750hh\u5176 1\u5171hky SeZZ Hkik 1k e 1224 12b 10 1 2 13 15 16 126 h hah h e \u4e0a 2  el slh hly leke eh \u4e0a 1e \u4e0a & lEl e Egh \u4e0a 2 3",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0154_fig_01.webp",
+      "title": "Census Instructions, 1981",
+      "description": "Page of instructions for census takers during the 1981 Census of India. These instructions cover how to fill out forms, which codes to use, how to handle infants, and how to deal with uncertainty.",
+      "tags": [
+        "census",
+        "India",
+        "instructions",
+        "1981"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 155,
+      "figure_index": 1,
+      "filename": "page_0155_fig_01.png",
+      "confidence": 0.811,
+      "caption": "fe\uff1a(\uff09f \u5e01\u5e02....... \u53ef\u53ef ? [\u226512 LEinletk h pek bib XX Leloleee \uff1a\uff0c \uff08fagia: hlhhe h iel Lelhiel XXX \u00d7\u00d7\u00d7 ART\u5e02 1981 \u5e74\u7f51\u8010........\u00b7. \u53ef....... XX 8 9 10 guia: 11 \u4e0a 12 ga: 13 14",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0155_fig_01.webp",
+      "title": "1981 Census Form - India",
+      "description": "A scanned image of a blank census form from India in 1981. The form is a table with columns for recording names, locations, family information, and disability status, used for collecting data during the 1981 census.",
+      "tags": [
+        "census",
+        "form",
+        "India",
+        "1981"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 157,
+      "figure_index": 1,
+      "filename": "page_0157_fig_01.png",
+      "confidence": 0.948,
+      "caption": "Line number 4. Village/Towm 3. Tahsil/Taluka/P.S.Dev. 2. District 1. State/Union Territory Total \u4e00 Census XX 5 enterprise Serial No.of \u5ba3 N of HL) (a) Code No. Code No. Code No. CodeNo. XXX Description (ECONOMIC CENSUS) CENSUS OF INDIA 1981 Enterprise List APPENDIXV Code Classi 40) 8.Rural/Urban 7.C.D.Block 6. Enumerator's Block No. ofenter- 5. Name or No. of Ward/Mohall/Hamlet fication l, seagon. (perennial. of opera Nature Type others-3) owner Jodnor8 Special Ectivity** fuel used Powerl Annezure~1 (a) Count number of entre and givetota Sigmature of Supervisor- Signature of Enumerator Total (including unpaid workers) ()Count umber ofentries and givetotal in thebrackes. (b) Count aumber of entries with code 1 and give total Males Non-agricultural enterprises (Code2 in Col. s) Code No. Code No Code No. 10 Females Number of persons usually working daily Total date- date- Males Females Hired Perldnwt owerfelused foractivity without powe1, State Govt,4,Localbody-5,Ot clectri CenteralGovt.3, Total ricity-2, workcrs) in col.5) Agricuitural Page No. Hired Remarks XXX",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0157_fig_01.webp",
+      "title": "Census of India 1981 Economic Census Form",
+      "description": "This is a form used for the Economic Census of India in 1981, designed to collect data on enterprises. It includes fields for location details, enterprise characteristics, and employment information.",
+      "tags": [
+        "Census",
+        "India",
+        "Economic Data",
+        "Form"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 165,
+      "figure_index": 1,
+      "filename": "page_0165_fig_01.png",
+      "confidence": 0.95,
+      "caption": "Mall Road Shimla",
+      "caption_source": "layout",
+      "web_filename": "page_0165_fig_01.webp",
+      "title": "Crowd in Front of Buildings in Simla, India",
+      "description": "A black and white photograph captures a crowd of people in front of colonial-era buildings in Simla, India. The image provides a snapshot of daily life in the city during the time it was taken.",
+      "tags": [
+        "Simla",
+        "crowd",
+        "colonial architecture",
+        "black and white",
+        "India"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 166,
+      "figure_index": 1,
+      "filename": "page_0166_fig_01.png",
+      "confidence": 0.974,
+      "caption": "making in Himachal Prad inet",
+      "caption_source": "layout",
+      "web_filename": "page_0166_fig_01.webp",
+      "title": "Weaving a Rug in India",
+      "description": "A black and white photograph shows two people weaving a rug on a loom, showcasing a traditional craft.",
+      "tags": [
+        "weaving",
+        "rug making",
+        "craft",
+        "traditional"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 167,
+      "figure_index": 1,
+      "filename": "page_0167_fig_01.png",
+      "confidence": 0.977,
+      "caption": "Shawl making in Kinnaur Distric",
+      "caption_source": "layout",
+      "web_filename": "page_0167_fig_01.webp",
+      "title": "Woman Weaving in India",
+      "description": "A woman weaving a garment on a traditional loom in India, showcasing the intricate process of textile production.",
+      "tags": [
+        "weaving",
+        "textiles",
+        "traditional craft",
+        "India",
+        "loom"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 168,
+      "figure_index": 1,
+      "filename": "page_0168_fig_01.png",
+      "confidence": 0.961,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0168_fig_01.webp",
+      "title": "Rural Health Checkup",
+      "description": "A rural health checkup scene with a doctor examining a patient while others wait, captured in a vintage black and white photograph.",
+      "tags": [
+        "rural health",
+        "medical",
+        "doctor",
+        "health checkup"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 169,
+      "figure_index": 1,
+      "filename": "page_0169_fig_01.png",
+      "confidence": 0.965,
+      "caption": "Barjeshwari Temple, Kangra",
+      "caption_source": "layout",
+      "web_filename": "page_0169_fig_01.webp",
+      "title": "Temple Aerial View",
+      "description": "An aerial photograph depicting a temple complex, showcasing its architectural details against a backdrop of clouds and landscape.",
+      "tags": [
+        "temple",
+        "aerial view",
+        "architecture",
+        "landscape"
+      ],
+      "category": "Photography"
+    },
+    {
+      "page": 176,
+      "figure_index": 2,
+      "filename": "page_0176_fig_02.png",
+      "confidence": 0.646,
+      "caption": null,
+      "caption_source": null,
+      "web_filename": "page_0176_fig_02.webp",
+      "title": "Black and White Landscape",
+      "description": "A black and white landscape-like image with prominent dark horizontal lines and shapes against a lighter background. The image is abstract and lacks clear definition.",
+      "tags": [
+        "abstract",
+        "landscape",
+        "black and white",
+        "horizontal"
+      ],
+      "category": "Illustration"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 08:34:54"
+}

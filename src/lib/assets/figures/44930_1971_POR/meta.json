@@ -1,0 +1,205 @@
+{
+  "source_pdf": "pdfs/44930_1971_POR.pdf",
+  "total_figures": 11,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.821,
+      "caption": "Yel F INDI",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0001_fig_01.webp",
+      "title": "Emblem of India",
+      "description": "An illustration of the Emblem of India, a symbol of the country's national identity, derived from the Lion Capital of Ashoka.",
+      "tags": [
+        "emblem",
+        "national symbol",
+        "india",
+        "ashoka"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 25,
+      "figure_index": 1,
+      "filename": "page_0025_fig_01.png",
+      "confidence": 0.91,
+      "caption": "CHART SHOWING THE COMPARATIVE POPULATION SIZE OF THE CIRCLES OF NAGALAND,1971 CHESSORE-3.606 SEYOCHUNG-3.623 SUNGR0-3,748 TAHLU-3,844- SANIS-3190-0'62 ACHIXUCHU-3.934 LOTSU-2,223-043% JALUKE-4,035 -SAT01-2,037-0'39% AITEPYONG-4,140- SITIMI-1812-0'35% MELURI-4,313 HOSHEPU-1041-0'20% CHANGTONGYA-4,643 PHOKHUNGRI-962-0197 THONOKNYU4,687 MANGKULEMBA-5HI-O10% CHARE-4,862 BHANDARI-S,054 AGHUNAT0-5,057 21,545 SHAMATORR-5096- 98.5 2UBZA-5,104 5721-1139410170 KOHIMA TOWN 5882-114%TENNING 5976-116% WOKHA 1.77 TOWH 6100-118% AXULUTO SURUHUTO 6152-1197 15.849 TULI HOKOKCHUNG 307% 6161-1197 6802-132XKIPHIRE DIMAPUR HON 15,579 NAGALAND 3027 6887-32 TIZIT LONGLENG 7256-140%CHIZAHI 516,449 TUENSANG SADAR 13.491 CHIEPHOBOZOU 400.5 7344-1'42LONGCHEM CHAZOUBA 14,610 7457-1'44.PEDI 2'837. 7926-153%KOBULONG OIMAPUR TOWN PHERIMA ALONGKIHA 1021 8364-622SATAKHA NAGINIHARA 2667 L588 6558 12:42 12:683 KOHIMA DISTRICT 12,212 MOKOKCHUNG DISTRICT 8865- TUENSANG DISTRICT 0613-1'867.PFUTSERO ABSOLUTEFIGURES AGAINSTTHE CIRCLE NAMESINDICATE THETOTAL POPULATION JAB OF THE CIRCLE.",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0025_fig_01.webp",
+      "title": "Comparative Population of Nagaland, 1971",
+      "description": "A circular chart showing the comparative population size of different areas in Nagaland in 1971. The size of each arc corresponds to the population, with specific figures noted for each location.",
+      "tags": [
+        "population",
+        "Nagaland",
+        "1971",
+        "circular chart"
+      ],
+      "category": "Pie Chart"
+    },
+    {
+      "page": 29,
+      "figure_index": 1,
+      "filename": "page_0029_fig_01.png",
+      "confidence": 0.59,
+      "caption": "D E 2 5 D",
+      "caption_source": "layout",
+      "web_filename": "page_0029_fig_01.webp",
+      "title": "India and State Population Density in 1971",
+      "description": "A table showing the population density of India and its states, ranked by density in 1971.",
+      "tags": [
+        "population density",
+        "India",
+        "states",
+        "1971"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 35,
+      "figure_index": 1,
+      "filename": "page_0035_fig_01.png",
+      "confidence": 0.829,
+      "caption": "Tuensang Dist.  % to Dist. 9 9 2 0.01 pop. 9 100,475 45.150 15,978 6,725 3,847 20 No.of persons 8 Mokokchung Dist  % to Dist. 4 3 9 4 2 0.002 pop. 7 66,612 59,262 25,994 6,163 3,436 No.of persons 6 Table 2. 8. Kohima District  % to Dist. 3 4 9 5 5 0.004 pop. 5 53,782 69,462 33,390 8,157 8,303 7 No.of persons 4 % to State Nagaland 4 4 5 4 3 0.01 pop. 3 220,869 173,874 75,362 21,045 15,586 3 No.'of persons 2 divided Size of Household JO by no. of rooms. Unspecified no. Households Threerooms Tworooms Fourrooms Fiverooms Oneroom 1 rooms. 04",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0035_fig_01.webp",
+      "title": "Household Size by Number of Rooms in Nagaland",
+      "description": "This table shows the distribution of households in Nagaland based on the number of rooms and provides population percentages for Kohima, Mokokchung, and Tuensang districts.",
+      "tags": [
+        "households",
+        "Nagaland",
+        "rooms",
+        "population"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 41,
+      "figure_index": 1,
+      "filename": "page_0041_fig_01.png",
+      "confidence": 0.834,
+      "caption": "PORTRAIT OF POPULATIO",
+      "caption_source": "layout",
+      "web_filename": "page_0041_fig_01.webp",
+      "title": "District-wise population growth rates in India, 1901-1971",
+      "description": "Table showing district-wise growth rates of population and variation of population in India for the period 1901 to 1971, including districts from Nagaland, Kohima, Mokokchung, and Tuensang.",
+      "tags": [
+        "population growth",
+        "India",
+        "district-wise data",
+        "historical census"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 49,
+      "figure_index": 1,
+      "filename": "page_0049_fig_01.png",
+      "confidence": 0.802,
+      "caption": "A PORTRAIT OFPOPULATION",
+      "caption_source": "layout",
+      "web_filename": "page_0049_fig_01.webp",
+      "title": "Percentage Distribution of Villages by Population Size",
+      "description": "This table shows the percentage distribution of villages in several districts (Nagaland, Kohima, Mokokchung, Tuensang) by population size, categorized into ranges (Less than 500, 500-999, 1,000-1999, 2,000-4,999, and 5,000 and above).",
+      "tags": [
+        "population distribution",
+        "villages",
+        "Nagaland",
+        "census data"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 55,
+      "figure_index": 1,
+      "filename": "page_0055_fig_01.png",
+      "confidence": 0.719,
+      "caption": "pop.to urban pop. ClassVItowns 10% 001 00 001 100 100 16 dod 3,093 2,790 2,423 2,759 3,507 4,125 J0.ON 10% oi.dod totaT pop. 100 ClassVtouns pop. 19,157 1 JO.ON m ol.dod urban -dod Classlvtowns 10 'dod += Table 3.10 JO'ON 2 o.dod total urban cod 42 Classllltowns pop. 21,545 6 No.of  * M Aliclasscsof towns 10% 'dod 100 00 100 00 00 00 100 100 pop. 3,093 2,423 2,790 2,759 4,125 19,157 3 No.of N m M 1061 1911 1921 1931 1941 1951 1961 1971",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0055_fig_01.webp",
+      "title": "Population of Towns in India, 1901-1971",
+      "description": "This table shows the population and number of towns in India from 1901 to 1971, categorized by town size classes.",
+      "tags": [
+        "population",
+        "towns",
+        "urbanization",
+        "India"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 59,
+      "figure_index": 1,
+      "filename": "page_0059_fig_01.png",
+      "confidence": 0.96,
+      "caption": "SeX ratIo. 197! 0 096- 006 Males lpoo:",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0059_fig_01.webp",
+      "title": "Sex Ratio, 1971",
+      "description": "This illustration depicts the sex ratio in India in 1971.  It shows a scale with a female on one side and a male on the other, implying an imbalance.  The numbers indicate approximately 950 males for every 871 females.",
+      "tags": [
+        "sex ratio",
+        "india",
+        "1971",
+        "population statistics"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 69,
+      "figure_index": 1,
+      "filename": "page_0069_fig_01.png",
+      "confidence": 0.95,
+      "caption": "DEPENDENCY RATIO, NAGALAND 1971 AGE GROUP60+\uff086*68P.C.) AGEGR0UP0-14 37'88PC. AGEGROUP.15-59\uff0855*41P.C) jrb",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0069_fig_01.webp",
+      "title": "Dependency Ratio, Nagaland, 1971",
+      "description": "An illustration depicting the dependency ratio of Nagaland in 1971, showing the relative proportions of the population in the age groups 60+, 0-14, and 15-59, presented as groups of people standing on each other's shoulders.",
+      "tags": [
+        "demographics",
+        "dependency ratio",
+        "Nagaland",
+        "1971"
+      ],
+      "category": "Illustration"
+    },
+    {
+      "page": 93,
+      "figure_index": 1,
+      "filename": "page_0093_fig_01.png",
+      "confidence": 0.722,
+      "caption": "no 6.39 13\u00b713 4\u00b700 L6.0 80-0 18.0 1.94 2.77 66.0 0\u00b734 %ofspeakers [810101 urbanpo p. 9 in urban area ..................................... 3.283 6,747 2,055 496 418 $55 1,425 41 510 176 speakers 0.49 1.13 L/MTs spoken i 0.76 1\u00b732 0.15 0.03 0.36 0.34. DimapurTowa 0]0 4,269 251 584 4,000 391 249 7 186 172 6 strong %of spuakers urbanpop. 7.30 2.22 tototal 7.75 2.28 9.16 1\u00b748 1.50 0.15 1.41 1.28 Kohima Town Table 6\u00b75  numerica lly 3,983 3,751 1,142 1,172 4,706 speakers 7.62 769 76 722 099 + +.. .+ .. 21.99 15.84 12.88 %of speakers urban pop. 11.03 to total 10.00 ten 3\u00b761 3.59 2.95 2.76 1.96 Nagaland \u00b7.......... the 11,303 8,140 6,622 899S Speakers 5,138 1,857 1,843 0 1,418 1,008. ++ 2 relates + + + + * Language/ Mother Tongue Table 6.5 Gorkhali/Nepali +++..++ 1 Assamcse malayalam Bengali Angami Hindi Santali state. Sema 10.Lotha Ao 1. 6 7",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0093_fig_01.webp",
+      "title": "Language Speakers in Urban Areas of Nagaland",
+      "description": "Table 6.5 shows the number of speakers for the top ten most numerically strong languages and mother tongues (L/MTs) spoken in urban areas of Nagaland, broken down by town and percentage of the urban population.",
+      "tags": [
+        "language",
+        "urban population",
+        "Nagaland"
+      ],
+      "category": "Table"
+    },
+    {
+      "page": 102,
+      "figure_index": 1,
+      "filename": "page_0102_fig_01.png",
+      "confidence": 0.773,
+      "caption": "IE'O 2,11 0.82 Z'0 10.57 45.61 611 1.01 3.71 3.68 3.03 Urban 1.45 8.14 86.42 Seheduled Tribes 8.36 4.48 13.72 9.32 18.26 Rural 6 4,09 1.26 20.14 5.86 31.18 80.48 6.94 18 12.84 13.99 Total +\u3001 4.95 10.03 4.75 0.40 1'11 14.67 1.50 Urban 8.75 8.12 6.46 9.12 9'9 Table 8.1 Scheduled Castes 0E'6 $68 13.68 6.57 1.70 61'0 Rural 16.05 14.51 6.07 14.66 6.92 20.55 22.81 13.09 009 1.53 8'0 14.60 13.27 6.10 14.11 6.84 6881 22.24 8.26 N Endia/State HimachalPradcsh Jammu and Kshmir MadhyaPradesh Andhra Pradesh Maharashtra Manipur A.ssam Haryana Kerala Bihar VICNI '0 '1J 2 1 '6 ci mi + 5. 87 A PORTRAIT OF POPULATION",
+      "caption_source": "ocr_figure",
+      "web_filename": "page_0102_fig_01.webp",
+      "title": "Table 8.1: Scheduled Castes and Tribes in India",
+      "description": "A table showing the distribution of scheduled castes and tribes across various states in India, broken down by rural and urban populations.",
+      "tags": [
+        "India",
+        "Scheduled Castes",
+        "Scheduled Tribes",
+        "Population Distribution"
+      ],
+      "category": "Table"
+    }
+  ],
+  "processed_with_gemini": true,
+  "last_processed": "2026-02-19 09:05:33"
+}
