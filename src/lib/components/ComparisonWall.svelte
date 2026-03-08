@@ -210,7 +210,7 @@
 	</div>
 </div>
 
-<div class="flex justify-center pb-4">
+<div class="flex justify-center pb-4 lg:hidden">
 	<Button variant="outline" class="bg-white" onclick={() => (expanded = !expanded)}>
 		{#if expanded}
 			See less
@@ -225,16 +225,21 @@
 <style>
 	.wall-collapse {
 		position: relative;
-		max-height: 1800px;
-		overflow: hidden;
-		-webkit-mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
-		mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
 	}
 
-	.wall-collapse.expanded {
-		max-height: none;
-		-webkit-mask-image: none;
-		mask-image: none;
+	@media (max-width: 1023px) {
+		.wall-collapse {
+			max-height: 1800px;
+			overflow: hidden;
+			-webkit-mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
+			mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
+		}
+
+		.wall-collapse.expanded {
+			max-height: none;
+			-webkit-mask-image: none;
+			mask-image: none;
+		}
 	}
 
 	.paper-texture {
