@@ -8,23 +8,11 @@
 		eager: true
 	}) as Record<string, string>;
 
-	function getImgUrl(folder: string, filename: string): string {
-		return figureImages[`/src/lib/assets/figures/${folder}/images/${filename}`] ?? '';
-	}
+	const getImgUrl = (folder: string, filename: string) =>
+		figureImages[`/src/lib/assets/figures/${folder}/images/${filename}`] ?? '';
 
-	type Figure = {
-		folder: string;
-		file: string;
-		col: 0 | 1 | 2;
-		span: 'full' | 'half';
-	};
-
-	type Topic = {
-		title: string;
-		body: string;
-		figures: Figure[];
-	};
-
+	type Figure = { folder: string; file: string; col: 0 | 1 | 2; span: 'full' | 'half' };
+	type Topic = { title: string; body: string; citation?: string; figures: Figure[] };
 	type ResolvedFigure = Figure & {
 		type: 'img';
 		w?: number;
@@ -32,14 +20,14 @@
 		state?: string;
 		year?: string;
 	};
-
-	type TextCard = { type: 'text'; title: string; body: string };
+	type TextCard = { type: 'text'; title: string; body: string; citation?: string };
 	type ColumnItem = TextCard | ResolvedFigure;
 
 	const topics: Topic[] = [
 		{
 			title: 'DEPENDENCY RATIO',
 			body: 'The dependency ratio of a population closely reflects its age distribution. In developing countries, economic development is directly linked to age composition, since every member of society is a consumer, but only some are producers...',
+			citation: 'Census of India, 1971 & 1981 — Portrait of Population',
 			figures: [
 				{ folder: '42291_1971_POR-1', file: 'page_0151_fig_01.png', col: 0, span: 'full' },
 				{ folder: '47552_1971_POR', file: 'page_0112_fig_01.png', col: 0, span: 'half' },
@@ -51,6 +39,7 @@
 		{
 			title: 'ARE THE MEN AND WOMEN BALANCED?',
 			body: 'In the Indian census the sex ratio is defined as the number of females per 1,000 males. In many of the countries of the world the sex ratio is expressed as the number of males per hundred females. We will be adopting the Indian concept...',
+			citation: 'Census of India, 1971 & 1981 — Portrait of Population',
 			figures: [
 				{ folder: '52043_1971_POR', file: 'page_0089_fig_01.png', col: 0, span: 'full' },
 				{ folder: '52213_1981_POR', file: 'page_0064_fig_01.png', col: 1, span: 'full' },
@@ -62,6 +51,7 @@
 		{
 			title: 'THE RELIGIONS WE FOLLOW',
 			body: 'Ours is a land of many faiths, yet we all live in harmony. Religion, considered a basic cultural characteristic of our population, is recorded in the census in 1971, it appeared as the tenth question on the individual slip. Enumerators were instructed to record those with no religion accordingly, and to not confuse religion with caste...',
+			citation: 'Census of India, 1971 — Individual Slip, Question 10',
 			figures: [
 				{ folder: '40830_1971_POR', file: 'page_0290_fig_01.png', col: 0, span: 'full' },
 				{ folder: '29594_1981_POR', file: 'page_0199_fig_01.png', col: 0, span: 'full' },
@@ -73,6 +63,7 @@
 		{
 			title: 'HOW MANY OF US CAN READ?',
 			body: 'A literate is a person who can both read and write with understanding in any language, without necessarily having formal education. Children up to age four were treated as illiterate regardless of ability. Those who could only read or could only sign their name were not considered literate.',
+			citation: 'Census of India, 1971 — Portrait of Population',
 			figures: [
 				{ folder: '51680_1971_POR', file: 'page_0101_fig_01.png', col: 0, span: 'full' },
 				{ folder: '40830_1971_POR', file: 'page_0210_fig_01.png', col: 0, span: 'full' },
@@ -83,6 +74,7 @@
 		{
 			title: 'POPULATION\nGROWTH',
 			body: 'The natural increase of a population is the annual difference between the number of births and deaths in a specific area. The rate at which that population expands over a given period is known as the growth rate.',
+			citation: 'Census of India, 1971 & 1981 — Portrait of Population',
 			figures: [
 				{ folder: '29248_1981_POR', file: 'page_0029_fig_01.png', col: 0, span: 'half' },
 				{ folder: '48837_1971_POR', file: 'page_0026_fig_01.png', col: 2, span: 'full' },
@@ -94,63 +86,70 @@
 
 	const allFigureMeta = comparisons.topics.flatMap((t) => t.figures);
 
-	function resolveFig(fig: Figure): ResolvedFigure {
-		const meta = allFigureMeta.find(
-			(f: any) => f.folder_id === fig.folder && f.filename === fig.file
-		);
-		return { type: 'img', ...fig, ...meta };
-	}
+	const resolveFig = (fig: Figure): ResolvedFigure => ({
+		type: 'img',
+		...fig,
+		...allFigureMeta.find((f: any) => f.folder_id === fig.folder && f.filename === fig.file)
+	});
 
-	// Desktop: distribute items into 3 columns.
-	// Text cards always go to col 1 (centre); figures go to their assigned col.
-	const desktopColumns: ColumnItem[][] = (() => {
-		const cols: ColumnItem[][] = [[], [], []];
-		for (const topic of topics) {
-			cols[1].push({ type: 'text', title: topic.title, body: topic.body });
-			for (const fig of topic.figures) {
-				cols[fig.col].push(resolveFig(fig));
-			}
-		}
-		return cols;
-	})();
-
-	// Mobile: topics rendered sequentially, each as text card + figure grid.
-	const mobileTopics = topics.map((topic) => ({
-		text: { type: 'text' as const, title: topic.title, body: topic.body },
-		figures: topic.figures.map((fig) => ({ ...resolveFig(fig), span: fig.span }))
+	const mobileTopics = topics.map((t) => ({
+		text: { type: 'text' as const, title: t.title, body: t.body, citation: t.citation },
+		figures: t.figures.map(resolveFig)
 	}));
+
+	const desktopColumns = topics.reduce(
+		(cols, t) => {
+			cols[1].push({ type: 'text', title: t.title, body: t.body, citation: t.citation });
+			t.figures.forEach((f) => cols[f.col].push(resolveFig(f)));
+			return cols;
+		},
+		[[], [], []] as ColumnItem[][]
+	);
 </script>
 
-{#snippet textCard(item: TextCard)}
+{#snippet textCard({ title, body, citation }: TextCard)}
 	<div
-		class="paper-texture relative flex flex-col items-center justify-center border p-6 text-center font-serif text-gray-900 shadow-lg md:p-12"
+		class="paper-texture relative border border-border/20 p-4 font-serif text-gray-900 shadow-lg sm:p-12"
 	>
-		<img
-			src={emblemSrc}
-			alt="National Emblem of India"
-			class="mb-2 h-auto w-10 opacity-85 mix-blend-multiply grayscale"
-		/>
+		<div class="mb-3 flex flex-col items-center pb-3">
+			<img
+				src={emblemSrc}
+				alt="National Emblem of India"
+				class="h-auto w-8 opacity-85 mix-blend-multiply grayscale"
+			/>
+		</div>
 
 		<h3
-			class="my-4 w-full border-b border-gray-800 pb-4 font-heading-rough text-xl font-bold text-balance whitespace-pre-line text-gray-900 uppercase md:text-2xl"
+			class="my-2 w-full text-center font-heading-rough text-lg font-bold text-balance whitespace-pre-line text-gray-900 uppercase sm:text-xl"
 			style="line-height: 1.1;"
 		>
-			{item.title}
+			{title}
 		</h3>
-		<p class="mx-auto my-4 text-left font-sans text-sm text-pretty">
-			{item.body}
-		</p>
+
+		<div class="relative my-8">
+			<p class="font-sans text-sm leading-relaxed text-pretty opacity-90 mix-blend-multiply">
+				{body}
+			</p>
+		</div>
+
+		{#if citation}
+			<div
+				class="mt-3 border-t border-gray-800 pt-2 text-left font-sans text-[0.6rem] leading-snug font-medium text-gray-700 opacity-90 mix-blend-multiply"
+			>
+				{citation}
+			</div>
+		{/if}
 	</div>
 {/snippet}
 
-{#snippet figureCard(item: ResolvedFigure)}
-	{#if item.w}
+{#snippet figureCard({ w, h, folder, file, state, year }: ResolvedFigure)}
+	{#if w}
 		<figure class="relative m-0 flex flex-col items-center overflow-hidden">
 			<img
-				src={getImgUrl(item.folder, item.file)}
-				alt="{item.state}, {item.year}"
-				width={item.w}
-				height={item.h}
+				src={getImgUrl(folder, file)}
+				alt="{state}, {year}"
+				width={w}
+				height={h}
 				loading="lazy"
 				class="block h-auto w-full border border-black bg-white/20 object-cover drop-shadow-xs"
 			/>
@@ -158,16 +157,22 @@
 	{/if}
 {/snippet}
 
-<!-- Mobile layout: topic-grouped -->
-<div class="relative w-full overflow-hidden px-4 py-12 md:hidden">
-	<div class="mx-auto flex w-full max-w-[500px] flex-col gap-8">
-		{#each mobileTopics as topic}
-			<div class="flex flex-col gap-4">
-				{@render textCard(topic.text)}
-				{#if topic.figures.length}
-					<div class="grid grid-cols-2 gap-4">
-						{#each topic.figures as fig}
-							<div class={fig.span === 'full' ? 'col-span-2' : 'col-span-1'}>
+<div class="relative w-full px-4 py-12 lg:hidden">
+	<div class="mx-auto flex w-full max-w-[500px] flex-col gap-8 md:max-w-[800px] md:gap-12">
+		{#each mobileTopics as { text, figures }, i}
+			<div
+				class="flex flex-col gap-4 md:grid md:grid-cols-5 md:gap-4"
+				class:direction-rtl={i % 2 !== 0}
+			>
+				<div class="md:col-span-2">
+					<div class="md:sticky md:top-1/3">
+						{@render textCard(text)}
+					</div>
+				</div>
+				{#if figures.length}
+					<div class="grid grid-flow-dense grid-cols-2 gap-4 md:col-span-3">
+						{#each figures as fig}
+							<div class="md:col-span-2 {fig.span === 'full' ? 'col-span-2' : 'col-span-1'}">
 								{@render figureCard(fig)}
 							</div>
 						{/each}
@@ -178,31 +183,10 @@
 	</div>
 </div>
 
-<div class=":hiddenlg relative hidden w-full px-4 py-12 md:block">
-	<div class="mx-auto flex w-full max-w-[800px] flex-col gap-12">
-		{#each mobileTopics as topic, i}
-			<div class="grid grid-cols-5 gap-4 {i % 2 ? 'direction-rtl' : ''}">
-				<div class="col-span-2">
-					<div class="sticky top-1/3">
-						{@render textCard(topic.text)}
-					</div>
-				</div>
-				<div class="col-span-3 grid grid-cols-2 gap-4">
-					{#each topic.figures as fig}
-						<div class="col-span-2">
-							{@render figureCard(fig)}
-						</div>
-					{/each}
-				</div>
-			</div>
-		{/each}
-	</div>
-</div>
-
 <div class="relative hidden w-full overflow-hidden px-4 py-12 lg:block">
-	<div class="mx-auto grid w-full max-w-[1000px] grid-cols-2 gap-4 md:grid-cols-3">
+	<div class="mx-auto grid w-full max-w-[1000px] grid-cols-3 gap-4">
 		{#each desktopColumns as column, i}
-			<div class="flex flex-col gap-4 {i === 0 || i === 2 ? 'lg:mt-24' : ''}">
+			<div class="flex flex-col gap-4 {i !== 1 ? 'lg:mt-24' : ''}">
 				{#each column as item}
 					{#if item.type === 'text'}
 						{@render textCard(item)}

@@ -24,7 +24,7 @@
 	}: Props = $props();
 </script>
 
-<figure class="flex justify-center">
+<figure class="mx-auto flex max-w-2xl justify-center">
 	<div
 		class="paper-texture relative w-full max-w-3xl border border-border/20 p-6 font-serif text-gray-900 shadow-lg sm:p-6"
 	>
