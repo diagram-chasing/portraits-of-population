@@ -1,6 +1,10 @@
 <script lang="ts">
+	import { ChevronDown, ChevronUp } from '@lucide/svelte';
+	import { Button } from '$lib/components/ui/button/index.js';
 	import comparisons from '$lib/data/comparisons.json';
 	import emblemSrc from '$lib/assets/images/emblem.svg';
+
+	let expanded = $state(false);
 
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
 		query: '?url',
@@ -109,7 +113,7 @@
 
 {#snippet textCard({ title, body, citation }: TextCard)}
 	<div
-		class="paper-texture relative border border-border/20 p-4 font-serif text-gray-900 shadow-lg sm:p-12"
+		class="paper-texture relative border border-border/20 p-8 font-serif text-gray-900 shadow-lg sm:p-12"
 	>
 		<div class="mb-3 flex flex-col items-center pb-3">
 			<img
@@ -126,19 +130,11 @@
 			{title}
 		</h3>
 
-		<div class="relative my-8">
+		<div class="relative mt-8">
 			<p class="font-sans text-sm leading-relaxed text-pretty opacity-90 mix-blend-multiply">
 				{body}
 			</p>
 		</div>
-
-		{#if citation}
-			<div
-				class="mt-3 border-t border-gray-800 pt-2 text-left font-sans text-[0.6rem] leading-snug font-medium text-gray-700 opacity-90 mix-blend-multiply"
-			>
-				{citation}
-			</div>
-		{/if}
 	</div>
 {/snippet}
 
@@ -157,49 +153,90 @@
 	{/if}
 {/snippet}
 
-<div class="relative w-full px-4 py-12 lg:hidden">
-	<div class="mx-auto flex w-full max-w-[500px] flex-col gap-8 md:max-w-[800px] md:gap-12">
-		{#each mobileTopics as { text, figures }, i}
-			<div
-				class="flex flex-col gap-4 md:grid md:grid-cols-5 md:gap-4"
-				class:direction-rtl={i % 2 !== 0}
-			>
-				<div class="md:col-span-2">
-					<div class="md:sticky md:top-1/3">
-						{@render textCard(text)}
+<header class="content-width mx-auto text-center md:mb-8">
+	<h2
+		class="font-heading-rough text-2xl font-bold tracking-tight text-balance uppercase sm:text-3xl"
+		style="line-height: 1.1;"
+	>
+		The Same Data,<br />Drawn Differently
+	</h2>
+	<p class="mx-auto mt-4 max-w-md font-sans text-sm leading-relaxed text-muted-foreground">
+		A selection of graphics from the series, grouped by topic, with definitions adapted from the
+		documents themselves.
+	</p>
+</header>
+
+<div class="wall-collapse" class:expanded>
+	<div class="relative w-full px-4 py-12 lg:hidden">
+		<div class="mx-auto flex w-full max-w-[500px] flex-col gap-8 md:max-w-[800px] md:gap-12">
+			{#each mobileTopics as { text, figures }, i}
+				<div
+					class="flex flex-col gap-4 md:grid md:grid-cols-5 md:gap-4"
+					class:direction-rtl={i % 2 !== 0}
+				>
+					<div class="md:col-span-2">
+						<div class="md:sticky md:top-1/3">
+							{@render textCard(text)}
+						</div>
 					</div>
+					{#if figures.length}
+						<div class="grid grid-flow-dense grid-cols-2 gap-4 md:col-span-3">
+							{#each figures as fig}
+								<div class="md:col-span-2 {fig.span === 'full' ? 'col-span-2' : 'col-span-1'}">
+									{@render figureCard(fig)}
+								</div>
+							{/each}
+						</div>
+					{/if}
 				</div>
-				{#if figures.length}
-					<div class="grid grid-flow-dense grid-cols-2 gap-4 md:col-span-3">
-						{#each figures as fig}
-							<div class="md:col-span-2 {fig.span === 'full' ? 'col-span-2' : 'col-span-1'}">
-								{@render figureCard(fig)}
-							</div>
-						{/each}
-					</div>
-				{/if}
-			</div>
-		{/each}
+			{/each}
+		</div>
+	</div>
+
+	<div class="relative hidden w-full overflow-hidden px-4 py-12 lg:block">
+		<div class="mx-auto grid w-full max-w-[1000px] grid-cols-3 gap-4">
+			{#each desktopColumns as column, i}
+				<div class="flex flex-col gap-4 {i !== 1 ? 'lg:mt-24' : ''}">
+					{#each column as item}
+						{#if item.type === 'text'}
+							{@render textCard(item)}
+						{:else}
+							{@render figureCard(item)}
+						{/if}
+					{/each}
+				</div>
+			{/each}
+		</div>
 	</div>
 </div>
 
-<div class="relative hidden w-full overflow-hidden px-4 py-12 lg:block">
-	<div class="mx-auto grid w-full max-w-[1000px] grid-cols-3 gap-4">
-		{#each desktopColumns as column, i}
-			<div class="flex flex-col gap-4 {i !== 1 ? 'lg:mt-24' : ''}">
-				{#each column as item}
-					{#if item.type === 'text'}
-						{@render textCard(item)}
-					{:else}
-						{@render figureCard(item)}
-					{/if}
-				{/each}
-			</div>
-		{/each}
-	</div>
+<div class="flex justify-center pb-4">
+	<Button variant="outline" class="bg-white" onclick={() => (expanded = !expanded)}>
+		{#if expanded}
+			See less
+			<ChevronUp size={14} strokeWidth={1.5} />
+		{:else}
+			See more
+			<ChevronDown size={14} strokeWidth={1.5} />
+		{/if}
+	</Button>
 </div>
 
 <style>
+	.wall-collapse {
+		position: relative;
+		max-height: 1800px;
+		overflow: hidden;
+		-webkit-mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
+		mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
+	}
+
+	.wall-collapse.expanded {
+		max-height: none;
+		-webkit-mask-image: none;
+		mask-image: none;
+	}
+
 	.paper-texture {
 		background-color: #f4f1ea;
 		background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.06'/%3E%3C/svg%3E");

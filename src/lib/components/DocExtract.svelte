@@ -1,74 +1,75 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import { cn } from '$lib/utils.js';
 	import emblemSrc from '$lib/assets/images/emblem.svg';
 
 	interface Props {
 		titleHi?: string;
 		titleEn?: string;
-		docNumber?: string;
-		date?: string;
 		authorName?: string;
 		authorTitle?: string;
 		citation?: string;
+		class?: string;
 		children: Snippet;
 	}
 
 	let {
 		titleHi = 'भारत सरकार',
 		titleEn = 'GOVERNMENT OF INDIA',
-		date = 'February 21, 2026',
-		authorName = 'Dr. A. K. Sharma',
+		authorName = 'Anonymous',
 		authorTitle = 'Joint Secretary to the Govt. of India',
-		citation = 'Ref: Gazette Notification Pt. II, Sec 3(i)',
+		citation = 'Census of India, 1971 — Introduction',
+		class: className,
 		children
 	}: Props = $props();
 </script>
 
-<figure class="mx-auto flex max-w-2xl justify-center">
-	<div
-		class="paper-texture relative w-full max-w-3xl border border-border/20 p-6 font-serif text-gray-900 shadow-lg sm:p-6"
-	>
+<figure class={cn('mx-auto flex max-w-2xl justify-center', className)}>
+	<div class="paper-stack">
+		<div class="paper-card opacity-50"></div>
+		<div class="paper-card opacity-50"></div>
 		<div
-			class="l flexpx-1 absolute top-4 right-4 font-sans text-xs font-bold tracking-wider text-gray-800 uppercase"
+			class="paper-texture relative w-full max-w-3xl px-5 pt-4 pb-4 font-serif text-gray-900 shadow-md"
 		>
-			<span>{date}</span>
-		</div>
-		<div class="mb-6 flex flex-col items-center border-b border-gray-800 pb-4">
-			<img
-				src={emblemSrc}
-				alt="National Emblem of India"
-				class="mb-2 h-auto w-10 opacity-85 mix-blend-multiply grayscale"
-			/>
+			<div class="mb-3 flex items-center gap-3 border-b border-gray-800 pb-3">
+				<img
+					src={emblemSrc}
+					alt="National Emblem of India"
+					class="h-auto w-8 opacity-85 mix-blend-multiply grayscale"
+				/>
+				<div class="flex flex-col">
+					<span class="text-sm leading-tight font-bold tracking-wide">{titleHi}</span>
+					<span
+						class="font-heading text-xs leading-tight font-bold tracking-tight text-gray-800 uppercase"
+						>{titleEn}</span
+					>
+				</div>
+			</div>
 
-			<h1 class="mb-0.5 text-center text-lg font-bold tracking-wide">{titleHi}</h1>
-			<h2
-				class="text-center font-heading text-base font-bold tracking-tight text-gray-800 uppercase"
+			<div
+				class="doc-content text-justify font-sans text-sm leading-relaxed opacity-90 mix-blend-multiply"
 			>
-				{titleEn}
-			</h2>
-		</div>
-
-		<div
-			class="doc-content text-justify font-sans text-sm leading-relaxed opacity-90 mix-blend-multiply"
-		>
-			{@render children()}
-		</div>
-
-		<div
-			class="mt-8 grid grid-cols-2 items-end gap-6 border-t border-gray-800 pt-6 opacity-90 mix-blend-multiply"
-		>
-			<div class="text-left text-xs text-gray-800">
-				{#if citation}
-					<div class="leading-snug font-medium">{citation}</div>
-				{/if}
+				{@render children()}
 			</div>
 
-			<div class="text-right text-xs">
-				{#if authorName || authorTitle}
-					<div class="font-bold tracking-wide uppercase">{authorName}</div>
-					<div class="mt-0.5 text-gray-800">{authorTitle}</div>
-				{/if}
-			</div>
+			{#if citation || authorName || authorTitle}
+				<div
+					class="mt-4 flex items-end justify-between gap-4 border-t border-gray-800 pt-3 text-xs opacity-90 mix-blend-multiply"
+				>
+					<div class="text-gray-800">
+						{#if citation}
+							<span class="leading-snug font-medium">{citation}</span>
+						{/if}
+					</div>
+
+					<div class="text-right">
+						{#if authorName || authorTitle}
+							<div class="font-bold tracking-wide uppercase">{authorName}</div>
+							<div class="mt-0.5 text-gray-800">{authorTitle}</div>
+						{/if}
+					</div>
+				</div>
+			{/if}
 		</div>
 	</div>
 </figure>

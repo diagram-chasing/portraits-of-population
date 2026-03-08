@@ -208,12 +208,15 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground overflow-x-hidden;
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='2.5' numOctaves='1' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='discrete' tableValues='0 .5 1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.45'/%3E%3C/svg%3E");
   }
 
   mark {
-    @apply bg-chart-3/60  px-1 rounded-sm  text-inherit;
+    @apply bg-chart-3/60  px-1 text-inherit;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    line-height: 1.4;
   }
 
   .dark mark {
@@ -240,6 +243,7 @@ main > p {
   font-size: 1.05rem;
   line-height: 1.8;
   margin-block: 1.25rem;
+  text-wrap: pretty;
 }
 
 main p em {
@@ -275,3 +279,44 @@ main > figure {
 .breakout {
   padding-block: 3rem 0;
 }
+
+/* ── Paper stack cards ──────────────────────────────────────────────── */
+.paper-stack {
+  position: relative;
+}
+
+.paper-shadow {
+  box-shadow:
+    0 0.9px 4px rgba(0, 0, 0, 0.12),
+    0 2.1px 9.5px rgba(0, 0, 0, 0.12),
+    inset 0 0 0 -1px rgba(0, 0, 0, 0.16);
+}
+
+.paper-card {
+  background: #f4f1ea;
+  box-shadow:
+    0 0.9px 4px rgba(0, 0, 0, 0.12),
+    0 2.1px 9.5px rgba(0, 0, 0, 0.12),
+    inset 0 0 0 -1px rgba(0, 0, 0, 0.16);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: -1;
+}
+
+.paper-card:first-child {
+  transform: rotate(var(--c1-r, -2.5deg)) translateX(var(--c1-tx, -4px));
+}
+
+.paper-card:nth-child(2) {
+  transform: rotate(var(--c2-r, 2.2deg)) translateX(var(--c2-tx, 3px));
+}
+
+/* Cycle through rotation presets based on position in main */
+main > :nth-child(7n+1) { --c1-r: -2.5deg; --c1-tx: -5px; --c2-r: 1.8deg; --c2-tx: 3px; }
+main > :nth-child(7n+2) { --c1-r: -1.2deg; --c1-tx: -3px; --c2-r: 3.2deg; --c2-tx: 2px; }
+main > :nth-child(7n+3) { --c1-r: -3.8deg; --c1-tx: -6px; --c2-r: 2.4deg; --c2-tx: 4px; }
+main > :nth-child(7n+4) { --c1-r: -0.7deg; --c1-tx: -2px; --c2-r: 1.4deg; --c2-tx: 1px; }
+main > :nth-child(7n+5) { --c1-r: -2.1deg; --c1-tx: -4px; --c2-r: 3.6deg; --c2-tx: 5px; }
+main > :nth-child(7n+6) { --c1-r: -1.6deg; --c1-tx: -3px; --c2-r: 0.9deg; --c2-tx: 2px; }
+main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-tx: 4px; }

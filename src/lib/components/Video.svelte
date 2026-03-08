@@ -2,9 +2,16 @@
 	import { Play, Pause } from '@lucide/svelte';
 	import { Slider } from 'bits-ui';
 	import { Button } from '$lib/components/ui/button/index.js';
+	import { cn } from '$lib/utils.js';
 	import videoSrc from '$lib/assets/images/pdf-animation-web.mp4';
 	import filmstrip from '$lib/assets/images/filmstrip.jpg';
 	import meta from '$lib/assets/images/filmstrip.json';
+
+	interface Props {
+		class?: string;
+	}
+
+	let { class: className }: Props = $props();
 
 	let videoEl: HTMLVideoElement | null = $state(null);
 	let paused = $state(true);
@@ -43,10 +50,10 @@
 	const metaDuration: number = meta.duration;
 </script>
 
-<figure class="video-player content-width mx-auto">
-	<div class="video-wrap" role="none" onclick={toggle}>
-		<div class="card1"></div>
-		<div class="card2"></div>
+<figure class={cn('content-width mx-auto my-0', className)}>
+	<div class="paper-stack mx-auto w-fit cursor-pointer leading-none" role="none" onclick={toggle}>
+		<div class="paper-card"></div>
+		<div class="paper-card"></div>
 		<!-- svelte-ignore a11y_media_has_caption -->
 		<video
 			bind:this={videoEl}
@@ -58,6 +65,7 @@
 			src={videoSrc}
 			playsinline
 			preload="metadata"
+			class="paper-shadow block max-h-[45vh] w-auto max-w-full"
 		></video>
 
 		<Button
@@ -85,9 +93,9 @@
 		</Button>
 	</div>
 
-	<div class="filmstrip-wrap mt-8">
-		<img src={filmstrip} alt="Video timeline" draggable="false" />
-		<div class="slider-overlay">
+	<div class="relative mt-8 border-t border-current leading-none">
+		<img src={filmstrip} alt="Video timeline" draggable="false" class="block h-auto w-full select-none opacity-85" />
+		<div class="absolute inset-0 flex items-center">
 			<Slider.Root
 				type="single"
 				bind:value={sliderValue}
@@ -109,10 +117,10 @@
 		</div>
 	</div>
 
-	<div class="annotations" aria-label="Keyframe navigation">
+	<div class="relative h-9 border-t border-current" aria-label="Keyframe navigation">
 		{#each keyframes as { page, t } (page)}
-			<div class="annotation" style="left: {(t / metaDuration) * 100}%">
-				<div class="annotation-tick" aria-hidden="true"></div>
+			<div class="absolute top-0 flex -translate-x-1/2 flex-col items-center" style="left: {(t / metaDuration) * 100}%">
+				<div class="mt-px h-[9px] w-px bg-chart-1" aria-hidden="true"></div>
 				<Button variant="ghost" size="sm" class="annotation-btn" onclick={() => seekTo(t)}>
 					graphic
 				</Button>
@@ -122,53 +130,7 @@
 </figure>
 
 <style>
-	.video-player {
-		margin: 0 auto;
-	}
-
-	.video-wrap {
-		position: relative;
-		width: fit-content;
-		margin-inline: auto;
-		line-height: 0;
-		cursor: pointer;
-	}
-	.card1,
-	.card2 {
-		background: #f4f1ea;
-
-		box-shadow:
-			0 0.9px 4px rgba(0, 0, 0, 0.12),
-			0 2.1px 9.5px rgba(0, 0, 0, 0.12),
-			inset 0 0 0 -1px rgba(0, 0, 0, 0.16);
-		width: 100%;
-		height: 100%;
-	}
-
-	.card1 {
-		transform: rotate(-4deg) translateX(-8px);
-		position: absolute;
-		z-index: -1;
-	}
-
-	.card2 {
-		transform: rotate(4deg) translateX(-2px);
-
-		position: absolute;
-		z-index: -1;
-	}
-
-	video {
-		display: block;
-		max-height: 45vh;
-		width: auto;
-		max-width: 100%;
-
-		box-shadow:
-			0 0.9px 4px rgba(0, 0, 0, 0.12),
-			0 2.1px 9.5px rgba(0, 0, 0, 0.12),
-			inset 0 0 0 -1px rgba(0, 0, 0, 0.16);
-	}
+	/* ── Button overrides (global needed for child components) ── */
 
 	:global(.play-btn) {
 		position: absolute !important;
@@ -200,28 +162,7 @@
 		background: oklch(0 0 0 / 0.6) !important;
 	}
 
-	/* ── Filmstrip ───────────────────────────────────────────────── */
-
-	.filmstrip-wrap {
-		position: relative;
-		border-top: 1px solid currentColor;
-		line-height: 0;
-	}
-
-	.filmstrip-wrap img {
-		display: block;
-		width: 100%;
-		height: auto;
-		user-select: none;
-		opacity: 0.85;
-	}
-
-	.slider-overlay {
-		position: absolute;
-		inset: 0;
-		display: flex;
-		align-items: center;
-	}
+	/* ── Slider overrides (global needed for bits-ui) ── */
 
 	:global(.filmstrip-slider) {
 		width: 100%;
@@ -260,29 +201,7 @@
 		}
 	}
 
-	/* ── Annotations ─────────────────────────────────────────────── */
-
-	.annotations {
-		position: relative;
-		border-top: 1px solid currentColor;
-		height: 2.25rem;
-	}
-
-	.annotation {
-		position: absolute;
-		top: 0;
-		transform: translateX(-50%);
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-	}
-
-	.annotation-tick {
-		width: 1px;
-		height: 9px;
-		background: var(--chart-1);
-		margin-top: 1px;
-	}
+	/* ── Annotation button override ── */
 
 	:global(.annotation-btn) {
 		height: auto !important;
