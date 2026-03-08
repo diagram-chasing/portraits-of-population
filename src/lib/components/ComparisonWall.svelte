@@ -179,7 +179,7 @@
 </div>
 
 <div class=":hiddenlg relative hidden w-full px-4 py-12 md:block">
-	<div class="mx-auto flex w-full max-w-[1000px] flex-col gap-12">
+	<div class="mx-auto flex w-full max-w-[800px] flex-col gap-12">
 		{#each mobileTopics as topic, i}
 			<div class="grid grid-cols-5 gap-4 {i % 2 ? 'direction-rtl' : ''}">
 				<div class="col-span-2">
