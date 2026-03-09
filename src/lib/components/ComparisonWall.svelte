@@ -161,8 +161,8 @@
 		The Same Data,<br />Drawn Differently
 	</h2>
 	<p class="mx-auto mt-4 max-w-md font-sans text-sm leading-relaxed text-muted-foreground">
-		A selection of graphics from the series, grouped by topic, with definitions adapted from the
-		documents themselves.
+		A selection of graphics from the series, grouped by topic, <br />with definitions from the
+		documents
 	</p>
 </header>
 
