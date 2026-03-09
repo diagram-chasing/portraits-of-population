@@ -1,0 +1,277 @@
+/**
+ * PixiJS + pixi-viewport renderer for the TsneExplorer.
+ * All imperative WebGL logic lives here; the Svelte component
+ * communicates via method calls.
+ */
+
+export type Mode = 'grid' | 'visual';
+
+export interface FigureEntry {
+	folder_id: string;
+	filename: string;
+	title: string;
+	category: string;
+	tags: string;
+	vx: number;
+	vy: number;
+	tx: number;
+	ty: number;
+	grid_col: number;
+	grid_row: number;
+}
+
+export interface RendererOpts {
+	canvas: HTMLCanvasElement;
+	figures: FigureEntry[];
+	imageUrls: Record<string, string>;
+	catColor: (cat: string) => string;
+	cellSize: number;
+	gridCols: number;
+	gridRows: number;
+	width: number;
+	height: number;
+	initialMode: Mode;
+	onSpriteClick: (fig: FigureEntry) => void;
+	onSpriteHover: (fig: FigureEntry | null, screenX: number, screenY: number) => void;
+}
+
+interface SpriteRecord {
+	fig: FigureEntry;
+	sprite: import('pixi.js').Sprite;
+	startX: number;
+	startY: number;
+	targetX: number;
+	targetY: number;
+}
+
+export class TsneRenderer {
+	private app: import('pixi.js').Application | null = null;
+	private viewport: import('pixi-viewport').Viewport | null = null;
+	private records: SpriteRecord[] = [];
+	private animStart = 0;
+	private animDuration = 650;
+	private animating = false;
+	private mode: Mode = 'grid';
+	private opts: RendererOpts | null = null;
+	private tickerFn: (() => void) | null = null;
+	private wheelHandler: ((e: WheelEvent) => void) | null = null;
+	private canvasEl: HTMLCanvasElement | null = null;
+
+	async init(opts: RendererOpts) {
+		this.opts = opts;
+		this.mode = opts.initialMode;
+
+		const PIXI = await import('pixi.js');
+		const { Viewport } = await import('pixi-viewport');
+
+		// High-quality texture sampling: linear filtering + mipmaps
+		PIXI.TextureSource.defaultOptions.scaleMode = 'linear';
+		PIXI.TextureSource.defaultOptions.autoGenerateMipmaps = true;
+
+		const app = new PIXI.Application();
+		await app.init({
+			canvas: opts.canvas,
+			width: opts.width,
+			height: opts.height,
+			autoDensity: true,
+			resolution: typeof devicePixelRatio !== 'undefined' ? devicePixelRatio : 1,
+			background: 0xf8f5f0,
+			antialias: true,
+			preferWebGLVersion: 2
+		});
+		this.app = app;
+
+		// Prevent wheel events from scrolling the page
+		this.canvasEl = opts.canvas;
+		this.wheelHandler = (e) => e.preventDefault();
+		opts.canvas.addEventListener('wheel', this.wheelHandler, { passive: false });
+
+		const viewport = new Viewport({
+			screenWidth: opts.width,
+			screenHeight: opts.height,
+			worldWidth: opts.gridCols * opts.cellSize,
+			worldHeight: opts.gridRows * opts.cellSize,
+			events: app.renderer.events
+		});
+
+		app.stage.addChild(viewport);
+
+		viewport
+			.drag()
+			.pinch()
+			.wheel()
+			.decelerate({ friction: 0.93 })
+			.clampZoom({ minScale: 0.1, maxScale: 4 });
+
+		this.viewport = viewport;
+
+		const imgSize = opts.cellSize - 4;
+
+		// Load all textures in parallel (browser limits concurrent connections naturally)
+		const figureUrls = opts.figures.map(
+			(f) => opts.imageUrls[`/src/lib/assets/figures/${f.folder_id}/images/${f.filename}`]
+		);
+		const uniqueUrls = [...new Set(figureUrls.filter(Boolean))];
+		const textureMap = new Map<string, import('pixi.js').Texture>();
+
+		await Promise.allSettled(
+			uniqueUrls.map(async (url) => {
+				try {
+					const tex = await PIXI.Assets.load(url);
+					textureMap.set(url, tex);
+				} catch {
+					// skip missing textures
+				}
+			})
+		);
+
+		// Create a shared dot texture (1 draw call for all dots instead of N Graphics objects)
+		const dotCanvas = document.createElement('canvas');
+		dotCanvas.width = 8;
+		dotCanvas.height = 8;
+		const dotCtx = dotCanvas.getContext('2d')!;
+		dotCtx.beginPath();
+		dotCtx.arc(4, 4, 3, 0, Math.PI * 2);
+		dotCtx.fillStyle = '#ffffff';
+		dotCtx.globalAlpha = 0.8;
+		dotCtx.fill();
+		const dotTexture = PIXI.Texture.from(dotCanvas);
+
+		// Pre-compute category colors as hex numbers
+		const catColorNums = new Map<string, number>();
+		for (const fig of opts.figures) {
+			if (!catColorNums.has(fig.category)) {
+				const hex = opts.catColor(fig.category);
+				catColorNums.set(fig.category, parseInt(hex.slice(1), 16));
+			}
+		}
+
+		// Create sprites — flat hierarchy: Sprite (with dot child) instead of Container > Sprite + Graphics
+		for (const fig of opts.figures) {
+			const url =
+				opts.imageUrls[`/src/lib/assets/figures/${fig.folder_id}/images/${fig.filename}`];
+			const tex = url ? textureMap.get(url) : undefined;
+
+			const sprite = new PIXI.Sprite(tex ?? PIXI.Texture.WHITE);
+			sprite.width = imgSize;
+			sprite.height = imgSize;
+			sprite.cullable = true;
+			sprite.eventMode = 'static';
+			sprite.cursor = 'pointer';
+			if (!tex) sprite.tint = 0xdddddd;
+
+			// Category dot as a tinted sprite (shares 1 texture across all figures)
+			const dot = new PIXI.Sprite(dotTexture);
+			dot.width = 6;
+			dot.height = 6;
+			dot.x = imgSize - 8;
+			dot.y = 2;
+			dot.tint = catColorNums.get(fig.category) ?? 0x888888;
+			sprite.addChild(dot);
+
+			const { x, y } = this.getPosition(fig);
+			sprite.x = x;
+			sprite.y = y;
+
+			sprite.on('pointerdown', (e: import('pixi.js').FederatedPointerEvent) => {
+				// Only fire click if viewport wasn't dragged
+				const vp = this.viewport;
+				if (vp && !(vp as any).moving) {
+					e.stopPropagation();
+					opts.onSpriteClick(fig);
+				}
+			});
+
+			sprite.on('pointerover', (e: import('pixi.js').FederatedPointerEvent) => {
+				opts.onSpriteHover(fig, e.global.x, e.global.y);
+			});
+
+			sprite.on('pointerout', () => {
+				opts.onSpriteHover(null, 0, 0);
+			});
+
+			viewport.addChild(sprite);
+
+			this.records.push({
+				fig,
+				sprite,
+				startX: x,
+				startY: y,
+				targetX: x,
+				targetY: y
+			});
+		}
+
+		// Animation ticker
+		this.tickerFn = () => this.onTick();
+		app.ticker.add(this.tickerFn as any);
+	}
+
+	private getPosition(fig: FigureEntry): { x: number; y: number } {
+		const cell = this.opts!.cellSize;
+		if (this.mode === 'grid') {
+			return { x: fig.grid_col * cell, y: fig.grid_row * cell };
+		}
+		return { x: fig.vx * cell, y: fig.vy * cell };
+	}
+
+	private onTick() {
+		if (!this.animating) return;
+
+		const now = performance.now();
+		const elapsed = now - this.animStart;
+		let t = Math.min(1, elapsed / this.animDuration);
+
+		// ease-out cubic
+		t = 1 - Math.pow(1 - t, 3);
+
+		for (const rec of this.records) {
+			rec.sprite.x = rec.startX + (rec.targetX - rec.startX) * t;
+			rec.sprite.y = rec.startY + (rec.targetY - rec.startY) * t;
+		}
+
+		if (t >= 1) {
+			this.animating = false;
+		}
+	}
+
+	setMode(newMode: Mode) {
+		if (newMode === this.mode && !this.animating) return;
+		this.mode = newMode;
+
+		for (const rec of this.records) {
+			rec.startX = rec.sprite.x;
+			rec.startY = rec.sprite.y;
+			const target = this.getPosition(rec.fig);
+			rec.targetX = target.x;
+			rec.targetY = target.y;
+		}
+
+		this.animStart = performance.now();
+		this.animating = true;
+	}
+
+	resize(width: number, height: number) {
+		if (!this.app || !this.viewport) return;
+		this.app.renderer.resize(width, height);
+		this.viewport.resize(width, height);
+	}
+
+	destroy() {
+		if (this.canvasEl && this.wheelHandler) {
+			this.canvasEl.removeEventListener('wheel', this.wheelHandler);
+		}
+		if (this.app) {
+			if (this.tickerFn) {
+				this.app.ticker.remove(this.tickerFn as any);
+			}
+			this.app.destroy(true, { children: true, texture: true });
+			this.app = null;
+		}
+		this.viewport = null;
+		this.records = [];
+		this.opts = null;
+		this.canvasEl = null;
+		this.wheelHandler = null;
+	}
+}

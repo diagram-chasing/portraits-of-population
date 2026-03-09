@@ -54,7 +54,7 @@
 
 			{#if citation || authorName || authorTitle}
 				<div
-					class="mt-4 flex items-end justify-between gap-4 border-t border-gray-800 pt-3 font-sans text-xs opacity-90 mix-blend-multiply"
+					class="mt-4 flex items-start justify-between gap-4 border-t border-gray-800 pt-3 font-sans text-xs opacity-90 mix-blend-multiply"
 				>
 					<div class="text-gray-800">
 						{#if citation}

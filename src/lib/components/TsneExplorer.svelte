@@ -1,9 +1,8 @@
 <script lang="ts">
 	import layoutData from '$lib/assets/images/tsne_layout.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
-
-	type FigureEntry = (typeof layoutData.figures)[number];
-	type Mode = 'grid' | 'visual';
+	import { untrack } from 'svelte';
+	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
 
 	// ── Image imports ───────────────────────────────────────────────────────
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
@@ -40,21 +39,14 @@
 	const catColor = (cat: string) => CAT_COLORS[cat] ?? '#888';
 
 	// ── Canvas dimensions (fixed pixel space) ──────────────────────────────
-	const CELL = layoutData.cell_size; // 60
-	const COLS = layoutData.grid_cols; // 28
-	const ROWS = layoutData.grid_rows; // 25
-	const IMG = CELL - 4;
-	const W = COLS * CELL; // 1680
-	const H = ROWS * CELL; // 1500
-
-	// ── Responsive scale ────────────────────────────────────────────────────
-	// Bind to outer wrapper width; scale the canvas down to fit, never up.
-	let containerW = $state(0);
-	const scale = $derived(containerW > 0 ? Math.min(1, containerW / W) : 1);
+	const CELL = layoutData.cell_size;
+	const COLS = layoutData.grid_cols;
+	const ROWS = layoutData.grid_rows;
+	const W = COLS * CELL;
+	const H = ROWS * CELL;
 
 	// ── Mode ────────────────────────────────────────────────────────────────
 	let mode = $state<Mode>('grid');
-	let animating = $state(false);
 
 	const MODES: { key: Mode; label: string; hint: string }[] = [
 		{ key: 'grid', label: 'Grid', hint: 'RasterFairy — grid order preserves visual similarity' },
@@ -67,15 +59,7 @@
 
 	function switchMode(next: Mode) {
 		if (next === mode) return;
-		animating = true;
 		mode = next;
-		setTimeout(() => (animating = false), 700);
-	}
-
-	// ── Per-figure position ─────────────────────────────────────────────────
-	function pos(fig: FigureEntry) {
-		if (mode === 'grid') return { x: fig.grid_col * CELL, y: fig.grid_row * CELL };
-		return { x: fig.vx * CELL, y: fig.vy * CELL };
 	}
 
 	// ── Legend ──────────────────────────────────────────────────────────────
@@ -107,6 +91,73 @@
 			.map((t) => t.trim())
 			.filter(Boolean);
 	}
+
+	// ── PixiJS renderer ────────────────────────────────────────────────────
+	let canvasEl = $state<HTMLCanvasElement | null>(null);
+	let renderer: TsneRenderer | null = null;
+	let loading = $state(true);
+	let containerW = $state(0);
+	let containerH = $state(0);
+
+	// Hover tooltip state
+	let hoveredFig = $state<FigureEntry | null>(null);
+	let tooltipX = $state(0);
+	let tooltipY = $state(0);
+
+	// Mount/destroy renderer — only depends on canvasEl binding
+	$effect(() => {
+		const canvas = canvasEl;
+		if (!canvas) return;
+
+		const r = new TsneRenderer();
+		renderer = r;
+
+		// Read current values without creating reactive dependencies
+		const initW = untrack(() => containerW) || W;
+		const initH = untrack(() => containerH) || H;
+		const initMode = untrack(() => mode);
+
+		r.init({
+			canvas,
+			figures: layoutData.figures as FigureEntry[],
+			imageUrls: figureImages,
+			catColor,
+			cellSize: CELL,
+			gridCols: COLS,
+			gridRows: ROWS,
+			width: initW,
+			height: initH,
+			initialMode: initMode,
+			onSpriteClick: openDetail,
+			onSpriteHover: (fig, sx, sy) => {
+				hoveredFig = fig;
+				tooltipX = sx;
+				tooltipY = sy;
+			}
+		}).then(() => {
+			loading = false;
+		});
+
+		return () => {
+			r.destroy();
+			renderer = null;
+		};
+	});
+
+	// React to mode changes
+	$effect(() => {
+		const m = mode;
+		untrack(() => renderer?.setMode(m));
+	});
+
+	// React to container resize
+	$effect(() => {
+		const w = containerW;
+		const h = containerH;
+		if (w > 0 && h > 0) {
+			untrack(() => renderer?.resize(w, h));
+		}
+	});
 </script>
 
 <!-- ── Header ───────────────────────────────────────────────────────────────── -->
@@ -144,72 +195,30 @@
 	{/each}
 </div>
 
-<!-- ── Responsive canvas wrapper ─────────────────────────────────────────────── -->
-<!--
-  The canvas lives in fixed pixel space (W × H).
-  We bind the outer div's width and scale the canvas to fit,
-  then set the outer div's height to the scaled canvas height
-  so the document flow is correct.
--->
+<!-- ── PixiJS Canvas ───────────────────────────────────────────────────────── -->
 <div
 	bind:clientWidth={containerW}
-	class="w-full overflow-hidden border border-foreground/20 bg-[oklch(0.975_0.004_80)]"
-	style="height:{H * scale}px;"
+	bind:clientHeight={containerH}
+	class="relative w-full overflow-hidden border border-foreground/20 bg-[oklch(0.975_0.004_80)]"
+	style="height: min(80vh, {H}px);"
 >
-	<div
-		class="relative"
-		style="
-			width:{W}px;
-			height:{H}px;
-			transform:scale({scale});
-			transform-origin:top left;
-			position:absolute;
-		"
-	>
-		{#each layoutData.figures as fig (`${fig.folder_id}/${fig.filename}`)}
-			{@const { x, y } = pos(fig)}
-			{@const url = getImgUrl(fig.folder_id, fig.filename)}
-			<button
-				onclick={() => openDetail(fig)}
-				aria-label={fig.title}
-				class="group absolute overflow-hidden p-0 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-foreground"
-				style="
-					width:{IMG}px;
-					height:{IMG}px;
-					transform:translate({x}px,{y}px);
-					transition:{animating ? 'transform 0.65s cubic-bezier(0.4,0,0.2,1)' : 'none'};
-					will-change:transform;
-				"
-			>
-				{#if url}
-					<img
-						src={url}
-						alt={fig.title}
-						loading="lazy"
-						decoding="async"
-						class="h-full w-full object-cover"
-					/>
-				{:else}
-					<div class="h-full w-full bg-muted/40"></div>
-				{/if}
+	<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
 
-				<!-- Category dot -->
-				<span
-					class="absolute top-[3px] right-[3px] size-[6px] rounded-full opacity-80 ring-[0.5px] ring-black/10"
-					style="background:{catColor(fig.category)}"
-					aria-hidden="true"
-				></span>
+	{#if loading}
+		<div class="absolute inset-0 flex items-center justify-center bg-[oklch(0.975_0.004_80)]">
+			<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
+		</div>
+	{/if}
 
-				<!-- Hover title -->
-				<div
-					class="pointer-events-none absolute inset-0 flex items-end bg-linear-to-t from-black/85 via-black/20 to-transparent p-1 opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100"
-				>
-					<span class="line-clamp-2 font-sans text-[7px] leading-tight text-white">{fig.title}</span
-					>
-				</div>
-			</button>
-		{/each}
-	</div>
+	<!-- Hover tooltip -->
+	{#if hoveredFig}
+		<div
+			class="pointer-events-none absolute z-10 max-w-[200px] rounded bg-black/85 px-2 py-1 font-sans text-[10px] leading-tight text-white shadow-md"
+			style="left:{tooltipX + 12}px; top:{tooltipY - 8}px;"
+		>
+			{hoveredFig.title}
+		</div>
+	{/if}
 </div>
 
 <!-- ── Detail Dialog ─────────────────────────────────────────────────────────── -->
