@@ -54,7 +54,7 @@
 
 			{#if citation || authorName || authorTitle}
 				<div
-					class="mt-4 flex items-end justify-between gap-4 border-t border-gray-800 pt-3 text-xs opacity-90 mix-blend-multiply"
+					class="mt-4 flex items-end justify-between gap-4 border-t border-gray-800 pt-3 font-sans text-xs opacity-90 mix-blend-multiply"
 				>
 					<div class="text-gray-800">
 						{#if citation}
@@ -62,10 +62,10 @@
 						{/if}
 					</div>
 
-					<div class="text-right">
+					<div class="text-right font-sans">
 						{#if authorName || authorTitle}
-							<div class="font-bold tracking-wide uppercase">{authorName}</div>
-							<div class="mt-0.5 text-gray-800">{authorTitle}</div>
+							<div class="font-bold tracking-wide text-gray-800 uppercase">{authorName}</div>
+							<div class="mt-0.5 text-gray-600">{authorTitle}</div>
 						{/if}
 					</div>
 				</div>

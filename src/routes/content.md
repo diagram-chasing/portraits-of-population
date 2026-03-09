@@ -18,7 +18,7 @@ For example, here is a quick scroll through nearly 900 pages of the '1961 Census
 
 Each decade of the Census improved upon the one before it. In 1951, the first census of post-independence India, the focus was on TK TK TK, while in 1971 and 1981 it turned to TK TK TK. The 1971 and 1981 Censuses, however, produced something new alongside the usual volumes. Using charts, maps, illustrations, and photographs, the government translated its own data into an entirely different format through the *A Portrait of Population* series, one that was not made for specialists and researchers but for everyday readers.
 
-<DocExtract citation="Census of India, 1971 — Introduction">
+<DocExtract citation="Foreword, A Portrait of Population 1971" authorName="A. Chandra Sekhar" authorTitle="Registrar General, India">
 
 "This attempt to produce a <mark>popular version of the large census data for the general reader is an important innovation</mark>... [...] It is not possible for those who are not specialists to go through [the volumes]. At the same time, the basic information [...] is rich and of significance to a much larger number of the public..."
 
@@ -39,7 +39,7 @@ It was in this same year that <Note note="The cabinet minister responsible for i
 
 The *Portrait of Population* publications seem to have been part of that answer. The series' purpose was to simplify demographic data so that high school and college students could understand it. It took data that would have filled hundreds of specialized volumes and turned it into something that a casual reader could easily understand. The creators were aware of both the ambition and the difficulty of the task:
 
-<DocExtract citation="Census of India, 1981">
+<DocExtract citation="Foreword, A Portrait of Population 1981" authorName="Vijay S. Verma" authorTitle="Registrar General, India">
 
 "[The] 1971 Census... conceived of bringing the essential <mark>Census information together in handy and readable volumes with such lay and average readers and students in view.</mark> [...] [But] <mark>it is not easy to convert dry facts and statistics into flowing narration.</mark> Very few indeed can be gifted with the talent of a Jawaharlal Nehru [...] for writing in an absorbing, story-telling style."
 </DocExtract>
@@ -67,7 +67,7 @@ Half a century later, what makes these documents worth looking at is the tremend
 
 When the 1991 census arrived, the approach to map-making and data visualization had begun to shift toward automation. The government recognized that the "traditional way of mapping requires much time for processing of paper originals" and sought to modernize its approach.
 
-<DocExtract citation="Workshop on Census Cartography, 1991">
+<DocExtract citation="Proceedings of Workshop on Census Cartography, 1991" authorName="Minati Ghosh" authorTitle="Deputy Registrar General (Map)">
 
 "The present <mark>traditional way of mapping requires much time for processing of paper originals</mark> and getting them printed... The modernisation of cartographic data dissemination will enable the organisation to <mark>bring out the results very quickly</mark> for wide applications... to introduce computer aided mapping which has been envisaged..."
 
