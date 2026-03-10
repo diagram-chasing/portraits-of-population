@@ -270,11 +270,11 @@ export class TsneRenderer {
 				text: displayText,
 				style: {
 					fontFamily: '"Captain Edward", serif',
-					fontSize: 14,
+					fontSize: 20,
 					fill: 0xf8f5f0,
 					align: 'center',
 					fontWeight: '400',
-					letterSpacing: 1.5
+					letterSpacing: 1
 				}
 			});
 			// Anchor text so it aligns relative to the label point

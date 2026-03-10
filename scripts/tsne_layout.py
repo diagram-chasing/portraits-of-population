@@ -21,12 +21,12 @@ RF_PATH = os.path.join(os.path.dirname(__file__), "..", "docs", "RasterFairy-mas
 sys.path.insert(0, os.path.abspath(RF_PATH))
 import rasterfairy  # noqa: E402
 
-IMG_SIZE = 64
+IMG_SIZE = 100
 VISUAL_PCA_DIMS = 100
 TOPICAL_PCA_DIMS = 60
 TSNE_PERPLEXITY = 35
 TSNE_ITERATIONS = 1200
-CELL_SIZE = 100
+CELL_SIZE = 120
 SEED = 42
 
 

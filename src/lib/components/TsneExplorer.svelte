@@ -6,6 +6,7 @@
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
 	import IndiaTileMap from './IndiaTileMap.svelte';
+	import Button from './ui/button/button.svelte';
 
 	// ── Image imports ───────────────────────────────────────────────────────
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
@@ -55,7 +56,7 @@
 	let mode = $state<Mode>('grid');
 
 	const MODES: { key: Mode; label: string }[] = [
-		{ key: 'grid', label: 'Grid' },
+		{ key: 'grid', label: 'Similarity' },
 		{ key: 'map', label: 'States' }
 	];
 
@@ -108,7 +109,10 @@
 			if (selectedState !== null && fig.state !== selectedState) continue;
 			// Theme filter
 			if (selectedTheme !== null) {
-				const tags = fig.tags.toLowerCase().split(';').map((t) => t.trim());
+				const tags = fig.tags
+					.toLowerCase()
+					.split(';')
+					.map((t) => t.trim());
 				if (!tags.includes(selectedTheme.toLowerCase())) continue;
 			}
 			set.add(key);
@@ -128,7 +132,6 @@
 			{} as Record<string, number>
 		)
 	);
-	const legend = $derived(Object.entries(catCounts).sort((a, b) => b[1] - a[1]));
 
 	// ── Detail dialog ───────────────────────────────────────────────────────
 	let activeItem = $state<FigureEntry | null>(null);
@@ -238,29 +241,27 @@
 <!-- ── Main layout: sidebar + canvas ─────────────────────────────────────── -->
 <div class="flex gap-6 max-md:flex-col">
 	<!-- Sidebar -->
-	<aside class="flex w-64 shrink-0 flex-col gap-5 max-md:w-full">
-		<!-- Title + count -->
-		<div>
-			<h2 class="font-heading text-lg font-medium tracking-tight uppercase">
-				Portrait of Population
-			</h2>
-			<p class="mt-0.5 font-sans text-[11px] text-muted-foreground">
-				{matchCount} of {figures.length} figures
-			</p>
-		</div>
-
+	<aside class="flex w-100 shrink-0 flex-col items-center justify-center gap-5 max-md:w-full">
+		<h2
+			class="mx-auto mb-6 min-h-[2lh] text-center font-heading-rough text-4xl tracking-tight uppercase"
+		>
+			Portraits <span class="font-sans text-2xl font-normal tracking-normal lowercase italic"
+				>of</span
+			>
+			<br />Population
+		</h2>
 		<!-- Mode toggle -->
 		<div class="flex items-stretch border border-foreground">
 			{#each MODES as { key, label } (key)}
-				<button
+				<Button
 					onclick={() => switchMode(key)}
 					class="flex-1 px-4 py-1.5 font-sans text-xs tracking-widest uppercase transition-colors
 						{mode === key
-						? 'bg-foreground text-background'
+						? 'bg-foreground text-background hover:bg-foreground'
 						: 'bg-transparent text-foreground hover:bg-foreground/8'}"
 				>
 					{label}
-				</button>
+				</Button>
 			{/each}
 		</div>
 
@@ -270,13 +271,17 @@
 				type="search"
 				placeholder="Search titles, tags…"
 				bind:value={searchQuery}
-				class="h-8 rounded-none border-foreground/30 bg-transparent font-sans text-xs"
+				class="h-10 rounded-none border-foreground/30 bg-transparent font-sans text-xs"
 			/>
 		</div>
-
+		<p class="mt-0.5 text-center font-sans text-[11px] text-muted-foreground">
+			{matchCount} of {figures.length} figures
+		</p>
 		<!-- India tile map -->
 		<div>
-			<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
+			<p
+				class="mb-8 text-center font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase"
+			>
 				State
 			</p>
 			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
@@ -311,25 +316,6 @@
 				Clear all filters
 			</button>
 		{/if}
-
-		<!-- Legend -->
-		<div>
-			<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
-				Categories
-			</p>
-			<div class="flex flex-col gap-1">
-				{#each legend as [cat, count] (cat)}
-					<span class="flex items-center gap-1.5 font-sans text-[10px] text-muted-foreground">
-						<span
-							class="inline-block size-2 shrink-0 rounded-full"
-							style="background:{catColor(cat)}"
-						></span>
-						{cat}
-						<span class="opacity-50">({count})</span>
-					</span>
-				{/each}
-			</div>
-		</div>
 	</aside>
 
 	<!-- Canvas area -->
