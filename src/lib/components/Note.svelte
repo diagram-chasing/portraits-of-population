@@ -1,20 +1,35 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import { MediaQuery } from 'svelte/reactivity';
 	import * as Tooltip from '$lib/components/ui/tooltip/index.js';
+	import * as Popover from '$lib/components/ui/popover/index.js';
 
 	let { note, children }: { note: string; children: Snippet } = $props();
+
+	const desktop = new MediaQuery('min-width: 768px');
 </script>
 
-<Tooltip.Provider>
-	<Tooltip.Root>
-		<Tooltip.Trigger class="note-trigger">
+{#if desktop.current}
+	<Tooltip.Provider>
+		<Tooltip.Root>
+			<Tooltip.Trigger class="note-trigger">
+				{@render children()}
+			</Tooltip.Trigger>
+			<Tooltip.Content class="w-56 p-4 text-sm text-wrap" sideOffset={6}>
+				{note}
+			</Tooltip.Content>
+		</Tooltip.Root>
+	</Tooltip.Provider>
+{:else}
+	<Popover.Root>
+		<Popover.Trigger class="note-trigger">
 			{@render children()}
-		</Tooltip.Trigger>
-		<Tooltip.Content class="w-56 p-4 text-sm text-wrap" sideOffset={6}>
+		</Popover.Trigger>
+		<Popover.Content class="w-56 p-4 text-sm text-wrap" sideOffset={6}>
 			{note}
-		</Tooltip.Content>
-	</Tooltip.Root>
-</Tooltip.Provider>
+		</Popover.Content>
+	</Popover.Root>
+{/if}
 
 <style>
 	:global(.note-trigger) {
