@@ -1,8 +1,11 @@
 <script lang="ts">
 	import layoutData from '$lib/data/layout.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
+	import { Input } from '$lib/components/ui/input/index.js';
+	import { Badge } from '$lib/components/ui/badge/index.js';
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
+	import IndiaTileMap from './IndiaTileMap.svelte';
 
 	// ── Image imports ───────────────────────────────────────────────────────
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
@@ -45,16 +48,15 @@
 	const W = COLS * CELL;
 	const H = ROWS * CELL;
 
+	// ── Figures cast ────────────────────────────────────────────────────────
+	const figures = layoutData.figures as FigureEntry[];
+
 	// ── Mode ────────────────────────────────────────────────────────────────
 	let mode = $state<Mode>('grid');
 
-	const MODES: { key: Mode; label: string; hint: string }[] = [
-		{ key: 'grid', label: 'Grid', hint: 'RasterFairy — grid order preserves visual similarity' },
-		{
-			key: 'map',
-			label: 'States',
-			hint: 'Cartogram — figures placed within their state of origin'
-		}
+	const MODES: { key: Mode; label: string }[] = [
+		{ key: 'grid', label: 'Grid' },
+		{ key: 'map', label: 'States' }
 	];
 
 	function switchMode(next: Mode) {
@@ -62,9 +64,63 @@
 		mode = next;
 	}
 
+	// ── Filtering ───────────────────────────────────────────────────────────
+	let searchQuery = $state('');
+	let selectedState = $state<string | null>(null);
+	let selectedTheme = $state<string | null>(null);
+
+	// Top themes (tags that appear >= 30 times)
+	const THEMES = [
+		'population',
+		'demographics',
+		'literacy',
+		'sex ratio',
+		'census',
+		'religion',
+		'districts',
+		'gender',
+		'rural',
+		'employment',
+		'urban',
+		'age distribution'
+	];
+
+	function toggleTheme(tag: string) {
+		selectedTheme = selectedTheme === tag ? null : tag;
+	}
+
+	// Compute match set from filters
+	const matchSet = $derived.by(() => {
+		const q = searchQuery.trim().toLowerCase();
+		const hasFilter = q.length > 0 || selectedState !== null || selectedTheme !== null;
+		if (!hasFilter) return null;
+
+		const set = new Set<string>();
+		for (const fig of figures) {
+			const key = `${fig.folder_id}/${fig.filename}`;
+			// Search: match title or tags
+			if (q.length > 0) {
+				const inTitle = fig.title.toLowerCase().includes(q);
+				const inTags = fig.tags.toLowerCase().includes(q);
+				if (!inTitle && !inTags) continue;
+			}
+			// State filter
+			if (selectedState !== null && fig.state !== selectedState) continue;
+			// Theme filter
+			if (selectedTheme !== null) {
+				const tags = fig.tags.toLowerCase().split(';').map((t) => t.trim());
+				if (!tags.includes(selectedTheme.toLowerCase())) continue;
+			}
+			set.add(key);
+		}
+		return set;
+	});
+
+	const matchCount = $derived(matchSet ? matchSet.size : figures.length);
+
 	// ── Legend ──────────────────────────────────────────────────────────────
 	const catCounts = $derived(
-		layoutData.figures.reduce(
+		figures.reduce(
 			(acc, f) => {
 				acc[f.category] = (acc[f.category] ?? 0) + 1;
 				return acc;
@@ -112,14 +168,13 @@
 		const r = new TsneRenderer();
 		renderer = r;
 
-		// Read current values without creating reactive dependencies
 		const initW = untrack(() => containerW) || W;
 		const initH = untrack(() => containerH) || H;
 		const initMode = untrack(() => mode);
 
 		r.init({
 			canvas,
-			figures: layoutData.figures as FigureEntry[],
+			figures,
 			atlasUrl: '/atlas/thumbnails.json',
 			fullResUrls: figureImages,
 			catColor,
@@ -154,6 +209,12 @@
 		untrack(() => renderer?.setMode(m));
 	});
 
+	// React to filter changes — highlight matching figures
+	$effect(() => {
+		const ms = matchSet;
+		untrack(() => renderer?.highlightFigures(ms));
+	});
+
 	// React to container resize
 	$effect(() => {
 		const w = containerW;
@@ -162,67 +223,142 @@
 			untrack(() => renderer?.resize(w, h));
 		}
 	});
+
+	function clearFilters() {
+		searchQuery = '';
+		selectedState = null;
+		selectedTheme = null;
+	}
+
+	const hasFilters = $derived(
+		searchQuery.trim().length > 0 || selectedState !== null || selectedTheme !== null
+	);
 </script>
 
-<!-- ── Header ───────────────────────────────────────────────────────────────── -->
-<div class="mb-5 flex flex-wrap items-end justify-between gap-4">
-	<div>
-		<p class="mt-0.5 font-sans text-xs text-muted-foreground">
-			{layoutData.figures.length} figures · clustered by appearance
-		</p>
-	</div>
+<!-- ── Main layout: sidebar + canvas ─────────────────────────────────────── -->
+<div class="flex gap-6 max-md:flex-col">
+	<!-- Sidebar -->
+	<aside class="flex w-64 shrink-0 flex-col gap-5 max-md:w-full">
+		<!-- Title + count -->
+		<div>
+			<h2 class="font-heading text-lg font-medium tracking-tight uppercase">
+				Portrait of Population
+			</h2>
+			<p class="mt-0.5 font-sans text-[11px] text-muted-foreground">
+				{matchCount} of {figures.length} figures
+			</p>
+		</div>
 
-	<div class="flex items-stretch border border-foreground">
-		{#each MODES as { key, label } (key)}
+		<!-- Mode toggle -->
+		<div class="flex items-stretch border border-foreground">
+			{#each MODES as { key, label } (key)}
+				<button
+					onclick={() => switchMode(key)}
+					class="flex-1 px-4 py-1.5 font-sans text-xs tracking-widest uppercase transition-colors
+						{mode === key
+						? 'bg-foreground text-background'
+						: 'bg-transparent text-foreground hover:bg-foreground/8'}"
+				>
+					{label}
+				</button>
+			{/each}
+		</div>
+
+		<!-- Search -->
+		<div>
+			<Input
+				type="search"
+				placeholder="Search titles, tags…"
+				bind:value={searchQuery}
+				class="h-8 rounded-none border-foreground/30 bg-transparent font-sans text-xs"
+			/>
+		</div>
+
+		<!-- India tile map -->
+		<div>
+			<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
+				State
+			</p>
+			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
+		</div>
+
+		<!-- Themes -->
+		<div>
+			<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
+				Themes
+			</p>
+			<div class="flex flex-wrap gap-1.5">
+				{#each THEMES as tag (tag)}
+					<button onclick={() => toggleTheme(tag)}>
+						<Badge
+							variant={selectedTheme === tag ? 'default' : 'outline'}
+							class="rounded-none border-foreground/30 font-sans text-[9px] font-medium tracking-wider uppercase
+								{selectedTheme === tag ? 'bg-foreground text-background' : ''}"
+						>
+							{tag}
+						</Badge>
+					</button>
+				{/each}
+			</div>
+		</div>
+
+		<!-- Clear filters -->
+		{#if hasFilters}
 			<button
-				onclick={() => switchMode(key)}
-				class="px-4 py-1.5 font-sans text-xs tracking-widest uppercase transition-colors
-					{mode === key
-					? 'bg-foreground text-background'
-					: 'bg-transparent text-foreground hover:bg-foreground/8'}"
+				onclick={clearFilters}
+				class="font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80"
 			>
-				{label}
+				Clear all filters
 			</button>
-		{/each}
-	</div>
-</div>
+		{/if}
 
-<!-- ── Legend ───────────────────────────────────────────────────────────────── -->
-<div class="mb-4 flex flex-wrap gap-x-4 gap-y-1.5">
-	{#each legend as [cat, count] (cat)}
-		<span class="flex items-center gap-1.5 font-sans text-[10px] text-muted-foreground">
-			<span class="inline-block size-2 shrink-0 rounded-full" style="background:{catColor(cat)}"
-			></span>
-			{cat}
-			<span class="opacity-50">({count})</span>
-		</span>
-	{/each}
-</div>
-
-<!-- ── PixiJS Canvas ───────────────────────────────────────────────────────── -->
-<div
-	bind:clientWidth={containerW}
-	bind:clientHeight={containerH}
-	class="relative w-full max-w-5xl overflow-hidden border border-foreground/20"
-	style="height: min(80vh, {H}px);"
->
-	<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-
-	{#if loading}
-		<div class="absolute inset-0 flex items-center justify-center">
-			<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
+		<!-- Legend -->
+		<div>
+			<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
+				Categories
+			</p>
+			<div class="flex flex-col gap-1">
+				{#each legend as [cat, count] (cat)}
+					<span class="flex items-center gap-1.5 font-sans text-[10px] text-muted-foreground">
+						<span
+							class="inline-block size-2 shrink-0 rounded-full"
+							style="background:{catColor(cat)}"
+						></span>
+						{cat}
+						<span class="opacity-50">({count})</span>
+					</span>
+				{/each}
+			</div>
 		</div>
-	{/if}
+	</aside>
 
-	<!-- Hover tooltip -->
-	{#if hoveredFig}
+	<!-- Canvas area -->
+	<div class="flex min-w-0 flex-1 flex-col">
 		<div
-			class="pointer-events-none absolute z-10 max-w-[200px] rounded bg-black/85 px-2 py-1 font-sans text-[10px] leading-tight text-white shadow-md"
-			style="left:{tooltipX + 12}px; top:{tooltipY - 8}px;"
+			bind:clientWidth={containerW}
+			bind:clientHeight={containerH}
+			class="relative w-full overflow-hidden border border-foreground/20"
+			style="height: min(80vh, {H}px);"
 		>
-			{hoveredFig.title}
+			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
+
+			{#if loading}
+				<div class="absolute inset-0 flex items-center justify-center">
+					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
+				</div>
+			{/if}
+
+			<!-- Hover tooltip -->
+			{#if hoveredFig}
+				<div
+					class="pointer-events-none absolute z-10 max-w-[200px] rounded bg-black/85 px-2 py-1 font-sans text-[10px] leading-tight text-white shadow-md"
+					style="left:{tooltipX + 12}px; top:{tooltipY - 8}px;"
+				>
+					{hoveredFig.title}
+				</div>
+			{/if}
 		</div>
-	{/if}
+	</div>
 </div>
 
 <!-- ── Detail Dialog ─────────────────────────────────────────────────────────── -->

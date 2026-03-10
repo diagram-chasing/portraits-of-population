@@ -20,6 +20,7 @@ export interface FigureEntry {
 	my: number;
 	grid_col: number;
 	grid_row: number;
+	state: string;
 }
 
 export interface StateLabel {
@@ -553,6 +554,18 @@ export class TsneRenderer {
 			for (const rec of this.labelRecords) {
 				rec.text.text = this.isMobile ? rec.label.abbr : rec.label.name;
 				this.updateSingleLabelBg(rec);
+			}
+		}
+	}
+
+	/** Dim all sprites except those in the match set. Pass null to reset. */
+	highlightFigures(matchSet: Set<string> | null) {
+		for (const rec of this.records) {
+			const key = `${rec.fig.folder_id}/${rec.fig.filename}`;
+			if (!matchSet) {
+				rec.sprite.alpha = 1;
+			} else {
+				rec.sprite.alpha = matchSet.has(key) ? 1 : 0.08;
 			}
 		}
 	}

@@ -54,11 +54,13 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
             fig["my"] = max_row - gr  # flip y
             matched += 1
             state = state_map.get(key)
+            fig["state"] = state or ""
             if state:
                 state_cells[state].append((fig["mx"], fig["my"]))
         else:
             fig["mx"] = map_w // 2
             fig["my"] = map_h // 2
+            fig["state"] = ""
 
     # Build bboxes per state and a set of all occupied cells
     bboxes = {}
