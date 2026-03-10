@@ -60,11 +60,30 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
             fig["mx"] = map_w // 2
             fig["my"] = map_h // 2
 
+    # Place each label just above its cluster bounding box
+    LABEL_GAP = -1.0  # cells above the top edge
     state_labels = []
     for state, cells in sorted(state_cells.items()):
-        cx = sum(c[0] for c in cells) / len(cells)
-        cy = sum(c[1] for c in cells) / len(cells)
-        state_labels.append({"name": state, "x": round(cx, 1), "y": round(cy, 1)})
+        xs = [c[0] for c in cells]
+        ys = [c[1] for c in cells]
+        cx = (min(xs) + max(xs)) / 2
+        label_y = min(ys) - LABEL_GAP
+        state_labels.append({"name": state, "x": round(cx, 1), "y": round(label_y, 1)})
+
+    # Resolve label-label overlaps: sort by y, nudge colliding labels apart.
+    # Approximate label width as len(name)*0.5 cells, height as 1 cell.
+    LABEL_H = 1.0
+    state_labels.sort(key=lambda l: l["y"])
+    for i in range(len(state_labels)):
+        for j in range(i + 1, len(state_labels)):
+            a, b = state_labels[i], state_labels[j]
+            w_a = len(a["name"]) * 0.45
+            w_b = len(b["name"]) * 0.45
+            overlap_x = (w_a / 2 + w_b / 2) - abs(a["x"] - b["x"])
+            overlap_y = LABEL_H - abs(a["y"] - b["y"])
+            if overlap_x > 0 and overlap_y > 0:
+                nudge = (LABEL_H - overlap_y) / 2 + 0.6
+                b["y"] = round(b["y"] + nudge, 1)
 
     layout["map_cols"] = map_w
     layout["map_rows"] = map_h

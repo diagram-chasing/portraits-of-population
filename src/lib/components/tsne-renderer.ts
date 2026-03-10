@@ -165,7 +165,7 @@ export class TsneRenderer {
 			const text = new PIXI.Text({
 				text: label.name,
 				style: {
-					fontFamily: '"Playfair Display", "Georgia", serif',
+					fontFamily: '"Captain Edward", serif',
 					fontSize: 13,
 					fill: 0x000000,
 					align: 'center',
