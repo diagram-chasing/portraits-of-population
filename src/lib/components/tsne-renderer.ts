@@ -23,7 +23,8 @@ export interface FigureEntry {
 export interface RendererOpts {
 	canvas: HTMLCanvasElement;
 	figures: FigureEntry[];
-	imageUrls: Record<string, string>;
+	atlasUrl: string;
+	fullResUrls: Record<string, string>;
 	catColor: (cat: string) => string;
 	cellSize: number;
 	gridCols: number;
@@ -57,11 +58,19 @@ export class TsneRenderer {
 	private wheelHandler: ((e: WheelEvent) => void) | null = null;
 	private canvasEl: HTMLCanvasElement | null = null;
 
+	// Full-res on-demand loading state
+	private fullResLoaded = new Set<string>();
+	private fullResLoading = new Set<string>();
+	private spriteByKey = new Map<string, import('pixi.js').Sprite>();
+	private PIXI: typeof import('pixi.js') | null = null;
+	private fullResDebounce: ReturnType<typeof setTimeout> | null = null;
+
 	async init(opts: RendererOpts) {
 		this.opts = opts;
 		this.mode = opts.initialMode;
 
 		const PIXI = await import('pixi.js');
+		this.PIXI = PIXI;
 		const { Viewport } = await import('pixi-viewport');
 
 		// High-quality texture sampling: linear filtering + mipmaps
@@ -107,23 +116,8 @@ export class TsneRenderer {
 
 		const imgSize = opts.cellSize - 4;
 
-		// Load all textures in parallel (browser limits concurrent connections naturally)
-		const figureUrls = opts.figures.map(
-			(f) => opts.imageUrls[`/src/lib/assets/figures/${f.folder_id}/images/${f.filename}`]
-		);
-		const uniqueUrls = [...new Set(figureUrls.filter(Boolean))];
-		const textureMap = new Map<string, import('pixi.js').Texture>();
-
-		await Promise.allSettled(
-			uniqueUrls.map(async (url) => {
-				try {
-					const tex = await PIXI.Assets.load(url);
-					textureMap.set(url, tex);
-				} catch {
-					// skip missing textures
-				}
-			})
-		);
+		// Load sprite atlas
+		const sheet = await PIXI.Assets.load(opts.atlasUrl);
 
 		// Create a shared dot texture (1 draw call for all dots instead of N Graphics objects)
 		const dotCanvas = document.createElement('canvas');
@@ -146,19 +140,18 @@ export class TsneRenderer {
 			}
 		}
 
-		// Create sprites — flat hierarchy: Sprite (with dot child) instead of Container > Sprite + Graphics
+		// Create sprites from atlas textures
 		for (const fig of opts.figures) {
-			const url =
-				opts.imageUrls[`/src/lib/assets/figures/${fig.folder_id}/images/${fig.filename}`];
-			const tex = url ? textureMap.get(url) : undefined;
+			const frameKey = `${fig.folder_id}/${fig.filename}`;
+			const tex = sheet.textures?.[frameKey] ?? PIXI.Texture.WHITE;
 
-			const sprite = new PIXI.Sprite(tex ?? PIXI.Texture.WHITE);
+			const sprite = new PIXI.Sprite(tex);
 			sprite.width = imgSize;
 			sprite.height = imgSize;
 			sprite.cullable = true;
 			sprite.eventMode = 'static';
 			sprite.cursor = 'pointer';
-			if (!tex) sprite.tint = 0xdddddd;
+			if (tex === PIXI.Texture.WHITE) sprite.tint = 0xdddddd;
 
 			// Category dot as a tinted sprite (shares 1 texture across all figures)
 			const dot = new PIXI.Sprite(dotTexture);
@@ -191,6 +184,7 @@ export class TsneRenderer {
 			});
 
 			viewport.addChild(sprite);
+			this.spriteByKey.set(frameKey, sprite);
 
 			this.records.push({
 				fig,
@@ -205,6 +199,86 @@ export class TsneRenderer {
 		// Animation ticker
 		this.tickerFn = () => this.onTick();
 		app.ticker.add(this.tickerFn as any);
+
+		// Load full-res textures when zoomed in
+		viewport.on('zoomed-end', () => this.scheduleFullResLoad());
+		viewport.on('moved-end', () => this.scheduleFullResLoad());
+	}
+
+	private scheduleFullResLoad() {
+		if (this.fullResDebounce) clearTimeout(this.fullResDebounce);
+		this.fullResDebounce = setTimeout(() => this.loadVisibleFullRes(), 200);
+	}
+
+	private loadVisibleFullRes() {
+		const vp = this.viewport;
+		if (!vp || !this.opts || !this.PIXI) return;
+
+		// Only load full-res when zoomed in very close (3x+)
+		if (vp.scale.x < 3) return;
+
+		const bounds = vp.getVisibleBounds();
+		const imgSize = this.opts.cellSize - 4;
+
+		for (const rec of this.records) {
+			const sx = rec.sprite.x;
+			const sy = rec.sprite.y;
+
+			// Check if sprite is within viewport bounds
+			if (
+				sx + imgSize < bounds.x ||
+				sx > bounds.x + bounds.width ||
+				sy + imgSize < bounds.y ||
+				sy > bounds.y + bounds.height
+			) {
+				continue;
+			}
+
+			const frameKey = `${rec.fig.folder_id}/${rec.fig.filename}`;
+			if (this.fullResLoaded.has(frameKey) || this.fullResLoading.has(frameKey)) continue;
+
+			this.loadFullRes(rec.fig, frameKey);
+		}
+	}
+
+	private async loadFullRes(fig: FigureEntry, frameKey: string) {
+		if (!this.opts || !this.PIXI) return;
+
+		const urlKey = `/src/lib/assets/figures/${fig.folder_id}/images/${fig.filename}`;
+		const url = this.opts.fullResUrls[urlKey];
+		if (!url) return;
+
+		this.fullResLoading.add(frameKey);
+
+		try {
+			const tex = await this.PIXI.Assets.load(url);
+			const sprite = this.spriteByKey.get(frameKey);
+			if (sprite && tex) {
+				// Crop to a centered square region so it matches the atlas thumbnail framing
+				const src = tex.source;
+				const w = src.width;
+				const h = src.height;
+				const side = Math.min(w, h);
+				const ox = Math.floor((w - side) / 2);
+				const oy = Math.floor((h - side) / 2);
+				const cropped = new this.PIXI!.Texture({
+					source: src,
+					frame: new this.PIXI!.Rectangle(ox, oy, side, side)
+				});
+				sprite.texture = cropped;
+			}
+			this.fullResLoaded.add(frameKey);
+		} catch {
+			// skip failed loads
+		} finally {
+			this.fullResLoading.delete(frameKey);
+		}
+	}
+
+	getFullResUrl(fig: FigureEntry): string {
+		if (!this.opts) return '';
+		const urlKey = `/src/lib/assets/figures/${fig.folder_id}/images/${fig.filename}`;
+		return this.opts.fullResUrls[urlKey] ?? '';
 	}
 
 	private getPosition(fig: FigureEntry): { x: number; y: number } {
@@ -258,6 +332,7 @@ export class TsneRenderer {
 	}
 
 	destroy() {
+		if (this.fullResDebounce) clearTimeout(this.fullResDebounce);
 		if (this.canvasEl && this.wheelHandler) {
 			this.canvasEl.removeEventListener('wheel', this.wheelHandler);
 		}
@@ -273,5 +348,9 @@ export class TsneRenderer {
 		this.opts = null;
 		this.canvasEl = null;
 		this.wheelHandler = null;
+		this.spriteByKey.clear();
+		this.fullResLoaded.clear();
+		this.fullResLoading.clear();
+		this.PIXI = null;
 	}
 }

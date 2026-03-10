@@ -120,7 +120,8 @@
 		r.init({
 			canvas,
 			figures: layoutData.figures as FigureEntry[],
-			imageUrls: figureImages,
+			atlasUrl: '/atlas/thumbnails.json',
+			fullResUrls: figureImages,
 			catColor,
 			cellSize: CELL,
 			gridCols: COLS,
