@@ -128,6 +128,7 @@
 			gridRows: ROWS,
 			mapCols: layoutData.map_cols,
 			mapRows: layoutData.map_rows,
+			stateLabels: layoutData.state_labels,
 			width: initW,
 			height: initH,
 			initialMode: initMode,

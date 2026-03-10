@@ -22,11 +22,18 @@ export interface FigureEntry {
 	grid_row: number;
 }
 
+export interface StateLabel {
+	name: string;
+	x: number;
+	y: number;
+}
+
 export interface RendererOpts {
 	canvas: HTMLCanvasElement;
 	figures: FigureEntry[];
 	atlasUrl: string;
 	fullResUrls: Record<string, string>;
+	stateLabels: StateLabel[];
 	catColor: (cat: string) => string;
 	cellSize: number;
 	gridCols: number;
@@ -54,13 +61,16 @@ export class TsneRenderer {
 	private viewport: import('pixi-viewport').Viewport | null = null;
 	private records: SpriteRecord[] = [];
 	private animStart = 0;
-	private animDuration = 650;
+	private animDuration = 1050;
 	private animating = false;
 	private mode: Mode = 'grid';
 	private opts: RendererOpts | null = null;
 	private tickerFn: (() => void) | null = null;
 	private wheelHandler: ((e: WheelEvent) => void) | null = null;
 	private canvasEl: HTMLCanvasElement | null = null;
+
+	// State boundary overlay (map mode)
+	private mapOverlay: import('pixi.js').Container | null = null;
 
 	// Full-res on-demand loading state
 	private fullResLoaded = new Set<string>();
@@ -144,6 +154,32 @@ export class TsneRenderer {
 			}
 		}
 
+		// Create state label overlay (behind sprites, visible in map mode)
+		const mapOverlay = new PIXI.Container();
+		mapOverlay.alpha = this.mode === 'map' ? 1 : 0;
+		viewport.addChild(mapOverlay);
+		this.mapOverlay = mapOverlay;
+
+		const cell = opts.cellSize;
+		for (const label of opts.stateLabels) {
+			const text = new PIXI.Text({
+				text: label.name,
+				style: {
+					fontFamily: '"Playfair Display", "Georgia", serif',
+					fontSize: 13,
+					fill: 0x000000,
+					align: 'center',
+					fontWeight: '600',
+					letterSpacing: 0.5
+				}
+			});
+			text.alpha = 0.25;
+			text.anchor.set(0.5, 0.5);
+			text.x = label.x * cell;
+			text.y = label.y * cell;
+			mapOverlay.addChild(text);
+		}
+
 		// Create sprites from atlas textures
 		for (const fig of opts.figures) {
 			const frameKey = `${fig.folder_id}/${fig.filename}`;
@@ -203,6 +239,17 @@ export class TsneRenderer {
 		// Animation ticker
 		this.tickerFn = () => this.onTick();
 		app.ticker.add(this.tickerFn as any);
+
+		// Keep state labels at constant screen size regardless of zoom
+		const updateLabelScale = () => {
+			if (!this.mapOverlay || !this.viewport) return;
+			const s = 1 / this.viewport.scale.x;
+			for (const child of this.mapOverlay.children) {
+				child.scale.set(s, s);
+			}
+		};
+		viewport.on('zoomed', updateLabelScale);
+		updateLabelScale();
 
 		// Load full-res textures when zoomed in
 		viewport.on('zoomed-end', () => this.scheduleFullResLoad());
@@ -311,6 +358,13 @@ export class TsneRenderer {
 			rec.sprite.y = rec.startY + (rec.targetY - rec.startY) * t;
 		}
 
+		// Fade map overlay
+		if (this.mapOverlay) {
+			const targetAlpha = this.mode === 'map' ? 1 : 0;
+			const startAlpha = 1 - targetAlpha;
+			this.mapOverlay.alpha = startAlpha + (targetAlpha - startAlpha) * t;
+		}
+
 		if (t >= 1) {
 			this.animating = false;
 		}
@@ -376,6 +430,7 @@ export class TsneRenderer {
 			this.app = null;
 		}
 		this.viewport = null;
+		this.mapOverlay = null;
 		this.records = [];
 		this.opts = null;
 		this.canvasEl = null;
