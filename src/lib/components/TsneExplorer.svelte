@@ -51,9 +51,9 @@
 	const MODES: { key: Mode; label: string; hint: string }[] = [
 		{ key: 'grid', label: 'Grid', hint: 'RasterFairy — grid order preserves visual similarity' },
 		{
-			key: 'visual',
-			label: 'Scatter',
-			hint: 't-SNE on pixel structure & colour — chart families cluster together'
+			key: 'map',
+			label: 'States',
+			hint: 'Cartogram — figures placed within their state of origin'
 		}
 	];
 
@@ -126,6 +126,8 @@
 			cellSize: CELL,
 			gridCols: COLS,
 			gridRows: ROWS,
+			mapCols: layoutData.map_cols,
+			mapRows: layoutData.map_rows,
 			width: initW,
 			height: initH,
 			initialMode: initMode,
@@ -200,7 +202,7 @@
 <div
 	bind:clientWidth={containerW}
 	bind:clientHeight={containerH}
-	class="relative w-full overflow-hidden border border-foreground/20 bg-[oklch(0.975_0.004_80)]"
+	class="relative w-full max-w-5xl overflow-hidden border border-foreground/20 bg-[oklch(0.975_0.004_80)]"
 	style="height: min(80vh, {H}px);"
 >
 	<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>

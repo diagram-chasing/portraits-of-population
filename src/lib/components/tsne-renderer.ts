@@ -4,7 +4,7 @@
  * communicates via method calls.
  */
 
-export type Mode = 'grid' | 'visual';
+export type Mode = 'grid' | 'map';
 
 export interface FigureEntry {
 	folder_id: string;
@@ -16,6 +16,8 @@ export interface FigureEntry {
 	vy: number;
 	tx: number;
 	ty: number;
+	mx: number;
+	my: number;
 	grid_col: number;
 	grid_row: number;
 }
@@ -29,6 +31,8 @@ export interface RendererOpts {
 	cellSize: number;
 	gridCols: number;
 	gridRows: number;
+	mapCols: number;
+	mapRows: number;
 	width: number;
 	height: number;
 	initialMode: Mode;
@@ -203,6 +207,9 @@ export class TsneRenderer {
 		// Load full-res textures when zoomed in
 		viewport.on('zoomed-end', () => this.scheduleFullResLoad());
 		viewport.on('moved-end', () => this.scheduleFullResLoad());
+
+		// Fit initial view
+		this.fitToMode();
 	}
 
 	private scheduleFullResLoad() {
@@ -286,7 +293,7 @@ export class TsneRenderer {
 		if (this.mode === 'grid') {
 			return { x: fig.grid_col * cell, y: fig.grid_row * cell };
 		}
-		return { x: fig.vx * cell, y: fig.vy * cell };
+		return { x: fig.mx * cell, y: fig.my * cell };
 	}
 
 	private onTick() {
@@ -323,6 +330,31 @@ export class TsneRenderer {
 
 		this.animStart = performance.now();
 		this.animating = true;
+
+		// Fit viewport to the new layout's world size
+		this.fitToMode();
+	}
+
+	private fitToMode() {
+		const vp = this.viewport;
+		const opts = this.opts;
+		if (!vp || !opts) return;
+
+		const cell = opts.cellSize;
+		const worldW = this.mode === 'map' ? opts.mapCols * cell : opts.gridCols * cell;
+		const worldH = this.mode === 'map' ? opts.mapRows * cell : opts.gridRows * cell;
+
+		const screenW = vp.screenWidth;
+		const screenH = vp.screenHeight;
+		const scale = Math.min(screenW / worldW, screenH / worldH) * 0.95;
+
+		vp.animate({
+			time: this.animDuration,
+			position: new (this.PIXI!.Point)(worldW / 2, worldH / 2),
+			scale,
+			ease: 'easeOutCubic',
+			callbackOnComplete: () => this.scheduleFullResLoad()
+		});
 	}
 
 	resize(width: number, height: number) {
