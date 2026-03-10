@@ -1,15 +1,8 @@
 """
 Generate a sprite atlas for TsneExplorer thumbnails.
 
-Reads tsne_layout.json, resizes each figure to 64×64 thumbnails,
+Reads layout.json, resizes each figure to thumbnails,
 packs them into a single atlas image + PixiJS-compatible JSON manifest.
-
-Outputs:
-  static/atlas/thumbnails.webp   — sprite atlas image
-  static/atlas/thumbnails.json   — PixiJS Spritesheet manifest
-
-Usage (run from repo root):
-    python scripts/generate_atlas.py
 """
 
 import json
@@ -18,18 +11,24 @@ import os
 
 from PIL import Image
 
-# ── Config ────────────────────────────────────────────────────────────────────
-FIGURES_DIR = "src/lib/assets/figures"
-LAYOUT_JSON = "src/lib/assets/images/tsne_layout.json"
-OUTPUT_DIR = "static/atlas"
 THUMB_SIZE = 128
-BG_COLOR = (248, 245, 240)  # #f8f5f0
+BG_COLOR = (248, 245, 240)
 ATLAS_COLS = 27
 WEBP_QUALITY = 80
 
 
-def main():
-    with open(LAYOUT_JSON, encoding="utf-8") as f:
+def make_frame(ax, ay):
+    return {
+        "frame": {"x": ax, "y": ay, "w": THUMB_SIZE, "h": THUMB_SIZE},
+        "rotated": False,
+        "trimmed": False,
+        "spriteSourceSize": {"x": 0, "y": 0, "w": THUMB_SIZE, "h": THUMB_SIZE},
+        "sourceSize": {"w": THUMB_SIZE, "h": THUMB_SIZE},
+    }
+
+
+def generate_atlas(figures_dir, layout_json, output_dir):
+    with open(layout_json, encoding="utf-8") as f:
         layout = json.load(f)
 
     figures = layout["figures"]
@@ -52,21 +51,14 @@ def main():
         ay = row * THUMB_SIZE
 
         img_path = os.path.join(
-            FIGURES_DIR, fig["folder_id"], "images", fig["filename"]
+            figures_dir, fig["folder_id"], "images", fig["filename"]
         )
 
         frame_key = f"{fig['folder_id']}/{fig['filename']}"
 
         if not os.path.exists(img_path):
             missing += 1
-            # Leave as background color, still register frame
-            frames[frame_key] = {
-                "frame": {"x": ax, "y": ay, "w": THUMB_SIZE, "h": THUMB_SIZE},
-                "rotated": False,
-                "trimmed": False,
-                "spriteSourceSize": {"x": 0, "y": 0, "w": THUMB_SIZE, "h": THUMB_SIZE},
-                "sourceSize": {"w": THUMB_SIZE, "h": THUMB_SIZE},
-            }
+            frames[frame_key] = make_frame(ax, ay)
             continue
 
         try:
@@ -74,16 +66,9 @@ def main():
         except Exception as e:
             print(f"  [warn] cannot open {img_path}: {e}")
             missing += 1
-            frames[frame_key] = {
-                "frame": {"x": ax, "y": ay, "w": THUMB_SIZE, "h": THUMB_SIZE},
-                "rotated": False,
-                "trimmed": False,
-                "spriteSourceSize": {"x": 0, "y": 0, "w": THUMB_SIZE, "h": THUMB_SIZE},
-                "sourceSize": {"w": THUMB_SIZE, "h": THUMB_SIZE},
-            }
+            frames[frame_key] = make_frame(ax, ay)
             continue
 
-        # Center-crop to square, then resize to THUMB_SIZE
         w, h = img.size
         side = min(w, h)
         left = (w - side) // 2
@@ -92,27 +77,18 @@ def main():
         thumb = thumb.resize((THUMB_SIZE, THUMB_SIZE), Image.LANCZOS)
 
         atlas.paste(thumb, (ax, ay))
-
-        frames[frame_key] = {
-            "frame": {"x": ax, "y": ay, "w": THUMB_SIZE, "h": THUMB_SIZE},
-            "rotated": False,
-            "trimmed": False,
-            "spriteSourceSize": {"x": 0, "y": 0, "w": THUMB_SIZE, "h": THUMB_SIZE},
-            "sourceSize": {"w": THUMB_SIZE, "h": THUMB_SIZE},
-        }
+        frames[frame_key] = make_frame(ax, ay)
 
         if (i + 1) % 100 == 0:
             print(f"  {i + 1}/{n}")
 
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    os.makedirs(output_dir, exist_ok=True)
 
-    # Save atlas image
-    webp_path = os.path.join(OUTPUT_DIR, "thumbnails.webp")
+    webp_path = os.path.join(output_dir, "thumbnails.webp")
     atlas.save(webp_path, "WEBP", quality=WEBP_QUALITY)
     webp_size = os.path.getsize(webp_path)
     print(f"Atlas image: {webp_path} ({webp_size / 1024:.0f} KB)")
 
-    # Save PixiJS Spritesheet JSON
     manifest = {
         "frames": frames,
         "meta": {
@@ -123,7 +99,7 @@ def main():
         },
     }
 
-    json_path = os.path.join(OUTPUT_DIR, "thumbnails.json")
+    json_path = os.path.join(output_dir, "thumbnails.json")
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, separators=(",", ":"))
 
@@ -137,4 +113,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    generate_atlas(
+        figures_dir="src/lib/assets/figures",
+        layout_json="src/lib/data/layout.json",
+        output_dir="static/atlas",
+    )

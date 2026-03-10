@@ -1,5 +1,5 @@
 <script lang="ts">
-	import layoutData from '$lib/assets/images/tsne_layout.json';
+	import layoutData from '$lib/data/layout.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';

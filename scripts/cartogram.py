@@ -1,14 +1,8 @@
 """
 Grid cartogram for Portrait of Population.
+
 Each state gets exactly N squares (one per non-removed figure),
 arranged to approximate the state's geographic shape.
-All squares are equal size with guaranteed gaps between states.
-
-Approach:
-1. For each state, rasterize its outline into a small local grid,
-   pick exactly N cells → a "tile"
-2. Place all tiles on a shared grid at geographic centroid positions
-3. Resolve overlaps by pushing tiles apart (force-directed)
 """
 
 import csv
@@ -90,13 +84,10 @@ def count_figures_per_state(metadata_csv):
 
 
 def rasterize_state(geom, n_cells):
-    """Rasterize a state geometry into exactly n_cells on a local grid.
-    Returns a list of (col, row) offsets relative to the tile's origin."""
     if n_cells <= 0 or geom.is_empty:
         return []
 
     minx, miny, maxx, maxy = geom.bounds
-    # Choose a local cell size that over-generates by ~2x
     area = geom.area
     local_cell = np.sqrt(area / (n_cells * 2))
     if local_cell <= 0:
@@ -116,12 +107,10 @@ def rasterize_state(geom, n_cells):
                 coverage = inter.area / cell.area
                 candidates.append((c, r, coverage))
 
-    # Pick top N by coverage
     candidates.sort(key=lambda x: -x[2])
     selected = [(c, r) for c, r, _ in candidates[:n_cells]]
 
     if len(selected) < n_cells:
-        # Fill remaining with neighbors of selected cells
         selected_set = set(selected)
         while len(selected) < n_cells:
             frontier = set()
@@ -131,7 +120,6 @@ def rasterize_state(geom, n_cells):
                         frontier.add((nc, nr))
             if not frontier:
                 break
-            # Add frontier cells closest to centroid of current selection
             cx = np.mean([c for c, r in selected])
             cy = np.mean([r for c, r in selected])
             frontier = sorted(frontier, key=lambda p: (p[0] - cx)**2 + (p[1] - cy)**2)
@@ -141,22 +129,15 @@ def rasterize_state(geom, n_cells):
                 selected.append(p)
                 selected_set.add(p)
 
-    # Ensure the tile is connected — if not, keep the largest connected
-    # component and grow it to n_cells
     selected = _make_connected(selected, n_cells)
 
-    # Normalize so minimum col/row is 0
     min_c = min(c for c, r in selected)
     min_r = min(r for c, r in selected)
     return [(c - min_c, r - min_r) for c, r in selected]
 
 
 def _make_connected(cells, n_cells):
-    """Ensure cells form a single connected component.
-    If disconnected, keep the largest component and grow outward."""
     cell_set = set(cells)
-
-    # BFS to find connected components
     visited = set()
     components = []
     for cell in cell_set:
@@ -179,7 +160,6 @@ def _make_connected(cells, n_cells):
     if len(components) <= 1:
         return cells
 
-    # Keep largest component, grow to fill n_cells
     components.sort(key=len, reverse=True)
     selected = list(components[0])
     selected_set = set(selected)
@@ -204,12 +184,7 @@ def _make_connected(cells, n_cells):
     return selected
 
 
-def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, gap_cells=1, seed=None):
-    """
-    cell_size_km: side length of each square in kilometers
-    gap_cells:    minimum number of empty cells between two states
-    seed:         random seed (None = random each run)
-    """
+def generate_cartogram(geojson_path, metadata_csv, output_path, cell_size_km=56, gap_cells=2, seed=42):
     rng = np.random.default_rng(seed)
     print(f"Seed: {seed}")
 
@@ -219,23 +194,19 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
     for s, c in sorted(state_counts.items(), key=lambda x: -x[1]):
         print(f"  {s}: {c}")
 
-    states_gdf = gpd.read_file(input_geojson)
+    states_gdf = gpd.read_file(geojson_path)
     states_gdf = states_gdf.to_crs(epsg=7755)
     states_gdf = states_gdf.dissolve(by="ST_NM", as_index=False)
     state_geoms = {row["ST_NM"]: row.geometry for _, row in states_gdf.iterrows()}
 
     cell_size = cell_size_km * 1000
 
-    # ------------------------------------------------------------------
-    # Step 1: Build a tile (shape) for each state
-    # ------------------------------------------------------------------
-    tiles = {}  # state -> list of (dc, dr) offsets
-    centroids = {}  # state -> (cx, cy) in projected coords
+    tiles = {}
+    centroids = {}
 
     for state_name, n_needed in state_counts.items():
         geom = state_geoms.get(state_name)
         if geom is None or geom.is_empty:
-            # Fallback: compact square-ish tile
             side = int(np.ceil(np.sqrt(n_needed)))
             tile = []
             for c in range(side):
@@ -243,7 +214,6 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
                     if len(tile) < n_needed:
                         tile.append((c, r))
             tiles[state_name] = tile
-            # Use neighbor state centroid or (0,0) as position
             centroids[state_name] = (0, 0)
             continue
 
@@ -252,21 +222,14 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
         centroids[state_name] = (cent.x, cent.y)
         print(f"  {state_name}: tile has {len(tiles[state_name])} cells")
 
-    # ------------------------------------------------------------------
-    # Step 2: Place tiles on a shared grid
-    # Convert geographic centroids to grid positions
-    # ------------------------------------------------------------------
-    # Grid origin: use the minimum centroid minus padding
     all_cx = [centroids[s][0] for s in state_counts]
     all_cy = [centroids[s][1] for s in state_counts]
     ox = min(all_cx) - cell_size * 10
     oy = min(all_cy) - cell_size * 10
 
-    # Place each tile centered on its geographic centroid
-    placements = {}  # state -> (base_col, base_row) on shared grid
+    placements = {}
     for state_name in state_counts:
         cx, cy = centroids[state_name]
-        # Center the tile on the centroid
         tile = tiles[state_name]
         tile_cx = np.mean([c for c, r in tile])
         tile_cy = np.mean([r for c, r in tile])
@@ -274,12 +237,7 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
         base_row = int(round((cy - oy) / cell_size - tile_cy))
         placements[state_name] = (base_col, base_row)
 
-    # ------------------------------------------------------------------
-    # Step 3: Resolve overlaps with force-directed displacement
-    # Two tiles conflict if any of their cells (with gap) overlap
-    # ------------------------------------------------------------------
     def get_occupied(state):
-        """Get all grid cells occupied by a state (including gap buffer)."""
         bc, br = placements[state]
         cells = set()
         for dc, dr in tiles[state]:
@@ -287,7 +245,6 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
         return cells
 
     def get_buffered(state):
-        """Get all grid cells in the gap zone around a state."""
         bc, br = placements[state]
         buffered = set()
         for dc, dr in tiles[state]:
@@ -298,7 +255,6 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
         return buffered
 
     def find_conflicts():
-        """Find pairs of states whose tiles + gap buffers overlap."""
         conflicts = []
         states = list(state_counts.keys())
         for i, s1 in enumerate(states):
@@ -307,7 +263,6 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
             for s2 in states[i+1:]:
                 cells2 = get_occupied(s2)
                 buf2 = get_buffered(s2)
-                # Conflict if s1's cells overlap s2's buffer or vice versa
                 if cells1 & buf2 or cells2 & buf1:
                     conflicts.append((s1, s2))
         return conflicts
@@ -322,7 +277,6 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
         if iteration % 50 == 0:
             print(f"  Iteration {iteration}: {len(conflicts)} conflicts")
 
-        # Accumulate displacement vectors for each state
         displace = defaultdict(lambda: [0.0, 0.0])
 
         for s1, s2 in conflicts:
@@ -342,15 +296,12 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
             dx /= dist
             dy /= dist
 
-            # Stronger push: scale with iteration to escape oscillation
             strength = 1 + iteration * 0.02
             n1 = state_counts[s1]
             n2 = state_counts[s2]
-            # Weight: smaller states move more
             w1 = n2 / (n1 + n2)
             w2 = n1 / (n1 + n2)
 
-            # Add jitter to break symmetry
             jx = rng.normal(0, 0.3)
             jy = rng.normal(0, 0.3)
 
@@ -359,31 +310,24 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
             displace[s2][0] += (dx + jx) * w2 * strength
             displace[s2][1] += (dy + jy) * w2 * strength
 
-        # Apply displacements
         for state, (ddx, ddy) in displace.items():
             bc, br = placements[state]
-            # Round to integer grid steps (at least 1 cell if nonzero)
             mx = int(np.sign(ddx)) * max(1, int(round(abs(ddx)))) if abs(ddx) > 0.3 else 0
             my = int(np.sign(ddy)) * max(1, int(round(abs(ddy)))) if abs(ddy) > 0.3 else 0
             placements[state] = (bc + mx, br + my)
 
-    # Check final conflicts
     conflicts = find_conflicts()
     if conflicts:
         print(f"  WARNING: {len(conflicts)} unresolved conflicts remain")
         for s1, s2 in conflicts[:5]:
             print(f"    {s1} <-> {s2}")
 
-    # ------------------------------------------------------------------
-    # Step 4: Export as GeoJSON in WGS84
-    # ------------------------------------------------------------------
     all_features = []
     for state_name in sorted(state_counts.keys()):
         bc, br = placements[state_name]
         tile = tiles[state_name]
         figures = state_figures.get(state_name, [])
 
-        # Sort tile cells top-to-bottom, left-to-right
         tile_sorted = sorted(tile, key=lambda p: (-p[1], p[0]))
 
         for i, (dc, dr) in enumerate(tile_sorted):
@@ -411,17 +355,15 @@ def build_cartogram(input_geojson, metadata_csv, output_file, cell_size_km=48, g
             })
 
     geojson = {"type": "FeatureCollection", "features": all_features}
-    with open(output_file, "w") as f:
+    with open(output_path, "w") as f:
         json.dump(geojson, f)
 
-    print(f"\nCartogram saved to {output_file} ({len(all_features)} cells)")
+    print(f"\nCartogram saved to {output_path} ({len(all_features)} cells)")
 
 
-build_cartogram(
-    input_geojson="scripts/india_states.geojson",
-    metadata_csv="src/lib/assets/figures/metadata.csv",
-    output_file="src/lib/data/cartogram.geojson",
-    cell_size_km=56,  # side length of each square in km
-    gap_cells=2,      # minimum empty cells between states
-    seed=42,          # random seed (change for different layouts, None = random)
-)
+if __name__ == "__main__":
+    generate_cartogram(
+        geojson_path="src/lib/data/india_states.geojson",
+        metadata_csv="src/lib/assets/figures/metadata.csv",
+        output_path="src/lib/data/cartogram.geojson",
+    )

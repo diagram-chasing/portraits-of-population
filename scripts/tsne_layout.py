@@ -1,25 +1,7 @@
 """
 Generate two t-SNE layouts + RasterFairy grid for all non-removed figures.
 
-  Visual t-SNE  — based on image pixel structure + colour
-  Topical t-SNE — based on tags, category, title, description (TF-IDF)
-  Grid          — RasterFairy snap of the visual t-SNE
-
-Outputs: src/lib/assets/images/tsne_layout.json
-  {
-    "grid_cols": int, "grid_rows": int, "cell_size": int,
-    "figures": [
-      {
-        "folder_id", "filename", "title", "category", "tags",
-        "vx", "vy",        # visual t-SNE, normalised to grid coord space
-        "tx", "ty",        # topical t-SNE, normalised to grid coord space
-        "grid_col", "grid_row"
-      }, ...
-    ]
-  }
-
-Usage (run from repo root):
-    python scripts/tsne_layout.py
+Outputs a JSON with visual t-SNE, topical t-SNE, and grid coordinates.
 """
 
 import csv
@@ -35,37 +17,31 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.manifold import TSNE
 from sklearn.preprocessing import StandardScaler
 
-# ── RasterFairy from local copy ──────────────────────────────────────────────
 RF_PATH = os.path.join(os.path.dirname(__file__), "..", "docs", "RasterFairy-master")
 sys.path.insert(0, os.path.abspath(RF_PATH))
 import rasterfairy  # noqa: E402
 
-# ── Config ────────────────────────────────────────────────────────────────────
-FIGURES_DIR  = "src/lib/assets/figures"
-METADATA_CSV = os.path.join(FIGURES_DIR, "metadata.csv")
-OUTPUT_JSON  = "src/lib/assets/images/tsne_layout.json"
-
-IMG_SIZE         = 64    # px for visual feature extraction
-VISUAL_PCA_DIMS  = 100
+IMG_SIZE = 64
+VISUAL_PCA_DIMS = 100
 TOPICAL_PCA_DIMS = 60
-TSNE_PERPLEXITY  = 35
-TSNE_ITERATIONS  = 1200
-CELL_SIZE        = 60    # suggested display cell size in px
-SEED             = 42
+TSNE_PERPLEXITY = 35
+TSNE_ITERATIONS = 1200
+CELL_SIZE = 60
+SEED = 42
 
 
-# ── Helpers ───────────────────────────────────────────────────────────────────
 def parse_csv(path):
     with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
+def load_figures(metadata_csv):
+    """Parse CSV, filter remove=true, return list of dicts."""
+    all_rows = parse_csv(metadata_csv)
+    return [r for r in all_rows if r.get("remove", "").strip().lower() != "true"]
+
+
 def visual_features(img_path, size=IMG_SIZE):
-    """
-    64×64 grayscale pixel grid  (structure, shape, density)
-  + RGB colour histogram 32 bins/ch  (palette)
-  + per-channel mean, std  (brightness, contrast)
-    """
     try:
         img = Image.open(img_path).convert("RGB")
     except Exception as e:
@@ -74,11 +50,9 @@ def visual_features(img_path, size=IMG_SIZE):
 
     arr = np.array(img, dtype=np.float32)
 
-    # 1. Grayscale pixel grid
     grey = img.convert("L").resize((size, size), Image.LANCZOS)
     pixel = np.array(grey, dtype=np.float32).flatten() / 255.0
 
-    # 2. Colour histogram (32 bins per channel, L1-normalised)
     bins = 32
     n_px = arr.shape[0] * arr.shape[1]
     hist = []
@@ -87,10 +61,6 @@ def visual_features(img_path, size=IMG_SIZE):
         hist.append(h.astype(np.float32) / n_px)
     hist = np.concatenate(hist)
 
-    # 3. Per-channel stats (mean, std) → 6 values
-    stats = np.concatenate([
-        arr[:, :, ch].flatten() for ch in range(3)
-    ])
     ch_stats = np.array([
         arr[:, :, 0].mean() / 255, arr[:, :, 0].std() / 255,
         arr[:, :, 1].mean() / 255, arr[:, :, 1].std() / 255,
@@ -101,7 +71,6 @@ def visual_features(img_path, size=IMG_SIZE):
 
 
 def topical_document(fig):
-    """Concatenate metadata text fields into one string for TF-IDF."""
     tags = fig.get("tags", "").replace(";", " ").replace(",", " ")
     parts = [
         fig.get("category", ""),
@@ -131,7 +100,6 @@ def run_tsne(X, pca_dims, label):
 
 
 def norm_to_grid(xy, cols, rows):
-    """Normalise t-SNE output to grid coordinate space [0, cols-1] × [0, rows-1]."""
     x = xy[:, 0]; y = xy[:, 1]
     xn = (x - x.min()) / (x.max() - x.min()) * (cols - 1)
     yn = (y - y.min()) / (y.max() - y.min()) * (rows - 1)
@@ -139,7 +107,6 @@ def norm_to_grid(xy, cols, rows):
 
 
 def nearest_grid(n):
-    """(cols, rows) with product >= n, roughly square."""
     cols = math.ceil(math.sqrt(n * 1.05))
     rows = math.ceil(n / cols)
     while cols * rows < n:
@@ -147,18 +114,14 @@ def nearest_grid(n):
     return cols, rows
 
 
-# ── Main ──────────────────────────────────────────────────────────────────────
-def main():
-    # 1. Load + filter metadata
-    all_rows = parse_csv(METADATA_CSV)
-    figures  = [r for r in all_rows if r.get("remove", "").strip().lower() != "true"]
+def generate_tsne_layout(figures_dir, metadata_csv, output_path):
+    figures = load_figures(metadata_csv)
     print(f"Figures after filtering remove=true: {len(figures)}")
 
-    # 2. Visual features
     print("\nExtracting visual features…")
     vis_feats, valid = [], []
     for i, fig in enumerate(figures):
-        img_path = os.path.join(FIGURES_DIR, fig["folder_id"], "images", fig["filename"])
+        img_path = os.path.join(figures_dir, fig["folder_id"], "images", fig["filename"])
         f = visual_features(img_path)
         if f is not None:
             vis_feats.append(f)
@@ -167,7 +130,6 @@ def main():
             print(f"  {i+1}/{len(figures)}")
     print(f"Valid images: {len(valid)}")
 
-    # 3. Topical features (TF-IDF on same subset as valid images)
     print("\nBuilding topical TF-IDF features…")
     docs = [topical_document(fig) for fig in valid]
     tfidf = TfidfVectorizer(
@@ -179,12 +141,10 @@ def main():
     T = tfidf.fit_transform(docs).toarray().astype(np.float32)
     print(f"TF-IDF matrix: {T.shape}")
 
-    # 4. Run both t-SNEs
     V = np.stack(vis_feats)
-    xy_vis = run_tsne(V, VISUAL_PCA_DIMS,  "Visual")
+    xy_vis = run_tsne(V, VISUAL_PCA_DIMS, "Visual")
     xy_top = run_tsne(T, TOPICAL_PCA_DIMS, "Topical")
 
-    # 5. RasterFairy grid from visual t-SNE
     cols, rows = nearest_grid(len(valid))
     print(f"\nRasterFairy: {len(valid)} → {cols}×{rows}…")
     grid_xy, (actual_cols, actual_rows) = rasterfairy.transformPointCloud2D(
@@ -192,18 +152,16 @@ def main():
     )
     print(f"  Grid: {actual_cols}×{actual_rows}")
 
-    # 6. Normalise both t-SNEs into grid coord space
     vx, vy = norm_to_grid(xy_vis, actual_cols, actual_rows)
     tx, ty = norm_to_grid(xy_top, actual_cols, actual_rows)
 
-    # 7. Write output
     out_figures = [
         {
             "folder_id": fig["folder_id"],
-            "filename":  fig["filename"],
-            "title":     fig["title"],
-            "category":  fig["category"],
-            "tags":      fig.get("tags", ""),
+            "filename": fig["filename"],
+            "title": fig["title"],
+            "category": fig["category"],
+            "tags": fig.get("tags", ""),
             "vx": round(float(vx[i]), 3),
             "vy": round(float(vy[i]), 3),
             "tx": round(float(tx[i]), 3),
@@ -218,15 +176,19 @@ def main():
         "grid_cols": actual_cols,
         "grid_rows": actual_rows,
         "cell_size": CELL_SIZE,
-        "figures":   out_figures,
+        "figures": out_figures,
     }
 
-    os.makedirs(os.path.dirname(OUTPUT_JSON), exist_ok=True)
-    with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, separators=(",", ":"))
 
-    print(f"\nDone → {OUTPUT_JSON}  ({len(out_figures)} figures)")
+    print(f"\nDone → {output_path}  ({len(out_figures)} figures)")
 
 
 if __name__ == "__main__":
-    main()
+    generate_tsne_layout(
+        figures_dir="src/lib/assets/figures",
+        metadata_csv="src/lib/assets/figures/metadata.csv",
+        output_path="src/lib/data/layout.json",
+    )

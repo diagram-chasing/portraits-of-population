@@ -5,7 +5,8 @@
 	"type": "module",
 	"scripts": {
 		"dev": "vite dev",
-		"generate:atlas": "python3 scripts/generate_atlas.py",
+		"generate": "python3 scripts/pipeline.py",
+		"generate:atlas": "python3 scripts/pipeline.py --step atlas",
 		"build": "vite build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
