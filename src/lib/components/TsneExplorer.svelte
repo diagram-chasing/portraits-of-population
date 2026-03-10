@@ -203,13 +203,13 @@
 <div
 	bind:clientWidth={containerW}
 	bind:clientHeight={containerH}
-	class="relative w-full max-w-5xl overflow-hidden border border-foreground/20 bg-[oklch(0.975_0.004_80)]"
+	class="relative w-full max-w-5xl overflow-hidden border border-foreground/20"
 	style="height: min(80vh, {H}px);"
 >
 	<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
 
 	{#if loading}
-		<div class="absolute inset-0 flex items-center justify-center bg-[oklch(0.975_0.004_80)]">
+		<div class="absolute inset-0 flex items-center justify-center">
 			<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
 		</div>
 	{/if}

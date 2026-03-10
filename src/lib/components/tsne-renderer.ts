@@ -26,6 +26,7 @@ export interface StateLabel {
 	name: string;
 	x: number;
 	y: number;
+	side: 'above' | 'below' | 'left' | 'right';
 }
 
 export interface RendererOpts {
@@ -63,6 +64,10 @@ export class TsneRenderer {
 	private animStart = 0;
 	private animDuration = 1050;
 	private animating = false;
+	private labelFadeStart = 0;
+	private labelFadeDuration = 400;
+	private labelFading = false;
+	private labelFadeTarget = 0;
 	private mode: Mode = 'grid';
 	private opts: RendererOpts | null = null;
 	private tickerFn: (() => void) | null = null;
@@ -166,15 +171,23 @@ export class TsneRenderer {
 				text: label.name,
 				style: {
 					fontFamily: '"Captain Edward", serif',
-					fontSize: 13,
+					fontSize: 12,
 					fill: 0x000000,
 					align: 'center',
 					fontWeight: '600',
-					letterSpacing: 0.5
+					letterSpacing: 0.2
 				}
 			});
-			text.alpha = 0.25;
-			text.anchor.set(0.5, 0.5);
+			text.alpha = 0.4;
+			// Anchor so text sits flush against the cluster edge
+			const anchors: Record<string, [number, number]> = {
+				above: [0.5, 1],   // bottom-center → text above the point
+				below: [0.5, 0],   // top-center → text below the point
+				right: [0, 0.5],   // left-center → text right of the point
+				left: [1, 0.5],    // right-center → text left of the point
+			};
+			const [ax, ay] = anchors[label.side] ?? [0.5, 1];
+			text.anchor.set(ax, ay);
 			text.x = label.x * cell;
 			text.y = label.y * cell;
 			mapOverlay.addChild(text);
@@ -240,10 +253,10 @@ export class TsneRenderer {
 		this.tickerFn = () => this.onTick();
 		app.ticker.add(this.tickerFn as any);
 
-		// Keep state labels at constant screen size regardless of zoom
+		// Scale labels inversely with zoom, but never smaller than natural size
 		const updateLabelScale = () => {
 			if (!this.mapOverlay || !this.viewport) return;
-			const s = 1 / this.viewport.scale.x;
+			const s = Math.max(1, 1 / this.viewport.scale.x);
 			for (const child of this.mapOverlay.children) {
 				child.scale.set(s, s);
 			}
@@ -344,6 +357,13 @@ export class TsneRenderer {
 	}
 
 	private onTick() {
+		// Label fade (runs independently of sprite animation)
+		if (this.labelFading && this.mapOverlay) {
+			const lt = Math.min(1, (performance.now() - this.labelFadeStart) / this.labelFadeDuration);
+			this.mapOverlay.alpha = this.labelFadeTarget === 1 ? lt : 1 - lt;
+			if (lt >= 1) this.labelFading = false;
+		}
+
 		if (!this.animating) return;
 
 		const now = performance.now();
@@ -358,15 +378,13 @@ export class TsneRenderer {
 			rec.sprite.y = rec.startY + (rec.targetY - rec.startY) * t;
 		}
 
-		// Fade map overlay
-		if (this.mapOverlay) {
-			const targetAlpha = this.mode === 'map' ? 1 : 0;
-			const startAlpha = 1 - targetAlpha;
-			this.mapOverlay.alpha = startAlpha + (targetAlpha - startAlpha) * t;
-		}
-
 		if (t >= 1) {
 			this.animating = false;
+			if (this.mode === 'map') {
+				this.labelFadeStart = performance.now();
+				this.labelFading = true;
+				this.labelFadeTarget = 1;
+			}
 		}
 	}
 
@@ -384,6 +402,14 @@ export class TsneRenderer {
 
 		this.animStart = performance.now();
 		this.animating = true;
+
+		// Fade labels out immediately when leaving map mode
+		if (newMode !== 'map' && this.mapOverlay) {
+			this.labelFadeStart = performance.now();
+			this.labelFading = true;
+			this.labelFadeTarget = 0;
+			// Invert: fade from 1 → 0
+		}
 
 		// Fit viewport to the new layout's world size
 		this.fitToMode();

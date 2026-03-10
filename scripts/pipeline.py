@@ -60,30 +60,57 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
             fig["mx"] = map_w // 2
             fig["my"] = map_h // 2
 
-    # Place each label just above its cluster bounding box
-    LABEL_GAP = -1.0  # cells above the top edge
-    state_labels = []
-    for state, cells in sorted(state_cells.items()):
+    # Build bboxes per state and a set of all occupied cells
+    bboxes = {}
+    for state, cells in state_cells.items():
         xs = [c[0] for c in cells]
         ys = [c[1] for c in cells]
-        cx = (min(xs) + max(xs)) / 2
-        label_y = min(ys) - LABEL_GAP
-        state_labels.append({"name": state, "x": round(cx, 1), "y": round(label_y, 1)})
+        bboxes[state] = (min(xs), max(xs), min(ys), max(ys))
 
-    # Resolve label-label overlaps: sort by y, nudge colliding labels apart.
-    # Approximate label width as len(name)*0.5 cells, height as 1 cell.
-    LABEL_H = 1.0
-    state_labels.sort(key=lambda l: l["y"])
-    for i in range(len(state_labels)):
-        for j in range(i + 1, len(state_labels)):
-            a, b = state_labels[i], state_labels[j]
-            w_a = len(a["name"]) * 0.45
-            w_b = len(b["name"]) * 0.45
-            overlap_x = (w_a / 2 + w_b / 2) - abs(a["x"] - b["x"])
-            overlap_y = LABEL_H - abs(a["y"] - b["y"])
-            if overlap_x > 0 and overlap_y > 0:
-                nudge = (LABEL_H - overlap_y) / 2 + 0.6
-                b["y"] = round(b["y"] + nudge, 1)
+    occupied = set()
+    for cells in state_cells.values():
+        occupied.update(cells)
+
+    CHAR_W = 0.45
+
+    def label_hits_other_cluster(lx, ly, lw, lh, own_state):
+        own = set(state_cells[own_state])
+        for cx, cy in occupied:
+            if (cx, cy) in own:
+                continue
+            if (lx + lw / 2 > cx and lx - lw / 2 < cx + 1 and
+                    ly + lh / 2 > cy and ly - lh / 2 < cy + 1):
+                return True
+        return False
+
+    # Place labels at cluster edges. The renderer uses `side` to anchor
+    # the text flush against the edge, so no world-space gap is needed.
+    state_labels = []
+    for state in sorted(state_cells.keys()):
+        min_x, max_x, min_y, max_y = bboxes[state]
+        cx = (min_x + max_x) / 2
+        cy = (min_y + max_y) / 2
+        lw = len(state) * CHAR_W
+
+        candidates = [
+            (cx, min_y, "above"),
+            (cx, max_y + 1, "below"),
+            (max_x + 1, cy, "right"),
+            (min_x, cy, "left"),
+        ]
+
+        best = candidates[0]
+        for lx, ly, side in candidates:
+            if not label_hits_other_cluster(lx, ly, lw, 1.0, state):
+                best = (lx, ly, side)
+                break
+
+        state_labels.append({
+            "name": state,
+            "x": round(best[0], 1),
+            "y": round(best[1], 1),
+            "side": best[2],
+        })
 
     layout["map_cols"] = map_w
     layout["map_rows"] = map_h
