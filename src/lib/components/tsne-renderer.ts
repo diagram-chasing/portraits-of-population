@@ -24,9 +24,11 @@ export interface FigureEntry {
 
 export interface StateLabel {
 	name: string;
+	abbr: string;
 	x: number;
 	y: number;
 	side: 'above' | 'below' | 'left' | 'right';
+	tier: 1 | 2 | 3;
 }
 
 export interface RendererOpts {
@@ -57,6 +59,23 @@ interface SpriteRecord {
 	targetY: number;
 }
 
+// LOD tier thresholds: viewport scale at which each tier becomes visible
+const TIER_THRESHOLDS: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
+const TIER_THRESHOLDS_MOBILE: Record<number, number> = { 1: 0, 2: 0.06, 3: 0.15 };
+const LABEL_MAX_SCALE = 4.5;
+const LABEL_MIN_SCALE = 0.8;
+const LABEL_SIDE_OFFSET = 0; // pipeline handles positioning at cluster edges
+// Mobile: switch from abbr to full name when inverse-scale drops below this
+const MOBILE_FULLNAME_INV_SCALE = 1.8;
+
+interface LabelRecord {
+	container: import('pixi.js').Container;
+	text: import('pixi.js').Text;
+	bg: import('pixi.js').Graphics;
+	label: StateLabel;
+	targetAlpha: number;
+}
+
 export class TsneRenderer {
 	private app: import('pixi.js').Application | null = null;
 	private viewport: import('pixi-viewport').Viewport | null = null;
@@ -76,6 +95,10 @@ export class TsneRenderer {
 
 	// State boundary overlay (map mode)
 	private mapOverlay: import('pixi.js').Container | null = null;
+
+	// Label LOD state
+	private labelRecords: LabelRecord[] = [];
+	private isMobile = false;
 
 	// Full-res on-demand loading state
 	private fullResLoaded = new Set<string>();
@@ -159,39 +182,8 @@ export class TsneRenderer {
 			}
 		}
 
-		// Create state label overlay (behind sprites, visible in map mode)
-		const mapOverlay = new PIXI.Container();
-		mapOverlay.alpha = this.mode === 'map' ? 1 : 0;
-		viewport.addChild(mapOverlay);
-		this.mapOverlay = mapOverlay;
-
 		const cell = opts.cellSize;
-		for (const label of opts.stateLabels) {
-			const text = new PIXI.Text({
-				text: label.name,
-				style: {
-					fontFamily: '"Captain Edward", serif',
-					fontSize: 12,
-					fill: 0x000000,
-					align: 'center',
-					fontWeight: '600',
-					letterSpacing: 0.2
-				}
-			});
-			text.alpha = 0.4;
-			// Anchor so text sits flush against the cluster edge
-			const anchors: Record<string, [number, number]> = {
-				above: [0.5, 1],   // bottom-center → text above the point
-				below: [0.5, 0],   // top-center → text below the point
-				right: [0, 0.5],   // left-center → text right of the point
-				left: [1, 0.5],    // right-center → text left of the point
-			};
-			const [ax, ay] = anchors[label.side] ?? [0.5, 1];
-			text.anchor.set(ax, ay);
-			text.x = label.x * cell;
-			text.y = label.y * cell;
-			mapOverlay.addChild(text);
-		}
+		this.isMobile = opts.width < 600;
 
 		// Create sprites from atlas textures
 		for (const fig of opts.figures) {
@@ -249,20 +241,89 @@ export class TsneRenderer {
 			});
 		}
 
+		// Create state label overlay ON TOP of sprites (added after sprites)
+		const mapOverlay = new PIXI.Container();
+		mapOverlay.alpha = this.mode === 'map' ? 1 : 0;
+		viewport.addChild(mapOverlay);
+		this.mapOverlay = mapOverlay;
+
+		// Wait for custom font to be ready before creating labels
+		await document.fonts.ready;
+
+		const sideOffsets: Record<string, [number, number]> = {
+			above: [0, -LABEL_SIDE_OFFSET],
+			below: [0, LABEL_SIDE_OFFSET],
+			left: [-LABEL_SIDE_OFFSET, 0],
+			right: [LABEL_SIDE_OFFSET, 0]
+		};
+
+		for (const label of opts.stateLabels) {
+			const displayText = this.isMobile ? label.abbr : label.name;
+			const container = new PIXI.Container();
+			const [ox, oy] = sideOffsets[label.side] ?? [0, 0];
+			container.x = (label.x + ox) * cell;
+			container.y = (label.y + oy) * cell;
+			container.alpha = 0;
+
+			const text = new PIXI.Text({
+				text: displayText,
+				style: {
+					fontFamily: '"Captain Edward", serif',
+					fontSize: 14,
+					fill: 0xf8f5f0,
+					align: 'center',
+					fontWeight: '400',
+					letterSpacing: 1.5
+				}
+			});
+			// Anchor text so it aligns relative to the label point
+			const anchors: Record<string, [number, number]> = {
+				above: [0.5, 1],
+				below: [0.5, 0],
+				right: [0, 0.5],
+				left: [1, 0.5]
+			};
+			const [ax, ay] = anchors[label.side] ?? [0.5, 1];
+			text.anchor.set(ax, ay);
+
+			const bg = new PIXI.Graphics();
+			container.addChild(bg);
+			container.addChild(text);
+			mapOverlay.addChild(container);
+			this.labelRecords.push({ container, text, bg, label, targetAlpha: 0 });
+		}
+		// Draw backgrounds after text is measured
+		this.updateLabelBackgrounds();
+
 		// Animation ticker
 		this.tickerFn = () => this.onTick();
 		app.ticker.add(this.tickerFn as any);
 
-		// Scale labels inversely with zoom, but never smaller than natural size
-		const updateLabelScale = () => {
+		// Scale labels inversely with zoom (clamped) and control LOD visibility
+		const updateLabels = () => {
 			if (!this.mapOverlay || !this.viewport) return;
-			const s = Math.max(1, 1 / this.viewport.scale.x);
-			for (const child of this.mapOverlay.children) {
-				child.scale.set(s, s);
+			const vpScale = this.viewport.scale.x;
+			const invScale = Math.min(LABEL_MAX_SCALE, Math.max(LABEL_MIN_SCALE, 1 / vpScale));
+			const thresholds = this.isMobile ? TIER_THRESHOLDS_MOBILE : TIER_THRESHOLDS;
+
+			for (const rec of this.labelRecords) {
+				rec.container.scale.set(invScale, invScale);
+				const visible = vpScale >= thresholds[rec.label.tier];
+				rec.targetAlpha = visible ? 1 : 0;
+
+				// Mobile: swap to full name when zoomed in enough
+				if (this.isMobile) {
+					const useFullName = invScale < MOBILE_FULLNAME_INV_SCALE;
+					const desired = useFullName ? rec.label.name : rec.label.abbr;
+					if (rec.text.text !== desired) {
+						rec.text.text = desired;
+						this.updateSingleLabelBg(rec);
+					}
+				}
 			}
 		};
-		viewport.on('zoomed', updateLabelScale);
-		updateLabelScale();
+		viewport.on('zoomed', updateLabels);
+		updateLabels();
 
 		// Load full-res textures when zoomed in
 		viewport.on('zoomed-end', () => this.scheduleFullResLoad());
@@ -342,6 +403,33 @@ export class TsneRenderer {
 		}
 	}
 
+	private updateLabelBackgrounds() {
+		for (const rec of this.labelRecords) {
+			this.updateSingleLabelBg(rec);
+		}
+	}
+
+	private updateSingleLabelBg(rec: LabelRecord) {
+		const text = rec.text;
+		const bg = rec.bg;
+		const pad = 4;
+		// text.width/.height include scale, but within the container text is at scale 1
+		const w = text.width;
+		const h = text.height;
+		const ax = text.anchor.x;
+		const ay = text.anchor.y;
+
+		bg.clear();
+		bg.roundRect(
+			-ax * w - pad,
+			-ay * h - pad,
+			w + pad * 2,
+			h + pad * 2,
+			3
+		);
+		bg.fill({ color: 0x1a1714, alpha: 0.72 });
+	}
+
 	getFullResUrl(fig: FigureEntry): string {
 		if (!this.opts) return '';
 		const urlKey = `/src/lib/assets/figures/${fig.folder_id}/images/${fig.filename}`;
@@ -357,11 +445,25 @@ export class TsneRenderer {
 	}
 
 	private onTick() {
-		// Label fade (runs independently of sprite animation)
+		// Label container fade (map ↔ grid transition)
 		if (this.labelFading && this.mapOverlay) {
 			const lt = Math.min(1, (performance.now() - this.labelFadeStart) / this.labelFadeDuration);
 			this.mapOverlay.alpha = this.labelFadeTarget === 1 ? lt : 1 - lt;
 			if (lt >= 1) this.labelFading = false;
+		}
+
+		// Per-label LOD fade: smoothly approach targetAlpha via container
+		if (this.mapOverlay && this.mapOverlay.alpha > 0) {
+			const fadeSpeed = 0.07;
+			for (const rec of this.labelRecords) {
+				const diff = rec.targetAlpha - rec.container.alpha;
+				if (Math.abs(diff) > 0.01) {
+					const step = diff * fadeSpeed + Math.sign(diff) * 0.005;
+					rec.container.alpha = Math.max(0, Math.min(1, rec.container.alpha + step));
+				} else {
+					rec.container.alpha = rec.targetAlpha;
+				}
+			}
 		}
 
 		if (!this.animating) return;
@@ -403,12 +505,14 @@ export class TsneRenderer {
 		this.animStart = performance.now();
 		this.animating = true;
 
-		// Fade labels out immediately when leaving map mode
+		// Hide labels instantly when leaving map mode
 		if (newMode !== 'map' && this.mapOverlay) {
-			this.labelFadeStart = performance.now();
-			this.labelFading = true;
-			this.labelFadeTarget = 0;
-			// Invert: fade from 1 → 0
+			this.mapOverlay.alpha = 0;
+			this.labelFading = false;
+			for (const rec of this.labelRecords) {
+				rec.container.alpha = 0;
+				rec.targetAlpha = 0;
+			}
 		}
 
 		// Fit viewport to the new layout's world size
@@ -441,6 +545,16 @@ export class TsneRenderer {
 		if (!this.app || !this.viewport) return;
 		this.app.renderer.resize(width, height);
 		this.viewport.resize(width, height);
+
+		// Swap between abbreviations and full names on mobile threshold crossing
+		const wasMobile = this.isMobile;
+		this.isMobile = width < 600;
+		if (wasMobile !== this.isMobile) {
+			for (const rec of this.labelRecords) {
+				rec.text.text = this.isMobile ? rec.label.abbr : rec.label.name;
+				this.updateSingleLabelBg(rec);
+			}
+		}
 	}
 
 	destroy() {
@@ -458,6 +572,7 @@ export class TsneRenderer {
 		this.viewport = null;
 		this.mapOverlay = null;
 		this.records = [];
+		this.labelRecords = [];
 		this.opts = null;
 		this.canvasEl = null;
 		this.wheelHandler = null;

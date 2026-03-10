@@ -71,7 +71,29 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
     for cells in state_cells.values():
         occupied.update(cells)
 
+    # Abbreviations and tiers (geographic/demographic importance, not figure count)
+    STATE_META = {
+        # Tier 1: major states — always visible
+        "Uttar Pradesh":    ("UP", 1), "Maharashtra":       ("MH", 1),
+        "Rajasthan":        ("RJ", 1), "Tamil Nadu":        ("TN", 1),
+        "Karnataka":        ("KA", 1), "Gujarat":           ("GJ", 1),
+        "Madhya Pradesh":   ("MP", 1), "Kerala":            ("KL", 1),
+        "Andhra Pradesh":   ("AP", 1), "Delhi":             ("DL", 1),
+        # Tier 2: mid-size states — medium zoom
+        "Odisha":           ("OD", 2), "Assam":             ("AS", 2),
+        "Jammu & Kashmir":  ("JK", 2), "Himachal Pradesh":  ("HP", 2),
+        "Haryana":          ("HR", 2), "Arunachal Pradesh": ("AR", 2),
+        "Meghalaya":        ("ML", 2), "Nagaland":          ("NL", 2),
+        "Tripura":          ("TR", 2), "Puducherry":        ("PY", 2),
+        # Tier 3: small states/territories — close zoom only
+        "Goa":              ("GA", 3), "Chandigarh":        ("CH", 3),
+        "Sikkim":           ("SK", 3), "Manipur":           ("MN", 3),
+        "Mizoram":          ("MZ", 3), "Lakshadweep":       ("LD", 3),
+        "Andaman & Nicobar Island": ("AN", 3),
+    }
+
     CHAR_W = 0.45
+    EDGE_GAP = 0.5  # half-cell beyond bbox edge to clear images
 
     def label_hits_other_cluster(lx, ly, lw, lh, own_state):
         own = set(state_cells[own_state])
@@ -83,8 +105,7 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
                 return True
         return False
 
-    # Place labels at cluster edges. The renderer uses `side` to anchor
-    # the text flush against the edge, so no world-space gap is needed.
+    # Place labels outside cluster bboxes with a gap to clear images.
     state_labels = []
     for state in sorted(state_cells.keys()):
         min_x, max_x, min_y, max_y = bboxes[state]
@@ -93,10 +114,10 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
         lw = len(state) * CHAR_W
 
         candidates = [
-            (cx, min_y, "above"),
-            (cx, max_y + 1, "below"),
-            (max_x + 1, cy, "right"),
-            (min_x, cy, "left"),
+            (cx, min_y - EDGE_GAP, "above"),
+            (cx, max_y + 1 + EDGE_GAP, "below"),
+            (max_x + 1 + EDGE_GAP, cy, "right"),
+            (min_x - EDGE_GAP, cy, "left"),
         ]
 
         best = candidates[0]
@@ -105,11 +126,14 @@ def add_map_coords(layout_path, centroids_path, cartogram_path):
                 best = (lx, ly, side)
                 break
 
+        abbr, tier = STATE_META.get(state, (state[:2].upper(), 2))
         state_labels.append({
             "name": state,
+            "abbr": abbr,
             "x": round(best[0], 1),
             "y": round(best[1], 1),
             "side": best[2],
+            "tier": tier,
         })
 
     layout["map_cols"] = map_w
