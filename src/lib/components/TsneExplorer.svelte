@@ -3,13 +3,13 @@
 	import indiaOutline from '$lib/data/india-outline.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Drawer from '$lib/components/ui/drawer/index.js';
-	import { Input } from '$lib/components/ui/input/index.js';
 	import { Badge } from '$lib/components/ui/badge/index.js';
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
-	import { Plus, Minus, Maximize, SlidersHorizontal, X, Search } from '@lucide/svelte';
+	import { Plus, Minus, Maximize, SlidersHorizontal, X } from '@lucide/svelte';
 	import IndiaTileMap from './IndiaTileMap.svelte';
 	import Button from './ui/button/button.svelte';
+	import SearchCombobox from './SearchCombobox.svelte';
 
 	// ── Image imports ───────────────────────────────────────────────────────
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
@@ -328,6 +328,25 @@
 		searchQuery.trim().length > 0 || selectedState !== null || selectedTheme !== null
 	);
 
+	// ── Search combobox handlers ─────────────────────────────────────────
+	function handleSearchTitle(query: string) {
+		selectedState = null;
+		selectedTheme = null;
+		searchQuery = query;
+	}
+
+	function handleSelectState(state: string) {
+		searchQuery = '';
+		selectedTheme = null;
+		selectedState = state;
+	}
+
+	function handleSelectTheme(tag: string) {
+		searchQuery = '';
+		selectedState = null;
+		selectedTheme = tag;
+	}
+
 	// ── Mobile drawer state ────────────────────────────────────────────────
 	let filterDrawerOpen = $state(false);
 
@@ -367,12 +386,15 @@
 		<span class="w-12 shrink-0 text-right font-sans text-[10px] text-muted-foreground">
 			{matchCount}/{figures.length}
 		</span>
-		<div class="relative flex-1">
-			<Input
-				type="search"
-				placeholder="Search…"
-				bind:value={searchQuery}
-				class="h-10 rounded-none border-foreground/30 bg-transparent  font-sans text-[11px]"
+		<div class="relative w-full flex-1">
+			<SearchCombobox
+				{figures}
+				{searchQuery}
+				{selectedState}
+				{selectedTheme}
+				onSearchTitle={handleSearchTitle}
+				onSelectState={handleSelectState}
+				onSelectTheme={handleSelectTheme}
 			/>
 		</div>
 
@@ -393,9 +415,23 @@
 
 	<!-- ═══ DESKTOP: sidebar ═════════════════════════════════════════════════ -->
 	<aside class="hidden w-100 shrink-0 flex-col items-center justify-center gap-5 md:flex">
-		<div class="mb-6">
+		<div class="mb-2">
 			{@render bookTitle()}
 		</div>
+		<div class="w-full">
+			<SearchCombobox
+				{figures}
+				{searchQuery}
+				{selectedState}
+				{selectedTheme}
+				onSearchTitle={handleSearchTitle}
+				onSelectState={handleSelectState}
+				onSelectTheme={handleSelectTheme}
+			/>
+		</div>
+		<p class="mt-0.5 text-center font-sans text-[11px] text-muted-foreground">
+			{matchCount} of {figures.length} figures
+		</p>
 		<div class="flex items-stretch border border-foreground">
 			{#each MODES as { key, label } (key)}
 				<Button
@@ -409,43 +445,16 @@
 				</Button>
 			{/each}
 		</div>
-		<div>
-			<Input
-				type="search"
-				placeholder="Search titles, tags…"
-				bind:value={searchQuery}
-				class="h-10 rounded-none border-foreground/30 bg-transparent font-sans text-xs"
-			/>
-		</div>
-		<p class="mt-0.5 text-center font-sans text-[11px] text-muted-foreground">
-			{matchCount} of {figures.length} figures
-		</p>
+
 		<div>
 			<p
-				class="mb-8 text-center font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase"
+				class="mb-8 text-center font-heading text-xs font-bold tracking-wider text-foreground/60 uppercase"
 			>
 				State
 			</p>
 			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
 		</div>
-		<div>
-			<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
-				Themes
-			</p>
-			<div class="flex flex-wrap gap-1.5">
-				{#each THEMES as tag (tag)}
-					<button onclick={() => toggleTheme(tag)}>
-						<Badge
-							variant={selectedTheme === tag ? 'default' : 'outline'}
-							class="rounded-none border-foreground/30 font-sans text-[9px] font-medium tracking-wider uppercase
-								{selectedTheme === tag ? 'bg-foreground text-background' : ''}"
-						>
-							{tag}
-						</Badge>
-					</button>
-				{/each}
-			</div>
-		</div>
+
 		<button
 			onclick={clearFilters}
 			class="block font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80 md:hidden"
@@ -556,30 +565,12 @@
 		<div class="mx-auto max-h-[70vh] w-full max-w-md overflow-y-auto px-5 pt-2 pb-6">
 			<div class="mb-5">
 				<p
-					class="mb-4 text-center font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase"
+					class="mb-4 text-center font-heading text-xs font-bold tracking-wider text-foreground/60 uppercase"
 				>
 					State
 				</p>
 				<div class="flex justify-center">
 					<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
-				</div>
-			</div>
-			<div class="mb-4">
-				<p class="mb-2 font-sans text-[9px] font-bold tracking-wider text-foreground/60 uppercase">
-					Themes
-				</p>
-				<div class="flex flex-wrap gap-1.5">
-					{#each THEMES as tag (tag)}
-						<button onclick={() => toggleTheme(tag)}>
-							<Badge
-								variant={selectedTheme === tag ? 'default' : 'outline'}
-								class="rounded-none border-foreground/30 font-sans text-[9px] font-medium tracking-wider uppercase
-									{selectedTheme === tag ? 'bg-foreground text-background' : ''}"
-							>
-								{tag}
-							</Badge>
-						</button>
-					{/each}
 				</div>
 			</div>
 		</div>
