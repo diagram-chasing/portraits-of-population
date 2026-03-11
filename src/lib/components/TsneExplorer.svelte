@@ -330,14 +330,34 @@
 
 	// ── Mobile drawer state ────────────────────────────────────────────────
 	let filterDrawerOpen = $state(false);
+
+	// ── Book-style title snippet ───────────────────────────────────────────
 </script>
 
-<h2
-	class="mx-auto mb-6 block min-h-[2lh] text-center font-heading-rough text-4xl tracking-tight uppercase md:hidden"
->
-	Portraits <span class="font-sans text-2xl font-normal tracking-normal lowercase italic">of</span>
-	<br />Population
-</h2>
+{#snippet bookTitle()}
+	<header class="mx-auto max-w-80 text-center">
+		<p class="m-0 mb-0.5 font-heading text-[0.7rem] tracking-[0.15em] text-foreground/90 uppercase">
+			An Archive of
+		</p>
+		<p
+			class="m-0 font-heading-rough text-[2.3rem] leading-none tracking-tight text-foreground uppercase"
+		>
+			Portraits
+		</p>
+		<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
+			<span class="font-sans text-[0.85rem] tracking-[0.15em] text-foreground/90 italic"> of </span>
+		</div>
+		<p
+			class="m-0 font-heading-rough text-[2.3rem] leading-none tracking-tight text-foreground uppercase"
+		>
+			Population
+		</p>
+	</header>
+{/snippet}
+
+<div class="mb-6 md:hidden">
+	{@render bookTitle()}
+</div>
 <!-- ── Unified layout: flex-col on mobile, flex-row on desktop ────────────── -->
 <div class="flex h-[calc(100svh-3rem)] flex-col md:h-auto md:flex-row md:gap-6">
 	<!-- ═══ MOBILE: top bar (mode toggle + search) ═══════════════════════════ -->
@@ -373,14 +393,9 @@
 
 	<!-- ═══ DESKTOP: sidebar ═════════════════════════════════════════════════ -->
 	<aside class="hidden w-100 shrink-0 flex-col items-center justify-center gap-5 md:flex">
-		<h2
-			class="mx-auto mb-6 min-h-[2lh] text-center font-heading-rough text-4xl tracking-tight uppercase"
-		>
-			Portraits <span class="font-sans text-2xl font-normal tracking-normal lowercase italic"
-				>of</span
-			>
-			<br />Population
-		</h2>
+		<div class="mb-6">
+			{@render bookTitle()}
+		</div>
 		<div class="flex items-stretch border border-foreground">
 			{#each MODES as { key, label } (key)}
 				<Button
@@ -643,6 +658,15 @@
 </Dialog.Root>
 
 <style>
+	/* Decorative flanking lines around "of" — pseudo-elements need vanilla CSS */
+	.title-rule::before,
+	.title-rule::after {
+		content: '';
+		flex: 1;
+		height: 1px;
+		background: var(--foreground);
+		opacity: 0.95;
+	}
 	/* Mobile: canvas fills remaining flex space */
 	.tsne-canvas {
 		flex: 1;

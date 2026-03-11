@@ -13,7 +13,9 @@
 
 <footer class="px-4 pt-10 md:px-0">
 	<div class="mx-auto max-w-[600px]">
-		<h2 class="mb-8 font-heading text-lg font-normal text-foreground">More from Diagram Chasing</h2>
+		<h2 class="mb-8 font-heading text-lg font-normal tracking-tight text-foreground">
+			More from Diagram Chasing
+		</h2>
 
 		{#if loading}
 			<p class="font-sans text-sm text-muted-foreground">Loading latest posts…</p>
