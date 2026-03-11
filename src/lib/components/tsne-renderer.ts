@@ -109,6 +109,8 @@ export class TsneRenderer {
 	private spriteByKey = new Map<string, import('pixi.js').Sprite>();
 	private PIXI: typeof import('pixi.js') | null = null;
 	private fullResDebounce: ReturnType<typeof setTimeout> | null = null;
+	private pointerDownPos: { x: number; y: number } | null = null;
+	private pointerHeld = false;
 
 	async init(opts: RendererOpts) {
 		this.opts = opts;
@@ -139,6 +141,12 @@ export class TsneRenderer {
 		this.canvasEl = opts.canvas;
 		this.wheelHandler = (e) => e.preventDefault();
 		opts.canvas.addEventListener('wheel', this.wheelHandler, { passive: false });
+		opts.canvas.addEventListener('pointerdown', () => {
+			this.pointerHeld = true;
+			opts.onSpriteHover(null, 0, 0);
+		});
+		opts.canvas.addEventListener('pointerup', () => { this.pointerHeld = false; });
+		opts.canvas.addEventListener('pointercancel', () => { this.pointerHeld = false; });
 
 		const viewport = new Viewport({
 			screenWidth: opts.width,
@@ -236,20 +244,23 @@ export class TsneRenderer {
 			sprite.y = y;
 
 			sprite.on('pointerdown', (e: import('pixi.js').FederatedPointerEvent) => {
-				// Only fire click if viewport wasn't dragged
-				const vp = this.viewport;
-				if (vp && !(vp as any).moving) {
-					e.stopPropagation();
-					opts.onSpriteClick(fig);
-				}
+				this.pointerDownPos = { x: e.global.x, y: e.global.y };
+			});
+			sprite.on('pointerup', (e: import('pixi.js').FederatedPointerEvent) => {
+				if (!this.pointerDownPos) return;
+				const dx = e.global.x - this.pointerDownPos.x;
+				const dy = e.global.y - this.pointerDownPos.y;
+				this.pointerDownPos = null;
+				if (dx * dx + dy * dy < 36) opts.onSpriteClick(fig);
 			});
 
 			sprite.on('pointerover', (e: import('pixi.js').FederatedPointerEvent) => {
-				opts.onSpriteHover(fig, e.global.x, e.global.y);
+				if (e.pointerType !== 'touch' && !this.pointerHeld)
+					opts.onSpriteHover(fig, e.global.x, e.global.y);
 			});
 
-			sprite.on('pointerout', () => {
-				opts.onSpriteHover(null, 0, 0);
+			sprite.on('pointerout', (e: import('pixi.js').FederatedPointerEvent) => {
+				if (e.pointerType !== 'touch') opts.onSpriteHover(null, 0, 0);
 			});
 
 			viewport.addChild(sprite);
