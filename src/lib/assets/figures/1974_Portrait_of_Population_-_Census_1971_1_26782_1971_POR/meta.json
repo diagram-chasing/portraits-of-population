@@ -1,0 +1,246 @@
+{
+  "source_pdf": "census_pdfs/1974_Portrait_of_Population_-_Census_1971_1_26782_1971_POR.pdf",
+  "total_figures": 30,
+  "figures": [
+    {
+      "page": 1,
+      "figure_index": 1,
+      "filename": "page_0001_fig_01.png",
+      "confidence": 0.816,
+      "caption": null,
+      "caption_source": null
+    },
+    {
+      "page": 2,
+      "figure_index": 1,
+      "filename": "page_0002_fig_01.png",
+      "confidence": 0.983,
+      "caption": "-presents2.0 OF CITES/TOWNS SIZE OF POPULATION 10,0-v 20 5,000- CLABSY ABOVE 108000 CLASSI Not SAFGHANISTA Available N-A DISTRIBUTION BOUNDARY JAMMU PRADESH H. MILES32 INTERNATIONAL OF POPULATION,1971 AND KASHMIR GTATE 100 KILOMETRES N B E",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 19,
+      "figure_index": 1,
+      "filename": "page_0019_fig_01.png",
+      "confidence": 0.797,
+      "caption": null,
+      "caption_source": null
+    },
+    {
+      "page": 27,
+      "figure_index": 1,
+      "filename": "page_0027_fig_01.png",
+      "confidence": 0.974,
+      "caption": "Comparative population .size of the states/unlon territories of India,1971 ISLANDE 115133 ARUNACHAL \u534fHADESN 462511 CHANDIGARH 357251 LUADRA AND NAGAR HAVELI 7470 NIGONNAYOO5 142280 LACCADIVE,INICOY AND AMPD Ole ISLAHDS PONDICHEBY 471707 403708 4421301 20893475 NDIA GUJARAT TIPURA sofirki HARYANA 1003600 3450434 JNMUKASHMR 4619,692 slfierie Serenbs A PORTRAIT OF POPULATION",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 30,
+      "figure_index": 1,
+      "filename": "page_0030_fig_01.png",
+      "confidence": 0.962,
+      "caption": "percentage distribution of population of the state among its districts, 1971 2 10 162'501",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 33,
+      "figure_index": 1,
+      "filename": "page_0033_fig_01.png",
+      "confidence": 0.974,
+      "caption": "POPULATIONNLACS ABOVE STATEMVERAGE BELO ENTAC 20:01 ADDITION HIMACHA ROWTH PRAD MMU [& ANDKASHMIR POPULATION, \u9c81ArE P6l-71 REE",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 34,
+      "figure_index": 1,
+      "filename": "page_0034_fig_01.png",
+      "confidence": 0.977,
+      "caption": "19OHI=7.160/0 1911-21=5.750/ 1921-31=10.140/ 1931-41=10.360/ 1941-51=10.420/0 1961-71r29.650/ PERCENT INCREASE GROWTH JAMMU -RATE ANDKASHMIR 12611106 OFPOPULATION IN FROM -2139362 -2292535 2A24359 -2679208 2946728 3253852 3560,976 4,616,632 POPULATION",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 35,
+      "figure_index": 1,
+      "filename": "page_0035_fig_01.png",
+      "confidence": 0.745,
+      "caption": "1961-71 +29.65 % +28.22% +27.54% +29.00% +18.77% %8'05+ -+32.28 % +40.52% +32.42% +26.73% +10.52% 8 1951--61 \u5341 9.44% +10.84% +-12.66 % %60'6 + + 7.66% +14.18% + 9.32% %87'6 - %L'L+ -- 3.52% + 4.78% 1941\u201451 +10.42% +12.15% +14.49% %666 + %0'8+ +16.52 % +10.28 % +10.23% %LE'8 + \u20143.40% + 5.01% Decadal growth rate of population, State and districts, 1901-71 6 193141 +10.36% %6L's + +14.03% +10.61% + 5.33% %88'L + 8.52% +15.03 % +10.20% +10.79% +10.17% \u5341 1921-31 +10.14% + 9.62% +14.64% +11.47% + 4.78% +13.68% %08'9 + + 10.96% + 4.55% + 5.52% + 8.25% 1911\u201421 %SL'S + %'S+ %806 + \u534110.58% %E'I+ %L80 + + 4.48% + 2.26% + 1.59% + 7.22% + 5.13% 3 1901\u201411 %91L + +11.14% +10.75% +12.40% +12.45% + 8.10% %L'L+ -- 4.24 % -- 1.56% %L+ %08'6 + Jammu&Kashmir State/District Anantnag Udhampur Srinagar Baramula Ladakh Kathua Rajauri Doda Punch",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 37,
+      "figure_index": 1,
+      "filename": "page_0037_fig_01.png",
+      "confidence": 0.968,
+      "caption": "1661 1951 194 06 971 GROWTH RATE OF POPULATION DECENNIAL 61-1061 PERCENT INCREASE 20 Eoch Figure Denotes Decennial'Percent Increase 2Lac Populatlon",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 40,
+      "figure_index": 1,
+      "filename": "page_0040_fig_01.png",
+      "confidence": 0.91,
+      "caption": "Average numberof persons perocc -upied residential house ond average size of a household,state and districts 1461 J&K STATE ANANTNAG SRINAGAR BARAMULA LADAKH DODA UDHAMPUR JAMMU KATHUA Person per house pgr AITT RAJAURI f",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 51,
+      "figure_index": 1,
+      "filename": "page_0051_fig_01.png",
+      "confidence": 0.973,
+      "caption": "PROGRESS IN THE NUMBER OF TOWNS Jammu And Kashmir 19ol_71 CLASSI CLASSII CLASSIF CLASSIV CLASS CLASSVI 40 35- 30- TOWNS 20- OF 10 1061 1911 1921 1E61 1941 1951 1961 16 YEAR",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 54,
+      "figure_index": 1,
+      "filename": "page_0054_fig_01.png",
+      "confidence": 0.943,
+      "caption": "PORTRAIT OF POPULATIO",
+      "caption_source": "layout"
+    },
+    {
+      "page": 56,
+      "figure_index": 1,
+      "filename": "page_0056_fig_01.png",
+      "confidence": 0.853,
+      "caption": "\u4e3b",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 66,
+      "figure_index": 1,
+      "filename": "page_0066_fig_01.png",
+      "confidence": 0.973,
+      "caption": "POPULATION IN LAKHS AGE PYRAMID MALE 20- 40-49 50-59 +09 1971 AGE 24 39",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 71,
+      "figure_index": 1,
+      "filename": "page_0071_fig_01.png",
+      "confidence": 0.958,
+      "caption": "PERCENTAGE OF LITERATES IN EACH STATE TO THE TOTALLITERATES IN INDIA 1971 HA Eoch'ronoout indicotes HIMACHAL PRADESH loJootlherotesto totol 2. JAMMU&KASHMIR lteroles in India. MANIPUR MEGHALAYA 5. NAGALAND TRIPURA",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 74,
+      "figure_index": 1,
+      "filename": "page_0074_fig_01.png",
+      "confidence": 0.823,
+      "caption": "A PORTRAIT TOF POPULATION",
+      "caption_source": "layout"
+    },
+    {
+      "page": 76,
+      "figure_index": 1,
+      "filename": "page_0076_fig_01.png",
+      "confidence": 0.948,
+      "caption": "Literaoy rates, state :districta,1971 Femol Udhaapu JAMMUa KASHIR Each figure repreents 40/a nera14popuiouon A PORTRAITOFPOPULATION",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 84,
+      "figure_index": 1,
+      "filename": "page_0084_fig_01.png",
+      "confidence": 0.513,
+      "caption": null,
+      "caption_source": null
+    },
+    {
+      "page": 87,
+      "figure_index": 1,
+      "filename": "page_0087_fig_01.png",
+      "confidence": 0.982,
+      "caption": "INDIA POPULATION UNDERMAJOR RELIGIONS 1971, AELIGIONS POPULATIONP.C RELIGIONSPOPULATIONP.C BUDDHISTS 3,012325 0.70*/- JAINS 2,604,646 0.47/ SIXHS 1.800/e- AELIG1ON5284,556 OTHER CHRISTANS14223822.0 0.40/ MUSL IMS",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 90,
+      "figure_index": 1,
+      "filename": "page_0090_fig_01.png",
+      "confidence": 0.921,
+      "caption": "JAMMU AND KASHMIR,1971. 00 OTHER RELIGIONS (INCLUDING CHRISTIANS O\u00b716% JAINSO.O2%o) USL1MS65-830",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 109,
+      "figure_index": 1,
+      "filename": "page_0109_fig_01.png",
+      "confidence": 0.94,
+      "caption": "Distributionofworkersofindia among Stotes/Union Territories,107! J.HARYANA(1\u00b7S) B.HIMACHAL PRADESH (O\u00b77) m.JAMMU &KASHMIR(O\u00b7S). JV.MANIPURMEGHALAYA,NAGALAND&TRIPURA(O\u00b77). V.ALLUNIONTERRITORIES (1\u00b7Q). EACH FIGUREREPRESENTS IOIOOF WORKERS",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 121,
+      "figure_index": 1,
+      "filename": "page_0121_fig_01.png",
+      "confidence": 0.805,
+      "caption": null,
+      "caption_source": null
+    },
+    {
+      "page": 121,
+      "figure_index": 2,
+      "filename": "page_0121_fig_02.png",
+      "confidence": 0.791,
+      "caption": null,
+      "caption_source": null
+    },
+    {
+      "page": 134,
+      "figure_index": 1,
+      "filename": "page_0134_fig_01.png",
+      "confidence": 0.95,
+      "caption": "Ladakh 769 3 Z 2 Z N 523 (0.3) 54,590 (8'96) 333 (0.8) 39.032 (97.3) Z Baranula 9 636,688 (26.5) 2.501 (0.2) 50,430 (15.3) 49,980 (20.2) 18,956 (12.0) 278 (0.5) (8'L) 17 (0.1) DISTRICTS Srinagar 774,424 (32.2) 2,739 (0.2) 20,949 ('9) 866 (0.4) 14,813 (9.4) 636 (t'1) 5,023 (11.8) S99 (9:1) 3 (0.1) 10 Anantnag 764,398 (31.8) 2,921 (0.3) 44,666 (13.5) $80 (0.4) 12,121 (E) 267 (s'0) 3,599 (8.5) 74 (0.2) 13 (0.1) 1C Jammu& 2,406,272 (100.0) 1,139,259 (100.0) 330,485 (100.0) 247,634 (100.0) 158,418 (100.0) 56,396 (100.0) 42,470 (100.0) 40,129 (100.0) 40,009 (100.0) 29,246 Kashmir (100.0) State Mother-tongue in numerical order *** :11 9.Bhadrawahi 1.Kashmiri 5.Punjabi Ladakhi Dogri Pahari Hindi 8.Balti 10. Siraji m 6.",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 135,
+      "figure_index": 1,
+      "filename": "page_0135_fig_01.png",
+      "confidence": 0.959,
+      "caption": "A PORTRAIT OF POPULATION",
+      "caption_source": "layout"
+    },
+    {
+      "page": 139,
+      "figure_index": 1,
+      "filename": "page_0139_fig_01.png",
+      "confidence": 0.765,
+      "caption": "10 2 23 8 2 248 2 + 11 10 4 Cultivators WORKERS M 6 339 395 209 403 429 419 419 224 317 416 446 \u221e 193 224 227 340 123 2 611 170 224 \u00b7236 39 F 3 8 292 13 16 \u5fc6 7 Total workers M 6 525 549 519 552 579 558 554 454 492 513 522 5 298 311 289 P 311 438 122 244 277 278 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 totalpopulation,1971 \u5bf8 Total population 1,000 1,000 1,000 1,000 1,000 1,000 M 1,000 1,000 1,000 1,000 1,000 M 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 1,000 d 2 Jammu &Kashmir State/District Udhampur Anantnag Srinagar Baramula Ladakh Kathua Rajauri Doda 'Punch  * --",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 140,
+      "figure_index": 1,
+      "filename": "page_0140_fig_01.png",
+      "confidence": 0.922,
+      "caption": "A PORTRAIT OF POPULATION",
+      "caption_source": "layout"
+    },
+    {
+      "page": 141,
+      "figure_index": 1,
+      "filename": "page_0141_fig_01.png",
+      "confidence": 0.864,
+      "caption": "3 Z Z Z Z Z Z Z Z Z Z Z Tradeand commerce IIA M 30 2 20 9 100 8 6 9 0 6 P 3 1 23 5 5 9 20 5 5 28 Z 3 Z 1 \u4e00 Z Z Construction 1A M 2 2 8 5 1 1 4 8 8 3 WORKERS P 126 + 8 6 7 2 10 10 1 4 2 E 25 Z Z Z Z Z Z Z 1 1 Z Manufacturing, processing, servicing Z ANNEXUREXII-contd. other than household (9) Industry M 24 5 8 2 7 2 3 6 2 12 3 andrepairs P 23 8 + + 1 1 3 2 6 2 2 3 5 2 2 8 + 3 2 3 1 household industry (a) M 2 \u5fc6 4 7 7 1 8 3 20 8 P 20 2 5 2 10 8 8 6 7 12 5 6 Jammu & Kashmir State/District Udhampur Anantnag Srinagar Baramula Ladakh Jammu Kathua Rajauri Doda Punch",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 142,
+      "figure_index": 1,
+      "filename": "page_0142_fig_01.png",
+      "confidence": 0.92,
+      "caption": "\u5c71 961 982 188 6% 986 993 Non-workers M 3 475 X 442 478 P 13 702 689 689 639 8 13 123 12 \u5c71 13 5 2 7 2 8 4 2 2 Other services M 6 6 5 90 8 4 8 7 39 XI ANNEXURE XII--concld. P 3 '3 3 3 4 2 42 2 2 2 WORKERS 4 Transport, storage & Z 1 Z 1 Z Z Z Z Z wt communications 3 IIA 8 9 4 10 7 0 3 7 4 2 P 100 5 2 5 4 2 7 9 denotes Negligible Persons Females Males Z P MF Jammu & Kashmir ON State/District Anantnag Baramula Udhampur Srinagar Ladakh Doda Jammu Kathua Rajauri Punch",
+      "caption_source": "ocr_figure"
+    },
+    {
+      "page": 144,
+      "figure_index": 1,
+      "filename": "page_0144_fig_01.png",
+      "confidence": 0.836,
+      "caption": null,
+      "caption_source": null
+    }
+  ]
+}
