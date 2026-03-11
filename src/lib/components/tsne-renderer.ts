@@ -621,10 +621,14 @@ export class TsneRenderer {
 		for (const rec of this.records) {
 			const key = `${rec.fig.folder_id}/${rec.fig.filename}`;
 			if (!matchSet.has(key)) continue;
-			minX = Math.min(minX, rec.sprite.x);
-			minY = Math.min(minY, rec.sprite.y);
-			maxX = Math.max(maxX, rec.sprite.x + imgSize);
-			maxY = Math.max(maxY, rec.sprite.y + imgSize);
+			// Use target positions (not current sprite positions) so zoom
+			// works correctly even when sprites are mid-animation
+			const px = rec.targetX;
+			const py = rec.targetY;
+			minX = Math.min(minX, px);
+			minY = Math.min(minY, py);
+			maxX = Math.max(maxX, px + imgSize);
+			maxY = Math.max(maxY, py + imgSize);
 		}
 
 		if (!isFinite(minX)) { this.fitToMode(); return; }
