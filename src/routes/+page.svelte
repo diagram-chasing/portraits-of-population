@@ -1,4 +1,5 @@
 <script>
+	import Footer from '$lib/components/Footer.svelte';
 	import Button from '$lib/components/ui/button/button.svelte';
 	import Content from './content.md';
 	import { ArrowDown } from '@lucide/svelte';
@@ -23,6 +24,8 @@
 <svelte:window bind:scrollY />
 
 <Content />
+
+<Footer />
 
 <!-- Skip-to-explorer pill -->
 <Button

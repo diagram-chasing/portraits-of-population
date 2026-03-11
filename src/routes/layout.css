@@ -320,3 +320,62 @@ main > :nth-child(7n+4) { --c1-r: -0.7deg; --c1-tx: -2px; --c2-r: 1.4deg; --c2-t
 main > :nth-child(7n+5) { --c1-r: -2.1deg; --c1-tx: -4px; --c2-r: 3.6deg; --c2-tx: 5px; }
 main > :nth-child(7n+6) { --c1-r: -1.6deg; --c1-tx: -3px; --c2-r: 0.9deg; --c2-tx: 2px; }
 main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-tx: 4px; }
+
+/* ── Methodology footnote block ─────────────────────────────────────── */
+.methodology {
+  max-width: 600px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  padding: 2.5rem 0 0rem 0;
+  border-top: 1px solid color-mix(in oklch, var(--foreground) 20%, transparent);
+  /* border-bottom: 1px solid color-mix(in oklch, var(--foreground) 20%, transparent); */
+
+  margin-top: 3rem;
+}
+
+.methodology h2 {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--foreground);
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-block: 0 0.6rem;
+  margin-inline: 0;
+  padding-inline: 0;
+  max-width: none;
+}
+
+.methodology p {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--muted-foreground);
+  margin-block: 0 1.1rem;
+  max-width: none;
+  padding-inline: 0;
+  margin-inline: 0;
+  text-wrap: pretty;
+}
+
+.methodology code {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  background: color-mix(in oklch, var(--foreground) 8%, transparent);
+  padding-inline: 3px;
+  border-radius: 2px;
+}
+
+.methodology-link {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+  color: inherit;
+}
+
+.methodology-link:hover {
+  text-decoration-style: solid;
+  color: var(--foreground);
+}
