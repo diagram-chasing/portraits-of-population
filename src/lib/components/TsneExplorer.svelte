@@ -6,6 +6,7 @@
 	import { Badge } from '$lib/components/ui/badge/index.js';
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
+	import { Plus, Minus, Maximize } from '@lucide/svelte';
 	import IndiaTileMap from './IndiaTileMap.svelte';
 	import Button from './ui/button/button.svelte';
 
@@ -332,6 +333,39 @@
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
 				</div>
 			{/if}
+
+			<!-- Reset zoom (top-right) -->
+			<Button
+				size="icon-sm"
+				variant="outline"
+				onclick={() => renderer?.resetZoom()}
+				class="absolute top-2 right-2 z-10 rounded-sm border-foreground/30 bg-background/80 backdrop-blur-sm md:size-12"
+				aria-label="Reset zoom"
+			>
+				<Maximize class="size-3.5 md:size-6" />
+			</Button>
+
+			<!-- Zoom in / out (bottom-right) -->
+			<div class="absolute right-2 bottom-2 z-10 flex flex-col gap-px">
+				<Button
+					size="icon-sm"
+					variant="outline"
+					onclick={() => renderer?.zoomIn()}
+					class="rounded-none rounded-t-sm border-foreground/30 bg-background/80 backdrop-blur-sm md:size-12"
+					aria-label="Zoom in"
+				>
+					<Plus class="size-3.5 md:size-6" />
+				</Button>
+				<Button
+					size="icon-sm"
+					variant="outline"
+					onclick={() => renderer?.zoomOut()}
+					class="rounded-none rounded-b-sm border-foreground/30 bg-background/80 backdrop-blur-sm md:size-12"
+					aria-label="Zoom out"
+				>
+					<Minus class="size-3.5 md:size-6" />
+				</Button>
+			</div>
 
 			<!-- Hover tooltip -->
 			{#if hoveredFig}

@@ -568,6 +568,35 @@ export class TsneRenderer {
 		});
 	}
 
+	zoomIn() {
+		if (!this.viewport || !this.PIXI) return;
+		const vp = this.viewport;
+		const center = vp.center;
+		vp.animate({
+			time: 300,
+			scale: vp.scale.x * 1.5,
+			position: new (this.PIXI.Point)(center.x, center.y),
+			ease: 'easeOutCubic',
+			callbackOnComplete: () => this.scheduleFullResLoad()
+		});
+	}
+
+	zoomOut() {
+		if (!this.viewport || !this.PIXI) return;
+		const vp = this.viewport;
+		const center = vp.center;
+		vp.animate({
+			time: 300,
+			scale: vp.scale.x / 1.5,
+			position: new (this.PIXI.Point)(center.x, center.y),
+			ease: 'easeOutCubic'
+		});
+	}
+
+	resetZoom() {
+		this.fitToMode();
+	}
+
 	resize(width: number, height: number) {
 		if (!this.app || !this.viewport) return;
 		this.app.renderer.resize(width, height);
