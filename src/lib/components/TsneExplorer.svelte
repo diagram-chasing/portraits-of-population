@@ -309,11 +309,6 @@
 		{@render modeTabs()}
 
 		<div>
-			<p
-				class="mb-8 text-center font-heading text-xs font-bold tracking-wider text-foreground/60 uppercase"
-			>
-				State
-			</p>
 			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
 		</div>
 

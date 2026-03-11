@@ -17,7 +17,7 @@
 	let paused = $state(true);
 	let duration = $state(0);
 	let sliderValue = $state(0);
-	let playbackRate = $state(1);
+	let playbackRate = $state(2);
 
 	const speeds = [1, 1.5, 2];
 
@@ -94,7 +94,12 @@
 	</div>
 
 	<div class="relative mt-8 border-t border-current leading-none">
-		<img src={filmstrip} alt="Video timeline" draggable="false" class="block h-auto w-full select-none opacity-85" />
+		<img
+			src={filmstrip}
+			alt="Video timeline"
+			draggable="false"
+			class="block h-auto w-full opacity-85 select-none"
+		/>
 		<div class="absolute inset-0 flex items-center">
 			<Slider.Root
 				type="single"
@@ -119,7 +124,10 @@
 
 	<div class="relative h-9 border-t border-current" aria-label="Keyframe navigation">
 		{#each keyframes as { page, t } (page)}
-			<div class="absolute top-0 flex -translate-x-1/2 flex-col items-center" style="left: {(t / metaDuration) * 100}%">
+			<div
+				class="absolute top-0 flex -translate-x-1/2 flex-col items-center"
+				style="left: {(t / metaDuration) * 100}%"
+			>
 				<div class="mt-px h-[9px] w-px bg-chart-1" aria-hidden="true"></div>
 				<Button variant="ghost" size="sm" class="annotation-btn" onclick={() => seekTo(t)}>
 					graphic
