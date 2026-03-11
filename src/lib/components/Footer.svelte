@@ -11,7 +11,7 @@
 			}));
 </script>
 
-<footer class="pt-10 pb-10">
+<footer class="px-4 pt-10 md:px-0">
 	<div class="mx-auto max-w-[600px]">
 		<h2 class="mb-8 font-heading text-lg font-normal text-foreground">More from Diagram Chasing</h2>
 

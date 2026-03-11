@@ -82,7 +82,7 @@ We have extracted, categorized, and made searchable nearly 700 visualizations fr
 <TsneExplorer />
 </div>
 
-<div class="methodology">
+<div class="methodology px-4 pt-8 md:px-0">
 
 ## Methodology
 

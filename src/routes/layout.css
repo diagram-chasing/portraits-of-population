@@ -325,8 +325,6 @@ main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-t
 .methodology {
   max-width: 600px;
   margin-inline: auto;
-  padding-inline: 1.25rem;
-  padding: 2.5rem 0 0rem 0;
   border-top: 1px solid color-mix(in oklch, var(--foreground) 20%, transparent);
   /* border-bottom: 1px solid color-mix(in oklch, var(--foreground) 20%, transparent); */
 
