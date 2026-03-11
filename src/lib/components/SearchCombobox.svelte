@@ -16,6 +16,7 @@
 		onSearchTitle: (query: string) => void;
 		onSelectState: (state: string) => void;
 		onSelectTheme: (tag: string) => void;
+		onClearSearch: () => void;
 		class?: string;
 	}
 
@@ -27,6 +28,7 @@
 		onSearchTitle,
 		onSelectState,
 		onSelectTheme,
+		onClearSearch,
 		class: className = ''
 	}: Props = $props();
 
@@ -152,6 +154,7 @@
 		onSearchTitle('');
 		onSelectState('');
 		onSelectTheme('');
+		onClearSearch();
 		inputValue = '';
 	}
 </script>
