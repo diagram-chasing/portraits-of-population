@@ -6,7 +6,7 @@
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
 	import { Plus, Minus, Maximize, SlidersHorizontal, X } from '@lucide/svelte';
-	import IndiaTileMap from './IndiaTileMap.svelte';
+	import IndiaTileMap from './IndiaTileMenu.svelte';
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
 	import { panzoom } from '$lib/components/panzoom'; // <--- Import the new action

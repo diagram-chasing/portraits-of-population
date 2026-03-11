@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { cn } from '$lib/utils.js';
-	import Image from './Image.svelte';
+
 	interface Props {
 		src: string;
 		alt: string;
@@ -16,7 +16,7 @@
 	<div class="paper-stack w-fit leading-none">
 		<div class="paper-card"></div>
 		<div class="paper-card"></div>
-		<Image {src} {alt} class="paper-shadow block h-auto w-full" />
+		<img {src} {alt} class="paper-shadow block h-auto w-full" />
 	</div>
 	{#if caption}
 		<figcaption
