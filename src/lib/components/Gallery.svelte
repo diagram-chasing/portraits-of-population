@@ -6,14 +6,14 @@
 
 	let expanded = $state(false);
 
-	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
+	const figureImages = import.meta.glob('/src/lib/assets/gallery-figures/*/images/*.png', {
 		query: '?url',
 		import: 'default',
 		eager: true
 	}) as Record<string, string>;
 
 	const getImgUrl = (folder: string, filename: string) =>
-		figureImages[`/src/lib/assets/figures/${folder}/images/${filename}`] ?? '';
+		figureImages[`/src/lib/assets/gallery-figures/${folder}/images/${filename}`] ?? '';
 
 	type Figure = { folder: string; file: string; col: 0 | 1 | 2; span: 'full' | 'half' };
 	type Topic = { title: string; body: string; citation?: string; figures: Figure[] };
