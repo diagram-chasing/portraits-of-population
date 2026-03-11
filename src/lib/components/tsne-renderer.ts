@@ -38,6 +38,7 @@ export interface RendererOpts {
 	atlasUrl: string;
 	fullResUrls: Record<string, string>;
 	stateLabels: StateLabel[];
+	indiaOutline: { polygons: [number, number][][][] };
 	catColor: (cat: string) => string;
 	cellSize: number;
 	gridCols: number;
@@ -96,6 +97,7 @@ export class TsneRenderer {
 
 	// State boundary overlay (map mode)
 	private mapOverlay: import('pixi.js').Container | null = null;
+	private mapBg: import('pixi.js').Container | null = null;
 
 	// Label LOD state
 	private labelRecords: LabelRecord[] = [];
@@ -185,6 +187,27 @@ export class TsneRenderer {
 
 		const cell = opts.cellSize;
 		this.isMobile = opts.width < 600;
+
+		// Draw India silhouette BEHIND sprites (added to viewport first)
+		if (opts.indiaOutline) {
+			const bgContainer = new PIXI.Container();
+			bgContainer.alpha = this.mode === 'map' ? 1 : 0;
+			viewport.addChild(bgContainer);
+			this.mapBg = bgContainer;
+
+			const silhouette = new PIXI.Graphics();
+			for (const rings of opts.indiaOutline.polygons) {
+				const ring = rings[0]; // outer ring only
+				if (ring.length < 2) continue;
+				silhouette.moveTo(ring[0][0] * cell, ring[0][1] * cell);
+				for (let i = 1; i < ring.length; i++) {
+					silhouette.lineTo(ring[i][0] * cell, ring[i][1] * cell);
+				}
+				silhouette.closePath();
+			}
+			silhouette.fill({ color: 0xece7df, alpha: 0.7 });
+			bgContainer.addChild(silhouette);
+		}
 
 		// Create sprites from atlas textures
 		for (const fig of opts.figures) {
@@ -449,7 +472,9 @@ export class TsneRenderer {
 		// Label container fade (map ↔ grid transition)
 		if (this.labelFading && this.mapOverlay) {
 			const lt = Math.min(1, (performance.now() - this.labelFadeStart) / this.labelFadeDuration);
-			this.mapOverlay.alpha = this.labelFadeTarget === 1 ? lt : 1 - lt;
+			const alpha = this.labelFadeTarget === 1 ? lt : 1 - lt;
+			this.mapOverlay.alpha = alpha;
+			if (this.mapBg) this.mapBg.alpha = alpha;
 			if (lt >= 1) this.labelFading = false;
 		}
 
@@ -506,9 +531,10 @@ export class TsneRenderer {
 		this.animStart = performance.now();
 		this.animating = true;
 
-		// Hide labels instantly when leaving map mode
+		// Hide labels and bg instantly when leaving map mode
 		if (newMode !== 'map' && this.mapOverlay) {
 			this.mapOverlay.alpha = 0;
+			if (this.mapBg) this.mapBg.alpha = 0;
 			this.labelFading = false;
 			for (const rec of this.labelRecords) {
 				rec.container.alpha = 0;
@@ -584,6 +610,7 @@ export class TsneRenderer {
 		}
 		this.viewport = null;
 		this.mapOverlay = null;
+		this.mapBg = null;
 		this.records = [];
 		this.labelRecords = [];
 		this.opts = null;

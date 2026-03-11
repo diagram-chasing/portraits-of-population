@@ -1,5 +1,6 @@
 <script lang="ts">
 	import layoutData from '$lib/data/layout.json';
+	import indiaOutline from '$lib/data/india-outline.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import { Input } from '$lib/components/ui/input/index.js';
 	import { Badge } from '$lib/components/ui/badge/index.js';
@@ -187,6 +188,7 @@
 			mapCols: layoutData.map_cols,
 			mapRows: layoutData.map_rows,
 			stateLabels: layoutData.state_labels,
+			indiaOutline: indiaOutline as { polygons: [number, number][][][] },
 			width: initW,
 			height: initH,
 			initialMode: initMode,
@@ -307,15 +309,12 @@
 			</div>
 		</div>
 
-		<!-- Clear filters -->
-		{#if hasFilters}
-			<button
-				onclick={clearFilters}
-				class="font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80"
-			>
-				Clear all filters
-			</button>
-		{/if}
+		<button
+			onclick={clearFilters}
+			class="font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80"
+		>
+			Clear all filters
+		</button>
 	</aside>
 
 	<!-- Canvas area -->
