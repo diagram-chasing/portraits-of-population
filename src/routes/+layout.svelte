@@ -8,54 +8,64 @@
 
 <svelte:head><link rel="icon" href={favicon} /></svelte:head>
 
-<section
-	class="hero relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 py-8 pb-4 md:px-8"
-	aria-labelledby="page-title"
->
-	<img src={collageImg} alt="" class="hero-bg-img absolute mix-blend-multiply" aria-hidden="true" />
+<div class="page-wrapper">
+	<section
+		class="hero relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 py-8 pb-4 md:px-8"
+		aria-labelledby="page-title"
+	>
+		<img
+			src={collageImg}
+			alt=""
+			class="hero-bg-img absolute mix-blend-multiply"
+			aria-hidden="true"
+		/>
 
-	<div class="relative drop-shadow-xl">
-		<div
-			class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
-		>
-			<p class="mb-3 text-center font-sans text-xs tracking-widest text-foreground uppercase">
-				Diagram Chasing Presents
-			</p>
-
-			<h1
-				class="-gap-2 m-0 flex w-full max-w-[90%] flex-col items-center font-normal not-italic md:max-w-xs"
-				id="page-title"
+		<div class="relative drop-shadow-xl">
+			<div
+				class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
 			>
-				<span
-					class="block font-heading-rough text-3xl leading-none tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+				<p class="mb-3 text-center font-sans text-xs tracking-widest text-foreground uppercase">
+					Diagram Chasing Presents
+				</p>
+
+				<h1
+					class="-gap-2 m-0 flex w-full max-w-[90%] flex-col items-center font-normal not-italic md:max-w-xs"
+					id="page-title"
 				>
-					Portraits
-				</span>
-				<span
-					class="-mt-2 shrink-0 self-center font-heading text-base tracking-wide text-foreground uppercase sm:text-lg"
-				>
-					〜 of 〜
-				</span>
-				<span class="-mt-4 flex items-baseline">
 					<span
-						class="font-heading-rough text-3xl leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+						class="block font-heading-rough text-3xl leading-none tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
 					>
-						Population
+						Portraits
 					</span>
-				</span>
-			</h1>
+					<span
+						class="-mt-2 shrink-0 self-center font-heading text-base tracking-wide text-foreground uppercase sm:text-lg"
+					>
+						〜 of 〜
+					</span>
+					<span class="-mt-4 flex items-baseline">
+						<span
+							class="font-heading-rough text-3xl leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+						>
+							Population
+						</span>
+					</span>
+				</h1>
 
-			<p
-				class="m-0 max-w-[220px] text-center font-serif text-sm leading-relaxed text-pretty text-foreground italic sm:max-w-xs sm:text-base md:max-w-md"
-			>
-				An archive of nearly 700 unique, hand-drawn charts from a brief experiment in state
-				messaging
-			</p>
+				<p
+					class="m-0 max-w-[220px] text-center font-serif text-sm leading-relaxed text-pretty text-foreground italic sm:max-w-xs sm:text-base md:max-w-md"
+				>
+					An archive of nearly 700 unique, hand-drawn charts from a brief experiment in state
+					messaging
+				</p>
+			</div>
 		</div>
-	</div>
-</section>
+	</section>
 
-<main>{@render children()}</main>
+	<main>{@render children()}</main>
+</div>
+<aside class="-mt-20 mb-8 text-center font-heading-rough text-background">
+	© {new Date().getFullYear()} Diagram Chasing
+</aside>
 
 <style>
 	/* ── Hero ────────────────────────────────────────────────────────────── */

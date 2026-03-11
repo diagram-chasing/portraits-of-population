@@ -397,12 +397,11 @@
 				onSelectTheme={handleSelectTheme}
 			/>
 		</div>
-
 		<div class="flex shrink-0 items-stretch border border-foreground">
 			{#each MODES as { key, label } (key)}
 				<Button
 					onclick={() => switchMode(key)}
-					class="px-3 py-1 font-sans text-xs tracking-widest uppercase transition-colors
+					class="rounded-none px-3 py-1 font-sans text-xs tracking-widest uppercase transition-colors
 						{mode === key
 						? 'bg-foreground text-background hover:bg-foreground'
 						: 'bg-transparent text-foreground hover:bg-foreground/8'}"

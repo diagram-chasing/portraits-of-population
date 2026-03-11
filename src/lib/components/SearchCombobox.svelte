@@ -4,16 +4,7 @@
 	import * as Command from '$lib/components/ui/command/index.js';
 	import * as Popover from '$lib/components/ui/popover/index.js';
 	import { Button } from '$lib/components/ui/button/index.js';
-	import {
-		ChevronsUpDown,
-		Search,
-		FileText,
-		Tag,
-		BarChart3,
-		MapPin,
-		X,
-		CommandIcon
-	} from '@lucide/svelte';
+	import { Search, FileText, Tag, BarChart3, MapPin, X } from '@lucide/svelte';
 	import type { FigureEntry } from './tsne-renderer.js';
 
 	// ── Props ──────────────────────────────────────────────────────────────
