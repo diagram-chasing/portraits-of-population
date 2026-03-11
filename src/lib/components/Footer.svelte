@@ -11,10 +11,10 @@
 			}));
 </script>
 
-<footer class="px-4 pt-10 md:px-0">
+<footer class="px-4 md:px-0">
 	<div class="mx-auto max-w-[600px]">
-		<h2 class="mb-8 font-heading text-lg font-normal tracking-tight text-foreground">
-			More from Diagram Chasing
+		<h2 class="mb-8 text-center font-heading text-lg font-normal tracking-tight text-foreground">
+			~ More from Us ~
 		</h2>
 
 		{#if loading}
