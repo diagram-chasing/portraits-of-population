@@ -1,13 +1,13 @@
 <script>
 	import Video from '$lib/components/Video.svelte';
 	import DocExtract from '$lib/components/DocExtract.svelte';
-	import Marimekko from '$lib/components/charts/Marimekko.svelte';
+	import Marimekko from '$lib/components/ui/charts/Marimekko.svelte';
 	import ComparisonWall from '$lib/components/ComparisonWall.svelte';
 	import TsneExplorer from '$lib/components/TsneExplorer.svelte';
 	import SideFloat from '$lib/components/SideFloat.svelte';
 	import ImageFrame from '$lib/components/ImageFrame.svelte';
 	import Note from '$lib/components/Note.svelte';
-import goaSrc from '$lib/assets/images/goa.png';
+	import goaSrc from '$lib/assets/images/goa.png';
 </script>
 
 The Indian government’s digital census library houses nearly 8,000 documents. Unless you are deeply interested in the subject, these records are precisely what you would expect from Indian bureaucracy. They consist of dry appendixes, endless tables, and granular reports devoid of any narrative element, primarily because the intended audience was the administration itself, scientists, researchers, economists and other specialists. Officials themselves acknowledged this reality, noting that while the census is a "mine of information," it remains a "distant, uninteresting, even intimidating, corpus" for the common reader.
@@ -79,6 +79,6 @@ And so what began as an effort in state messaging, originating in the global pop
 
 We have extracted, categorized, and made searchable nearly 700 visualizations from public documents. We'll continue to add to the archive as we discover more, and there are undoubtedly more. You can explore it below.
 
-<div class="breakout px-4 pb-16 md:pb-20">
+<div id="explorer" class="breakout px-4 pb-16 md:pb-20">
 <TsneExplorer />
 </div>
