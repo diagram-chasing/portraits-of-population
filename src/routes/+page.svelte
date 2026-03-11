@@ -9,10 +9,10 @@
 
 	const pillVisible = $derived.by(() => {
 		if (typeof document === 'undefined') return false;
-		const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-		if (maxScroll <= 0) return false;
-		const pct = scrollY / maxScroll;
-		return isMobile.current ? pct > 0.03 && pct < 0.15 : pct < 0.15;
+		const pageHeight = document.documentElement.scrollHeight;
+		if (pageHeight <= 0) return false;
+		const pct = scrollY / pageHeight;
+		return isMobile.current ? pct > 0.02 && pct < 0.12 : pct < 0.1;
 	});
 
 	function skipToExplorer() {
