@@ -16,7 +16,7 @@ from shapely.geometry import box, mapping
 FOLDER_TO_STATE = {
     "12352_1981_POR": "Meghalaya",
     "26030_1971_POR": "Gujarat",
-    "26039_1971_POR": "Goa",
+    "26039_1971_POR": "Goa, Daman and Diu",
     "26075_1971_POR": "Gujarat",
     "26592_1971_POR": "Assam",
     "26782_1971_POR": "Jammu & Kashmir",

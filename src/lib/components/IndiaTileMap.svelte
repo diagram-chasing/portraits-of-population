@@ -9,7 +9,7 @@
 	const AVAILABLE_STATES = [
 		'Meghalaya',
 		'Gujarat',
-		'Goa',
+		'Goa, Daman and Diu',
 		'Assam',
 		'Jammu & Kashmir',
 		'Tamil Nadu',
@@ -60,13 +60,13 @@
 		[5, 4, 'WB', 'West Bengal'],
 		[7, 4, 'ML', 'Meghalaya'],
 		[8, 4, 'MN', 'Manipur'],
-		[1.5, 5, 'DN', 'Dadra & Nagar Haveli and Daman & Diu', true],
+		[1.5, 5, 'DN', 'Goa, Daman and Diu', true],
 		[2, 5, 'MH', 'Maharashtra'],
 		[3, 5, 'TG', 'Telangana'],
 		[4, 5, 'OD', 'Odisha'],
 		[7, 5, 'TR', 'Tripura'],
 		[8, 5, 'MZ', 'Mizoram'],
-		[2.5, 6, 'GA', 'Goa', true],
+		[2.5, 6, 'GA', 'Goa, Daman and Diu', true],
 		[3, 6, 'KA', 'Karnataka'],
 		[4, 6, 'AP', 'Andhra Pradesh'],
 		[3, 7, 'KL', 'Kerala'],
@@ -78,7 +78,7 @@
 
 	const COLS = 9;
 	const ROWS = 9;
-	const CELL = 28;
+	const CELL = 24;
 	const GAP = 4;
 	const totalW = COLS * (CELL + GAP) - GAP;
 	const totalH = ROWS * (CELL + GAP) - GAP;
@@ -120,11 +120,10 @@
 				{y}
 				width={w}
 				height={h}
-				rx={isHalf ? '1' : '2'}
 				class="stroke-1 transition-colors duration-20 {active
 					? 'fill-foreground stroke-foreground'
 					: dimmed || !available
-						? 'fill-muted stroke-transparent'
+						? 'fill-muted stroke-black/20'
 						: 'fill-secondary stroke-black/20'}"
 			/>
 			<text
@@ -137,7 +136,7 @@
 					: dimmed || !available
 						? 'fill-muted-foreground'
 						: 'fill-foreground'}"
-				style="font-size: {isHalf ? '5.5px' : '8px'}"
+				style="font-size: {isHalf ? '5.5px' : '10px'}"
 			>
 				{abbr}
 			</text>

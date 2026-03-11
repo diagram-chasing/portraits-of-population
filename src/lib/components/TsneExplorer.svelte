@@ -136,22 +136,105 @@
 		)
 	);
 
-	// ── Detail dialog ───────────────────────────────────────────────────────
+	// ── Detail lightbox ──────────────────────────────────────────────────────
 	let activeItem = $state<FigureEntry | null>(null);
 	let dialogOpen = $state(false);
 
 	function openDetail(fig: FigureEntry) {
 		activeItem = fig;
 		dialogOpen = true;
+		lbReset();
 	}
 	function getYear(id: string) {
-		return id.match(/_(\d{4})_/)?.[1] ?? '';
+		return id.match(/(\d{4})_/)?.[1] ?? '';
 	}
 	function getTags(raw: string) {
 		return raw
 			.split(';')
 			.map((t) => t.trim())
 			.filter(Boolean);
+	}
+
+	// ── Lightbox pan / zoom ───────────────────────────────────────────────────
+	const LB_MIN = 0.5;
+	const LB_MAX = 10;
+	const LB_STEP = 0.25;
+
+	let lbScale = $state(1);
+	let lbTranslateX = $state(0);
+	let lbTranslateY = $state(0);
+	let lbDragging = $state(false);
+	let lbLastX = 0;
+	let lbLastY = 0;
+
+	// pinch state
+	let lbPinching = false;
+	let lbPinchDist = 0;
+
+	function lbReset() {
+		lbScale = 1;
+		lbTranslateX = 0;
+		lbTranslateY = 0;
+	}
+	function lbZoomIn() {
+		lbScale = Math.min(LB_MAX, lbScale + LB_STEP);
+	}
+	function lbZoomOut() {
+		lbScale = Math.max(LB_MIN, lbScale - LB_STEP);
+	}
+
+	function lbOnWheel(e: WheelEvent) {
+		e.preventDefault();
+		const delta = -e.deltaY * 0.001;
+		lbScale = Math.min(LB_MAX, Math.max(LB_MIN, lbScale * (1 + delta * 3)));
+	}
+	function lbOnMouseDown(e: MouseEvent) {
+		lbDragging = true;
+		lbLastX = e.clientX;
+		lbLastY = e.clientY;
+	}
+	function lbOnMouseMove(e: MouseEvent) {
+		if (!lbDragging) return;
+		lbTranslateX += e.clientX - lbLastX;
+		lbTranslateY += e.clientY - lbLastY;
+		lbLastX = e.clientX;
+		lbLastY = e.clientY;
+	}
+	function lbOnMouseUp() {
+		lbDragging = false;
+	}
+
+	function pinchDist(t: TouchList) {
+		const dx = t[0].clientX - t[1].clientX;
+		const dy = t[0].clientY - t[1].clientY;
+		return Math.hypot(dx, dy);
+	}
+	function lbOnTouchStart(e: TouchEvent) {
+		if (e.touches.length === 2) {
+			lbPinching = true;
+			lbPinchDist = pinchDist(e.touches);
+		} else if (e.touches.length === 1) {
+			lbDragging = true;
+			lbLastX = e.touches[0].clientX;
+			lbLastY = e.touches[0].clientY;
+		}
+	}
+	function lbOnTouchMove(e: TouchEvent) {
+		e.preventDefault();
+		if (lbPinching && e.touches.length === 2) {
+			const d = pinchDist(e.touches);
+			lbScale = Math.min(LB_MAX, Math.max(LB_MIN, lbScale * (d / lbPinchDist)));
+			lbPinchDist = d;
+		} else if (lbDragging && e.touches.length === 1) {
+			lbTranslateX += e.touches[0].clientX - lbLastX;
+			lbTranslateY += e.touches[0].clientY - lbLastY;
+			lbLastX = e.touches[0].clientX;
+			lbLastY = e.touches[0].clientY;
+		}
+	}
+	function lbOnTouchEnd() {
+		lbDragging = false;
+		lbPinching = false;
 	}
 
 	// ── PixiJS renderer ────────────────────────────────────────────────────
@@ -350,7 +433,7 @@
 		</div>
 		<button
 			onclick={clearFilters}
-			class="font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80"
+			class="block font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80 md:hidden"
 		>
 			Clear all filters
 		</button>
@@ -495,71 +578,64 @@
 		Clear all filters
 	</button>
 {/if}
-<!-- ── Detail Dialog ─────────────────────────────────────────────────────────── -->
+<!-- ── Detail Lightbox ────────────────────────────────────────────────────────── -->
 <Dialog.Root bind:open={dialogOpen}>
 	<Dialog.Content
-		class="paper-texture w-full! max-w-[min(960px,calc(100vw-2rem))]! overflow-hidden rounded-none border-2 border-foreground p-0 shadow-[0_8px_30px_rgba(0,0,0,0.3)]"
+		class="paper-texture w-full! max-w-[min(880px,calc(100vw-2rem))]! overflow-hidden rounded-none border-2 border-foreground bg-[#1E1E1E] p-0 shadow-[0_8px_40px_rgba(0,0,0,0.25)]"
 		showCloseButton={true}
 	>
 		{#if activeItem}
-			<div
-				class="grid w-full overflow-hidden max-sm:grid-cols-1 max-sm:overflow-y-auto sm:h-[min(650px,85vh)] sm:grid-cols-[1.2fr_1fr]"
-			>
+			<div class="lightbox-wrap">
+				<!-- ── Image area ── -->
+				<!-- svelte-ignore a11y_no_noninteractive_element_interactions a11y_no_static_element_interactions -->
 				<div
-					class="flex min-h-0 items-center justify-center border-foreground bg-foreground/5 p-6 max-sm:min-h-[250px] max-sm:border-b sm:border-r sm:p-8"
+					class="lightbox-stage"
+					role="presentation"
+					tabindex="-1"
+					onwheel={lbOnWheel}
+					onmousedown={lbOnMouseDown}
+					onmousemove={lbOnMouseMove}
+					onmouseup={lbOnMouseUp}
+					onmouseleave={lbOnMouseUp}
+					ontouchstart={lbOnTouchStart}
+					ontouchmove={lbOnTouchMove}
+					ontouchend={lbOnTouchEnd}
 				>
 					<img
 						src={getImgUrl(activeItem.folder_id, activeItem.filename)}
 						alt={activeItem.title}
-						class="block max-h-full max-w-full object-contain shadow-sm max-sm:max-h-[280px]"
+						class="lightbox-img"
+						style="transform: translate({lbTranslateX}px, {lbTranslateY}px) scale({lbScale}); cursor: {lbDragging
+							? 'grabbing'
+							: 'grab'};"
+						draggable="false"
 					/>
+
+					<!-- Zoom controls — top-left inside image area -->
+					<div class="lb-zoom">
+						<button onclick={lbZoomIn} aria-label="Zoom in"><Plus class="size-3" /></button>
+						<button onclick={lbZoomOut} aria-label="Zoom out"><Minus class="size-3" /></button>
+						<button onclick={lbReset} aria-label="Reset zoom"><Maximize class="size-3" /></button>
+					</div>
 				</div>
 
+				<!-- ── Footer strip ── -->
 				<div
-					class="flex flex-col overflow-y-auto bg-white/40 p-6 font-serif text-foreground sm:p-8"
+					class="flex flex-col items-center justify-between gap-4 bg-background px-4 py-4 md:flex-row"
 				>
-					<div class="mb-5 flex items-end justify-between border-b border-foreground pb-2">
-						<span class="flex items-center gap-2">
-							<span
-								class="inline-block size-2.5 rounded-full"
-								style="background:{catColor(activeItem.category)}"
-							></span>
-							<span class="font-sans text-[10px] font-bold tracking-widest uppercase"
-								>{activeItem.category}</span
-							>
-						</span>
-						<span class="font-sans text-[10px] font-bold tracking-widest"
-							>VOL. {getYear(activeItem.folder_id)}</span
-						>
+					<div class="lightbox-footer-meta">
+						<h2 class="lb-title text-center md:text-left">{activeItem.title}</h2>
 					</div>
-
-					<h2
-						class="mb-4 text-center font-heading text-lg leading-tight font-medium tracking-tight text-balance uppercase sm:text-2xl"
+					<Button
+						href="#view-document"
+						variant="default"
+						size="lg"
+						class="bg-foreground text-background"
+						onclick={(e) => e.preventDefault()}
+						aria-label="View source document (coming soon)"
 					>
-						{activeItem.title}
-					</h2>
-
-					{#if activeItem.tags}
-						<div class="mb-6 flex flex-wrap gap-1.5">
-							{#each getTags(activeItem.tags) as tag (tag)}
-								<span
-									class="border border-foreground/40 bg-foreground/5 px-1.5 py-0.5 font-sans text-[8.5px] font-bold tracking-widest uppercase"
-									>{tag}</span
-								>
-							{/each}
-						</div>
-					{/if}
-
-					<div class="mt-auto border-t border-foreground pt-3 opacity-90">
-						<div
-							class="mb-1 font-sans text-[9px] font-bold tracking-wider text-foreground/70 uppercase"
-						>
-							Source
-						</div>
-						<div class="font-sans text-[10px] leading-snug font-medium uppercase">
-							{activeItem.folder_id} / {activeItem.filename}
-						</div>
-					</div>
+						View Document
+					</Button>
 				</div>
 			</div>
 		{/if}
@@ -584,5 +660,82 @@
 	.mobile-bottom-bar {
 		-webkit-mask-image: linear-gradient(to right, transparent, black 24px, black);
 		mask-image: linear-gradient(to right, transparent, black 24px, black);
+	}
+
+	/* ── Detail Lightbox ── */
+	.lightbox-wrap {
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+		height: 80vh; /* Fixed height for the dialog content */
+		max-height: 800px;
+	}
+
+	.lightbox-stage {
+		position: relative;
+		flex: 1;
+		min-height: 0;
+		overflow: hidden;
+		background: rgba(0, 0, 0, 0.03); /* slight contrast against paper */
+		border-bottom: 1px solid var(--foreground, #000);
+		touch-action: none;
+		user-select: none;
+		-webkit-user-select: none;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.lightbox-img {
+		max-width: 100%;
+		max-height: 100%;
+		object-fit: contain;
+		pointer-events: none;
+		transform-origin: center center;
+		will-change: transform;
+		transition: transform 0.05s linear;
+	}
+
+	.lb-zoom {
+		position: absolute;
+		top: 0.75rem;
+		left: 0.75rem;
+		z-index: 10;
+		display: flex;
+		flex-direction: column;
+		gap: 1px;
+	}
+	.lb-zoom button {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.75rem;
+		height: 1.75rem;
+		border: 1px solid var(--foreground, #000);
+		background: rgba(255, 255, 255, 1);
+		backdrop-filter: blur(4px);
+		cursor: pointer;
+		transition: background 0.15s;
+		color: var(--foreground, #000);
+	}
+	.lb-zoom button:hover {
+		background: #fff;
+	}
+
+	.lightbox-footer-meta {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+
+	.lb-title {
+		font-family: var(--font-heading, serif);
+		font-size: clamp(1rem, 2.5vw, 1.5rem);
+		font-weight: 500;
+		letter-spacing: -0.01em;
+		text-transform: uppercase;
+		line-height: 1.1;
+		margin: 0;
+		color: var(--foreground, #000);
 	}
 </style>
