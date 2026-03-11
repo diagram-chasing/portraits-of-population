@@ -1,7 +1,6 @@
 <script lang="ts">
 	import './layout.css';
 	import favicon from '$lib/assets/favicon.svg';
-	import collageImg from '$lib/assets/images/final_collage.png';
 
 	let { children } = $props();
 </script>
@@ -10,16 +9,9 @@
 
 <div class="page-wrapper">
 	<section
-		class="hero relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 py-8 pb-4 md:px-8"
+		class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 py-24 pb-4 md:px-8"
 		aria-labelledby="page-title"
 	>
-		<img
-			src={collageImg}
-			alt=""
-			class="hero-bg-img absolute mix-blend-multiply"
-			aria-hidden="true"
-		/>
-
 		<div class="relative drop-shadow-xl">
 			<div
 				class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
