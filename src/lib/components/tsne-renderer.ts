@@ -61,6 +61,17 @@ interface SpriteRecord {
 	targetY: number;
 }
 
+const CANVAS_THEME = {
+	canvasBg: 0x1e1e1e,
+	mapOutlineFill: 0x333333,
+	mapOutlineAlpha: 0.7,
+	labelTextFill: 0x1e1e1e,
+	labelBoxFill: 0xf1ead9,
+	labelBoxAlpha: 0.85,
+	missingTextureTint: 0x555555,
+	defaultDotTint: 0x888888,
+} as const;
+
 // LOD tier thresholds: viewport scale at which each tier becomes visible
 const TIER_THRESHOLDS: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
 const TIER_THRESHOLDS_MOBILE: Record<number, number> = { 1: 0, 2: 0.06, 3: 0.15 };
@@ -131,7 +142,7 @@ export class TsneRenderer {
 			height: opts.height,
 			autoDensity: true,
 			resolution: typeof devicePixelRatio !== 'undefined' ? devicePixelRatio : 1,
-			background: 0xf8f5f0,
+			background: CANVAS_THEME.canvasBg,
 			antialias: true,
 			preferWebGLVersion: 2
 		});
@@ -213,7 +224,7 @@ export class TsneRenderer {
 				}
 				silhouette.closePath();
 			}
-			silhouette.fill({ color: 0xece7df, alpha: 0.5 });
+			silhouette.fill({ color: CANVAS_THEME.mapOutlineFill, alpha: CANVAS_THEME.mapOutlineAlpha });
 			bgContainer.addChild(silhouette);
 		}
 
@@ -228,7 +239,7 @@ export class TsneRenderer {
 			sprite.cullable = true;
 			sprite.eventMode = 'static';
 			sprite.cursor = 'pointer';
-			if (tex === PIXI.Texture.WHITE) sprite.tint = 0xdddddd;
+			if (tex === PIXI.Texture.WHITE) sprite.tint = CANVAS_THEME.missingTextureTint;
 
 			// Category dot as a tinted sprite (shares 1 texture across all figures)
 			const dot = new PIXI.Sprite(dotTexture);
@@ -236,7 +247,7 @@ export class TsneRenderer {
 			dot.height = 6;
 			dot.x = imgSize - 8;
 			dot.y = 2;
-			dot.tint = catColorNums.get(fig.category) ?? 0x888888;
+			dot.tint = catColorNums.get(fig.category) ?? CANVAS_THEME.defaultDotTint;
 			sprite.addChild(dot);
 
 			const { x, y } = this.getPosition(fig);
@@ -305,7 +316,7 @@ export class TsneRenderer {
 				style: {
 					fontFamily: '"Captain Edward", serif',
 					fontSize: 20,
-					fill: 0xf8f5f0,
+					fill: CANVAS_THEME.labelTextFill,
 					align: 'center',
 					fontWeight: '400',
 					letterSpacing: 1
@@ -462,7 +473,7 @@ export class TsneRenderer {
 			h + pad * 2,
 			3
 		);
-		bg.fill({ color: 0x1a1714, alpha: 0.72 });
+		bg.fill({ color: CANVAS_THEME.labelBoxFill, alpha: CANVAS_THEME.labelBoxAlpha });
 	}
 
 	getFullResUrl(fig: FigureEntry): string {
