@@ -213,7 +213,7 @@ export class TsneRenderer {
 				}
 				silhouette.closePath();
 			}
-			silhouette.fill({ color: 0xece7df, alpha: 0.7 });
+			silhouette.fill({ color: 0xece7df, alpha: 0.5 });
 			bgContainer.addChild(silhouette);
 		}
 
@@ -606,6 +606,41 @@ export class TsneRenderer {
 
 	resetZoom() {
 		this.fitToMode();
+	}
+
+	zoomToFigures(matchSet: Set<string> | null) {
+		const vp = this.viewport;
+		if (!vp || !this.opts || !this.PIXI || !matchSet || matchSet.size === 0) {
+			this.fitToMode();
+			return;
+		}
+
+		const imgSize = this.opts.cellSize - 4;
+		let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+
+		for (const rec of this.records) {
+			const key = `${rec.fig.folder_id}/${rec.fig.filename}`;
+			if (!matchSet.has(key)) continue;
+			minX = Math.min(minX, rec.sprite.x);
+			minY = Math.min(minY, rec.sprite.y);
+			maxX = Math.max(maxX, rec.sprite.x + imgSize);
+			maxY = Math.max(maxY, rec.sprite.y + imgSize);
+		}
+
+		if (!isFinite(minX)) { this.fitToMode(); return; }
+
+		const pad = imgSize * 2;
+		const bw = maxX - minX + pad * 2;
+		const bh = maxY - minY + pad * 2;
+		const scale = Math.min(vp.screenWidth / bw, vp.screenHeight / bh);
+
+		vp.animate({
+			time: 900,
+			position: new (this.PIXI.Point)(minX + (maxX - minX) / 2, minY + (maxY - minY) / 2),
+			scale,
+			ease: 'easeOutCubic',
+			callbackOnComplete: () => this.scheduleFullResLoad()
+		});
 	}
 
 	resize(width: number, height: number) {

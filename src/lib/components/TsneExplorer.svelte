@@ -215,10 +215,14 @@
 		untrack(() => renderer?.setMode(m));
 	});
 
-	// React to filter changes — highlight matching figures
+	// React to filter changes — highlight matching figures and zoom to fit
 	$effect(() => {
 		const ms = matchSet;
-		untrack(() => renderer?.highlightFigures(ms));
+		const m = mode;
+		untrack(() => {
+			renderer?.highlightFigures(ms);
+			if (m === 'map') renderer?.zoomToFigures(ms);
+		});
 	});
 
 	// React to container resize
