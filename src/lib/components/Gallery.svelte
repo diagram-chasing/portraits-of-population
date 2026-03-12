@@ -146,7 +146,6 @@
 				alt="{state}, {year}"
 				width={w}
 				height={h}
-				loading="lazy"
 				class="block h-auto w-full border border-black bg-white/20 object-cover drop-shadow-xs"
 			/>
 		</figure>
