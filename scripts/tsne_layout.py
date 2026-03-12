@@ -107,7 +107,7 @@ def norm_to_grid(xy, cols, rows):
 
 
 def nearest_grid(n):
-    cols = math.ceil(math.sqrt(n * 1.05))
+    cols = math.ceil(math.sqrt(n))
     rows = math.ceil(n / cols)
     while cols * rows < n:
         cols += 1
@@ -148,7 +148,7 @@ def generate_tsne_layout(figures_dir, metadata_csv, output_path):
     cols, rows = nearest_grid(len(valid))
     print(f"\nRasterFairy: {len(valid)} → {cols}×{rows}…")
     grid_xy, (actual_cols, actual_rows) = rasterfairy.transformPointCloud2D(
-        xy_vis, target=(cols, rows)
+        xy_vis, target=(cols, rows), emptyStrategy='bottom'
     )
     print(f"  Grid: {actual_cols}×{actual_rows}")
 

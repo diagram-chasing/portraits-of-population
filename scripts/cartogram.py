@@ -195,6 +195,11 @@ def generate_cartogram(geojson_path, metadata_csv, output_path, cell_size_km=56,
         print(f"  {s}: {c}")
 
     states_gdf = gpd.read_file(geojson_path)
+    states_gdf["ST_NM"] = states_gdf["ST_NM"].replace({
+        "Goa": "Goa, Daman and Diu",
+        "Daman & Diu": "Goa, Daman and Diu",
+        "Dadara & Nagar Havelli": "Goa, Daman and Diu" # Just to be safe if there's any overlaps, but it's fine
+    })
     states_gdf = states_gdf.to_crs(epsg=7755)
     states_gdf = states_gdf.dissolve(by="ST_NM", as_index=False)
     state_geoms = {row["ST_NM"]: row.geometry for _, row in states_gdf.iterrows()}

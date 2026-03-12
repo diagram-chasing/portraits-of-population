@@ -16,26 +16,23 @@ FIGURES_DIR = "src/lib/assets/figures"
 METADATA_CSV = os.path.join(FIGURES_DIR, "metadata.csv")
 LAYOUT_JSON = "src/lib/data/layout.json"
 GEOJSON_PATH = "src/lib/data/india_states.geojson"
-CENTROIDS_PATH = "src/lib/data/centroids.geojson"
 CARTOGRAM_PATH = "src/lib/data/cartogram.geojson"
 ATLAS_DIR = "static/atlas"
 
 
-def add_map_coords(layout_path, centroids_path, cartogram_path):
+def add_map_coords(layout_path, cartogram_path):
     """Add cartogram coordinates + state labels to layout JSON."""
     layout = json.load(open(layout_path))
-    geo = json.load(open(centroids_path))
     carto = json.load(open(cartogram_path))
 
     coord_map = {}
-    for feat in geo["features"]:
-        p = feat["properties"]
-        coord_map[(p["folder_id"], p["filename"])] = (p["grid_col"], p["grid_row"])
-
     state_map = {}
     for feat in carto["features"]:
         p = feat["properties"]
-        state_map[(p["folder_id"], p["filename"])] = p["state"]
+        if "folder_id" in p:
+            key = (p["folder_id"], p["filename"])
+            coord_map[key] = (p["grid_col"], p["grid_row"])
+            state_map[key] = p["state"]
 
     all_cols = [v[0] for v in coord_map.values()]
     all_rows = [v[1] for v in coord_map.values()]
@@ -162,11 +159,11 @@ def run_step(step):
 
     if step in ("map", "all"):
         if step == "map":
-            for path in (LAYOUT_JSON, CENTROIDS_PATH, CARTOGRAM_PATH):
+            for path in (LAYOUT_JSON, CARTOGRAM_PATH):
                 if not os.path.exists(path):
                     raise FileNotFoundError(f"map step requires {path} — run tsne + cartogram first")
         print("\n=== Map coordinates ===")
-        add_map_coords(LAYOUT_JSON, CENTROIDS_PATH, CARTOGRAM_PATH)
+        add_map_coords(LAYOUT_JSON, CARTOGRAM_PATH)
 
     if step in ("atlas", "all"):
         from generate_atlas import generate_atlas
