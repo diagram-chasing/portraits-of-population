@@ -11,6 +11,9 @@
 	import SearchCombobox from './SearchCombobox.svelte';
 	import { panzoom } from '$lib/components/panzoom'; // <--- Import the new action
 
+	import { browser } from '$app/environment';
+	import { SvelteURLSearchParams } from 'svelte/reactivity';
+
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
 		query: '?url',
 		import: 'default',
@@ -36,6 +39,7 @@
 	];
 
 	function switchMode(next: Mode) {
+		hasInteracted = true;
 		if (next === mode) return;
 		mode = next;
 	}
@@ -43,6 +47,7 @@
 	let searchQuery = $state('');
 	let selectedState = $state<string | null>(null);
 	let selectedTheme = $state<string | null>(null);
+	let hasInteracted = $state(false);
 
 	const matchSet = $derived.by(() => {
 		const q = searchQuery.trim().toLowerCase();
@@ -127,6 +132,15 @@
 			}
 		}).then(() => {
 			loading = false;
+
+			// ADD THIS: Check for existing filters immediately after init
+			const ms = untrack(() => matchSet);
+			if (ms && ms.size > 0) {
+				r.highlightFigures(ms);
+				r.zoomToFigures(ms);
+			} else {
+				r.resetZoom();
+			}
 		});
 
 		return () => {
@@ -142,9 +156,19 @@
 	$effect(() => {
 		const ms = matchSet;
 		const m = mode;
+
 		untrack(() => {
+			// Highlighting logic already exists
 			renderer?.highlightFigures(ms);
-			if (m === 'map') renderer?.zoomToFigures(ms);
+
+			// Update: Trigger zoom whenever there are active filters,
+			// regardless of being in 'map' or 'grid' mode.
+			if (ms && ms.size > 0) {
+				renderer?.zoomToFigures(ms);
+			} else if (ms === null) {
+				// If filters are cleared, reset the view to fit the whole set
+				renderer?.resetZoom();
+			}
 		});
 	});
 	$effect(() => {
@@ -164,22 +188,54 @@
 	);
 
 	function handleSearchTitle(query: string) {
+		hasInteracted = true;
 		selectedState = null;
 		selectedTheme = null;
 		searchQuery = query;
 	}
 	function handleSelectState(state: string) {
+		hasInteracted = true;
 		searchQuery = '';
 		selectedTheme = null;
 		selectedState = state;
 	}
 	function handleSelectTheme(tag: string) {
+		hasInteracted = true;
 		searchQuery = '';
 		selectedState = null;
 		selectedTheme = tag;
 	}
 
 	let filterDrawerOpen = $state(false);
+
+	const params = new SvelteURLSearchParams(browser ? window.location.search : '');
+	$effect.pre(() => {
+		if (params.has('q')) searchQuery = params.get('q')!;
+		if (params.has('state')) selectedState = params.get('state');
+		if (params.has('theme')) selectedTheme = params.get('theme');
+		if (params.has('mode')) mode = params.get('mode') as Mode;
+	});
+
+	$effect(() => {
+		if (!hasInteracted && params.size === 0) return;
+
+		if (searchQuery) params.set('q', searchQuery);
+		else params.delete('q');
+
+		if (selectedState) params.set('state', selectedState);
+		else params.delete('state');
+
+		if (selectedTheme) params.set('theme', selectedTheme);
+		else params.delete('theme');
+
+		if (mode !== 'grid' || hasInteracted) {
+			params.set('mode', mode);
+		}
+
+		const newRelativePathQuery =
+			window.location.pathname + (params.size > 0 ? '?' + params.toString() : '');
+		history.replaceState(null, '', newRelativePathQuery);
+	});
 </script>
 
 {#snippet bookTitle()}
