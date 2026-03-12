@@ -1,6 +1,5 @@
 <script lang="ts">
 	import layoutData from '$lib/data/layout.json';
-	import indiaOutline from '$lib/data/india-outline.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Drawer from '$lib/components/ui/drawer/index.js';
 	import { untrack } from 'svelte';
@@ -9,8 +8,8 @@
 	import IndiaTileMap from './IndiaTileMenu.svelte';
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
-	import { panzoom } from '$lib/components/panzoom'; // <--- Import the new action
-
+	import { panzoom } from '$lib/components/panzoom';
+	import { Separator } from '$lib/components/ui/separator/index.js';
 	import { browser } from '$app/environment';
 	import { SvelteURLSearchParams } from 'svelte/reactivity';
 
@@ -75,8 +74,6 @@
 		return set;
 	});
 
-	const matchCount = $derived(matchSet ? matchSet.size : figures.length);
-
 	let activeItem = $state<FigureEntry | null>(null);
 	let dialogOpen = $state(false);
 
@@ -120,7 +117,6 @@
 			mapCols: layoutData.map_cols,
 			mapRows: layoutData.map_rows,
 			stateLabels: layoutData.state_labels,
-			indiaOutline: indiaOutline as { polygons: [number, number][][][] },
 			width: initW,
 			height: initH,
 			initialMode: initMode,
@@ -133,7 +129,6 @@
 		}).then(() => {
 			loading = false;
 
-			// ADD THIS: Check for existing filters immediately after init
 			const ms = untrack(() => matchSet);
 			if (ms && ms.size > 0) {
 				r.highlightFigures(ms);
@@ -158,15 +153,11 @@
 		const m = mode;
 
 		untrack(() => {
-			// Highlighting logic already exists
 			renderer?.highlightFigures(ms);
 
-			// Update: Trigger zoom whenever there are active filters,
-			// regardless of being in 'map' or 'grid' mode.
 			if (ms && ms.size > 0) {
 				renderer?.zoomToFigures(ms);
 			} else if (ms === null) {
-				// If filters are cleared, reset the view to fit the whole set
 				renderer?.resetZoom();
 			}
 		});
@@ -321,9 +312,6 @@
 		class="flex flex-col gap-3 border-b border-foreground/15 px-2 py-3 backdrop-blur-sm md:hidden"
 	>
 		<div class="flex items-center gap-2">
-			<span class="w-12 shrink-0 text-right font-sans text-[10px] text-muted-foreground">
-				{matchCount}/{figures.length}
-			</span>
 			<div class="relative w-full flex-1">
 				<SearchCombobox
 					{figures}
@@ -342,27 +330,30 @@
 		</div>
 	</div>
 
-	<aside class="hidden w-100 shrink-0 flex-col items-center justify-center gap-5 md:flex">
+	<aside class="hidden w-120 shrink-0 flex-col items-center justify-center gap-5 px-4 md:flex">
 		<div class="mb-2">{@render bookTitle()}</div>
-
 		<div class="w-full">
-			<SearchCombobox
-				{figures}
-				{searchQuery}
-				{selectedState}
-				{selectedTheme}
-				onClearSearch={clearFilters}
-				onSearchTitle={handleSearchTitle}
-				onSelectState={handleSelectState}
-				onSelectTheme={handleSelectTheme}
-			/>
+			<div class="w-full">
+				<SearchCombobox
+					{figures}
+					{searchQuery}
+					{selectedState}
+					{selectedTheme}
+					onClearSearch={clearFilters}
+					onSearchTitle={handleSearchTitle}
+					onSelectState={handleSelectState}
+					onSelectTheme={handleSelectTheme}
+				/>
+			</div>
+
+			<div class="my-6 flex h-5 items-center justify-between space-x-4 pe-0 text-sm">
+				<div>Blog</div>
+				<Separator orientation="vertical" />
+				<div>Docs</div>
+				<Separator orientation="vertical" />
+				<div>{@render modeTabs()}</div>
+			</div>
 		</div>
-
-		<p class="mt-0.5 text-center font-sans text-[11px] text-muted-foreground">
-			{matchCount} of {figures.length} figures
-		</p>
-
-		{@render modeTabs()}
 
 		<div>
 			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />

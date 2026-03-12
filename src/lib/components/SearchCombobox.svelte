@@ -7,7 +7,6 @@
 	import { Search, FileText, Tag, BarChart3, MapPin, X } from '@lucide/svelte';
 	import type { FigureEntry } from './tsne-renderer.js';
 
-	// ── Props ──────────────────────────────────────────────────────────────
 	interface Props {
 		figures: FigureEntry[];
 		searchQuery: string;
@@ -32,7 +31,6 @@
 		class: className = ''
 	}: Props = $props();
 
-	// ── Popover state ─────────────────────────────────────────────────────
 	let open = $state(false);
 	let triggerRef = $state<HTMLButtonElement>(null!);
 	let inputValue = $state('');
@@ -42,7 +40,6 @@
 		tick().then(() => triggerRef?.focus());
 	}
 
-	// ── Build unique searchable items ─────────────────────────────────────
 	type SearchItem = { text: string; type: 'title' | 'tag' | 'category' | 'state' };
 
 	const searchItems = $derived.by(() => {
@@ -71,7 +68,6 @@
 		return items;
 	});
 
-	// ── Fuse index ────────────────────────────────────────────────────────
 	const fuse = $derived(
 		new Fuse(searchItems, {
 			keys: ['text'],
@@ -80,7 +76,6 @@
 		})
 	);
 
-	// ── Filtered results grouped by type ──────────────────────────────────
 	const MAX_PER_GROUP = 5;
 
 	const results = $derived.by(() => {
@@ -113,7 +108,6 @@
 			results.states.length > 0
 	);
 
-	// ── Current display label ─────────────────────────────────────────────
 	const displayLabel = $derived.by(() => {
 		if (searchQuery) return searchQuery;
 		if (selectedState) return selectedState;
@@ -121,7 +115,6 @@
 		return '';
 	});
 
-	// ── Handlers ──────────────────────────────────────────────────────────
 	function handleSelectTitle(title: string) {
 		onSearchTitle(title);
 		inputValue = '';
@@ -148,9 +141,7 @@
 
 	function clearFilters(e: MouseEvent) {
 		e.preventDefault();
-		e.stopPropagation(); // Prevents the popover from opening when clicking the 'X'
-
-		// Clear all active filters
+		e.stopPropagation();
 		onSearchTitle('');
 		onSelectState('');
 		onSelectTheme('');
@@ -198,9 +189,9 @@
 			<Command.Input
 				placeholder="Type to search…"
 				bind:value={inputValue}
-				class="h-12 rounded-none   px-3 font-sans text-xs"
+				class="rounded-none   px-3 font-sans text-xs"
 			></Command.Input>
-			<Command.List class="max-h-[300px] overflow-y-auto">
+			<Command.List class="max-h-[300px] overflow-y-auto border-none">
 				{#if inputValue.trim().length === 0}
 					<Command.Empty>
 						<span class="block px-3 py-4 text-center font-sans text-xs text-muted-foreground">

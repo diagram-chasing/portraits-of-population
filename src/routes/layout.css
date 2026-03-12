@@ -411,3 +411,12 @@ main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-t
   text-decoration-style: solid;
   color: var(--foreground);
 }
+
+.title-rule::before,
+.title-rule::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--foreground);
+  opacity: 0.95;
+}

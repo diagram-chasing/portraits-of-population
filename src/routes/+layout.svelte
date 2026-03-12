@@ -16,32 +16,26 @@
 			<div
 				class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
 			>
-				<p class="mb-3 text-center font-sans text-xs tracking-widest text-foreground uppercase">
-					Diagram Chasing Presents
-				</p>
-
-				<h1
-					class="-gap-2 m-0 flex w-full max-w-[90%] flex-col items-center font-normal not-italic md:max-w-xs"
-					id="page-title"
-				>
-					<span
-						class="block font-heading-rough text-3xl leading-none tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
+				<header class="mx-auto my-4 text-center">
+					<p
+						class="m-0 mb-0.5 font-heading text-[0.7rem] tracking-[0.15em] text-foreground/90 uppercase"
+					>
+						Diagram Chasing Presents
+					</p>
+					<p
+						class="m-0 pt-4 font-heading-rough text-6xl leading-none tracking-tight text-foreground uppercase"
 					>
 						Portraits
-					</span>
-					<span
-						class="-mt-2 shrink-0 self-center font-heading text-base tracking-wide text-foreground uppercase sm:text-lg"
+					</p>
+					<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
+						<span class="font-sans text-xl tracking-[0.15em] text-foreground/90 italic"> of </span>
+					</div>
+					<p
+						class="m-0 font-heading-rough text-6xl leading-none tracking-tight text-foreground uppercase"
 					>
-						〜 of 〜
-					</span>
-					<span class="-mt-4 flex items-baseline">
-						<span
-							class="font-heading-rough text-3xl leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl"
-						>
-							Population
-						</span>
-					</span>
-				</h1>
+						Population
+					</p>
+				</header>
 
 				<p
 					class="m-0 max-w-[220px] text-center font-serif text-sm leading-relaxed text-pretty text-foreground italic sm:max-w-xs sm:text-base md:max-w-md"

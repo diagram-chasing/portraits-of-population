@@ -18,7 +18,7 @@ export interface RendererOpts {
 	atlasUrl: string;
 	fullResUrls: Record<string, string>;
 	stateLabels: StateLabel[];
-	indiaOutline: { polygons: [number, number][][][] };
+
 	catColor: (cat: string) => string;
 	cellSize: number; gridCols: number; gridRows: number; mapCols: number; mapRows: number;
 	width: number; height: number;
@@ -51,7 +51,6 @@ const TIER_THRESHOLDS_MOBILE: Record<number, number> = { 1: 0, 2: 0.06, 3: 0.15 
 const LABEL_MAX_SCALE = 4.5;
 const LABEL_MIN_SCALE = 0.8;
 const LABEL_SIDE_OFFSET = 0;
-// Increased from 1.3 to 2.2 to show the full labels earlier on zoom
 const MOBILE_FULLNAME_INV_SCALE = 2.2;
 const MOBILE_BREAKPOINT = 600;
 
@@ -102,7 +101,6 @@ export class TsneRenderer {
 		this.setupViewport(Viewport, opts);
 		this.setupCanvasEvents(opts);
 
-		if (opts.indiaOutline) this.buildMapOutline(opts);
 
 		await this.buildSprites(opts);
 		await this.buildLabels(opts);
@@ -159,26 +157,6 @@ export class TsneRenderer {
 		this.viewport!.on('zoomed-end', () => this.scheduleFullResLoad());
 		this.viewport!.on('moved-end', () => this.scheduleFullResLoad());
 		this.updateLabelsLOD();
-	}
-
-	private buildMapOutline(opts: RendererOpts) {
-		const PIXI = this.PIXI!;
-		this.mapBg = new PIXI.Container();
-		this.mapBg.alpha = this.mode === 'map' ? 1 : 0;
-		this.viewport!.addChild(this.mapBg);
-
-		const silhouette = new PIXI.Graphics();
-		for (const rings of opts.indiaOutline.polygons) {
-			const ring = rings[0];
-			if (ring.length < 2) continue;
-			silhouette.moveTo(ring[0][0] * opts.cellSize, ring[0][1] * opts.cellSize);
-			for (let i = 1; i < ring.length; i++) {
-				silhouette.lineTo(ring[i][0] * opts.cellSize, ring[i][1] * opts.cellSize);
-			}
-			silhouette.closePath();
-		}
-		silhouette.fill({ color: CANVAS_THEME.mapOutlineFill, alpha: CANVAS_THEME.mapOutlineAlpha });
-		this.mapBg.addChild(silhouette);
 	}
 
 	private async buildSprites(opts: RendererOpts) {
