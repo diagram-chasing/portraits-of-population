@@ -406,7 +406,7 @@
 					<Button
 						size="sm"
 						variant="outline"
-						class="absolute bottom-3 left-1/2 block h-10 -translate-x-1/2  text-xs md:hidden"
+						class="absolute top-3 left-1/2 block h-10 -translate-x-1/2  text-xs md:hidden"
 						onclick={clearFilters}>Clear Filters</Button
 					>
 				</div>
