@@ -10,7 +10,7 @@
 	import SearchCombobox from './SearchCombobox.svelte';
 	import TagIndex from './TagIndex.svelte';
 	import { panzoom } from '$lib/components/panzoom';
-	import { Separator } from '$lib/components/ui/separator/index.js';
+
 	import { browser } from '$app/environment';
 	import { SvelteURLSearchParams } from 'svelte/reactivity';
 
@@ -271,6 +271,12 @@
 	</header>
 {/snippet}
 
+{#snippet sidebarLabel(text: string)}
+	<p class="mb-1.5 font-heading text-xs font-bold tracking-wide text-foreground/80 uppercase">
+		{text}
+	</p>
+{/snippet}
+
 {#snippet modeTabs(containerClass: string = '')}
 	<div class="flex items-stretch border border-foreground {containerClass}">
 		{#each MODES as { key, label } (key)}
@@ -344,11 +350,20 @@
 			/>
 			<Button
 				variant="outline"
+				disabled={!hasFilters}
+				onclick={clearFilters}
+				class="h-10 shrink-0 gap-1 rounded-none border-foreground/30 px-3 font-sans text-xs tracking-widest uppercase"
+			>
+				<X class="size-3" />
+				Clear
+			</Button>
+			<Button
+				variant="outline"
 				onclick={() => (sheetOpen = true)}
 				class="h-10 shrink-0 gap-1.5 rounded-none border-foreground/30 px-3 font-sans text-xs tracking-widest uppercase"
 			>
 				<List class="size-3.5" />
-				Index
+				Browse
 			</Button>
 		</div>
 		<div class="py-2">
@@ -357,9 +372,8 @@
 	</div>
 
 	<aside class="hidden w-120 shrink-0 flex-col items-center justify-center gap-5 px-4 md:flex">
-		<!-- <div class="mb-2">{@render bookTitle()}</div> -->
 		<div class="w-full">
-			<div class="w-full">
+			<div class="flex items-center gap-2">
 				<SearchCombobox
 					{figures}
 					{searchQuery}
@@ -369,26 +383,30 @@
 					onSearchTitle={handleSearchTitle}
 					onSelectState={handleSelectState}
 					onSelectTheme={handleSelectTheme}
+					class="flex-1"
 				/>
+				<Button
+					variant="outline"
+					disabled={!hasFilters}
+					onclick={clearFilters}
+					class="h-10 shrink-0 gap-1 rounded-none border-foreground/30 px-3 font-sans text-xs tracking-widest uppercase"
+				>
+					<X class="size-3" />
+					Clear
+				</Button>
 			</div>
 
-			<div class="my-6 flex h-5 items-center justify-between space-x-2 pe-0 text-sm">
-				<div class="w-full">{@render modeTabs()}</div>
-				<Separator orientation="vertical" />
-				<Button
-					size="sm"
-					variant="outline"
-					class="h-9.5 text-xs"
-					disabled={searchQuery == '' && selectedState == null && selectedTheme == null}
-					onclick={clearFilters}>Clear</Button
-				>
+			<div class="mt-6">
+				{@render sidebarLabel('Layout')}
+				{@render modeTabs()}
 			</div>
 		</div>
 
 		<div class="w-full">
+			{@render sidebarLabel('Filter by State')}
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
-		<div class="hidden w-full max-w-[280px] pt-8 md:block">
+		<div class="mr-auto hidden w-full max-w-[280px] md:block">
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
 		</div>
 	</aside>
@@ -401,16 +419,7 @@
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-			{#if searchQuery != '' || selectedState != null || selectedTheme != null}
-				<div>
-					<Button
-						size="sm"
-						variant="outline"
-						class="absolute top-3 left-1/2 block h-10 -translate-x-1/2  text-xs md:hidden"
-						onclick={clearFilters}>Clear Filters</Button
-					>
-				</div>
-			{/if}
+
 			{#if loading}
 				<div class="absolute inset-0 flex items-center justify-center">
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
@@ -447,9 +456,25 @@
 		<Sheet.Header class="shrink-0 border-b border-foreground/10 px-5 pt-4 pb-3">
 			<div class="flex items-center justify-between">
 				<Sheet.Title class="font-heading text-sm tracking-widest uppercase">Browse</Sheet.Title>
+				{#if hasFilters}
+					<Button
+						size="sm"
+						variant="ghost"
+						class="h-7 px-2 font-sans text-[10px] tracking-wider text-foreground/50 uppercase hover:text-foreground"
+						onclick={clearFilters}
+					>
+						<X class="mr-1 size-3" />
+						Clear
+					</Button>
+				{/if}
 			</div>
 		</Sheet.Header>
 		<div class="w-full px-2">
+			<p
+				class="px-3 pt-3 pb-1 font-heading text-[10px] font-bold tracking-[0.18em] text-foreground/50 uppercase"
+			>
+				Filter by State
+			</p>
 			<IndiaTileMap
 				selected={selectedState}
 				onselect={(s) => {
@@ -458,6 +483,11 @@
 			/>
 		</div>
 		<div class="min-h-0 flex-1">
+			<p
+				class="px-5 pt-2 pb-1 font-heading text-[10px] font-bold tracking-[0.18em] text-foreground/50 uppercase"
+			>
+				Browse by Topic
+			</p>
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleIndexSelectTheme} mobile={true} />
 		</div>
 	</Sheet.Content>

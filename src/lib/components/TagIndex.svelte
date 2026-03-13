@@ -296,8 +296,8 @@
 		<InputGroup.Root class="rounded-none border-x-0 border-t-0 shadow-none">
 			<InputGroup.Input
 				bind:value={filterText}
-				placeholder="Filter index…"
-				class="font-sans text-xs placeholder:text-foreground/40"
+				placeholder="Browse by topic..."
+				class="font-sans text-xs! placeholder:text-foreground/80"
 			/>
 		</InputGroup.Root>
 	</div>
@@ -368,7 +368,7 @@
 		</div>
 	</ScrollArea>
 {:else}
-	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[260px] w-full">
+	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[240px] w-full">
 		<div class="py-3">
 			{@render timeContent()}
 			{@render topicContent()}
