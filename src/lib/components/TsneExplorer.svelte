@@ -8,6 +8,7 @@
 	import IndiaTileMap from './IndiaTileMenu.svelte';
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
+	import TagIndex from './TagIndex.svelte';
 	import { panzoom } from '$lib/components/panzoom';
 	import { Separator } from '$lib/components/ui/separator/index.js';
 	import { browser } from '$app/environment';
@@ -198,7 +199,18 @@
 		selectedTheme = tag;
 	}
 
+	function readableTag(tag: string): string {
+		const colon = tag.indexOf(':');
+		const value = colon === -1 ? tag : tag.slice(colon + 1);
+		return value.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+	}
+
 	let filterDrawerOpen = $state(false);
+
+	function handleIndexSelectTheme(tag: string) {
+		handleSelectTheme(tag);
+		filterDrawerOpen = false;
+	}
 
 	const params = new SvelteURLSearchParams(browser ? window.location.search : '');
 	$effect.pre(() => {
@@ -347,25 +359,25 @@
 				/>
 			</div>
 
-			<div class="my-6 flex h-5 items-center justify-between space-x-4 pe-0 text-sm">
-				<div>Blog</div>
+			<div class="my-6 flex h-5 items-center justify-between space-x-2 pe-0 text-sm">
+				<div class="w-full">{@render modeTabs()}</div>
 				<Separator orientation="vertical" />
-				<div>Docs</div>
-				<Separator orientation="vertical" />
-				<div>{@render modeTabs()}</div>
+				<Button
+					size="sm"
+					variant="outline"
+					class="h-10 text-xs"
+					disabled={searchQuery == '' && selectedState == null && selectedTheme == null}
+					onclick={clearFilters}>Clear</Button
+				>
 			</div>
 		</div>
 
 		<div>
 			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
 		</div>
-
-		<button
-			onclick={clearFilters}
-			class="block font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80 md:hidden"
-		>
-			Clear all filters
-		</button>
+		<div class="hidden pt-8 md:block">
+			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
+		</div>
 	</aside>
 
 	<div class="relative flex min-h-0 min-w-0 flex-1 flex-col">
@@ -428,23 +440,21 @@
 				onclick={() => (selectedTheme = null)}
 				class="flex items-center gap-1 border border-foreground/30 px-2 py-1 font-sans text-xs font-medium tracking-wider text-black uppercase"
 			>
-				{selectedTheme}
+				{readableTag(selectedTheme)}
 				<X class="size-2.5" />
 			</Button>
 		{/if}
 	</div>
 </div>
 
-<Drawer.Root bind:open={filterDrawerOpen} direction="bottom"></Drawer.Root>
+<!-- Desktop index -->
 
-{#if hasFilters}
-	<button
-		onclick={clearFilters}
-		class="mt-2 w-full text-center font-sans text-[10px] tracking-wider text-foreground/50 underline underline-offset-2 hover:text-foreground/80"
-	>
-		Clear all filters
-	</button>
-{/if}
+<Drawer.Root bind:open={filterDrawerOpen} direction="bottom">
+	<Drawer.Content class="border-foreground/20 bg-background">
+		<Drawer.Title class="sr-only">Index</Drawer.Title>
+		<TagIndex {figures} {selectedTheme} onSelectTheme={handleIndexSelectTheme} mobile={true} />
+	</Drawer.Content>
+</Drawer.Root>
 
 <Dialog.Root bind:open={dialogOpen}>
 	<Dialog.Content
