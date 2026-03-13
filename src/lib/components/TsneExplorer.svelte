@@ -442,7 +442,7 @@
 	<Sheet.Content
 		side="right"
 		preventScroll={false}
-		class="flex h-svh max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
+		class="flex h-full max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
 	>
 		<Sheet.Header class="shrink-0 border-b border-foreground/10 px-5 pt-4 pb-3">
 			<div class="flex items-center justify-between">

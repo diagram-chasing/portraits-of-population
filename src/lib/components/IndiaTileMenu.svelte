@@ -107,8 +107,8 @@
 			.reflectY(true)
 			.fitExtent(
 				[
-					[0, 10],
-					[245, 285]
+					[5, 0],
+					[275, 285]
 				],
 				{ type: 'FeatureCollection', features: mainlandFeatures } as any
 			)
@@ -121,7 +121,8 @@
 			name: f.properties.ST_NM,
 			path: pathMain(f),
 			key: `main-${i}`,
-			available: AVAILABLE_SET.has(f.properties.ST_NM)
+			available: AVAILABLE_SET.has(f.properties.ST_NM),
+			isMuted: isNE(f)
 		}))
 	);
 
@@ -132,7 +133,7 @@
 				title: 'Northeast',
 				shape: 'rect',
 				features: validFeatures.filter(isNE),
-				box: { x: 153, y: 1, w: 135, h: 135 },
+				box: { x: 159, y: 1, w: 140, h: 140 }, // Pushed further to the top-right
 				showSourceBox: true
 			},
 			{
@@ -140,7 +141,7 @@
 				title: 'Goa',
 				shape: 'rect',
 				features: validFeatures.filter(isGA),
-				box: { x: 1, y: 180, w: 32, h: 48 },
+				box: { x: 1, y: 180, w: 40, h: 55 }, // Pushed to the middle-left
 				showSourceBox: true
 			},
 			{
@@ -149,9 +150,9 @@
 				name: 'Andaman & Nicobar Island',
 				shape: 'circle',
 				features: validFeatures.filter(isAN),
-				cx: 200,
-				cy: 248,
-				r: 8,
+				cx: 180, // Pushed to the bottom-right corner
+				cy: 250,
+				r: 12, // Slightly larger to look intentional
 				showSourceBox: true
 			},
 			{
@@ -160,9 +161,9 @@
 				name: 'Lakshadweep',
 				shape: 'circle',
 				features: validFeatures.filter(isLD),
-				cx: 40,
-				cy: 262,
-				r: 8,
+				cx: 40, // Pushed to the bottom-left corner
+				cy: 260,
+				r: 12,
 				showSourceBox: true
 			}
 		].map((inset: any) => {
@@ -201,8 +202,20 @@
 					inset.shape === 'circle'
 						? { x: inset.cx - inset.r, y: inset.cy - inset.r, w: inset.r * 2, h: inset.r * 2 }
 						: inset.box;
-				const [p1, p2] = getOptimalConnection(sourceBox, targetBox);
-				connectorPath = orthogonalConnector(p1, p2);
+
+				if (inset.id === 'IN-NE') {
+					// Special case: Straight lines connecting bottom-left and bottom-right corners
+					connectorPath = `
+            M ${sourceBox.x} ${sourceBox.y + sourceBox.h}
+            L ${targetBox.x} ${targetBox.y + targetBox.h}
+            M ${sourceBox.x + sourceBox.w} ${sourceBox.y + sourceBox.h}
+            L ${targetBox.x + targetBox.w} ${targetBox.y + targetBox.h}
+          `;
+				} else {
+					// Default case: The elbow connector
+					const [p1, p2] = getOptimalConnection(sourceBox, targetBox);
+					connectorPath = orthogonalConnector(p1, p2);
+				}
 			}
 
 			return {
@@ -221,34 +234,31 @@
 </script>
 
 {#snippet mapPath(item)}
-	{@const active = item.available && selected === item.name}
-	{@const dimmed = item.available && selected !== null && !active}
+	{@const active = item.available && selected === item.name && !item.isMuted}
 
 	<path
 		d={item.path}
-		role={item.available ? 'button' : 'presentation'}
-		tabindex={item.available ? '0' : '-1'}
+		role={item.available && !item.isMuted ? 'button' : 'presentation'}
+		tabindex={item.available && !item.isMuted ? '0' : '-1'}
 		class="stroke-[0.5px] transition-colors duration-200 outline-none
-      {item.isFocus === false ? 'pointer-events-none fill-muted stroke-border/30 opacity-0' : ''}
-      {item.available
-			? 'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
-			: 'cursor-default opacity-50'}
-      {active
-			? 'fill-foreground  stroke-[1px]'
-			: dimmed || !item.available
-				? 'fill-foreground/30 stroke-border/40'
-				: 'fill-foreground/30 stroke-border/40'}"
-		onclick={() => toggle(item.name, item.available)}
-		onkeydown={(e) => e.key === 'Enter' && toggle(item.name, item.available)}
+      {item.isFocus === false
+			? 'pointer-events-none opacity-0'
+			: item.isMuted
+				? 'pointer-events-none fill-foreground/5 stroke-foreground/20'
+				: item.available
+					? 'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ' +
+						(active ? 'fill-foreground stroke-[1px]' : 'fill-foreground/30 stroke-border/40')
+					: 'cursor-default fill-foreground/30 stroke-border/40 opacity-50'}"
+		onclick={() => !item.isMuted && toggle(item.name, item.available)}
+		onkeydown={(e) => !item.isMuted && e.key === 'Enter' && toggle(item.name, item.available)}
 		onmouseenter={() => {
-			if (item.isFocus !== false) hoveredState = { id: item.id, name: item.name };
+			if (item.isFocus !== false && !item.isMuted) hoveredState = { id: item.id, name: item.name };
 		}}
 		onmouseleave={() => (hoveredState = null)}
 	>
 		<title>{item.name}{!item.available ? ' (No data)' : ''}</title>
 	</path>
 {/snippet}
-
 <div
 	class="relative mx-auto w-full"
 	style="max-width: {maxWidth}; height: {height};"
@@ -272,20 +282,30 @@
 			{/each}
 		</defs>
 
-		{#each insets as inset (inset.id)}
-			{#if inset.connectorPath}
-				<path
-					d={inset.connectorPath}
-					class="pointer-events-none fill-none stroke-muted-foreground stroke-1 [stroke-linecap:round] [stroke-linejoin:round]"
-				/>
-			{/if}
-		{/each}
-
 		<g class="mainland">
 			{#each mainPaths as item (item.key)}
 				{@render mapPath({ ...item, isFocus: true })}
 			{/each}
 		</g>
+
+		{#each insets as inset (inset.id)}
+			{#if inset.showSourceBox && inset.sourceBox}
+				<rect
+					x={inset.sourceBox.x}
+					y={inset.sourceBox.y}
+					width={inset.sourceBox.w}
+					height={inset.sourceBox.h}
+					class="pointer-events-none fill-none stroke-foreground/40 stroke-[0.75px] [stroke-dasharray:1.5_1.5]"
+				/>
+			{/if}
+
+			{#if inset.connectorPath}
+				<path
+					d={inset.connectorPath}
+					class="pointer-events-none fill-none stroke-foreground/50 stroke-[0.75px] [stroke-dasharray:2_2] [stroke-linecap:round] [stroke-linejoin:round]"
+				/>
+			{/if}
+		{/each}
 
 		{#each insets as inset (inset.id)}
 			<g class="inset-group">
@@ -299,15 +319,15 @@
 						r={inset.r}
 						role={inset.available ? 'button' : 'presentation'}
 						tabindex={inset.available ? '0' : '-1'}
-						class="stroke-1 transition-colors duration-200 outline-none
+						class="stroke-[0.5px] transition-colors duration-200 outline-none
               {inset.available
 							? 'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
 							: 'cursor-default opacity-40'}
               {active
-							? 'fill-foreground stroke-background stroke-[1px]'
+							? 'fill-foreground stroke-background'
 							: dimmed || !inset.available
-								? 'fill-muted stroke-border/40'
-								: 'fill-secondary stroke-border/40'}"
+								? 'fill-[#E6DECE] stroke-foreground'
+								: 'fill-[#E6DECE] stroke-foreground'}"
 						onclick={() => toggle(inset.name, inset.available)}
 						onkeydown={(e) => e.key === 'Enter' && toggle(inset.name, inset.available)}
 						onmouseenter={() => (hoveredState = { id: inset.id, name: inset.name })}
@@ -317,8 +337,8 @@
 					</circle>
 					<text
 						x={inset.cx}
-						y={inset.cy + inset.r + 12}
-						class="pointer-events-none font-sans text-[8px] font-extrabold tracking-wide uppercase dark:fill-slate-300"
+						y={inset.cy + inset.r + 14}
+						class="pointer-events-none fill-foreground font-sans text-[9px] font-extrabold tracking-wide uppercase"
 						text-anchor="middle">{inset.title}</text
 					>
 				{:else}
@@ -327,14 +347,14 @@
 						y={inset.box.y}
 						width={inset.box.w}
 						height={inset.box.h}
-						class="pointer-events-none fill-card stroke-foreground stroke-[0.5px]"
+						class="pointer-events-none fill-[#E6DECE] stroke-foreground stroke-[0.5px]"
 					/>
 					<text
 						x={inset.box.x + inset.box.w / 2}
-						y={inset.box.y + 10}
+						y={inset.box.y + 8}
 						text-anchor="middle"
 						dominant-baseline="middle"
-						class="pointer-events-none font-sans text-[8px] font-extrabold tracking-wide uppercase dark:fill-slate-300"
+						class="pointer-events-none fill-foreground font-sans text-[9px] font-extrabold tracking-wide uppercase"
 					>
 						{inset.title}
 					</text>
