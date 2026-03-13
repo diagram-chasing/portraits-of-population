@@ -59,7 +59,8 @@
 			if (q.length > 0) {
 				const inTitle = fig.title.toLowerCase().includes(q);
 				const inTags = fig.tags.toLowerCase().includes(q);
-				if (!inTitle && !inTags) continue;
+				const inCategory = fig.category.toLowerCase().includes(q);
+				if (!inTitle && !inTags && !inCategory) continue;
 			}
 			if (selectedState !== null && fig.state !== selectedState) continue;
 			if (selectedTheme !== null) {

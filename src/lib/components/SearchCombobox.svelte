@@ -7,6 +7,12 @@
 	import { Search, FileText, Tag, BarChart3, MapPin, X } from '@lucide/svelte';
 	import type { FigureEntry } from './tsne-renderer.js';
 
+	function readableTag(tag: string): string {
+		const colon = tag.indexOf(':');
+		const value = colon === -1 ? tag : tag.slice(colon + 1);
+		return value.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+	}
+
 	interface Props {
 		figures: FigureEntry[];
 		searchQuery: string;
@@ -40,7 +46,7 @@
 		tick().then(() => triggerRef?.focus());
 	}
 
-	type SearchItem = { text: string; type: 'title' | 'tag' | 'category' | 'state' };
+	type SearchItem = { text: string; display: string; type: 'title' | 'tag' | 'category' | 'state' };
 
 	const searchItems = $derived.by(() => {
 		const titleSet = new Set<string>();
@@ -61,10 +67,10 @@
 		}
 
 		const items: SearchItem[] = [];
-		for (const t of titleSet) items.push({ text: t, type: 'title' });
-		for (const t of tagSet) items.push({ text: t, type: 'tag' });
-		for (const c of catSet) items.push({ text: c, type: 'category' });
-		for (const s of stateSet) items.push({ text: s, type: 'state' });
+		for (const t of titleSet) items.push({ text: t, display: t, type: 'title' });
+		for (const t of tagSet) items.push({ text: readableTag(t), display: t, type: 'tag' });
+		for (const c of catSet) items.push({ text: c, display: c, type: 'category' });
+		for (const s of stateSet) items.push({ text: s, display: s, type: 'state' });
 		return items;
 	});
 
@@ -80,22 +86,21 @@
 
 	const results = $derived.by(() => {
 		const q = inputValue.trim();
-		if (!q) return { titles: [], tags: [], categories: [], states: [] };
+		if (!q) return { titles: [] as SearchItem[], tags: [] as SearchItem[], categories: [] as SearchItem[], states: [] as SearchItem[] };
 
 		const raw = fuse.search(q, { limit: 30 });
 
-		const titles: string[] = [];
-		const tags: string[] = [];
-		const categories: string[] = [];
-		const states: string[] = [];
+		const titles: SearchItem[] = [];
+		const tags: SearchItem[] = [];
+		const categories: SearchItem[] = [];
+		const states: SearchItem[] = [];
 
 		for (const r of raw) {
 			const item = r.item;
-			if (item.type === 'title' && titles.length < MAX_PER_GROUP) titles.push(item.text);
-			else if (item.type === 'tag' && tags.length < MAX_PER_GROUP) tags.push(item.text);
-			else if (item.type === 'category' && categories.length < MAX_PER_GROUP)
-				categories.push(item.text);
-			else if (item.type === 'state' && states.length < MAX_PER_GROUP) states.push(item.text);
+			if (item.type === 'title' && titles.length < MAX_PER_GROUP) titles.push(item);
+			else if (item.type === 'tag' && tags.length < MAX_PER_GROUP) tags.push(item);
+			else if (item.type === 'category' && categories.length < MAX_PER_GROUP) categories.push(item);
+			else if (item.type === 'state' && states.length < MAX_PER_GROUP) states.push(item);
 		}
 
 		return { titles, tags, categories, states };
@@ -111,7 +116,7 @@
 	const displayLabel = $derived.by(() => {
 		if (searchQuery) return searchQuery;
 		if (selectedState) return selectedState;
-		if (selectedTheme) return selectedTheme;
+		if (selectedTheme) return readableTag(selectedTheme);
 		return '';
 	});
 
@@ -121,8 +126,8 @@
 		closeAndFocusTrigger();
 	}
 
-	function handleSelectTag(tag: string) {
-		onSelectTheme(tag);
+	function handleSelectTag(rawTag: string) {
+		onSelectTheme(rawTag);
 		inputValue = '';
 		closeAndFocusTrigger();
 	}
@@ -210,14 +215,14 @@
 							value="titles"
 							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
 						>
-							{#each results.titles as title (title)}
+							{#each results.titles as item (item.text)}
 								<Command.Item
-									value={`title:${title}`}
-									onSelect={() => handleSelectTitle(title)}
+									value={`title:${item.text}`}
+									onSelect={() => handleSelectTitle(item.text)}
 									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
 								>
 									<FileText class="size-3 shrink-0 opacity-40" />
-									<span class="truncate">{title}</span>
+									<span class="truncate">{item.text}</span>
 								</Command.Item>
 							{/each}
 						</Command.Group>
@@ -229,14 +234,14 @@
 							value="categories"
 							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
 						>
-							{#each results.categories as cat (cat)}
+							{#each results.categories as item (item.text)}
 								<Command.Item
-									value={`cat:${cat}`}
-									onSelect={() => handleSelectCategory(cat)}
+									value={`cat:${item.text}`}
+									onSelect={() => handleSelectCategory(item.text)}
 									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
 								>
 									<BarChart3 class="size-3 shrink-0 opacity-40" />
-									<span class="truncate">{cat}</span>
+									<span class="truncate">{item.text}</span>
 								</Command.Item>
 							{/each}
 						</Command.Group>
@@ -247,14 +252,14 @@
 							value="states"
 							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[9px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
 						>
-							{#each results.states as state (state)}
+							{#each results.states as item (item.text)}
 								<Command.Item
-									value={`state:${state}`}
-									onSelect={() => handleSelectState(state)}
+									value={`state:${item.text}`}
+									onSelect={() => handleSelectState(item.text)}
 									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
 								>
 									<MapPin class="size-3 shrink-0 opacity-40" />
-									<span class="truncate">{state}</span>
+									<span class="truncate">{item.text}</span>
 								</Command.Item>
 							{/each}
 						</Command.Group>
@@ -265,14 +270,14 @@
 							value="tags"
 							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
 						>
-							{#each results.tags as tag (tag)}
+							{#each results.tags as item (item.text)}
 								<Command.Item
-									value={`tag:${tag}`}
-									onSelect={() => handleSelectTag(tag)}
+									value={`tag:${item.text}`}
+									onSelect={() => handleSelectTag(item.display)}
 									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
 								>
 									<Tag class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-[10px] tracking-wider uppercase">{tag}</span>
+									<span class="truncate text-[10px] tracking-wider uppercase">{item.text}</span>
 								</Command.Item>
 							{/each}
 						</Command.Group>
