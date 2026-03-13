@@ -385,7 +385,7 @@
 			</div>
 		</div>
 
-		<div>
+		<div class="w-full">
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
 		<div class="hidden pt-8 md:block">
@@ -449,7 +449,7 @@
 				<Sheet.Title class="font-heading text-sm tracking-widest uppercase">Browse</Sheet.Title>
 			</div>
 		</Sheet.Header>
-		<div class="shrink-0 px-5 py-4">
+		<div class="w-full px-2">
 			<IndiaTileMap
 				selected={selectedState}
 				onselect={(s) => {
