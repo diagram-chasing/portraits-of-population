@@ -324,7 +324,7 @@
 	</div>
 {/snippet}
 
-<div class="mb-6 md:hidden">
+<div class="mb-12">
 	{@render bookTitle()}
 </div>
 
@@ -357,7 +357,7 @@
 	</div>
 
 	<aside class="hidden w-120 shrink-0 flex-col items-center justify-center gap-5 px-4 md:flex">
-		<div class="mb-2">{@render bookTitle()}</div>
+		<!-- <div class="mb-2">{@render bookTitle()}</div> -->
 		<div class="w-full">
 			<div class="w-full">
 				<SearchCombobox
@@ -388,7 +388,7 @@
 		<div class="w-full">
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
-		<div class="hidden pt-8 md:block">
+		<div class="hidden w-full max-w-[280px] pt-8 md:block">
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
 		</div>
 	</aside>

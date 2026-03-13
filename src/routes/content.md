@@ -78,7 +78,7 @@ And so what might have begun as an effort in state messaging, originating in the
 
 We have extracted, categorized, and made searchable nearly 700 visualizations from public documents. We'll continue to add to the archive as we discover more, and there are undoubtedly more. You can explore it below.
 
-<div id="explorer" class="breakout px-4 pb-16 md:pb-20">
+<div id="explorer" class="breakout px-4 -mt-6 pb-16 md:pb-20">
 <TsneExplorer />
 </div>
 

@@ -48,6 +48,19 @@
 
 	type SearchItem = { text: string; display: string; type: 'title' | 'tag' | 'category' | 'state' };
 
+	// Geo tags that map to Indian states — already in the States category
+	const STATE_GEO_TAGS = new Set([
+		'geo:andhra_pradesh', 'geo:arunachal_pradesh', 'geo:assam', 'geo:bihar',
+		'geo:chandigarh', 'geo:delhi', 'geo:goa', 'geo:gujarat', 'geo:haryana',
+		'geo:himachal_pradesh', 'geo:india', 'geo:jammu_and_kashmir', 'geo:karnataka',
+		'geo:kerala', 'geo:lakshadweep', 'geo:madhya_pradesh', 'geo:maharashtra',
+		'geo:manipur', 'geo:meghalaya', 'geo:mizoram', 'geo:nagaland', 'geo:orissa',
+		'geo:rajasthan', 'geo:sikkim', 'geo:tamil_nadu', 'geo:tripura',
+		'geo:uttar_pradesh', 'geo:west_bengal', 'geo:andaman_and_nicobar',
+		'geo:daman_and_diu', 'geo:pondicherry', 'geo:states', 'geo:indian_states',
+		'geo:union_territories', 'geo:mysore'
+	]);
+
 	const searchItems = $derived.by(() => {
 		const titleSet = new Set<string>();
 		const tagSet = new Set<string>();
@@ -61,7 +74,7 @@
 			if (fig.tags) {
 				for (const t of fig.tags.split(';')) {
 					const trimmed = t.trim();
-					if (trimmed) tagSet.add(trimmed);
+					if (trimmed && !STATE_GEO_TAGS.has(trimmed)) tagSet.add(trimmed);
 				}
 			}
 		}
@@ -84,19 +97,31 @@
 
 	const MAX_PER_GROUP = 5;
 
+	// Priority order: state > tag > category > title (lower = more specific)
+	const TYPE_PRIORITY: Record<string, number> = { state: 0, tag: 1, category: 2, title: 3 };
+
 	const results = $derived.by(() => {
 		const q = inputValue.trim();
 		if (!q) return { titles: [] as SearchItem[], tags: [] as SearchItem[], categories: [] as SearchItem[], states: [] as SearchItem[] };
 
 		const raw = fuse.search(q, { limit: 30 });
 
+		// Deduplicate: when the same text matches multiple types, keep the most specific
+		const seen = new Map<string, SearchItem>();
+		for (const r of raw) {
+			const key = r.item.text.toLowerCase();
+			const existing = seen.get(key);
+			if (!existing || TYPE_PRIORITY[r.item.type] < TYPE_PRIORITY[existing.type]) {
+				seen.set(key, r.item);
+			}
+		}
+
 		const titles: SearchItem[] = [];
 		const tags: SearchItem[] = [];
 		const categories: SearchItem[] = [];
 		const states: SearchItem[] = [];
 
-		for (const r of raw) {
-			const item = r.item;
+		for (const item of seen.values()) {
 			if (item.type === 'title' && titles.length < MAX_PER_GROUP) titles.push(item);
 			else if (item.type === 'tag' && tags.length < MAX_PER_GROUP) tags.push(item);
 			else if (item.type === 'category' && categories.length < MAX_PER_GROUP) categories.push(item);
@@ -153,6 +178,20 @@
 		onClearSearch();
 		inputValue = '';
 	}
+
+	// Pick a stable random subset of suggestions to show when dropdown opens
+	const suggestions = $derived.by(() => {
+		const picks = { titles: [] as SearchItem[], tags: [] as SearchItem[], categories: [] as SearchItem[], states: [] as SearchItem[] };
+		const MAX = 3;
+
+		for (const item of searchItems) {
+			if (item.type === 'title' && picks.titles.length < MAX) picks.titles.push(item);
+			else if (item.type === 'tag' && picks.tags.length < MAX) picks.tags.push(item);
+			else if (item.type === 'category' && picks.categories.length < MAX) picks.categories.push(item);
+			else if (item.type === 'state' && picks.states.length < MAX) picks.states.push(item);
+		}
+		return picks;
+	});
 </script>
 
 <Popover.Root bind:open>
@@ -179,7 +218,7 @@
 						<span class="sr-only">Clear filters</span>
 					</div>
 				{:else}
-					<span class="truncate">Search titles, tags, states…</span>
+				<span class="truncate">Search figures, topics, states…</span>
 					<Search class="ml-2 size-6 shrink-0 opacity-50" />
 				{/if}
 			</Button>
@@ -198,12 +237,61 @@
 			></Command.Input>
 			<Command.List class="max-h-[300px] overflow-y-auto border-none">
 				{#if inputValue.trim().length === 0}
-					<Command.Empty>
-						<span class="block px-3 py-4 text-center font-sans text-xs text-muted-foreground">
-							Search across <strong>titles</strong>, <strong>tags</strong>,
-							<strong>chart types</strong>, and <strong>states</strong>
-						</span>
-					</Command.Empty>
+					<div class="px-1 py-2">
+						<p class="px-2 pb-1.5 font-sans text-[10px] tracking-wider text-foreground/40 uppercase">Try searching for</p>
+						{#if suggestions.states.length > 0}
+							{#each suggestions.states as item (item.text)}
+								<Command.Item
+									value={`sug-state:${item.text}`}
+									onSelect={() => handleSelectState(item.text)}
+									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
+								>
+									<MapPin class="size-3 shrink-0 opacity-40" />
+									<span class="truncate text-foreground/70">{item.text}</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/30">state</span>
+								</Command.Item>
+							{/each}
+						{/if}
+						{#if suggestions.tags.length > 0}
+							{#each suggestions.tags as item (item.text)}
+								<Command.Item
+									value={`sug-tag:${item.text}`}
+									onSelect={() => handleSelectTag(item.display)}
+									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
+								>
+									<Tag class="size-3 shrink-0 opacity-40" />
+									<span class="truncate text-[10px] tracking-wider text-foreground/70 uppercase">{item.text}</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/30">topic</span>
+								</Command.Item>
+							{/each}
+						{/if}
+						{#if suggestions.categories.length > 0}
+							{#each suggestions.categories as item (item.text)}
+								<Command.Item
+									value={`sug-cat:${item.text}`}
+									onSelect={() => handleSelectCategory(item.text)}
+									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
+								>
+									<BarChart3 class="size-3 shrink-0 opacity-40" />
+									<span class="truncate text-foreground/70">{item.text}</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/30">chart type</span>
+								</Command.Item>
+							{/each}
+						{/if}
+						{#if suggestions.titles.length > 0}
+							{#each suggestions.titles as item (item.text)}
+								<Command.Item
+									value={`sug-title:${item.text}`}
+									onSelect={() => handleSelectTitle(item.text)}
+									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
+								>
+									<FileText class="size-3 shrink-0 opacity-40" />
+									<span class="truncate text-foreground/70">{item.text}</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/30">figure</span>
+								</Command.Item>
+							{/each}
+						{/if}
+					</div>
 				{:else if !hasResults}
 					<Command.Empty class="py-4 text-center font-sans text-xs text-muted-foreground"
 						>No results found.</Command.Empty
@@ -211,7 +299,7 @@
 				{:else}
 					{#if results.titles.length > 0}
 						<Command.Group
-							heading="Titles"
+							heading="Figures"
 							value="titles"
 							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
 						>
@@ -266,7 +354,7 @@
 					{/if}
 					{#if results.tags.length > 0}
 						<Command.Group
-							heading="Tags"
+							heading="Topics"
 							value="tags"
 							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
 						>
