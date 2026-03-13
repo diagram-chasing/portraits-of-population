@@ -350,15 +350,6 @@
 			/>
 			<Button
 				variant="outline"
-				disabled={!hasFilters}
-				onclick={clearFilters}
-				class="h-10 shrink-0 gap-1 rounded-none border-foreground/30 px-3 font-sans text-xs tracking-widest uppercase"
-			>
-				<X class="size-3" />
-				Clear
-			</Button>
-			<Button
-				variant="outline"
 				onclick={() => (sheetOpen = true)}
 				class="h-10 shrink-0 gap-1.5 rounded-none border-foreground/30 px-3 font-sans text-xs tracking-widest uppercase"
 			>
@@ -420,6 +411,18 @@
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
 
+			{#if hasFilters}
+				<Button
+					size="sm"
+					variant="outline"
+					class="absolute top-3 left-1/2 z-10 h-9 -translate-x-1/2 gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs tracking-widest uppercase md:hidden"
+					onclick={clearFilters}
+				>
+					<X class="size-3" />
+					Clear Filters
+				</Button>
+			{/if}
+
 			{#if loading}
 				<div class="absolute inset-0 flex items-center justify-center">
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
@@ -453,28 +456,13 @@
 		preventScroll={false}
 		class="flex h-full max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
 	>
-		<Sheet.Header class="shrink-0 border-b border-foreground/10 px-5 pt-4 pb-3">
+		<Sheet.Header class="shrink-0  px-5 pt-5 pb-3">
 			<div class="flex items-center justify-between">
-				<Sheet.Title class="font-heading text-sm tracking-widest uppercase">Browse</Sheet.Title>
-				{#if hasFilters}
-					<Button
-						size="sm"
-						variant="ghost"
-						class="h-7 px-2 font-sans text-[10px] tracking-wider text-foreground/50 uppercase hover:text-foreground"
-						onclick={clearFilters}
-					>
-						<X class="mr-1 size-3" />
-						Clear
-					</Button>
-				{/if}
+				<Sheet.Title class="font-heading text-sm tracking-widest uppercase"></Sheet.Title>
 			</div>
 		</Sheet.Header>
-		<div class="w-full px-2">
-			<p
-				class="px-3 pt-3 pb-1 font-heading text-[10px] font-bold tracking-[0.18em] text-foreground/50 uppercase"
-			>
-				Filter by State
-			</p>
+		<div class="w-full px-4">
+			{@render sidebarLabel('Filter by State')}
 			<IndiaTileMap
 				selected={selectedState}
 				onselect={(s) => {
@@ -483,11 +471,6 @@
 			/>
 		</div>
 		<div class="min-h-0 flex-1">
-			<p
-				class="px-5 pt-2 pb-1 font-heading text-[10px] font-bold tracking-[0.18em] text-foreground/50 uppercase"
-			>
-				Browse by Topic
-			</p>
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleIndexSelectTheme} mobile={true} />
 		</div>
 	</Sheet.Content>
