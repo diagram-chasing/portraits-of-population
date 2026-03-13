@@ -23,7 +23,7 @@
 						Diagram Chasing Presents
 					</p>
 					<p
-						class="m-0 pt-4 font-heading-rough text-6xl leading-none tracking-tight text-foreground uppercase"
+						class="m-0 pt-4 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
 					>
 						Portraits
 					</p>
@@ -31,7 +31,7 @@
 						<span class="font-sans text-xl tracking-[0.15em] text-foreground/90 italic"> of </span>
 					</div>
 					<p
-						class="m-0 font-heading-rough text-6xl leading-none tracking-tight text-foreground uppercase"
+						class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
 					>
 						Population
 					</p>

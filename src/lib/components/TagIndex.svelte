@@ -215,9 +215,9 @@
 	{/if}
 {/snippet}
 
-<h3 class="-mt-10 text-center font-sans text-xs font-bold text-foreground/70">Index</h3>
+<h3 class="text-center font-sans text-xs font-bold text-foreground/70 md:-mt-10">Index</h3>
 {#if mobile}
-	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[65vh]">
+	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[50svh]">
 		<div class="px-5 py-6">
 			{@render timeContent()}
 			{@render geoContent()}
