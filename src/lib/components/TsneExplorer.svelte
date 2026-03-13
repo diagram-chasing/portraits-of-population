@@ -428,22 +428,12 @@
 <Sheet.Root bind:open={sheetOpen}>
 	<Sheet.Content
 		side="right"
+		preventScroll={false}
 		class="flex w-[85vw] max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
 	>
 		<Sheet.Header class="shrink-0 border-b border-foreground/10 px-5 pt-4 pb-3">
 			<div class="flex items-center justify-between">
 				<Sheet.Title class="font-heading text-sm tracking-widest uppercase">Browse</Sheet.Title>
-				{#if hasFilters}
-					<button
-						onclick={clearFilters}
-						class="flex items-center gap-1 border border-foreground/25 bg-foreground px-2 py-1 font-sans text-[10px] font-medium tracking-wider text-background uppercase"
-					>
-						<span class="max-w-[120px] truncate">
-							{selectedState ?? (selectedTheme ? readableTag(selectedTheme) : searchQuery)}
-						</span>
-						<X class="size-2.5 shrink-0" />
-					</button>
-				{/if}
 			</div>
 		</Sheet.Header>
 		<div class="shrink-0 px-5 py-4">
