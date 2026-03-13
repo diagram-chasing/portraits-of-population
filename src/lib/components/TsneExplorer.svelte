@@ -132,8 +132,10 @@
 			loading = false;
 
 			const ms = untrack(() => matchSet);
+			const hasNonStateFilter = untrack(() => !!(searchQuery || selectedTheme));
 			if (ms && ms.size > 0) {
 				r.highlightFigures(ms);
+				r.setLabelsDimmed(mode === 'map' && hasNonStateFilter);
 				r.zoomToFigures(ms);
 			} else {
 				r.resetZoom();
@@ -153,9 +155,11 @@
 	$effect(() => {
 		const ms = matchSet;
 		const m = mode;
+		const hasNonStateFilter = !!(searchQuery || selectedTheme);
 
 		untrack(() => {
 			renderer?.highlightFigures(ms);
+			renderer?.setLabelsDimmed(m === 'map' && hasNonStateFilter && !!ms && ms.size > 0);
 
 			if (ms && ms.size > 0) {
 				renderer?.zoomToFigures(ms);
@@ -275,7 +279,7 @@
 				class="flex-1 px-4 py-1.5 font-sans text-xs tracking-widest uppercase transition-colors
           {mode === key
 					? 'bg-foreground text-background hover:bg-foreground'
-					: 'bg-transparent text-foreground hover:bg-foreground/8'}"
+					: 'bg-transparent text-foreground/50 hover:bg-foreground/8'}"
 			>
 				{label}
 			</Button>
@@ -374,7 +378,7 @@
 				<Button
 					size="sm"
 					variant="outline"
-					class="h-10 text-xs"
+					class="h-9.5 text-xs"
 					disabled={searchQuery == '' && selectedState == null && selectedTheme == null}
 					onclick={clearFilters}>Clear</Button
 				>
@@ -397,7 +401,16 @@
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-
+			{#if searchQuery != '' || selectedState != null || selectedTheme != null}
+				<div>
+					<Button
+						size="sm"
+						variant="outline"
+						class="absolute bottom-3 left-1/2 block h-10 -translate-x-1/2  text-xs md:hidden"
+						onclick={clearFilters}>Clear Filters</Button
+					>
+				</div>
+			{/if}
 			{#if loading}
 				<div class="absolute inset-0 flex items-center justify-center">
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
@@ -429,7 +442,7 @@
 	<Sheet.Content
 		side="right"
 		preventScroll={false}
-		class="flex w-[85vw] max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
+		class="flex h-svh max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
 	>
 		<Sheet.Header class="shrink-0 border-b border-foreground/10 px-5 pt-4 pb-3">
 			<div class="flex items-center justify-between">

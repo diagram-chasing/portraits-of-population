@@ -38,6 +38,7 @@ interface LabelRecord {
 	bg: import('pixi.js').Graphics;
 	label: StateLabel;
 	targetAlpha: number;
+	isDimmed: boolean;
 }
 
 const CANVAS_THEME = {
@@ -78,6 +79,8 @@ export class TsneRenderer {
 	private labelFadeDuration = 400;
 	private labelFading = false;
 	private labelFadeTarget = 0;
+
+	private labelsDimmed = false;
 
 	private fullResLoaded = new Set<string>();
 	private fullResLoading = new Set<string>();
@@ -244,7 +247,7 @@ export class TsneRenderer {
 
 			container.addChild(bg, text);
 			this.mapOverlay.addChild(container);
-			this.labelRecords.push({ container, text, bg, label, targetAlpha: 0 });
+			this.labelRecords.push({ container, text, bg, label, targetAlpha: 0, isDimmed: false });
 		}
 
 		this.updateAllLabelBackgrounds();
@@ -311,16 +314,33 @@ export class TsneRenderer {
 		}
 	}
 
+	private readonly LABEL_DIM_ALPHA = 0.25;
+	private readonly LABEL_DIM_SCALE_THRESHOLD = 1.8;
+
+	setLabelsDimmed(dimmed: boolean) {
+		this.labelsDimmed = dimmed;
+		this.updateLabelsLOD();
+	}
+
 	private updateLabelsLOD() {
 		if (!this.mapOverlay || !this.viewport) return;
 
 		const vpScale = this.viewport.scale.x;
 		const invScale = Math.min(LABEL_MAX_SCALE, Math.max(LABEL_MIN_SCALE, 1 / vpScale));
 		const thresholds = this.isMobile ? TIER_THRESHOLDS_MOBILE : TIER_THRESHOLDS;
+		const dim = this.labelsDimmed && vpScale < this.LABEL_DIM_SCALE_THRESHOLD;
 
 		for (const rec of this.labelRecords) {
 			rec.container.scale.set(invScale);
-			rec.targetAlpha = vpScale >= thresholds[rec.label.tier] ? 1 : 0;
+			const visible = vpScale >= thresholds[rec.label.tier];
+			rec.targetAlpha = visible ? (dim ? this.LABEL_DIM_ALPHA : 1) : 0;
+
+			// Switch text style and box when dim state changes
+			if (rec.isDimmed !== dim) {
+				rec.isDimmed = dim;
+				rec.text.style.fill = dim ? 0xd4c9a8 : CANVAS_THEME.labelTextFill;
+				this.updateSingleLabelBg(rec);
+			}
 
 			if (this.isMobile) {
 				const useFullName = invScale < MOBILE_FULLNAME_INV_SCALE;
@@ -340,8 +360,9 @@ export class TsneRenderer {
 	private updateSingleLabelBg(rec: LabelRecord) {
 		const { text, bg } = rec;
 		const pad = 4, w = text.width, h = text.height;
+		const boxAlpha = rec.isDimmed ? 0.08 : CANVAS_THEME.labelBoxAlpha;
 		bg.clear().roundRect(-text.anchor.x * w - pad, -text.anchor.y * h - pad, w + pad * 2, h + pad * 2, 3)
-			.fill({ color: CANVAS_THEME.labelBoxFill, alpha: CANVAS_THEME.labelBoxAlpha });
+			.fill({ color: CANVAS_THEME.labelBoxFill, alpha: boxAlpha });
 	}
 
 	private scheduleFullResLoad() {

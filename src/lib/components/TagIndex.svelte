@@ -39,7 +39,7 @@
 		const other: Entry[] = [];
 
 		for (const [tag, count] of tagCounts) {
-			if (count <= 3) continue;
+			if (count <= 2) continue;
 
 			const label = readableValue(tag);
 			const entry: Entry = { tag, label, count };
@@ -220,16 +220,16 @@
 	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[50svh]">
 		<div class="px-5 py-6">
 			{@render timeContent()}
-			{@render geoContent()}
 			{@render topicContent()}
+			{@render geoContent()}
 		</div>
 	</ScrollArea>
 {:else}
 	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[200px] w-100">
 		<div class="py-6">
 			{@render timeContent()}
-			{@render geoContent()}
 			{@render topicContent()}
+			{@render geoContent()}
 		</div>
 	</ScrollArea>
 {/if}
