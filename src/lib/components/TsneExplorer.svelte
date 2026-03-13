@@ -186,8 +186,12 @@
 		selectedTheme = null;
 		searchQuery = query;
 	}
-	function handleSelectState(state: string) {
+	function handleSelectState(state: string | null) {
 		hasInteracted = true;
+		if (!state) {
+			selectedState = null;
+			return;
+		}
 		searchQuery = '';
 		selectedTheme = null;
 		selectedState = state;
@@ -373,7 +377,7 @@
 		</div>
 
 		<div>
-			<IndiaTileMap selected={selectedState} onselect={(s) => (selectedState = s)} />
+			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
 		<div class="hidden pt-8 md:block">
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
