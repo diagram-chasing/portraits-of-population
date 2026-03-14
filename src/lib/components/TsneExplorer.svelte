@@ -5,7 +5,7 @@
 	import { untrack } from 'svelte';
 	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
 	import { Plus, Minus, Maximize, X, List } from '@lucide/svelte';
-	import IndiaTileMap from './IndiaTileMenu.svelte';
+	import IndiaTileMap from './MapSelector.svelte';
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
 	import TagIndex from './TagIndex.svelte';
