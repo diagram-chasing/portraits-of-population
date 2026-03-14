@@ -50,15 +50,41 @@
 
 	// Geo tags that map to Indian states — already in the States category
 	const STATE_GEO_TAGS = new Set([
-		'geo:andhra_pradesh', 'geo:arunachal_pradesh', 'geo:assam', 'geo:bihar',
-		'geo:chandigarh', 'geo:delhi', 'geo:goa', 'geo:gujarat', 'geo:haryana',
-		'geo:himachal_pradesh', 'geo:india', 'geo:jammu_and_kashmir', 'geo:karnataka',
-		'geo:kerala', 'geo:lakshadweep', 'geo:madhya_pradesh', 'geo:maharashtra',
-		'geo:manipur', 'geo:meghalaya', 'geo:mizoram', 'geo:nagaland', 'geo:orissa',
-		'geo:rajasthan', 'geo:sikkim', 'geo:tamil_nadu', 'geo:tripura',
-		'geo:uttar_pradesh', 'geo:west_bengal', 'geo:andaman_and_nicobar',
-		'geo:daman_and_diu', 'geo:pondicherry', 'geo:states', 'geo:indian_states',
-		'geo:union_territories', 'geo:mysore'
+		'geo:andhra_pradesh',
+		'geo:arunachal_pradesh',
+		'geo:assam',
+		'geo:bihar',
+		'geo:chandigarh',
+		'geo:delhi',
+		'geo:goa',
+		'geo:gujarat',
+		'geo:haryana',
+		'geo:himachal_pradesh',
+		'geo:india',
+		'geo:jammu_and_kashmir',
+		'geo:karnataka',
+		'geo:kerala',
+		'geo:lakshadweep',
+		'geo:madhya_pradesh',
+		'geo:maharashtra',
+		'geo:manipur',
+		'geo:meghalaya',
+		'geo:mizoram',
+		'geo:nagaland',
+		'geo:orissa',
+		'geo:rajasthan',
+		'geo:sikkim',
+		'geo:tamil_nadu',
+		'geo:tripura',
+		'geo:uttar_pradesh',
+		'geo:west_bengal',
+		'geo:andaman_and_nicobar',
+		'geo:daman_and_diu',
+		'geo:pondicherry',
+		'geo:states',
+		'geo:indian_states',
+		'geo:union_territories',
+		'geo:mysore'
 	]);
 
 	const searchItems = $derived.by(() => {
@@ -102,7 +128,13 @@
 
 	const results = $derived.by(() => {
 		const q = inputValue.trim();
-		if (!q) return { titles: [] as SearchItem[], tags: [] as SearchItem[], categories: [] as SearchItem[], states: [] as SearchItem[] };
+		if (!q)
+			return {
+				titles: [] as SearchItem[],
+				tags: [] as SearchItem[],
+				categories: [] as SearchItem[],
+				states: [] as SearchItem[]
+			};
 
 		const raw = fuse.search(q, { limit: 30 });
 
@@ -181,13 +213,19 @@
 
 	// Pick a stable random subset of suggestions to show when dropdown opens
 	const suggestions = $derived.by(() => {
-		const picks = { titles: [] as SearchItem[], tags: [] as SearchItem[], categories: [] as SearchItem[], states: [] as SearchItem[] };
+		const picks = {
+			titles: [] as SearchItem[],
+			tags: [] as SearchItem[],
+			categories: [] as SearchItem[],
+			states: [] as SearchItem[]
+		};
 		const MAX = 3;
 
 		for (const item of searchItems) {
 			if (item.type === 'title' && picks.titles.length < MAX) picks.titles.push(item);
 			else if (item.type === 'tag' && picks.tags.length < MAX) picks.tags.push(item);
-			else if (item.type === 'category' && picks.categories.length < MAX) picks.categories.push(item);
+			else if (item.type === 'category' && picks.categories.length < MAX)
+				picks.categories.push(item);
 			else if (item.type === 'state' && picks.states.length < MAX) picks.states.push(item);
 		}
 		return picks;
@@ -218,7 +256,7 @@
 						<span class="sr-only">Clear filters</span>
 					</div>
 				{:else}
-				<span class="truncate">Search figures, topics, states…</span>
+					<span class="truncate">Search figures, topics, states…</span>
 					<Search class="ml-2 size-6 shrink-0 opacity-50" />
 				{/if}
 			</Button>
@@ -238,7 +276,11 @@
 			<Command.List class="max-h-[300px] overflow-y-auto border-none">
 				{#if inputValue.trim().length === 0}
 					<div class="px-1 py-2">
-						<p class="px-2 pb-1.5 font-sans text-[10px] tracking-wider text-foreground/40 uppercase">Try searching for</p>
+						<p
+							class="px-2 pb-1.5 font-sans text-[10px] tracking-wider text-foreground/80 uppercase"
+						>
+							Try searching for...
+						</p>
 						{#if suggestions.states.length > 0}
 							{#each suggestions.states as item (item.text)}
 								<Command.Item
@@ -248,7 +290,7 @@
 								>
 									<MapPin class="size-3 shrink-0 opacity-40" />
 									<span class="truncate text-foreground/70">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/30">state</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/70">state</span>
 								</Command.Item>
 							{/each}
 						{/if}
@@ -260,8 +302,10 @@
 									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
 								>
 									<Tag class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-[10px] tracking-wider text-foreground/70 uppercase">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/30">topic</span>
+									<span class="truncate text-[10px] tracking-wider text-foreground/70 uppercase"
+										>{item.text}</span
+									>
+									<span class="ml-auto font-sans text-[9px] text-foreground/70">topic</span>
 								</Command.Item>
 							{/each}
 						{/if}
@@ -274,7 +318,7 @@
 								>
 									<BarChart3 class="size-3 shrink-0 opacity-40" />
 									<span class="truncate text-foreground/70">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/30">chart type</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/70">chart type</span>
 								</Command.Item>
 							{/each}
 						{/if}
@@ -287,7 +331,7 @@
 								>
 									<FileText class="size-3 shrink-0 opacity-40" />
 									<span class="truncate text-foreground/70">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/30">figure</span>
+									<span class="ml-auto font-sans text-[9px] text-foreground/70">figure</span>
 								</Command.Item>
 							{/each}
 						{/if}

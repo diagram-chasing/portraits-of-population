@@ -437,14 +437,14 @@
 					onclick={() => (canvasActive = true)}
 					aria-label="Click to interact with the visualisation"
 				>
-					{#if !loading}
+					<!-- {#if !loading}
 						<span
 							class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-black/60 px-4 py-1.5 font-sans text-[11px] tracking-wide text-white/90 backdrop-blur-sm"
 						>
 							<span class="hidden md:inline">Click to pan &amp; zoom</span>
 							<span class="md:hidden">Tap to explore</span>
 						</span>
-					{/if}
+					{/if} -->
 				</button>
 			{/if}
 
@@ -517,6 +517,12 @@
 		showCloseButton={true}
 	>
 		{#if activeItem}
+			{@const tagList = activeItem.tags
+				? activeItem.tags
+						.split(';')
+						.map((t) => t.trim())
+						.filter(Boolean)
+				: []}
 			<div class="lightbox-wrap">
 				<div class="lightbox-stage relative" role="presentation" tabindex="-1">
 					<img
@@ -535,21 +541,46 @@
 					)}
 				</div>
 
-				<div
-					class="flex flex-col items-center justify-between gap-4 bg-background px-4 py-4 md:flex-row"
-				>
-					<div class="lightbox-footer-meta">
-						<h2 class="lb-title text-center md:text-left">{activeItem.title}</h2>
+				<div class="bg-background px-5 pt-4 pb-5">
+					<div class="flex items-start justify-between gap-4">
+						<h2 class="lb-title">{activeItem.title}</h2>
+						<Button
+							href="#view-document"
+							variant="default"
+							size="sm"
+							class="mt-1 shrink-0 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase"
+							onclick={(e) => e.preventDefault()}
+						>
+							View Document
+						</Button>
 					</div>
-					<Button
-						href="#view-document"
-						variant="default"
-						size="lg"
-						class="bg-foreground text-background"
-						onclick={(e) => e.preventDefault()}
-					>
-						View Document
-					</Button>
+
+					<div class="mt-2.5 flex flex-wrap items-baseline gap-x-0.5 gap-y-0.5 font-sans text-xs tracking-wide uppercase">
+						{#if activeItem.state}
+							<button
+								class="text-foreground/60 transition-colors hover:text-foreground"
+								onclick={() => { handleSelectState(activeItem!.state); dialogOpen = false; }}
+							>{activeItem.state}</button>
+						{/if}
+						{#if activeItem.state && activeItem.category}
+							<span class="px-1.5 text-foreground/25">·</span>
+						{/if}
+						{#if activeItem.category}
+							<button
+								class="text-foreground/60 transition-colors hover:text-foreground"
+								onclick={() => { handleSearchTitle(activeItem!.category); dialogOpen = false; }}
+							>{activeItem.category}</button>
+						{/if}
+						{#if tagList.length > 0}
+							<span class="px-1.5 text-foreground/20">—</span>
+							{#each tagList as tag, i}
+								<button
+									class="text-foreground/45 transition-colors hover:text-foreground"
+									onclick={() => { handleSelectTheme(tag); dialogOpen = false; }}
+								>{readableTag(tag)}</button>{#if i < tagList.length - 1}<span class="pr-1.5 text-foreground/20">,</span>{/if}
+							{/each}
+						{/if}
+					</div>
 				</div>
 			</div>
 		{/if}
@@ -608,11 +639,6 @@
 		pointer-events: auto;
 	}
 
-	.lightbox-footer-meta {
-		display: flex;
-		flex-direction: column;
-		gap: 0.25rem;
-	}
 	.lb-title {
 		font-family: var(--font-heading, serif);
 		font-size: clamp(1rem, 2.5vw, 1.5rem);

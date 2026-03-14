@@ -48,8 +48,11 @@
 		'Rajasthan'
 	]);
 
-	let hoveredState = $state<{ id: string; name: string } | null>(null);
-	let mousePos = $state({ x: 0, y: 0 });
+	// GeoJSON ST_NM → figure state name (where they differ)
+	const GEOJSON_NAME_MAP: Record<string, string> = {
+		'Goa': 'Goa, Daman and Diu'
+	};
+	const stateName = (geojsonName: string) => GEOJSON_NAME_MAP[geojsonName] ?? geojsonName;
 
 	const isAN = (f: any) => f.properties.ST_ID === 'IN-AN';
 	const isLD = (f: any) => f.properties.ST_ID === 'IN-LD';
@@ -73,16 +76,11 @@
 		const pts1 = getBoxPoints(b1);
 		const pts2 = getBoxPoints(b2);
 		let min = Infinity,
-			best = [pts1[0], pts2[0]]; // Restored fallback to prevent undefined
-
+			best = [pts1[0], pts2[0]];
 		for (const p1 of pts1) {
 			for (const p2 of pts2) {
 				const d = Math.hypot(p2.x - p1.x, p2.y - p1.y);
-				// Math.hypot returns NaN if bounds are invalid, so this safely skips
-				if (d < min) {
-					min = d;
-					best = [p1, p2];
-				}
+				if (d < min) { min = d; best = [p1, p2]; }
 			}
 		}
 		return best;
@@ -102,26 +100,20 @@
 	let mainlandFeatures = $derived(validFeatures.filter((f: any) => !isAN(f) && !isLD(f)));
 
 	let projMain = $derived(
-		d3
-			.geoIdentity()
-			.reflectY(true)
-			.fitExtent(
-				[
-					[5, 0],
-					[275, 285]
-				],
-				{ type: 'FeatureCollection', features: mainlandFeatures } as any
-			)
+		d3.geoIdentity().reflectY(true).fitExtent(
+			[[5, 0], [275, 285]],
+			{ type: 'FeatureCollection', features: mainlandFeatures } as any
+		)
 	);
 	let pathMain = $derived(d3.geoPath(projMain));
 
 	let mainPaths = $derived(
 		mainlandFeatures.map((f: any, i: number) => ({
 			id: f.properties.ST_ID || f.properties.ST_NM,
-			name: f.properties.ST_NM,
+			name: stateName(f.properties.ST_NM),
 			path: pathMain(f),
 			key: `main-${i}`,
-			available: AVAILABLE_SET.has(f.properties.ST_NM),
+			available: AVAILABLE_SET.has(stateName(f.properties.ST_NM)),
 			isMuted: isNE(f)
 		}))
 	);
@@ -129,82 +121,53 @@
 	let insets = $derived(
 		[
 			{
-				id: 'IN-NE',
-				title: 'Northeast',
-				shape: 'rect',
+				id: 'IN-NE', title: 'Northeast', shape: 'rect',
 				features: validFeatures.filter(isNE),
-				box: { x: 159, y: 1, w: 140, h: 140 }, // Pushed further to the top-right
-				showSourceBox: true
+				box: { x: 159, y: 1, w: 140, h: 140 }, showSourceBox: true
 			},
 			{
-				id: 'IN-GA',
-				title: 'Goa',
-				shape: 'rect',
+				id: 'IN-GA', title: 'Goa', shape: 'rect',
 				features: validFeatures.filter(isGA),
-				box: { x: 1, y: 180, w: 40, h: 55 }, // Pushed to the middle-left
-				showSourceBox: true
+				box: { x: 1, y: 180, w: 40, h: 55 }, showSourceBox: true
 			},
 			{
-				id: 'IN-AN',
-				title: 'A & N',
-				name: 'Andaman & Nicobar Island',
-				shape: 'circle',
+				id: 'IN-AN', title: 'A & N', name: 'Andaman & Nicobar Island', shape: 'circle',
 				features: validFeatures.filter(isAN),
-				cx: 180, // Pushed to the bottom-right corner
-				cy: 250,
-				r: 12, // Slightly larger to look intentional
-				showSourceBox: true
+				cx: 180, cy: 250, r: 12, showSourceBox: true
 			},
 			{
-				id: 'IN-LD',
-				title: 'Lakshadweep',
-				name: 'Lakshadweep',
-				shape: 'circle',
+				id: 'IN-LD', title: 'Lakshadweep', name: 'Lakshadweep', shape: 'circle',
 				features: validFeatures.filter(isLD),
-				cx: 40, // Pushed to the bottom-left corner
-				cy: 260,
-				r: 12,
-				showSourceBox: true
+				cx: 40, cy: 260, r: 12, showSourceBox: true
 			}
 		].map((inset: any) => {
 			const focusFc = { type: 'FeatureCollection', features: inset.features };
-			let paths: any[] = [],
-				sourceBox = null,
-				connectorPath = null;
+			let paths: any[] = [], sourceBox = null, connectorPath = null;
 
 			if (inset.shape === 'rect') {
-				const proj = d3
-					.geoIdentity()
-					.reflectY(true)
-					.fitExtent(
-						[
-							[inset.box.x + 5, inset.box.y + 18],
-							[inset.box.x + inset.box.w - 3, inset.box.y + inset.box.h - 3]
-						],
-						focusFc as any
-					);
+				const proj = d3.geoIdentity().reflectY(true).fitExtent(
+					[[inset.box.x + 5, inset.box.y + 18], [inset.box.x + inset.box.w - 3, inset.box.y + inset.box.h - 3]],
+					focusFc as any
+				);
 				const pathGen = d3.geoPath(proj);
-				const toRender = inset.features;
-				paths = toRender.map((f: any, i: number) => ({
+				paths = inset.features.map((f: any, i: number) => ({
 					id: f.properties.ST_ID || f.properties.ST_NM,
-					name: f.properties.ST_NM,
+					name: stateName(f.properties.ST_NM),
 					path: pathGen(f),
 					key: `inset-${inset.id}-${i}`,
 					isFocus: inset.features.includes(f),
-					available: AVAILABLE_SET.has(f.properties.ST_NM)
+					available: AVAILABLE_SET.has(stateName(f.properties.ST_NM))
 				}));
 			}
 
 			if (inset.showSourceBox) {
 				const [[x0, y0], [x1, y1]] = pathMain.bounds(focusFc as any);
 				sourceBox = { x: x0 - 2, y: y0 - 2, w: x1 - x0 + 4, h: y1 - y0 + 4 };
-				const targetBox =
-					inset.shape === 'circle'
-						? { x: inset.cx - inset.r, y: inset.cy - inset.r, w: inset.r * 2, h: inset.r * 2 }
-						: inset.box;
+				const targetBox = inset.shape === 'circle'
+					? { x: inset.cx - inset.r, y: inset.cy - inset.r, w: inset.r * 2, h: inset.r * 2 }
+					: inset.box;
 
 				if (inset.id === 'IN-NE') {
-					// Special case: Straight lines connecting bottom-left and bottom-right corners
 					connectorPath = `
             M ${sourceBox.x} ${sourceBox.y + sourceBox.h}
             L ${targetBox.x} ${targetBox.y + targetBox.h}
@@ -212,34 +175,48 @@
             L ${targetBox.x + targetBox.w} ${targetBox.y + targetBox.h}
           `;
 				} else {
-					// Default case: The elbow connector
 					const [p1, p2] = getOptimalConnection(sourceBox, targetBox);
 					connectorPath = orthogonalConnector(p1, p2);
 				}
 			}
 
 			return {
-				...inset,
-				paths,
-				sourceBox,
-				connectorPath,
+				...inset, paths, sourceBox, connectorPath,
 				available: inset.name ? AVAILABLE_SET.has(inset.name) : false
 			};
 		})
 	);
 
-	const handleMousemove = (e: MouseEvent) => {
-		mousePos = { x: e.clientX, y: e.clientY };
-	};
+	// Tooltip state — only shown for mouse (pointerType !== 'touch')
+	let hoveredName = $state<string | null>(null);
+	let tipX = $state(0);
+	let tipY = $state(0);
+
+	function onEnter(e: PointerEvent, name: string) {
+		if (e.pointerType === 'touch') return;
+		hoveredName = name;
+		tipX = e.clientX;
+		tipY = e.clientY;
+	}
+	function onMove(e: PointerEvent) {
+		if (e.pointerType === 'touch' || !hoveredName) return;
+		tipX = e.clientX;
+		tipY = e.clientY;
+	}
+	function onLeave(e: PointerEvent) {
+		if (e.pointerType === 'touch') return;
+		hoveredName = null;
+	}
 </script>
 
 {#snippet mapPath(item)}
 	{@const active = item.available && selected === item.name && !item.isMuted}
+	{@const interactive = item.available && !item.isMuted && item.isFocus !== false}
 
 	<path
 		d={item.path}
-		role={item.available && !item.isMuted ? 'button' : 'presentation'}
-		tabindex={item.available && !item.isMuted ? '0' : '-1'}
+		role={interactive ? 'button' : 'presentation'}
+		tabindex={interactive ? 0 : -1}
 		class="stroke-[0.5px] transition-colors duration-200 outline-none
       {item.isFocus === false
 			? 'pointer-events-none opacity-0'
@@ -251,18 +228,17 @@
 					: 'cursor-default fill-foreground/30 stroke-border/40 opacity-50'}"
 		onclick={() => !item.isMuted && toggle(item.name, item.available)}
 		onkeydown={(e) => !item.isMuted && e.key === 'Enter' && toggle(item.name, item.available)}
-		onmouseenter={() => {
-			if (item.isFocus !== false && !item.isMuted) hoveredState = { id: item.id, name: item.name };
-		}}
-		onmouseleave={() => (hoveredState = null)}
+		onpointerenter={(e) => interactive && onEnter(e, item.name)}
+		onpointermove={onMove}
+		onpointerleave={onLeave}
 	>
 		<title>{item.name}{!item.available ? ' (No data)' : ''}</title>
 	</path>
 {/snippet}
+
 <div
 	class="relative mx-auto w-full"
 	style="max-width: {maxWidth}; height: {height};"
-	onmousemove={handleMousemove}
 	role="presentation"
 >
 	<svg
@@ -298,7 +274,6 @@
 					class="pointer-events-none fill-none stroke-foreground/40 stroke-[0.75px] [stroke-dasharray:1.5_1.5]"
 				/>
 			{/if}
-
 			{#if inset.connectorPath}
 				<path
 					d={inset.connectorPath}
@@ -318,20 +293,21 @@
 						cy={inset.cy}
 						r={inset.r}
 						role={inset.available ? 'button' : 'presentation'}
-						tabindex={inset.available ? '0' : '-1'}
+						tabindex={inset.available ? 0 : -1}
 						class="stroke-[0.5px] transition-colors duration-200 outline-none
-              {inset.available
+                {inset.available
 							? 'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
 							: 'cursor-default opacity-40'}
-              {active
+                {active
 							? 'fill-foreground stroke-background'
 							: dimmed || !inset.available
 								? 'fill-[#E6DECE] stroke-foreground'
 								: 'fill-[#E6DECE] stroke-foreground'}"
 						onclick={() => toggle(inset.name, inset.available)}
 						onkeydown={(e) => e.key === 'Enter' && toggle(inset.name, inset.available)}
-						onmouseenter={() => (hoveredState = { id: inset.id, name: inset.name })}
-						onmouseleave={() => (hoveredState = null)}
+						onpointerenter={(e) => inset.available && onEnter(e, inset.name)}
+						onpointermove={onMove}
+						onpointerleave={onLeave}
 					>
 						<title>{inset.name}{!inset.available ? ' (No data)' : ''}</title>
 					</circle>
@@ -358,7 +334,6 @@
 					>
 						{inset.title}
 					</text>
-
 					<g clip-path="url(#clip-{inset.id})">
 						{#each inset.paths as item (item.key)}
 							{@render mapPath(item)}
@@ -368,13 +343,13 @@
 			</g>
 		{/each}
 	</svg>
-
-	{#if hoveredState && AVAILABLE_SET.has(hoveredState.name)}
-		<div
-			class="pointer-events-none fixed z-10 rounded-sm bg-foreground px-2 py-1 font-sans text-[11px] font-semibold text-background shadow-md"
-			style="left: {mousePos.x + 10}px; top: {mousePos.y + 10}px;"
-		>
-			{hoveredState.name}
-		</div>
-	{/if}
 </div>
+
+{#if hoveredName}
+	<div
+		class="pointer-events-none fixed z-50 rounded-sm bg-foreground px-2 py-1 font-sans text-[11px] font-semibold text-background shadow-md"
+		style="left: {tipX + 12}px; top: {tipY - 28}px;"
+	>
+		{hoveredName}
+	</div>
+{/if}
