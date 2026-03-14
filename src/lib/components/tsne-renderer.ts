@@ -147,6 +147,11 @@ export class TsneRenderer {
 		this.wheelHandler = (e) => e.preventDefault();
 		const canvas = opts.canvas;
 		canvas.addEventListener('wheel', this.wheelHandler, { passive: false });
+
+		// PixiJS sets touch-action: none during init — override it so that
+		// one-finger vertical swipes scroll the page while pinch / horizontal
+		// gestures still reach pixi-viewport.
+		canvas.style.touchAction = 'pan-y';
 		canvas.addEventListener('pointerdown', () => {
 			this.pointerHeld = true;
 			opts.onSpriteHover(null, 0, 0);
@@ -506,12 +511,12 @@ export class TsneRenderer {
 
 	destroy() {
 		if (this.fullResDebounce) clearTimeout(this.fullResDebounce);
-		if (this.canvasEl && this.wheelHandler) this.canvasEl.removeEventListener('wheel', this.wheelHandler);
+		if (this.opts?.canvas && this.wheelHandler) this.opts.canvas.removeEventListener('wheel', this.wheelHandler);
 		if (this.app) {
 			if (this.tickerFn) this.app.ticker.remove(this.tickerFn as any);
 			this.app.destroy(true, { children: true, texture: true });
 		}
-		this.app = this.viewport = this.mapOverlay = this.mapBg = this.opts = this.canvasEl = this.wheelHandler = this.PIXI = null;
+		this.app = this.viewport = this.mapOverlay = this.mapBg = this.opts = this.wheelHandler = this.PIXI = null;
 		this.records = []; this.labelRecords = [];
 		this.spriteByKey.clear(); this.fullResLoaded.clear(); this.fullResLoading.clear();
 	}
