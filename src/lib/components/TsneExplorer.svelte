@@ -10,6 +10,7 @@
 	import SearchCombobox from './SearchCombobox.svelte';
 	import TagIndex from './TagIndex.svelte';
 	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
+	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
 	import { panzoom } from '$lib/components/panzoom';
 
 	import { browser } from '$app/environment';
@@ -83,11 +84,13 @@
 
 	let activeItem = $state<FigureEntry | null>(null);
 	let dialogOpen = $state(false);
+	let imageLoading = $state(false);
 
 	const lightboxApi = { zoomIn: () => {}, zoomOut: () => {}, reset: () => {} };
 
 	function openDetail(fig: FigureEntry) {
 		activeItem = fig;
+		imageLoading = true;
 		dialogOpen = true;
 		lightboxApi.reset();
 	}
@@ -496,11 +499,16 @@
 				: []}
 			<div class="lightbox-wrap">
 				<div class="lightbox-stage relative" role="presentation" tabindex="-1">
+					{#if imageLoading}
+						<Skeleton class="lightbox-img mx-auto aspect-[4/3]" />
+					{/if}
 					<img
 						src={getImgUrl(activeItem.folder_id, activeItem.filename)}
 						alt={activeItem.title}
 						class="lightbox-img mx-auto block"
+						class:hidden={imageLoading}
 						draggable="false"
+						onload={() => (imageLoading = false)}
 						use:panzoom={lightboxApi}
 					/>
 
