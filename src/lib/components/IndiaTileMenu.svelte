@@ -50,13 +50,16 @@
 
 	// GeoJSON ST_NM → figure state name (where they differ)
 	const GEOJSON_NAME_MAP: Record<string, string> = {
-		'Goa': 'Goa, Daman and Diu'
+		Goa: 'Goa, Daman and Diu',
+		'NCT of Delhi': 'Delhi',
+		'Nct Of Delhi': 'Delhi'
 	};
 	const stateName = (geojsonName: string) => GEOJSON_NAME_MAP[geojsonName] ?? geojsonName;
 
 	const isAN = (f: any) => f.properties.ST_ID === 'IN-AN';
 	const isLD = (f: any) => f.properties.ST_ID === 'IN-LD';
 	const isGA = (f: any) => f.properties.ST_ID === 'IN-GA';
+	const isDL = (f: any) => f.properties.ST_ID === 'IN-DL';
 	const isNE = (f: any) =>
 		['IN-AR', 'IN-AS', 'IN-ML', 'IN-NL', 'IN-MN', 'IN-MZ', 'IN-TR', 'IN-SK'].includes(
 			f.properties.ST_ID
@@ -80,7 +83,10 @@
 		for (const p1 of pts1) {
 			for (const p2 of pts2) {
 				const d = Math.hypot(p2.x - p1.x, p2.y - p1.y);
-				if (d < min) { min = d; best = [p1, p2]; }
+				if (d < min) {
+					min = d;
+					best = [p1, p2];
+				}
 			}
 		}
 		return best;
@@ -100,10 +106,16 @@
 	let mainlandFeatures = $derived(validFeatures.filter((f: any) => !isAN(f) && !isLD(f)));
 
 	let projMain = $derived(
-		d3.geoIdentity().reflectY(true).fitExtent(
-			[[5, 0], [275, 285]],
-			{ type: 'FeatureCollection', features: mainlandFeatures } as any
-		)
+		d3
+			.geoIdentity()
+			.reflectY(true)
+			.fitExtent(
+				[
+					[5, 0],
+					[275, 285]
+				],
+				{ type: 'FeatureCollection', features: mainlandFeatures } as any
+			)
 	);
 	let pathMain = $derived(d3.geoPath(projMain));
 
@@ -121,34 +133,66 @@
 	let insets = $derived(
 		[
 			{
-				id: 'IN-NE', title: 'Northeast', shape: 'rect',
+				id: 'IN-NE',
+				title: 'Northeast',
+				shape: 'rect',
 				features: validFeatures.filter(isNE),
-				box: { x: 159, y: 1, w: 140, h: 140 }, showSourceBox: true
+				box: { x: 159, y: 1, w: 140, h: 140 },
+				showSourceBox: true
 			},
 			{
-				id: 'IN-GA', title: 'Goa', shape: 'rect',
+				id: 'IN-DL',
+				title: 'Delhi',
+				shape: 'rect',
+				features: validFeatures.filter(isDL),
+				box: { x: 1, y: 30, w: 35, h: 40 },
+				showSourceBox: true
+			},
+			{
+				id: 'IN-GA',
+				title: 'Goa',
+				shape: 'rect',
 				features: validFeatures.filter(isGA),
-				box: { x: 1, y: 180, w: 40, h: 55 }, showSourceBox: true
+				box: { x: 1, y: 180, w: 40, h: 55 },
+				showSourceBox: true
 			},
 			{
-				id: 'IN-AN', title: 'A & N', name: 'Andaman & Nicobar Island', shape: 'circle',
+				id: 'IN-AN',
+				title: 'A & N',
+				name: 'Andaman & Nicobar Island',
+				shape: 'circle',
 				features: validFeatures.filter(isAN),
-				cx: 180, cy: 250, r: 12, showSourceBox: true
+				cx: 220,
+				cy: 260,
+				r: 12
 			},
 			{
-				id: 'IN-LD', title: 'Lakshadweep', name: 'Lakshadweep', shape: 'circle',
+				id: 'IN-LD',
+				title: 'Lakshadweep',
+				name: 'Lakshadweep',
+				shape: 'circle',
 				features: validFeatures.filter(isLD),
-				cx: 40, cy: 260, r: 12, showSourceBox: true
+				cx: 40,
+				cy: 260,
+				r: 12
 			}
 		].map((inset: any) => {
 			const focusFc = { type: 'FeatureCollection', features: inset.features };
-			let paths: any[] = [], sourceBox = null, connectorPath = null;
+			let paths: any[] = [],
+				sourceBox = null,
+				connectorPath = null;
 
 			if (inset.shape === 'rect') {
-				const proj = d3.geoIdentity().reflectY(true).fitExtent(
-					[[inset.box.x + 5, inset.box.y + 18], [inset.box.x + inset.box.w - 3, inset.box.y + inset.box.h - 3]],
-					focusFc as any
-				);
+				const proj = d3
+					.geoIdentity()
+					.reflectY(true)
+					.fitExtent(
+						[
+							[inset.box.x + 5, inset.box.y + 18],
+							[inset.box.x + inset.box.w - 3, inset.box.y + inset.box.h - 3]
+						],
+						focusFc as any
+					);
 				const pathGen = d3.geoPath(proj);
 				paths = inset.features.map((f: any, i: number) => ({
 					id: f.properties.ST_ID || f.properties.ST_NM,
@@ -163,9 +207,10 @@
 			if (inset.showSourceBox) {
 				const [[x0, y0], [x1, y1]] = pathMain.bounds(focusFc as any);
 				sourceBox = { x: x0 - 2, y: y0 - 2, w: x1 - x0 + 4, h: y1 - y0 + 4 };
-				const targetBox = inset.shape === 'circle'
-					? { x: inset.cx - inset.r, y: inset.cy - inset.r, w: inset.r * 2, h: inset.r * 2 }
-					: inset.box;
+				const targetBox =
+					inset.shape === 'circle'
+						? { x: inset.cx - inset.r, y: inset.cy - inset.r, w: inset.r * 2, h: inset.r * 2 }
+						: inset.box;
 
 				if (inset.id === 'IN-NE') {
 					connectorPath = `
@@ -181,7 +226,10 @@
 			}
 
 			return {
-				...inset, paths, sourceBox, connectorPath,
+				...inset,
+				paths,
+				sourceBox,
+				connectorPath,
 				available: inset.name ? AVAILABLE_SET.has(inset.name) : false
 			};
 		})
