@@ -402,7 +402,7 @@
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
 		<div class="mr-auto hidden w-full max-w-[280px] md:block">
-			{@render sidebarLabel('Browse by...')}
+			<!-- {@render sidebarLabel('Browse by...')} -->
 
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
 		</div>

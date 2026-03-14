@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
+	import * as Accordion from '$lib/components/ui/accordion/index.js';
 	import type { FigureEntry } from './tsne-renderer.js';
 	import { tick } from 'svelte';
 
@@ -23,7 +24,6 @@
 
 	const sortByLabel = (arr: Entry[]) => arr.sort((a, b) => a.label.localeCompare(b.label));
 
-	// --- Constants ---
 	const SEMANTIC_GROUPS: Record<string, string> = {
 		buddhism: 'Religion',
 		hinduism: 'Religion',
@@ -101,6 +101,7 @@
 		'geo:union_territories',
 		'geo:mysore'
 	]);
+
 	const sectionsData = $derived.by(() => {
 		const counts = new Map<string, number>();
 		for (const fig of figures) {
@@ -111,14 +112,13 @@
 			}
 		}
 
-		// 2. Categorize tags
 		const geo: Entry[] = [];
 		const timeRaw: { tag: string; label: string; count: number; endYear: number | null }[] = [];
 		const topicMap = new Map<string, Entry[]>();
 		const other: Entry[] = [];
 
 		for (const [tag, count] of counts) {
-			if (count <= 2) continue;
+			if (count < 2) continue;
 
 			const label = readableValue(tag);
 			const entry: Entry = { tag, label, count };
@@ -187,7 +187,6 @@
 			topicGroups.push({ key: 'Other', entries: sortByLabel(other), grouped: true });
 		}
 
-		// -- Geography
 		const geoMap = new Map<string, Entry[]>();
 		for (const e of sortByLabel(geo)) {
 			const l = e.label[0].toUpperCase();
@@ -198,13 +197,13 @@
 			.map(([key, entries]) => ({ key, entries, grouped: true }))
 			.sort((a, b) => (a.key as string).localeCompare(b.key as string));
 
-		// Chart types from the category field
 		const catCounts = new Map<string, number>();
 		for (const fig of figures) {
 			const cat = fig.category?.trim();
 			if (cat && VALID_CATEGORIES.has(cat)) catCounts.set(cat, (catCounts.get(cat) ?? 0) + 1);
 		}
 		const typeEntries: Entry[] = Array.from(catCounts.entries())
+			.filter(([, count]) => count > 2)
 			.map(([cat, count]) => ({ tag: `category:${cat}`, label: cat, count }))
 			.sort((a, b) => b.count - a.count);
 		const typeGroups: EntryGroup[] =
@@ -218,19 +217,37 @@
 		].filter((section) => section.groups.length > 0);
 	});
 
-	let viewportElement = $state<HTMLElement | null>(null);
+	let openSection = $state<string>('Chart Type');
+
+	function getOpenSection() {
+		return openSection;
+	}
+
+	function setOpenSection(next: string) {
+		if (next) openSection = next;
+	}
 
 	$effect(() => {
-		if (selectedTheme && viewportElement) {
+		if (!selectedTheme) return;
+		for (const section of sectionsData) {
+			for (const group of section.groups) {
+				if (group.entries.some((e) => e.tag === selectedTheme)) {
+					openSection = section.title;
+					return;
+				}
+			}
+		}
+	});
+
+	let rootEl = $state<HTMLElement | null>(null);
+
+	$effect(() => {
+		if (selectedTheme && rootEl) {
 			tick().then(() => {
-				const activeEl = viewportElement?.querySelector(
+				const activeEl = rootEl?.querySelector(
 					`[data-tag="${CSS.escape(selectedTheme)}"]`
 				) as HTMLElement;
-
-				if (activeEl && viewportElement) {
-					const itemTop = activeEl.offsetTop;
-					viewportElement.scrollTo({ top: itemTop - 40, behavior: 'smooth' });
-				}
+				activeEl?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 			});
 		}
 	});
@@ -258,23 +275,14 @@
 	</button>
 {/snippet}
 
-{#snippet sectionHeader(label: string)}
-	<p
-		class="mt-4 mb-1.5 border-b border-foreground/10 pb-1 font-heading text-[11px] font-bold tracking-widest text-foreground/90 uppercase first:mt-0"
-	>
-		{label}
-	</p>
-{/snippet}
-
 {#snippet groupMark(key: string)}
 	<p class="mt-2 mb-0.5 pl-3 font-sans text-[10px] font-bold tracking-wider uppercase">
 		{key}
 	</p>
 {/snippet}
 
-{#snippet sectionBlock(title: string, groups: EntryGroup[])}
-	<section class="mt-6 first:mt-3">
-		{@render sectionHeader(title)}
+{#snippet sectionContent(groups: EntryGroup[])}
+	<div>
 		{#each groups as group}
 			<div>
 				{#if group.grouped && group.key}
@@ -289,19 +297,30 @@
 				{/if}
 			</div>
 		{/each}
-	</section>
+	</div>
 {/snippet}
 
-<ScrollArea
-	bind:viewportRef={viewportElement}
-	class="scroll-fade w-full {mobile ? 'h-[50svh]' : 'h-[240px]'}"
+<Accordion.Root
+	bind:ref={rootEl}
+	type="single"
+	bind:value={getOpenSection, setOpenSection}
+	class="w-full px-3 md:px-0"
 >
-	<div class="py-3 {mobile ? 'px-5' : ''}">
-		{#each sectionsData as section (section.title)}
-			{@render sectionBlock(section.title, section.groups)}
-		{/each}
-	</div>
-</ScrollArea>
+	{#each sectionsData as section (section.title)}
+		<Accordion.Item value={section.title} class="border-foreground/10">
+			<Accordion.Trigger
+				class="py-4 font-heading text-[11px] font-bold tracking-widest text-foreground/90 uppercase hover:no-underline md:py-2"
+			>
+				{section.title}
+			</Accordion.Trigger>
+			<Accordion.Content class="pt-0 pb-1">
+				<ScrollArea class="scroll-fade {mobile ? 'h-[35svh]' : 'h-[160px]'}">
+					{@render sectionContent(section.groups)}
+				</ScrollArea>
+			</Accordion.Content>
+		</Accordion.Item>
+	{/each}
+</Accordion.Root>
 
 <style>
 	.dotleader {
@@ -312,19 +331,24 @@
 		background-position: left bottom;
 	}
 
+	:global(.scroll-fade [data-slot='scroll-area-viewport']) {
+		padding-block: 1rem;
+		padding-right: 0.75rem;
+	}
+
 	:global(.scroll-fade) {
 		mask-image: linear-gradient(
 			to bottom,
 			transparent,
-			black 1.5rem,
-			black calc(100% - 1.5rem),
+			black 1.25rem,
+			black calc(100% - 1.25rem),
 			transparent
 		);
 		-webkit-mask-image: linear-gradient(
 			to bottom,
 			transparent,
-			black 1.5rem,
-			black calc(100% - 1.5rem),
+			black 1.25rem,
+			black calc(100% - 1.25rem),
 			transparent
 		);
 	}
