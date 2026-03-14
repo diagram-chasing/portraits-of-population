@@ -214,6 +214,23 @@
 	}
 
 	let sheetOpen = $state(false);
+	let canvasActive = $state(false);
+
+	$effect(() => {
+		if (!canvasActive) return;
+		function onKey(e: KeyboardEvent) {
+			if (e.key === 'Escape') canvasActive = false;
+		}
+		function onPointerDown(e: PointerEvent) {
+			if (canvasEl && !canvasEl.contains(e.target as Node)) canvasActive = false;
+		}
+		document.addEventListener('keydown', onKey);
+		document.addEventListener('pointerdown', onPointerDown, true);
+		return () => {
+			document.removeEventListener('keydown', onKey);
+			document.removeEventListener('pointerdown', onPointerDown, true);
+		};
+	});
 
 	function handleIndexSelectTheme(tag: string) {
 		handleSelectTheme(tag);
@@ -398,6 +415,8 @@
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
 		<div class="mr-auto hidden w-full max-w-[280px] md:block">
+			{@render sidebarLabel('Browse by topic')}
+
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
 		</div>
 	</aside>
@@ -411,11 +430,29 @@
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
 
+			{#if !canvasActive}
+				<button
+					class="absolute inset-0 z-10 cursor-pointer border-0 bg-transparent p-0"
+					style="touch-action: auto;"
+					onclick={() => (canvasActive = true)}
+					aria-label="Click to interact with the visualisation"
+				>
+					{#if !loading}
+						<span
+							class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-black/60 px-4 py-1.5 font-sans text-[11px] tracking-wide text-white/90 backdrop-blur-sm"
+						>
+							<span class="hidden md:inline">Click to pan &amp; zoom</span>
+							<span class="md:hidden">Tap to explore</span>
+						</span>
+					{/if}
+				</button>
+			{/if}
+
 			{#if hasFilters}
 				<Button
 					size="sm"
 					variant="outline"
-					class="absolute top-3 left-1/2 z-10 h-9 -translate-x-1/2 gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs tracking-widest uppercase md:hidden"
+					class="absolute top-3 left-1/2 z-20 h-9 -translate-x-1/2 gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs tracking-widest uppercase md:hidden"
 					onclick={clearFilters}
 				>
 					<X class="size-3" />
@@ -447,8 +484,6 @@
 		</div>
 	</div>
 </div>
-
-<!-- Desktop index -->
 
 <Sheet.Root bind:open={sheetOpen}>
 	<Sheet.Content

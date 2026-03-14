@@ -1,10 +1,7 @@
 <script lang="ts">
-	import Fuse from 'fuse.js';
 	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
-	import * as InputGroup from '$lib/components/ui/input-group/index.js';
 	import type { FigureEntry } from './tsne-renderer.js';
 	import { tick } from 'svelte';
-	import { Search } from '@lucide/svelte';
 
 	interface Props {
 		figures: FigureEntry[];
@@ -15,27 +12,18 @@
 
 	let { figures, selectedTheme, onSelectTheme, mobile = false }: Props = $props();
 
+	type Entry = { tag: string; label: string; count: number };
+	type EntryGroup = { key?: string; entries: Entry[]; grouped: boolean };
+
 	function readableValue(raw: string): string {
 		const colon = raw.indexOf(':');
 		const value = colon === -1 ? raw : raw.slice(colon + 1);
 		return value.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 	}
 
-	const tagCounts = $derived.by(() => {
-		const counts = new Map<string, number>();
-		for (const fig of figures) {
-			if (!fig.tags) continue;
-			for (const t of fig.tags.split(';')) {
-				const tag = t.trim();
-				if (tag) counts.set(tag, (counts.get(tag) ?? 0) + 1);
-			}
-		}
-		return counts;
-	});
+	const sortByLabel = (arr: Entry[]) => arr.sort((a, b) => a.label.localeCompare(b.label));
 
-	type Entry = { tag: string; label: string; count: number };
-
-	// Semantic grouping for topics that should be grouped under an explicit parent
+	// --- Constants ---
 	const SEMANTIC_GROUPS: Record<string, string> = {
 		buddhism: 'Religion',
 		hinduism: 'Religion',
@@ -55,7 +43,6 @@
 		caste: 'Caste'
 	};
 
-	// Indian state geo tags to exclude (already covered by IndiaTileMap)
 	const STATE_GEO_TAGS = new Set([
 		'geo:andhra_pradesh',
 		'geo:arunachal_pradesh',
@@ -93,14 +80,23 @@
 		'geo:union_territories',
 		'geo:mysore'
 	]);
+	const sectionsData = $derived.by(() => {
+		const counts = new Map<string, number>();
+		for (const fig of figures) {
+			if (!fig.tags) continue;
+			for (const t of fig.tags.split(';')) {
+				const tag = t.trim();
+				if (tag) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+			}
+		}
 
-	const sections = $derived.by(() => {
+		// 2. Categorize tags
 		const geo: Entry[] = [];
 		const timeRaw: { tag: string; label: string; count: number; endYear: number | null }[] = [];
 		const topicMap = new Map<string, Entry[]>();
 		const other: Entry[] = [];
 
-		for (const [tag, count] of tagCounts) {
+		for (const [tag, count] of counts) {
 			if (count <= 2) continue;
 
 			const label = readableValue(tag);
@@ -110,122 +106,82 @@
 				if (!STATE_GEO_TAGS.has(tag)) geo.push(entry);
 			} else if (tag.startsWith('time:')) {
 				const value = tag.slice(5);
-				const rangeMatch = value.match(/^(\d{4})-(\d{4})$/);
-				const singleMatch = value.match(/^(\d{4})$/);
-				const endYear = rangeMatch
-					? parseInt(rangeMatch[2])
-					: singleMatch
-						? parseInt(singleMatch[1])
-						: null;
+				let endYear = null;
+				const rangeMatch = value.match(/^\d{4}-(\d{4})$/);
+
+				if (rangeMatch) endYear = parseInt(rangeMatch[1], 10);
+				else {
+					const singleMatch = value.match(/^(\d{4})$/);
+					if (singleMatch) endYear = parseInt(singleMatch[1], 10);
+				}
 				timeRaw.push({ tag, label, count, endYear });
 			} else if (tag.startsWith('topic:')) {
 				const value = tag.slice(6);
-				const semanticGroup = SEMANTIC_GROUPS[value];
-				if (semanticGroup) {
-					if (!topicMap.has(semanticGroup)) topicMap.set(semanticGroup, []);
-					topicMap.get(semanticGroup)!.push(entry);
-				} else {
-					const firstWord = value.split('_')[0].split('-')[0];
-					const groupKey = firstWord[0].toUpperCase() + firstWord.slice(1);
-					if (!topicMap.has(groupKey)) topicMap.set(groupKey, []);
-					topicMap.get(groupKey)!.push(entry);
-				}
+				const groupKey =
+					SEMANTIC_GROUPS[value] ||
+					value.split(/[_-]/)[0].charAt(0).toUpperCase() + value.split(/[_-]/)[0].slice(1);
+
+				if (!topicMap.has(groupKey)) topicMap.set(groupKey, []);
+				topicMap.get(groupKey)!.push(entry);
 			} else {
 				other.push(entry);
 			}
 		}
 
-		geo.sort((a, b) => a.label.localeCompare(b.label));
-
-		// Normalize time: merge entries with the same end year
-		const endYearBuckets = new Map<number, { tags: string[]; totalCount: number }>();
+		const endYearBuckets = new Map<number, Entry>();
 		const nonNumericTime: Entry[] = [];
 
 		for (const t of timeRaw) {
 			if (t.endYear !== null) {
-				const bucket = endYearBuckets.get(t.endYear);
-				if (bucket) {
-					bucket.tags.push(t.tag);
-					bucket.totalCount += t.count;
-				} else {
-					endYearBuckets.set(t.endYear, { tags: [t.tag], totalCount: t.count });
-				}
+				const existing = endYearBuckets.get(t.endYear);
+				if (existing) existing.count += t.count;
+				else
+					endYearBuckets.set(t.endYear, { tag: t.tag, label: String(t.endYear), count: t.count });
 			} else {
 				nonNumericTime.push({ tag: t.tag, label: t.label, count: t.count });
 			}
 		}
 
-		const time: Entry[] = [];
-		for (const [year, bucket] of endYearBuckets) {
-			time.push({ tag: bucket.tags[0], label: String(year), count: bucket.totalCount });
-		}
-		time.sort((a, b) => parseInt(a.label) - parseInt(b.label));
-		time.push(...nonNumericTime);
+		const timeGroups: EntryGroup[] = [
+			{
+				grouped: false,
+				entries: [
+					...Array.from(endYearBuckets.values()).sort(
+						(a, b) => parseInt(a.label) - parseInt(b.label)
+					),
+					...nonNumericTime
+				]
+			}
+		];
 
-		const geoLetterMap = new Map<string, Entry[]>();
-		for (const e of geo) {
+		const topicGroups: EntryGroup[] = Array.from(topicMap.entries())
+			.map(([key, entries]) => ({
+				key,
+				entries: sortByLabel(entries),
+				grouped: entries.length > 1
+			}))
+			.sort((a, b) => (a.key as string).localeCompare(b.key as string));
+
+		if (other.length > 0) {
+			topicGroups.push({ key: 'Other', entries: sortByLabel(other), grouped: true });
+		}
+
+		// -- Geography
+		const geoMap = new Map<string, Entry[]>();
+		for (const e of sortByLabel(geo)) {
 			const l = e.label[0].toUpperCase();
-			if (!geoLetterMap.has(l)) geoLetterMap.set(l, []);
-			geoLetterMap.get(l)!.push(e);
+			if (!geoMap.has(l)) geoMap.set(l, []);
+			geoMap.get(l)!.push(e);
 		}
-		const geoGroups = [...geoLetterMap.entries()]
-			.sort(([a], [b]) => a.localeCompare(b))
-			.map(([letter, entries]) => ({ letter, entries }));
+		const geoGroups: EntryGroup[] = Array.from(geoMap.entries())
+			.map(([key, entries]) => ({ key, entries, grouped: true }))
+			.sort((a, b) => (a.key as string).localeCompare(b.key as string));
 
-		const topicGroups: { key: string; entries: Entry[]; grouped: boolean }[] = [];
-		for (const [key, entries] of topicMap) {
-			entries.sort((a, b) => a.label.localeCompare(b.label));
-			topicGroups.push({ key, entries, grouped: entries.length > 1 });
-		}
-		topicGroups.sort((a, b) => a.key.localeCompare(b.key));
-
-		other.sort((a, b) => a.label.localeCompare(b.label));
-
-		return { geoGroups, time, topicGroups, other };
-	});
-
-	// --- Fuse-based filter ---
-	let filterText = $state('');
-
-	// Flat list of all entries for fuse searching
-	const allEntries = $derived.by(() => {
-		const entries: Entry[] = [];
-		for (const e of sections.time) entries.push(e);
-		for (const g of sections.geoGroups) entries.push(...g.entries);
-		for (const g of sections.topicGroups) entries.push(...g.entries);
-		entries.push(...sections.other);
-		return entries;
-	});
-
-	const indexFuse = $derived(
-		new Fuse(allEntries, {
-			keys: ['label'],
-			threshold: 0.35,
-			includeScore: true
-		})
-	);
-
-	const filteredSections = $derived.by(() => {
-		const q = filterText.trim();
-		if (!q) return sections;
-
-		const matchedTags = new Set(indexFuse.search(q, { limit: 40 }).map((r) => r.item.tag));
-
-		const filterEntries = (entries: Entry[]) => entries.filter((e) => matchedTags.has(e.tag));
-
-		const geoGroups = sections.geoGroups
-			.map((g) => ({ ...g, entries: filterEntries(g.entries) }))
-			.filter((g) => g.entries.length > 0);
-
-		const time = filterEntries(sections.time);
-
-		const topicGroups = sections.topicGroups
-			.map((g) => ({ ...g, entries: filterEntries(g.entries) }))
-			.filter((g) => g.entries.length > 0);
-
-		const otherFiltered = filterEntries(sections.other);
-
-		return { geoGroups, time, topicGroups, other: otherFiltered };
+		return [
+			{ title: 'Time', groups: timeGroups.filter((g) => g.entries.length > 0) },
+			{ title: 'Topic', groups: topicGroups.filter((g) => g.entries.length > 0) },
+			{ title: 'Geography', groups: geoGroups.filter((g) => g.entries.length > 0) }
+		].filter((section) => section.groups.length > 0);
 	});
 
 	let viewportElement = $state<HTMLElement | null>(null);
@@ -239,12 +195,7 @@
 
 				if (activeEl && viewportElement) {
 					const itemTop = activeEl.offsetTop;
-					const offset = 40;
-
-					viewportElement.scrollTo({
-						top: itemTop - offset,
-						behavior: 'smooth'
-					});
+					viewportElement.scrollTo({ top: itemTop - 40, behavior: 'smooth' });
 				}
 			});
 		}
@@ -263,15 +214,13 @@
 	>
 		<span class="shrink-0 font-sans text-[12px] leading-tight">{entry.label}</span>
 		<span
-			class="dotleader min-w-[8px] flex-1 overflow-hidden font-sans text-[12px] whitespace-nowrap
-        {selectedTheme === entry.tag ? 'text-foreground/30' : 'text-foreground/15'}"
+			class="dotleader min-w-[8px] flex-1 overflow-hidden font-sans text-[12px] whitespace-nowrap {selectedTheme ===
+			entry.tag
+				? 'text-foreground/30'
+				: 'text-foreground/15'}"
 			aria-hidden="true"
 		></span>
-		<span
-			class="shrink-0 font-sans text-xs tabular-nums
-        {selectedTheme === entry.tag ? 'text-foreground/80' : 'text-foreground/80'}"
-			>{entry.count}</span
-		>
+		<span class="shrink-0 font-sans text-xs text-foreground/80 tabular-nums">{entry.count}</span>
 	</button>
 {/snippet}
 
@@ -284,98 +233,41 @@
 {/snippet}
 
 {#snippet groupMark(key: string)}
-	<p
-		class="mt-2 mb-0.5 pl-3 font-sans text-[10px] font-bold tracking-wider text-foreground/55 uppercase"
-	>
+	<p class="mt-2 mb-0.5 pl-3 font-sans text-[10px] font-bold tracking-wider uppercase">
 		{key}
 	</p>
 {/snippet}
 
-{#snippet filterInput()}
-	<div class={mobile ? 'px-5' : ''}>
-		<InputGroup.Root class="rounded-none border-x-0 border-t-0 shadow-none">
-			<InputGroup.Input
-				bind:value={filterText}
-				placeholder="Browse by topic..."
-				class="font-sans text-xs! placeholder:text-foreground/80"
-			/>
-		</InputGroup.Root>
-	</div>
-{/snippet}
-
-{#snippet timeContent()}
-	{#if filteredSections.time.length > 0}
-		<section>
-			{@render sectionHeader('Time')}
-			{#each filteredSections.time as entry (entry.tag)}
-				{@render row(entry, 1)}
-			{/each}
-		</section>
-	{/if}
-{/snippet}
-
-{#snippet geoContent()}
-	{#if filteredSections.geoGroups.length > 0}
-		<section>
-			{@render sectionHeader('Geography')}
-			{#each filteredSections.geoGroups as group (group.letter)}
-				<div>
-					{@render groupMark(group.letter)}
+{#snippet sectionBlock(title: string, groups: EntryGroup[])}
+	<section class="mt-6 first:mt-3">
+		{@render sectionHeader(title)}
+		{#each groups as group}
+			<div>
+				{#if group.grouped && group.key}
+					{@render groupMark(group.key)}
 					{#each group.entries as entry (entry.tag)}
 						{@render row(entry, 2)}
 					{/each}
-				</div>
-			{/each}
-		</section>
-	{/if}
-{/snippet}
-
-{#snippet topicContent()}
-	{#if filteredSections.topicGroups.length > 0 || filteredSections.other.length > 0}
-		<section>
-			{@render sectionHeader('Topic')}
-			{#each filteredSections.topicGroups as group (group.key)}
-				<div>
-					{#if group.grouped}
-						{@render groupMark(group.key)}
-						{#each group.entries as entry (entry.tag)}
-							{@render row(entry, 2)}
-						{/each}
-					{:else}
-						{@render row(group.entries[0], 1)}
-					{/if}
-				</div>
-			{/each}
-			{#if filteredSections.other.length > 0}
-				<div>
-					{@render groupMark('Other')}
-					{#each filteredSections.other as entry (entry.tag)}
-						{@render row(entry, 2)}
+				{:else}
+					{#each group.entries as entry (entry.tag)}
+						{@render row(entry, 1)}
 					{/each}
-				</div>
-			{/if}
-		</section>
-	{/if}
+				{/if}
+			</div>
+		{/each}
+	</section>
 {/snippet}
 
-{@render filterInput()}
-{#if mobile}
-	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[50svh]">
-		<div class="px-5 py-3">
-			{@render timeContent()}
-			{@render topicContent()}
-			{@render geoContent()}
-		</div>
-	</ScrollArea>
-{:else}
-	<ScrollArea bind:viewportRef={viewportElement} class="scroll-fade h-[240px] w-full">
-		<div class="py-3">
-			{@render timeContent()}
-			{@render topicContent()}
-			{@render geoContent()}
-		</div>
-	</ScrollArea>
-{/if}
+<ScrollArea
+	bind:viewportRef={viewportElement}
+	class="scroll-fade w-full {mobile ? 'h-[50svh]' : 'h-[240px]'}"
+>
+	<div class="py-3 {mobile ? 'px-5' : ''}">
+		{#each sectionsData as section (section.title)}
+			{@render sectionBlock(section.title, section.groups)}
+		{/each}
+	</div>
+</ScrollArea>
 
 <style>
 	.dotleader {
@@ -387,14 +279,14 @@
 	}
 
 	:global(.scroll-fade) {
-		-webkit-mask-image: linear-gradient(
+		mask-image: linear-gradient(
 			to bottom,
 			transparent,
 			black 1.5rem,
 			black calc(100% - 1.5rem),
 			transparent
 		);
-		mask-image: linear-gradient(
+		-webkit-mask-image: linear-gradient(
 			to bottom,
 			transparent,
 			black 1.5rem,
