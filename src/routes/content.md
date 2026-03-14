@@ -7,6 +7,7 @@
 	import ImageFrame from '$lib/components/ImageFrame.svelte';
 	import TooltipNote from '$lib/components/TooltipNote.svelte';
 	import DonateCTA from '$lib/components/DonateCTA.svelte';
+	import ChartTypeMap from '$lib/components/ChartTypeMap.svelte';
 	import goaSrc from '$lib/assets/images/goa.jpg';
 </script>
 The Indian government’s digital census library houses nearly 8,000 documents. Unless you are deeply interested in the subject, these records are precisely what you would expect from Indian bureaucracy. They consist of dry appendixes, endless tables, and granular reports devoid of any narrative element. Officials themselves acknowledged this reality, noting that while the census is a "mine of information," it remains a "distant, uninteresting, even intimidating, corpus" for the common reader.
@@ -63,6 +64,10 @@ Each state also had its own artists, <TooltipNote note="Technical illustrators w
 
 
 Half a century later, what makes these documents worth looking at is the tremendous and earnest effort being made to render this data interesting and engaging. This was before data visualization became cheaper to produce digitally, which means every chart, every pictogram, and every illustrated comparison was an expensive decision in terms of time and effort, especially within the already overworked departments of the government. One can imagine the writers, artists, and designers (because that is what they were, even if the bureaucracy had not used those words) who produced these documents thinking about what would actually land with a reader holding this pamphlet.
+
+<div class="breakout breakout-xl">
+<ChartTypeMap />
+</div>
 
 When the 1991 census arrived, the approach to map-making and data visualization had begun the shift toward automation. The government recognized that the "traditional way of mapping requires much time for processing of paper originals" and sought to modernize its approach.
 

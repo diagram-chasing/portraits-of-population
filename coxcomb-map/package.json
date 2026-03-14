@@ -1,0 +1,14 @@
+{
+  "name": "@eurostat-ws/coxcomb-map",
+  "main": "57ce9d2e28bce8c8@353.js",
+  "version": "353.0.0",
+  "homepage": "https://observablehq.com/@eurostat-ws/coxcomb-map",
+  "author": {
+    "name": "Eurostat's Workspace",
+    "url": "https://observablehq.com/@eurostat-ws"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
