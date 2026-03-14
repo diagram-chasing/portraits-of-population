@@ -65,11 +65,15 @@
 			}
 			if (selectedState !== null && fig.state !== selectedState) continue;
 			if (selectedTheme !== null) {
-				const tags = fig.tags
-					.toLowerCase()
-					.split(';')
-					.map((t) => t.trim());
-				if (!tags.includes(selectedTheme.toLowerCase())) continue;
+				if (selectedTheme.startsWith('category:')) {
+					if (fig.category?.trim() !== selectedTheme.slice(9)) continue;
+				} else {
+					const tags = fig.tags
+						.toLowerCase()
+						.split(';')
+						.map((t) => t.trim());
+					if (!tags.includes(selectedTheme.toLowerCase())) continue;
+				}
 			}
 			set.add(key);
 		}
@@ -330,7 +334,7 @@
 	</div>
 {/snippet}
 
-<div class="mb-12">
+<div class="mb-6 md:mb-12">
 	{@render bookTitle()}
 </div>
 
@@ -398,7 +402,7 @@
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
 		<div class="mr-auto hidden w-full max-w-[280px] md:block">
-			{@render sidebarLabel('Browse by topic')}
+			{@render sidebarLabel('Browse by...')}
 
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
 		</div>
@@ -412,18 +416,6 @@
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-
-			{#if hasFilters}
-				<Button
-					size="sm"
-					variant="outline"
-					class="absolute top-3 left-1/2 z-20 h-9 -translate-x-1/2 gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs tracking-widest uppercase md:hidden"
-					onclick={clearFilters}
-				>
-					<X class="size-3" />
-					Clear Filters
-				</Button>
-			{/if}
 
 			{#if loading}
 				<div class="absolute inset-0 flex items-center justify-center">
@@ -447,6 +439,17 @@
 				</div>
 			{/if}
 		</div>
+		{#if hasFilters}
+			<Button
+				size="sm"
+				variant="outline"
+				class=" z-20 mx-auto mt-2 h-9 w-fit gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs tracking-widest uppercase md:hidden"
+				onclick={clearFilters}
+			>
+				<X class="size-3" />
+				Clear Filters
+			</Button>
+		{/if}
 	</div>
 </div>
 

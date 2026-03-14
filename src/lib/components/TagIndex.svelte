@@ -43,6 +43,27 @@
 		caste: 'Caste'
 	};
 
+	const VALID_CATEGORIES = new Set([
+		'Bar Chart',
+		'Pie Chart',
+		'Illustration',
+		'Line Chart',
+		'Pyramid Chart',
+		'Choropleth Map',
+		'Line Map',
+		'Symbol Map',
+		'Pictogram',
+		'Stacked Bar Chart',
+		'Waffle Chart',
+		'Dot Map',
+		'Organogram',
+		'Radial Chart',
+		'Bubble Chart',
+		'Table',
+		'Photography',
+		'Dot Density Map'
+	]);
+
 	const STATE_GEO_TAGS = new Set([
 		'geo:andhra_pradesh',
 		'geo:arunachal_pradesh',
@@ -177,9 +198,22 @@
 			.map(([key, entries]) => ({ key, entries, grouped: true }))
 			.sort((a, b) => (a.key as string).localeCompare(b.key as string));
 
+		// Chart types from the category field
+		const catCounts = new Map<string, number>();
+		for (const fig of figures) {
+			const cat = fig.category?.trim();
+			if (cat && VALID_CATEGORIES.has(cat)) catCounts.set(cat, (catCounts.get(cat) ?? 0) + 1);
+		}
+		const typeEntries: Entry[] = Array.from(catCounts.entries())
+			.map(([cat, count]) => ({ tag: `category:${cat}`, label: cat, count }))
+			.sort((a, b) => b.count - a.count);
+		const typeGroups: EntryGroup[] =
+			typeEntries.length > 0 ? [{ entries: typeEntries, grouped: false }] : [];
+
 		return [
-			{ title: 'Time', groups: timeGroups.filter((g) => g.entries.length > 0) },
+			{ title: 'Chart Type', groups: typeGroups },
 			{ title: 'Topic', groups: topicGroups.filter((g) => g.entries.length > 0) },
+			{ title: 'Time', groups: timeGroups.filter((g) => g.entries.length > 0) },
 			{ title: 'Geography', groups: geoGroups.filter((g) => g.entries.length > 0) }
 		].filter((section) => section.groups.length > 0);
 	});
