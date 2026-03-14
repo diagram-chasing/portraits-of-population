@@ -177,14 +177,13 @@
 				]
 	);
 
-	// Northeast gets a two-line connector; the rest use auto
 	let INSETS = $derived<InsetConfig[]>([
 		{
 			id: 'ne',
 			title: 'Northeast',
 			shape: 'rect',
 			filter: isNE,
-			box: isMobile ? { x: 119, y: 0, w: 180, h: 180 } : { x: 159, y: 1, w: 140, h: 140 },
+			box: isMobile ? { x: 119, y: 1, w: 180, h: 180 } : { x: 159, y: 1, w: 140, h: 140 },
 			connector: !isMobile
 				? (src, dest) => `
 				M ${src.x} ${src.y + src.h}
@@ -192,7 +191,7 @@
 				M ${src.x + src.w} ${src.y + src.h}
 				L ${dest.x + dest.w} ${dest.y + dest.h}
 			`
-				: true
+				: 'auto'
 		},
 		{
 			id: 'ga',

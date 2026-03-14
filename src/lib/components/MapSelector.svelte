@@ -171,7 +171,10 @@
 >
 	<IndiaMap
 		{geojson}
-		mainlandExtent={[[5, 0], [275, 285]]}
+		mainlandExtent={[
+			[5, 0],
+			[275, 285]
+		]}
 		insets={INSETS}
 		excludeFromMainland={[isAN, isLD]}
 	>
@@ -252,9 +255,7 @@
 							{AVAILABLE_SET.has(inset.config.name)
 							? 'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
 							: 'cursor-default opacity-40'}
-							{active
-							? 'fill-foreground stroke-background'
-							: 'fill-[#E6DECE] stroke-foreground'}"
+							{active ? 'fill-foreground stroke-background' : 'fill-[#E6DECE] stroke-foreground'}"
 						onclick={() => toggle(inset.config.name)}
 						onkeydown={(e) => e.key === 'Enter' && toggle(inset.config.name)}
 						onpointerenter={(e) =>
@@ -263,9 +264,7 @@
 						onpointerleave={onLeave}
 					>
 						<title
-							>{inset.config.name}{!AVAILABLE_SET.has(inset.config.name)
-								? ' (No data)'
-								: ''}</title
+							>{inset.config.name}{!AVAILABLE_SET.has(inset.config.name) ? ' (No data)' : ''}</title
 						>
 					</circle>
 					<text
