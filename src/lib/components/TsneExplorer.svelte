@@ -9,6 +9,7 @@
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
 	import TagIndex from './TagIndex.svelte';
+	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
 	import { panzoom } from '$lib/components/panzoom';
 
 	import { browser } from '$app/environment';
@@ -459,23 +460,25 @@
 		preventScroll={false}
 		class="flex h-full max-w-sm flex-col border-l border-foreground/20 bg-background p-0"
 	>
-		<Sheet.Header class="shrink-0  px-5 pt-5 pb-3">
+		<Sheet.Header class="shrink-0 px-5 pt-5 pb-3">
 			<div class="flex items-center justify-between">
 				<Sheet.Title class="font-heading text-sm tracking-widest uppercase"></Sheet.Title>
 			</div>
 		</Sheet.Header>
-		<div class="w-full px-4">
-			{@render sidebarLabel('Filter by State')}
-			<IndiaTileMap
-				selected={selectedState}
-				onselect={(s) => {
-					handleSelectState(s);
-				}}
-			/>
-		</div>
-		<div class="min-h-0 flex-1">
-			<TagIndex {figures} {selectedTheme} onSelectTheme={handleIndexSelectTheme} mobile={true} />
-		</div>
+		<ScrollArea class="min-h-0 flex-1 px-4 pb-4">
+			<div class="w-full pb-4">
+				{@render sidebarLabel('Filter by State')}
+				<IndiaTileMap
+					selected={selectedState}
+					onselect={(s) => {
+						handleSelectState(s);
+					}}
+				/>
+			</div>
+			<div class="w-full">
+				<TagIndex {figures} {selectedTheme} onSelectTheme={handleIndexSelectTheme} mobile={true} />
+			</div>
+		</ScrollArea>
 	</Sheet.Content>
 </Sheet.Root>
 
