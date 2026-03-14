@@ -148,41 +148,16 @@ export class TsneRenderer {
 		const canvas = opts.canvas;
 		canvas.addEventListener('wheel', this.wheelHandler, { passive: false });
 
-		// PixiJS sets touch-action: none during init — override so single-finger
-		// vertical swipes scroll the page. Two-finger gestures still reach
-		// pixi-viewport's pinch plugin.
-		canvas.style.touchAction = 'pan-y';
-
-		// Track active touch pointers so we can distinguish 1-finger vs 2-finger
-		const activeTouches = new Set<number>();
-
-		canvas.addEventListener('pointerdown', (e) => {
-			if (e.pointerType === 'touch') activeTouches.add(e.pointerId);
+		canvas.addEventListener('pointerdown', () => {
 			this.pointerHeld = true;
 			opts.onSpriteHover(null, 0, 0);
 		});
-		canvas.addEventListener('pointerup', (e) => {
-			activeTouches.delete(e.pointerId);
+		canvas.addEventListener('pointerup', () => {
 			this.pointerHeld = false;
 		});
-		canvas.addEventListener('pointercancel', (e) => {
-			activeTouches.delete(e.pointerId);
+		canvas.addEventListener('pointercancel', () => {
 			this.pointerHeld = false;
 		});
-		canvas.addEventListener('pointerleave', (e) => {
-			activeTouches.delete(e.pointerId);
-		});
-
-		// Block single-finger drag from reaching pixi-viewport's drag plugin.
-		// This prevents one-finger horizontal panning (which would be inconsistent
-		// with vertical being page-scroll). Two-finger moves pass through so
-		// pinch + pan works. Single-finger taps (pointerdown/up) still reach pixi
-		// for sprite clicks.
-		canvas.addEventListener('pointermove', (e) => {
-			if (e.pointerType === 'touch' && activeTouches.size <= 1) {
-				e.stopImmediatePropagation();
-			}
-		}, { capture: true });
 	}
 
 	private setupViewportEvents() {

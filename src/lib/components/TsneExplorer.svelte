@@ -347,7 +347,7 @@
 	{@render bookTitle()}
 </div>
 
-<div class="flex h-[calc(100svh-3rem)] flex-col md:h-auto md:flex-row md:gap-6">
+<div class="flex flex-col md:h-auto md:flex-row md:gap-6">
 	<div class="flex flex-col md:hidden">
 		<div class="flex items-center gap-2 pt-2">
 			<SearchCombobox
@@ -427,7 +427,6 @@
 			<canvas
 				bind:this={canvasEl}
 				class="block h-full w-full"
-				style="touch-action: pan-y;"
 				ontouchmove={handleCanvasTouchMove}
 			></canvas>
 
@@ -588,12 +587,11 @@
 	}
 
 	.tsne-canvas {
-		flex: 1;
-		min-height: 0;
+		height: 65svh;
+		flex: none;
 	}
 	@media (min-width: 768px) {
 		.tsne-canvas {
-			flex: none;
 			height: min(80vh, var(--canvas-h));
 		}
 	}
