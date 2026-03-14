@@ -502,15 +502,17 @@
 					{#if imageLoading}
 						<Skeleton class="lightbox-img mx-auto aspect-[4/3]" />
 					{/if}
-					<img
-						src={getImgUrl(activeItem.folder_id, activeItem.filename)}
-						alt={activeItem.title}
-						class="lightbox-img mx-auto block"
-						class:hidden={imageLoading}
-						draggable="false"
-						onload={() => (imageLoading = false)}
-						use:panzoom={lightboxApi}
-					/>
+					{#key activeItem.folder_id + activeItem.filename}
+						<img
+							src={getImgUrl(activeItem.folder_id, activeItem.filename)}
+							alt={activeItem.title}
+							class="lightbox-img mx-auto block"
+							class:opacity-0={imageLoading}
+							draggable="false"
+							onload={() => (imageLoading = false)}
+							use:panzoom={lightboxApi}
+						/>
+					{/key}
 
 					{@render zoomGroup(
 						() => lightboxApi.zoomIn(),
