@@ -56,7 +56,7 @@
 	]);
 
 	let LEGEND = $derived(
-		isMobile ? { x: 15, baseY: 85, segH: 28 } : { x: 230, baseY: 240, segH: 19.5 }
+		isMobile ? { x: 5, baseY: 85, segH: 28 } : { x: 230, baseY: 240, segH: 19.5 }
 	);
 
 	const STATE_DATA: Record<string, { total: number; types: Record<string, number> }> = {};
@@ -88,6 +88,34 @@
 	let BAR_W = $derived(isMobile ? 15 : 7);
 	let BAR_MAX_H = $derived(isMobile ? 50 : 40);
 
+	let STATE_OFFSETS = $derived<Record<string, { dx: number; dy: number }>>(
+		isMobile
+			? {
+					Haryana: { dx: -14, dy: 8 },
+					Punjab: { dx: -16, dy: -6 },
+					Chandigarh: { dx: -18, dy: -18 },
+					'Himachal Pradesh': { dx: 0, dy: 8 },
+					Uttarakhand: { dx: 14, dy: 4 },
+					Delhi: { dx: 14, dy: 16 },
+					Sikkim: { dx: 0, dy: -10 },
+					Tripura: { dx: -12, dy: 6 },
+					'Arunachal Pradesh': { dx: 10, dy: -10 },
+					Assam: { dx: -10, dy: -10 },
+					Mizoram: { dx: 10, dy: 10 }
+				}
+			: {
+					Haryana: { dx: -8, dy: 6 },
+					Punjab: { dx: -10, dy: -4 },
+					Chandigarh: { dx: -12, dy: -12 },
+					'Himachal Pradesh': { dx: 10, dy: -8 },
+					Uttarakhand: { dx: 10, dy: 3 },
+					Delhi: { dx: 10, dy: 12 },
+					Sikkim: { dx: 0, dy: -6 },
+					Maharashtra: { dx: 0, dy: -10 },
+					Tripura: { dx: -8, dy: 4 }
+				}
+	);
+
 	function makeBar(cx: number, cy: number, types: Record<string, number>) {
 		const counts = getBucketCounts(types);
 		let y = cy + 10;
@@ -103,12 +131,15 @@
 		return items;
 	}
 
-	function makeItem(name: string, cx: number, cy: number) {
+	// Updated to include baseCx and baseCy for drawing leader lines
+	function makeItem(name: string, cx: number, cy: number, baseCx?: number, baseCy?: number) {
 		const data = STATE_DATA[name];
 		return {
 			name,
 			cx,
 			cy,
+			baseCx: baseCx ?? cx,
+			baseCy: baseCy ?? cy,
 			blocks: data && !isNaN(cx) ? makeBar(cx, cy, data.types) : [],
 			total: data?.total ?? 0
 		};
@@ -120,43 +151,6 @@
 		'Nct Of Delhi': 'Delhi'
 	};
 
-	const STATE_ABBR: Record<string, string> = {
-		'Andhra Pradesh': 'AP',
-		'Arunachal Pradesh': 'AR',
-		Assam: 'AS',
-		Bihar: 'BR',
-		Chandigarh: 'CH',
-		Chhattisgarh: 'CG',
-		Delhi: 'DL',
-		'Goa, Daman and Diu': 'GA',
-		Gujarat: 'GJ',
-		Haryana: 'HR',
-		'Himachal Pradesh': 'HP',
-		'Jammu & Kashmir': 'JK',
-		Jharkhand: 'JH',
-		Karnataka: 'KA',
-		Kerala: 'KL',
-		'Madhya Pradesh': 'MP',
-		Maharashtra: 'MH',
-		Manipur: 'MN',
-		Meghalaya: 'ML',
-		Mizoram: 'MZ',
-		Nagaland: 'NL',
-		Odisha: 'OD',
-		Orissa: 'OR',
-		Pondicherry: 'PY',
-		Punjab: 'PB',
-		Rajasthan: 'RJ',
-		Sikkim: 'SK',
-		'Tamil Nadu': 'TN',
-		Telangana: 'TS',
-		Tripura: 'TR',
-		'Uttar Pradesh': 'UP',
-		Uttarakhand: 'UK',
-		'West Bengal': 'WB',
-		'Andaman & Nicobar Island': 'AN',
-		Lakshadweep: 'LD'
-	};
 	const stateName = (n: string) => nameMap[n] ?? n;
 
 	const isAN = (f: any) => f.properties.ST_ID === 'IN-AN';
@@ -177,20 +171,20 @@
 
 	// Layout Boxes
 	let NE_BOX = $derived(
-		isMobile ? { x: 130, y: 5, w: 170, h: 170 } : { x: 159, y: 1, w: 140, h: 140 }
+		isMobile ? { x: 119, y: 0, w: 180, h: 180 } : { x: 159, y: 1, w: 140, h: 140 }
 	);
 	let GA_BOX = $derived(isMobile ? { x: 5, y: 420, w: 45, h: 60 } : { x: 1, y: 165, w: 40, h: 55 });
-	let DL_BOX = $derived(isMobile ? { x: 5, y: 120, w: 45, h: 65 } : { x: 1, y: 25, w: 35, h: 40 });
+	let DL_BOX = $derived(isMobile ? { x: 5, y: 190, w: 45, h: 65 } : { x: 1, y: 55, w: 35, h: 40 });
 
 	let AN = $derived(
 		isMobile
-			? { cx: 250, cy: svgH - 40, r: 8, name: 'Andaman & Nicobar Island', label: 'A & N' }
-			: { cx: 180, cy: 250, r: 8, name: 'Andaman & Nicobar Island', label: 'A & N' }
+			? { cx: 250, cy: svgH - 40, r: 8, name: 'Andaman & Nicobar Island' }
+			: { cx: 180, cy: 250, r: 8, name: 'Andaman & Nicobar Island' }
 	);
 	let LD = $derived(
 		isMobile
-			? { cx: 40, cy: svgH - 40, r: 8, name: 'Lakshadweep', label: 'LD' }
-			: { cx: 40, cy: 260, r: 8, name: 'Lakshadweep', label: 'LD' }
+			? { cx: 40, cy: svgH - 40, r: 8, name: 'Lakshadweep' }
+			: { cx: 40, cy: 260, r: 8, name: 'Lakshadweep' }
 	);
 
 	// --- DRY Helpers ---
@@ -256,16 +250,21 @@
 		)
 	);
 
-	// Items Generation
+	// Items Generation (Updated with baseCx/baseCy & offsets)
 	let mainlandItems = $derived(
 		mainlandFeatures.map((f: any, i: number) => {
 			const name = stateName(f.properties.ST_NM);
 			const ne = isNE(f);
 			const ga = isGA(f);
 			const dl = isDL(f);
-			const [cx, cy] = pathMain.centroid(f as any);
+			const [baseCx, baseCy] = pathMain.centroid(f as any);
+
+			const offset = STATE_OFFSETS[name] || { dx: 0, dy: 0 };
+			const cx = baseCx + offset.dx;
+			const cy = baseCy + offset.dy;
+
 			return {
-				...makeItem(ne || ga || dl ? '' : name, cx, cy),
+				...makeItem(ne || ga || dl ? '' : name, cx, cy, baseCx, baseCy),
 				name,
 				path: pathMain(f as any),
 				key: `m-${i}`,
@@ -279,8 +278,17 @@
 	let neItems = $derived(
 		neFeatures.map((f: any, i: number) => {
 			const name = stateName(f.properties.ST_NM);
-			const [cx, cy] = nePathGen.centroid(f as any);
-			return { ...makeItem(name, cx, cy), path: nePathGen(f as any), key: `ne-${i}` };
+			const [baseCx, baseCy] = nePathGen.centroid(f as any);
+
+			const offset = STATE_OFFSETS[name] || { dx: 0, dy: 0 };
+			const cx = baseCx + offset.dx;
+			const cy = baseCy + offset.dy;
+
+			return {
+				...makeItem(name, cx, cy, baseCx, baseCy),
+				path: nePathGen(f as any),
+				key: `ne-${i}`
+			};
 		})
 	);
 
@@ -298,14 +306,16 @@
 	let anItem = $derived(makeItem(AN.name, AN.cx, AN.cy));
 	let ldItem = $derived(makeItem(LD.name, LD.cx, LD.cy));
 
-	// Connectors
 	let neConnector = $derived(
-		createConn(
-			neFeatures,
-			NE_BOX,
-			(sb, box) =>
-				`M ${sb.x} ${sb.y + sb.h} L ${box.x} ${box.y + box.h} M ${sb.x + sb.w} ${sb.y + sb.h} L ${box.x + box.w} ${box.y + box.h}`
-		)
+		createConn(neFeatures, NE_BOX, (sb, box) => {
+			const startX = sb.x + sb.w / 2;
+			const startY = sb.y;
+			const endX = box.x + box.w / 2;
+			const endY = box.y + box.h;
+			const dropY = endY + 4;
+
+			return `M ${startX} ${startY} L ${startX} ${dropY} L ${endX} ${dropY} L ${endX} ${endY}`;
+		})
 	);
 	let gaConnector = $derived(
 		createConn(
@@ -316,12 +326,15 @@
 		)
 	);
 	let dlConnector = $derived(
-		createConn(
-			dlFeatures,
-			DL_BOX,
-			(sb, box) =>
-				`M ${sb.x} ${sb.y} L ${box.x + box.w} ${box.y} M ${sb.x} ${sb.y + sb.h} L ${box.x + box.w} ${box.y + box.h}`
-		)
+		createConn(dlFeatures, DL_BOX, (sb, box) => {
+			if (isMobile) {
+				// Box is on the bottom left. L-shape from Delhi to box edge.
+				return `M ${sb.x} ${sb.y + sb.h / 2} L ${box.x + box.w} ${sb.y + sb.h / 2} L ${box.x + box.w} ${box.y + box.h / 2}`;
+			} else {
+				// Box is on the top right. L-shape from top of Delhi to box edge.
+				return `M ${sb.x + sb.w / 2} ${sb.y} L ${sb.x + sb.w / 2} ${box.y + box.h / 2} L ${box.x} ${box.y + box.h / 2}`;
+			}
+		})
 	);
 
 	// Interactivity
@@ -359,29 +372,29 @@
 			y={conn.sourceBox.y}
 			width={conn.sourceBox.w}
 			height={conn.sourceBox.h}
-			class="pointer-events-none fill-none stroke-foreground/60 stroke-[0.6px] [stroke-dasharray:2_2]"
+			class="pointer-events-none fill-none stroke-foreground stroke-[0.4px] [stroke-dasharray:1_1]"
 		/>
 		<path
 			d={conn.connPath}
-			class="pointer-events-none fill-none stroke-foreground/65 stroke-[0.6px] [stroke-dasharray:1.5_1.5]"
+			class="pointer-events-none fill-none stroke-foreground/85 stroke-[0.4px] [stroke-dasharray:1.5_1]"
 		/>
 	{/if}
 {/snippet}
 
-{#snippet barGroup(item: { name: string; cx: number; cy: number; blocks: any[]; total: number })}
+{#snippet barGroup(
+	item: { name: string; cx: number; cy: number; blocks: any[]; total: number },
+	hideLabel = false
+)}
 	{#if item.blocks.length > 0}
 		{@const labelLeft = LEFT_LABEL_STATES.has(item.name)}
 		{@const dx = labelLeft ? -1.5 : 1.5}
-		{@const abbr = STATE_ABBR[item.name]}
 		{@const dy =
 			isMobile && item.name === 'Chandigarh' ? -7 : isMobile && item.name === 'Delhi' ? 5 : 0}
 
 		{@const labelX = item.cx + (labelLeft ? -BAR_W / 2 : BAR_W / 2) + dx}
 		{@const labelY = item.blocks[0].y + dy}
 		{@const anchor = labelLeft ? 'end' : 'start'}
-		{@const digits = String(item.total).length}
-		{@const txtW = digits * 5.2 + 1.5}
-		{@const bgX = anchor === 'start' ? labelX - 0.5 : labelX - txtW + 0.5}
+
 		<g
 			onpointerenter={(e) => onEnter(e, item.name)}
 			onpointermove={onMove}
@@ -407,15 +420,23 @@
 					y={labelY}
 					text-anchor={anchor}
 					dominant-baseline="auto"
-					class="fill-foreground font-sans text-[9px] font-bold md:text-[5px]">{item.total}</text
+					font-size={isMobile ? 10 : 6.5}
+					stroke="var(--background)"
+					stroke-width={isMobile ? 1.5 : 1}
+					class="fill-foreground font-sans font-bold [paint-order:stroke_fill]">{item.total}</text
 				>
-				{#if abbr}
+
+				{#if item.name && !hideLabel}
 					<text
 						x={item.cx}
 						y={item.cy + 12}
 						text-anchor="middle"
 						dominant-baseline="hanging"
-						class="fill-foreground/50 font-sans text-[8px] font-medium md:text-[4px]">{abbr}</text
+						font-size={isMobile ? 8.5 : 5}
+						stroke="var(--background)"
+						stroke-width={isMobile ? 1.2 : 0.9}
+						class="fill-foreground/90 font-sans font-bold tracking-tighter [paint-order:stroke_fill]"
+						>{item.name}</text
 					>
 				{/if}
 			</g>
@@ -427,10 +448,11 @@
 	box: any,
 	id: string,
 	label: string,
-	textClass: string,
+	fontSize: number,
 	paths: any[],
 	barItems: any[],
-	connData: any
+	connData: any,
+	hideLabel: boolean = true
 )}
 	{@render connector(connData)}
 	<rect
@@ -445,7 +467,10 @@
 		y={box.y + 8}
 		text-anchor="middle"
 		dominant-baseline="middle"
-		class="pointer-events-none fill-foreground font-sans {textClass} font-extrabold tracking-wide uppercase"
+		font-size={fontSize}
+		stroke="var(--background)"
+		stroke-width="1.5"
+		class="pointer-events-none fill-foreground font-sans font-extrabold tracking-wide uppercase [paint-order:stroke_fill]"
 	>
 		{label}
 	</text>
@@ -456,7 +481,16 @@
 	</g>
 	<g clip-path="url(#{id})">
 		{#each barItems as item (item.key || item.name)}
-			{@render barGroup(item)}
+			{#if item.hasData && (item.cx !== item.baseCx || item.cy !== item.baseCy)}
+				<line
+					x1={item.baseCx}
+					y1={item.baseCy}
+					x2={item.cx}
+					y2={item.cy}
+					class="pointer-events-none stroke-foreground/40 stroke-[0.4px] [stroke-dasharray:1_1]"
+				/>
+			{/if}
+			{@render barGroup(item, hideLabel)}
 		{/each}
 	</g>
 {/snippet}
@@ -469,14 +503,6 @@
 		class="pointer-events-none fill-[#E6DECE] stroke-foreground/30 stroke-[0.5px]"
 	/>
 	{@render barGroup(item)}
-	<text
-		x={island.cx}
-		y={island.cy + island.r + 8}
-		text-anchor="middle"
-		class="pointer-events-none fill-foreground font-sans text-[6px] font-extrabold tracking-wide uppercase"
-	>
-		{island.label}
-	</text>
 {/snippet}
 
 <div class="relative mx-auto w-full max-w-3xl px-4">
@@ -494,7 +520,7 @@
 	</header>
 
 	<svg
-		class="block w-full border-2 border-double border-border/30 p-8"
+		class="block w-full"
 		viewBox="0 0 300 {svgH}"
 		preserveAspectRatio="xMidYMid meet"
 		role="img"
@@ -525,6 +551,20 @@
 			{/each}
 		</g>
 
+		<g class="pointer-events-none">
+			{#each mainlandItems as item (item.key)}
+				{#if item.hasData && (item.cx !== item.baseCx || item.cy !== item.baseCy)}
+					<line
+						x1={item.baseCx}
+						y1={item.baseCy}
+						x2={item.cx}
+						y2={item.cy}
+						class="stroke-foreground/40 stroke-[0.4px] [stroke-dasharray:1_1]"
+					/>
+				{/if}
+			{/each}
+		</g>
+
 		{#each mainlandItems as item (item.key)}
 			{@render barGroup(item)}
 		{/each}
@@ -533,17 +573,26 @@
 			NE_BOX,
 			'ctm-clip-ne',
 			'Northeast',
-			'text-[7px]',
+			isMobile ? 8 : 6,
 			neItems,
 			neItems,
-			neConnector
+			neConnector,
+			false
 		)}
-		{@render insetBox(GA_BOX, 'ctm-clip-ga', 'Goa', 'text-[6px]', gaPaths, [goaItem], gaConnector)}
+		{@render insetBox(
+			GA_BOX,
+			'ctm-clip-ga',
+			'Goa',
+			isMobile ? 6 : 4.5,
+			gaPaths,
+			[goaItem],
+			gaConnector
+		)}
 		{@render insetBox(
 			DL_BOX,
 			'ctm-clip-dl',
 			'Delhi',
-			'text-[6px]',
+			isMobile ? 6 : 4.5,
 			dlPaths,
 			[delhiItem],
 			dlConnector
@@ -554,6 +603,7 @@
 
 		{#each MACRO_CATEGORIES as cat, i}
 			{@const segY = LEGEND.baseY - (MACRO_CATEGORIES.length - i) * LEGEND.segH}
+
 			<rect
 				x={LEGEND.x}
 				y={segY}
@@ -563,10 +613,11 @@
 				stroke="var(--background)"
 				stroke-width="0.3"
 			/>
+
 			<foreignObject
 				x={LEGEND.x + BAR_W + 3}
 				y={segY - LEGEND.segH / 2}
-				width={isMobile ? 100 : 60}
+				width={isMobile ? 100 : 50}
 				height={LEGEND.segH * 2}
 				class="pointer-events-none"
 			>
@@ -580,23 +631,16 @@
 				</div>
 			</foreignObject>
 		{/each}
-		<rect
-			x={LEGEND.x}
-			y={LEGEND.baseY - 0.5}
-			width={BAR_W * 2}
-			height={0.5}
-			class="pointer-events-none fill-foreground"
-		/>
 	</svg>
 </div>
 
 {#if hoveredState && hoveredData}
 	{@const counts = getBucketCounts(hoveredData.types)}
 	<div
-		class="pointer-events-none fixed z-50 rounded-md bg-foreground px-3 py-2.5 font-sans shadow-lg"
+		class="pointer-events-none fixed z-50 rounded-md bg-foreground px-3 py-2.5 font-sans text-background shadow-lg"
 		style="left: {tipX + 14}px; top: {tipY - 36}px;"
 	>
-		<div class="mb-1 text-[12px] font-bold text-background">{hoveredState}</div>
+		<div class="mb-1 text-[12px] font-bold">{hoveredState}</div>
 		<div class="mb-2 text-[10px] tracking-wider text-background/60 uppercase">
 			{hoveredData.total} Total
 		</div>
