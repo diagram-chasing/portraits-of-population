@@ -25,6 +25,11 @@
 		}
 	];
 
+	const PATTERN_MAP: Record<string, string> = {
+		'Illustrations & Diagrams': 'url(#hatch-illust)',
+		'Statistical Charts': 'url(#hatch-stats)',
+		'Thematic Maps': 'url(#hatch-maps)'
+	};
 	const BUCKET_MAP: Record<string, string> = {
 		Illustration: 'Illustrations & Diagrams',
 		Pictogram: 'Illustrations & Diagrams',
@@ -410,8 +415,16 @@
 					width={b.w}
 					height={b.h}
 					fill={b.color}
-					stroke="var(--background)"
-					stroke-width="0.3"
+					stroke="var(--foreground)"
+					stroke-width="0.2"
+				/>
+				<rect
+					x={b.x}
+					y={b.y}
+					width={b.w}
+					height={b.h}
+					fill={PATTERN_MAP[b.name]}
+					class="pointer-events-none"
 				/>
 			{/each}
 			<g class="pointer-events-none">
@@ -536,6 +549,26 @@
 			<clipPath id="ctm-clip-dl">
 				<rect x={DL_BOX.x} y={DL_BOX.y} width={DL_BOX.w} height={DL_BOX.h} />
 			</clipPath>
+
+			<defs>
+				<pattern
+					id="hatch-illust"
+					width="1"
+					height="1"
+					patternUnits="userSpaceOnUse"
+					patternTransform="rotate(45)"
+				>
+					<line x1="0" y1="0" x2="0" y2="4" stroke="white" stroke-width="1" opacity="0.4" />
+				</pattern>
+
+				<pattern id="hatch-stats" width="2" height="2" patternUnits="userSpaceOnUse">
+					<path d="M 4 0 L 0 0 0 4" fill="none" stroke="white" stroke-width="0.4" opacity="0.4" />
+				</pattern>
+
+				<pattern id="hatch-maps" width="1" height="1" patternUnits="userSpaceOnUse">
+					<circle cx="1" cy="1" r="0.5" fill="white" opacity="0.5" />
+				</pattern>
+			</defs>
 		</defs>
 
 		<g class="pointer-events-none">
@@ -543,14 +576,15 @@
 				<path
 					d={item.path}
 					class={item.isNE
-						? 'fill-foreground/[0.03] stroke-foreground/25 stroke-[0.5px]'
+						? 'fill-foreground/[0.03] stroke-foreground/40 stroke-[0.8px]'
 						: item.hasData
-							? 'fill-foreground/25 stroke-foreground/25 stroke-[0.5px]'
-							: 'fill-foreground/[0.04] stroke-foreground/15 stroke-[0.5px]'}
+							? 'fill-foreground/20 stroke-foreground/60 stroke-[0.2px]'
+							: 'fill-foreground/[0.04] stroke-foreground/30 stroke-[0.6px]'}
+					stroke-linejoin="round"
+					stroke-linecap="round"
 				/>
 			{/each}
 		</g>
-
 		<g class="pointer-events-none">
 			{#each mainlandItems as item (item.key)}
 				{#if item.hasData && (item.cx !== item.baseCx || item.cy !== item.baseCy)}
@@ -604,14 +638,15 @@
 		{#each MACRO_CATEGORIES as cat, i}
 			{@const segY = LEGEND.baseY - (MACRO_CATEGORIES.length - i) * LEGEND.segH}
 
+			<rect x={LEGEND.x} y={segY} width={BAR_W} height={LEGEND.segH} fill={cat.color} />
 			<rect
 				x={LEGEND.x}
 				y={segY}
 				width={BAR_W}
 				height={LEGEND.segH}
-				fill={cat.color}
-				stroke="var(--background)"
-				stroke-width="0.3"
+				stroke="var(--color-background)"
+				stroke-width={0.3}
+				fill={PATTERN_MAP[cat.name]}
 			/>
 
 			<foreignObject
