@@ -52,7 +52,9 @@ const TIER_THRESHOLDS_MOBILE: Record<number, number> = { 1: 0, 2: 0.06, 3: 0.15 
 const LABEL_MAX_SCALE = 4.5;
 const LABEL_MIN_SCALE = 0.8;
 const LABEL_SIDE_OFFSET = 0;
-const MOBILE_FULLNAME_INV_SCALE = 2.2;
+const MOBILE_LABEL_MAX_SCALE = 8.5;
+const MOBILE_FULLNAME_MIN_ZOOM = 0.23;
+
 const MOBILE_BREAKPOINT = 600;
 
 export class TsneRenderer {
@@ -139,7 +141,7 @@ export class TsneRenderer {
 			events: this.app!.renderer.events
 		});
 
-		this.viewport.drag().pinch().wheel().decelerate({ friction: 0.93 }).clampZoom({ minScale: 0.1, maxScale: 4 });
+		this.viewport.drag().pinch().wheel().decelerate({ friction: 0.93 });
 		this.app!.stage.addChild(this.viewport);
 	}
 
@@ -331,7 +333,10 @@ export class TsneRenderer {
 		if (!this.mapOverlay || !this.viewport) return;
 
 		const vpScale = this.viewport.scale.x;
-		const invScale = Math.min(LABEL_MAX_SCALE, Math.max(LABEL_MIN_SCALE, 1 / vpScale));
+
+		const maxScale = this.isMobile ? MOBILE_LABEL_MAX_SCALE : LABEL_MAX_SCALE;
+		const invScale = Math.min(maxScale, Math.max(LABEL_MIN_SCALE, 1 / vpScale));
+
 		const thresholds = this.isMobile ? TIER_THRESHOLDS_MOBILE : TIER_THRESHOLDS;
 		const dim = this.labelsDimmed && vpScale < this.LABEL_DIM_SCALE_THRESHOLD;
 
@@ -340,7 +345,6 @@ export class TsneRenderer {
 			const visible = vpScale >= thresholds[rec.label.tier];
 			rec.targetAlpha = visible ? (dim ? this.LABEL_DIM_ALPHA : 1) : 0;
 
-			// Switch text style and box when dim state changes
 			if (rec.isDimmed !== dim) {
 				rec.isDimmed = dim;
 				rec.text.style.fill = dim ? 0xd4c9a8 : CANVAS_THEME.labelTextFill;
@@ -348,8 +352,9 @@ export class TsneRenderer {
 			}
 
 			if (this.isMobile) {
-				const useFullName = invScale < MOBILE_FULLNAME_INV_SCALE;
+				const useFullName = vpScale >= MOBILE_FULLNAME_MIN_ZOOM;
 				const desired = useFullName ? rec.label.name : rec.label.abbr;
+
 				if (rec.text.text !== desired) {
 					rec.text.text = desired;
 					this.updateSingleLabelBg(rec);
@@ -456,6 +461,8 @@ export class TsneRenderer {
 		const worldW = (isMap ? this.opts.mapCols : this.opts.gridCols) * cell;
 		const worldH = (isMap ? this.opts.mapRows : this.opts.gridRows) * cell;
 		const scale = Math.min(this.viewport.screenWidth / worldW, this.viewport.screenHeight / worldH) * 0.95;
+
+		this.viewport.clampZoom({ minScale: scale * 0.8, maxScale: 4 });
 
 		this.animateViewport({ time: this.animDuration, position: { x: worldW / 2, y: worldH / 2 }, scale, callback: () => this.scheduleFullResLoad() });
 	}

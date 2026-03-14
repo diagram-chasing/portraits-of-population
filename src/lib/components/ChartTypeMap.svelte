@@ -136,7 +136,6 @@
 		return items;
 	}
 
-	// Updated to include baseCx and baseCy for drawing leader lines
 	function makeItem(name: string, cx: number, cy: number, baseCx?: number, baseCy?: number) {
 		const data = STATE_DATA[name];
 		return {
@@ -201,12 +200,60 @@
 		return d3.geoPath(proj);
 	}
 
-	function createConn(features: any[], destBox: any, pathFn: (sb: any, box: any) => string) {
+	// --- Box & Connector Logic ---
+	const getBoxPoints = (b: any) => [
+		{ x: b.x + b.w / 2, y: b.y, dir: 'N' },
+		{ x: b.x + b.w / 2, y: b.y + b.h, dir: 'S' },
+		{ x: b.x, y: b.y + b.h / 2, dir: 'W' },
+		{ x: b.x + b.w, y: b.y + b.h / 2, dir: 'E' }
+	];
+
+	const getOptimalConnection = (b1: any, b2: any) => {
+		const pts1 = getBoxPoints(b1);
+		const pts2 = getBoxPoints(b2);
+		let min = Infinity,
+			best = [pts1[0], pts2[0]];
+		for (const p1 of pts1) {
+			for (const p2 of pts2) {
+				const d = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+				if (d < min) {
+					min = d;
+					best = [p1, p2];
+				}
+			}
+		}
+		return best;
+	};
+
+	const orthogonalConnector = (p1: any, p2: any) => {
+		const isEw1 = ['E', 'W'].includes(p1.dir),
+			isEw2 = ['E', 'W'].includes(p2.dir);
+		if (isEw1 && isEw2)
+			return `M ${p1.x} ${p1.y} L ${p1.x + (p2.x - p1.x) / 2} ${p1.y} L ${p1.x + (p2.x - p1.x) / 2} ${p2.y} L ${p2.x} ${p2.y}`;
+		if (!isEw1 && !isEw2)
+			return `M ${p1.x} ${p1.y} L ${p1.x} ${p1.y + (p2.y - p1.y) / 2} L ${p2.x} ${p1.y + (p2.y - p1.y) / 2} L ${p2.x} ${p2.y}`;
+		return `M ${p1.x} ${p1.y} L ${isEw1 ? p2.x : p1.x} ${isEw1 ? p1.y : p2.y} L ${p2.x} ${p2.y}`;
+	};
+
+	function createConn(features: any[], destBox: any, id?: string) {
 		if (!features.length) return null;
 		try {
 			const [[x0, y0], [x1, y1]] = pathMain.bounds({ type: 'FeatureCollection', features } as any);
-			const sb = { x: x0 - 2, y: y0 - 2, w: x1 - x0 + 4, h: y1 - y0 + 4 };
-			return { sourceBox: sb, connPath: pathFn(sb, destBox) };
+			const sourceBox = { x: x0 - 2, y: y0 - 2, w: x1 - x0 + 4, h: y1 - y0 + 4 };
+
+			let connPath = '';
+			if (id === 'NE' && !isMobile) {
+				connPath = `
+          M ${sourceBox.x} ${sourceBox.y + sourceBox.h}
+          L ${destBox.x} ${destBox.y + destBox.h}
+          M ${sourceBox.x + sourceBox.w} ${sourceBox.y + sourceBox.h}
+          L ${destBox.x + destBox.w} ${destBox.y + destBox.h}
+        `;
+			} else {
+				const [p1, p2] = getOptimalConnection(sourceBox, destBox);
+				connPath = orthogonalConnector(p1, p2);
+			}
+			return { sourceBox, connPath };
 		} catch {
 			return null;
 		}
@@ -311,36 +358,10 @@
 	let anItem = $derived(makeItem(AN.name, AN.cx, AN.cy));
 	let ldItem = $derived(makeItem(LD.name, LD.cx, LD.cy));
 
-	let neConnector = $derived(
-		createConn(neFeatures, NE_BOX, (sb, box) => {
-			const startX = sb.x + sb.w / 2;
-			const startY = sb.y;
-			const endX = box.x + box.w / 2;
-			const endY = box.y + box.h;
-			const dropY = endY + 4;
-
-			return `M ${startX} ${startY} L ${startX} ${dropY} L ${endX} ${dropY} L ${endX} ${endY}`;
-		})
-	);
-	let gaConnector = $derived(
-		createConn(
-			gaFeatures,
-			GA_BOX,
-			(sb, box) =>
-				`M ${sb.x + sb.w / 2} ${sb.y} L ${sb.x + sb.w / 2} ${box.y + box.h + 2} L ${box.x + box.w / 2} ${box.y + box.h + 2} L ${box.x + box.w / 2} ${box.y + box.h}`
-		)
-	);
-	let dlConnector = $derived(
-		createConn(dlFeatures, DL_BOX, (sb, box) => {
-			if (isMobile) {
-				// Box is on the bottom left. L-shape from Delhi to box edge.
-				return `M ${sb.x} ${sb.y + sb.h / 2} L ${box.x + box.w} ${sb.y + sb.h / 2} L ${box.x + box.w} ${box.y + box.h / 2}`;
-			} else {
-				// Box is on the top right. L-shape from top of Delhi to box edge.
-				return `M ${sb.x + sb.w / 2} ${sb.y} L ${sb.x + sb.w / 2} ${box.y + box.h / 2} L ${box.x} ${box.y + box.h / 2}`;
-			}
-		})
-	);
+	// Connectors using the unified drawing logic
+	let neConnector = $derived(createConn(neFeatures, NE_BOX, 'NE'));
+	let gaConnector = $derived(createConn(gaFeatures, GA_BOX));
+	let dlConnector = $derived(createConn(dlFeatures, DL_BOX));
 
 	// Interactivity
 	let hoveredState = $state<string | null>(null);
@@ -381,7 +402,7 @@
 		/>
 		<path
 			d={conn.connPath}
-			class="pointer-events-none fill-none stroke-foreground/85 stroke-[0.4px] [stroke-dasharray:1.5_1]"
+			class="pointer-events-none fill-none stroke-foreground/85 stroke-[0.4px] [stroke-dasharray:1.5_1] [stroke-linecap:round] [stroke-linejoin:round]"
 		/>
 	{/if}
 {/snippet}
