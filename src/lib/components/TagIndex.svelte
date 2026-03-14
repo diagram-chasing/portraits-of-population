@@ -309,7 +309,7 @@
 	{#each sectionsData as section (section.title)}
 		<Accordion.Item value={section.title} class="border-foreground/10">
 			<Accordion.Trigger
-				class="py-4 font-heading text-[11px] font-bold tracking-widest text-foreground/90 uppercase hover:no-underline md:py-2"
+				class="py-2 font-heading text-[11px] font-bold tracking-widest text-foreground/90 uppercase hover:no-underline md:py-2"
 			>
 				{section.title}
 			</Accordion.Trigger>
