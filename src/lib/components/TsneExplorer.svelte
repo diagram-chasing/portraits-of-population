@@ -215,6 +215,19 @@
 
 	let sheetOpen = $state(false);
 
+	let twoFingerHint = $state(false);
+	let hintTimer: ReturnType<typeof setTimeout>;
+
+	function handleCanvasTouchMove(e: TouchEvent) {
+		if (e.touches.length === 1) {
+			twoFingerHint = true;
+			clearTimeout(hintTimer);
+			hintTimer = setTimeout(() => (twoFingerHint = false), 1500);
+		} else {
+			twoFingerHint = false;
+		}
+	}
+
 	function handleIndexSelectTheme(tag: string) {
 		handleSelectTheme(tag);
 		sheetOpen = false;
@@ -411,7 +424,18 @@
 			class="tsne-canvas relative w-full overflow-hidden md:border md:border-foreground/20"
 			style="--canvas-h: {H}px"
 		>
-			<canvas bind:this={canvasEl} class="block h-full w-full" style="touch-action: pan-y;"></canvas>
+			<canvas
+				bind:this={canvasEl}
+				class="block h-full w-full"
+				style="touch-action: pan-y;"
+				ontouchmove={handleCanvasTouchMove}
+			></canvas>
+
+			{#if twoFingerHint}
+				<div class="two-finger-hint">
+					Use two fingers to explore
+				</div>
+			{/if}
 
 			{#if hasFilters}
 				<Button
@@ -602,6 +626,30 @@
 		max-height: 100%;
 		object-fit: contain;
 		pointer-events: auto;
+	}
+
+	.two-finger-hint {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		z-index: 20;
+		pointer-events: none;
+		white-space: nowrap;
+		border-radius: 9999px;
+		background: rgba(0, 0, 0, 0.6);
+		padding: 0.4rem 1rem;
+		font-family: var(--font-sans, sans-serif);
+		font-size: 11px;
+		letter-spacing: 0.03em;
+		color: rgba(255, 255, 255, 0.9);
+		backdrop-filter: blur(6px);
+		animation: hint-fade 1.5s ease-out forwards;
+	}
+
+	@keyframes hint-fade {
+		0%, 60% { opacity: 1; }
+		100% { opacity: 0; }
 	}
 
 	.lb-title {
