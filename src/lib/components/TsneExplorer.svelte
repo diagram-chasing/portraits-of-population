@@ -214,23 +214,6 @@
 	}
 
 	let sheetOpen = $state(false);
-	let canvasActive = $state(false);
-
-	$effect(() => {
-		if (!canvasActive) return;
-		function onKey(e: KeyboardEvent) {
-			if (e.key === 'Escape') canvasActive = false;
-		}
-		function onPointerDown(e: PointerEvent) {
-			if (canvasEl && !canvasEl.contains(e.target as Node)) canvasActive = false;
-		}
-		document.addEventListener('keydown', onKey);
-		document.addEventListener('pointerdown', onPointerDown, true);
-		return () => {
-			document.removeEventListener('keydown', onKey);
-			document.removeEventListener('pointerdown', onPointerDown, true);
-		};
-	});
 
 	function handleIndexSelectTheme(tag: string) {
 		handleSelectTheme(tag);
@@ -428,25 +411,7 @@
 			class="tsne-canvas relative w-full overflow-hidden md:border md:border-foreground/20"
 			style="--canvas-h: {H}px"
 		>
-			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-
-			{#if !canvasActive}
-				<button
-					class="absolute inset-0 z-10 cursor-pointer border-0 bg-transparent p-0"
-					style="touch-action: auto;"
-					onclick={() => (canvasActive = true)}
-					aria-label="Click to interact with the visualisation"
-				>
-					<!-- {#if !loading}
-						<span
-							class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-black/60 px-4 py-1.5 font-sans text-[11px] tracking-wide text-white/90 backdrop-blur-sm"
-						>
-							<span class="hidden md:inline">Click to pan &amp; zoom</span>
-							<span class="md:hidden">Tap to explore</span>
-						</span>
-					{/if} -->
-				</button>
-			{/if}
+			<canvas bind:this={canvasEl} class="block h-full w-full" style="touch-action: pan-y;"></canvas>
 
 			{#if hasFilters}
 				<Button
