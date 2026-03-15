@@ -1,6 +1,7 @@
 <script lang="ts">
 	import rawData from '$lib/data/metadata.csv';
 	import { IndiaMap, type InsetConfig, type StateContext, type Extent } from './india-map/index.js';
+	import { quadtree } from 'd3';
 
 	let windowWidth = $state(1024);
 	let isMobile = $derived(windowWidth < 640);
@@ -8,7 +9,7 @@
 
 	const MACRO_CATEGORIES = [
 		{
-			name: 'Illustrations & Diagrams',
+			name: 'Illustrations',
 			desc: 'Illustrations, Pictograms, Organograms, Photography, Tables',
 			color: '#D05A32'
 		},
@@ -25,17 +26,17 @@
 	];
 
 	const PATTERN_MAP: Record<string, string> = {
-		'Illustrations & Diagrams': 'url(#hatch-illust)',
+		Illustrations: 'url(#hatch-illust)',
 		Charts: 'url(#hatch-stats)',
 		Maps: 'url(#hatch-maps)'
 	};
 
 	const BUCKET_MAP: Record<string, string> = {
-		Illustration: 'Illustrations & Diagrams',
-		Pictogram: 'Illustrations & Diagrams',
-		Organogram: 'Illustrations & Diagrams',
-		Photography: 'Illustrations & Diagrams',
-		Table: 'Illustrations & Diagrams',
+		Illustration: 'Illustrations',
+		Pictogram: 'Illustrations',
+		Organogram: 'Illustrations',
+		Photography: 'Illustrations',
+		Table: 'Illustrations',
 		'Bar Chart': 'Charts',
 		'Pie Chart': 'Charts',
 		'Line Chart': 'Charts',
@@ -79,7 +80,7 @@
 
 	function getBucketCounts(types: Record<string, number>) {
 		const counts: Record<string, number> = {
-			'Illustrations & Diagrams': 0,
+			Illustrations: 0,
 			Charts: 0,
 			Maps: 0
 		};
@@ -233,18 +234,54 @@
 	let tipX = $state(0),
 		tipY = $state(0);
 
-	function onEnter(e: PointerEvent, name: string) {
-		if (e.pointerType === 'touch' || !STATE_DATA[name]) return;
-		hoveredState = name;
+	let svgEl = $state<SVGSVGElement | null>(null);
+
+	// Quadtree for nearest-bar hover detection
+	type BarPoint = { name: string; cx: number; cy: number };
+
+	function buildQuadtree(items: StateContext[]) {
+		const points: BarPoint[] = [];
+		for (const item of items) {
+			if (!STATE_DATA[item.name]) continue;
+			const { cx, cy } = getBarData(item);
+			points.push({ name: item.name, cx, cy });
+		}
+		return quadtree<BarPoint>()
+			.x((d) => d.cx)
+			.y((d) => d.cy)
+			.addAll(points);
+	}
+
+	// Convert a client-space pointer position to SVG viewBox coordinates
+	function clientToSvg(el: SVGSVGElement, clientX: number, clientY: number) {
+		const ctm = el.getScreenCTM();
+		if (!ctm) return null;
+		const inv = ctm.inverse();
+		const pt = new DOMPoint(clientX, clientY).matrixTransform(inv);
+		return { x: pt.x, y: pt.y };
+	}
+
+	// Search radius in SVG units — large enough to snap comfortably across the gap
+	const SNAP_RADIUS = $derived(isMobile ? 22 : 14);
+
+	let qt: ReturnType<typeof buildQuadtree> | null = null;
+
+	function initQuadtree(items: StateContext[]): true {
+		qt = buildQuadtree(items);
+		return true;
+	}
+
+	function onSvgMove(e: PointerEvent) {
+		if (e.pointerType === 'touch' || !svgEl || !qt) return;
 		tipX = e.clientX;
 		tipY = e.clientY;
+		const svgPt = clientToSvg(svgEl, e.clientX, e.clientY);
+		if (!svgPt) return;
+		const nearest = qt.find(svgPt.x, svgPt.y, SNAP_RADIUS);
+		hoveredState = nearest?.name ?? null;
 	}
-	function onMove(e: PointerEvent) {
-		if (e.pointerType === 'touch' || !hoveredState) return;
-		tipX = e.clientX;
-		tipY = e.clientY;
-	}
-	function onLeave(e: PointerEvent) {
+
+	function onSvgLeave(e: PointerEvent) {
 		if (e.pointerType === 'touch') return;
 		hoveredState = null;
 	}
@@ -275,14 +312,7 @@
 			/>
 		{/if}
 
-		<g
-			onpointerenter={(e) => onEnter(e, item.name)}
-			onpointermove={onMove}
-			onpointerleave={onLeave}
-			class="cursor-default"
-			role="img"
-			aria-label={item.name}
-		>
+		<g class="pointer-events-none" role="img" aria-label={item.name}>
 			{#each bar.blocks as b}
 				<rect
 					x={b.x}
@@ -353,11 +383,14 @@
 	>
 		{#snippet children(map)}
 			<svg
+				bind:this={svgEl}
 				class="block w-full"
 				viewBox="0 0 300 {svgH}"
 				preserveAspectRatio="xMidYMid meet"
 				role="img"
 				aria-label="Map of India showing visualization types used per state in the Portrait of Population series"
+				onpointermove={onSvgMove}
+				onpointerleave={onSvgLeave}
 			>
 				<defs>
 					{#each map.rectInsets as inset}
@@ -393,10 +426,12 @@
 					{#each map.mainlandItems as item (item.key)}
 						<path
 							d={item.path}
-							class={STATE_DATA[item.name]
-								? 'fill-foreground/20 stroke-foreground/60 stroke-[0.2px]'
-								: item.isInsetSource
-									? 'fill-foreground/[0.03] stroke-foreground/40 stroke-[0.8px]'
+							class={item.isInsetSource
+								? 'fill-foreground/[0.03] stroke-foreground/40 stroke-[0.8px]'
+								: STATE_DATA[item.name]
+									? hoveredState === item.name
+										? 'fill-foreground/35 stroke-foreground/70 stroke-[0.3px]'
+										: 'fill-foreground/20 stroke-foreground/60 stroke-[0.2px]'
 									: 'fill-foreground/[0.04] stroke-foreground/30 stroke-[0.6px]'}
 							stroke-linejoin="round"
 							stroke-linecap="round"
@@ -410,6 +445,21 @@
 						{@render barGroup(item, false)}
 					{/if}
 				{/each}
+				{#if map.mainlandItems.length >= 0}
+					{@const _qtInit = initQuadtree([
+						...map.mainlandItems.filter((item) => !item.isInsetSource),
+						...map.rectInsets.flatMap((inset) => inset.items),
+						...map.circleInsets.map((inset) => ({
+							name: inset.config.name,
+							feature: {} as any,
+							path: null,
+							centroid: [inset.config.cx, inset.config.cy] as [number, number],
+							region: inset.config.id,
+							key: inset.config.id,
+							isInsetSource: false
+						}))
+					])}
+				{/if}
 
 				<!-- Zoomed-in inset panels for small regions -->
 				{#each map.rectInsets as inset (inset.config.id)}
@@ -451,7 +501,12 @@
 
 					<g clip-path="url(#ctm-clip-{inset.config.id})" class="pointer-events-none">
 						{#each inset.items as item (item.key)}
-							<path d={item.path} class="fill-foreground/25 stroke-foreground/25 stroke-[0.5px]" />
+							<path
+								d={item.path}
+								class={hoveredState === item.name
+									? 'fill-foreground/35 stroke-foreground/50 stroke-[0.5px]'
+									: 'fill-foreground/25 stroke-foreground/25 stroke-[0.5px]'}
+							/>
 						{/each}
 					</g>
 
@@ -521,20 +576,27 @@
 {#if hoveredState && hoveredData}
 	{@const counts = getBucketCounts(hoveredData.types)}
 	<div
-		class="pointer-events-none fixed z-50 rounded-md bg-foreground px-3 py-2.5 font-sans text-background shadow-lg"
-		style="left: {tipX + 14}px; top: {tipY - 36}px;"
+		class="pointer-events-none fixed z-50 border border-foreground/55 bg-background px-3 pt-2.5 pb-3 shadow-sm"
+		style="left: {tipX + 14}px; top: {tipY - 36}px; min-width: 148px;"
 	>
-		<div class="mb-1 text-[12px] font-bold">{hoveredState}</div>
-		<div class="mb-2 text-[10px] tracking-wider text-background/60 uppercase">
-			{hoveredData.total} Total
-		</div>
+		<p class="text-[10px]text-foreground mb-0.5 font-heading uppercase">
+			{hoveredState}
+		</p>
+		<p class="mb-2.5 font-sans text-xs text-foreground/80">
+			{hoveredData.total} figures
+		</p>
 		<div class="space-y-1">
 			{#each MACRO_CATEGORIES as cat}
 				{#if counts[cat.name] > 0}
-					<div class="flex items-center gap-2 text-[11px] text-background/90">
-						<div class="h-2 w-2 shrink-0 rounded-[1px]" style="background:{cat.color}"></div>
-						<span class="flex-1">{cat.name}</span>
-						<span class="font-semibold">{counts[cat.name]}</span>
+					<div class="flex items-baseline gap-1.5">
+						<div class="mt-px size-2 shrink-0 self-center" style="background:{cat.color}"></div>
+						<span
+							class="tip-dotleader min-w-0 flex-1 overflow-hidden font-sans text-[10px] whitespace-nowrap"
+							aria-hidden="true">{cat.name}</span
+						>
+						<span class="font-sans text-[10px] text-foreground tabular-nums"
+							>{counts[cat.name]}</span
+						>
 					</div>
 				{/if}
 			{/each}
