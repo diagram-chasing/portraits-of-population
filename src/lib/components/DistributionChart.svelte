@@ -1,7 +1,6 @@
 <script lang="ts">
 	import rawData from '$lib/data/metadata.csv';
 	import { IndiaMap, type InsetConfig, type StateContext, type Extent } from './india-map/index.js';
-	import { quadtree } from 'd3';
 	import { MediaQuery } from 'svelte/reactivity';
 
 	const mobile = new MediaQuery('(max-width: 639px)', false);
@@ -66,7 +65,6 @@
 		isMobile ? { x: 5, baseY: 85, segH: 28 } : { x: 230, baseY: 240, segH: 19.5 }
 	);
 
-	// Aggregate per-state figure counts from the raw CSV
 	const STATE_DATA: Record<string, { total: number; types: Record<string, number> }> = {};
 
 	for (const row of rawData) {
@@ -96,7 +94,6 @@
 	let BAR_W = $derived(isMobile ? 15 : 7);
 	let BAR_MAX_H = $derived(isMobile ? 50 : 40);
 
-	// Manual nudges to keep bars from overlapping in crowded regions
 	let STATE_OFFSETS = $derived<Record<string, { dx: number; dy: number }>>(
 		isMobile
 			? {
@@ -105,7 +102,6 @@
 					Chandigarh: { dx: -18, dy: -18 },
 					'Himachal Pradesh': { dx: 0, dy: 8 },
 					Uttarakhand: { dx: 14, dy: 4 },
-					// Delhi: { dx: 0, dy: 16 },
 					Sikkim: { dx: 0, dy: -10 },
 					Tripura: { dx: -12, dy: 6 },
 					'Arunachal Pradesh': { dx: 10, dy: -10 },
@@ -188,11 +184,11 @@
 			box: isMobile ? { x: 119, y: 1, w: 180, h: 180 } : { x: 159, y: 1, w: 140, h: 140 },
 			connector: !isMobile
 				? (src, dest) => `
-				M ${src.x} ${src.y + src.h}
-				L ${dest.x} ${dest.y + dest.h}
-				M ${src.x + src.w} ${src.y + src.h}
-				L ${dest.x + dest.w} ${dest.y + dest.h}
-			`
+        M ${src.x} ${src.y + src.h}
+        L ${dest.x} ${dest.y + dest.h}
+        M ${src.x + src.w} ${src.y + src.h}
+        L ${dest.x + dest.w} ${dest.y + dest.h}
+      `
 				: 'auto'
 		},
 		{
@@ -237,57 +233,10 @@
 
 	let svgEl = $state<SVGSVGElement | null>(null);
 
-	// Quadtree for nearest-bar hover detection
-	type BarPoint = { name: string; cx: number; cy: number };
-
-	function buildQuadtree(items: StateContext[]) {
-		const points: BarPoint[] = [];
-		for (const item of items) {
-			if (!STATE_DATA[item.name]) continue;
-			const { cx, cy } = getBarData(item);
-			points.push({ name: item.name, cx, cy });
-		}
-		return quadtree<BarPoint>()
-			.x((d) => d.cx)
-			.y((d) => d.cy)
-			.addAll(points);
-	}
-
-	// Convert a client-space pointer position to SVG viewBox coordinates
-	function clientToSvg(el: SVGSVGElement, clientX: number, clientY: number) {
-		const ctm = el.getScreenCTM();
-		if (!ctm) return null;
-		const inv = ctm.inverse();
-		const pt = new DOMPoint(clientX, clientY).matrixTransform(inv);
-		return { x: pt.x, y: pt.y };
-	}
-
-	// Search radius in SVG units — large enough to snap comfortably across the gap
-	const SNAP_RADIUS = $derived(isMobile ? 22 : 14);
-
-	let qt: ReturnType<typeof buildQuadtree> | null = null;
-
-	function initQuadtree(items: StateContext[]): true {
-		qt = buildQuadtree(items);
-		return true;
-	}
-
-	function onSvgMove(e: PointerEvent, qtInstance: ReturnType<typeof buildQuadtree>) {
-		if (e.pointerType === 'touch' || !svgEl || !qtInstance) return;
-
+	function trackMouse(e: PointerEvent) {
+		if (e.pointerType === 'touch') return;
 		tipX = e.clientX;
 		tipY = e.clientY;
-
-		const svgPt = clientToSvg(svgEl, e.clientX, e.clientY);
-		if (!svgPt) return;
-
-		const nearest = qtInstance.find(svgPt.x, svgPt.y, SNAP_RADIUS);
-		hoveredState = nearest?.name ?? null;
-	}
-
-	function onSvgLeave(e: PointerEvent) {
-		if (e.pointerType === 'touch') return;
-		hoveredState = null;
 	}
 
 	let hoveredData = $derived(hoveredState ? STATE_DATA[hoveredState] : null);
@@ -384,20 +333,6 @@
 		excludeFromMainland={[isAN, isLD]}
 	>
 		{#snippet children(map)}
-			{@const currentQt = buildQuadtree([
-				...map.mainlandItems.filter((item) => !item.isInsetSource),
-				...map.rectInsets.flatMap((inset) => inset.items),
-				...map.circleInsets.map((inset) => ({
-					name: inset.config.name,
-					feature: {} as any,
-					path: null,
-					centroid: [inset.config.cx, inset.config.cy] as [number, number],
-					region: inset.config.id,
-					key: inset.config.id,
-					isInsetSource: false
-				}))
-			])}
-
 			<svg
 				bind:this={svgEl}
 				class="block w-full"
@@ -405,8 +340,7 @@
 				preserveAspectRatio="xMidYMid meet"
 				role="img"
 				aria-label="Map of India showing visualization types..."
-				onpointermove={(e) => onSvgMove(e, currentQt)}
-				onpointerleave={onSvgLeave}
+				onpointermove={trackMouse}
 			>
 				<defs>
 					{#each map.rectInsets as inset}
@@ -437,8 +371,7 @@
 					</pattern>
 				</defs>
 
-				<!-- State outlines — inset sources are dimmed since they're shown in detail elsewhere -->
-				<g class="pointer-events-none">
+				<g>
 					{#each map.mainlandItems as item (item.key)}
 						<path
 							d={item.path}
@@ -451,33 +384,22 @@
 									: 'fill-foreground/[0.04] stroke-foreground/30 stroke-[0.6px]'}
 							stroke-linejoin="round"
 							stroke-linecap="round"
+							onpointerenter={(e) => {
+								if (e.pointerType !== 'touch' && !item.isInsetSource) hoveredState = item.name;
+							}}
+							onpointerleave={(e) => {
+								if (e.pointerType !== 'touch') hoveredState = null;
+							}}
 						/>
 					{/each}
 				</g>
 
-				<!-- Stacked bars on each mainland state centroid -->
 				{#each map.mainlandItems as item (item.key)}
 					{#if !item.isInsetSource}
 						{@render barGroup(item, false)}
 					{/if}
 				{/each}
-				{#if map.mainlandItems.length >= 0}
-					{@const _qtInit = initQuadtree([
-						...map.mainlandItems.filter((item) => !item.isInsetSource),
-						...map.rectInsets.flatMap((inset) => inset.items),
-						...map.circleInsets.map((inset) => ({
-							name: inset.config.name,
-							feature: {} as any,
-							path: null,
-							centroid: [inset.config.cx, inset.config.cy] as [number, number],
-							region: inset.config.id,
-							key: inset.config.id,
-							isInsetSource: false
-						}))
-					])}
-				{/if}
 
-				<!-- Zoomed-in inset panels for small regions -->
 				{#each map.rectInsets as inset (inset.config.id)}
 					{@const box = inset.config.box}
 
@@ -515,13 +437,19 @@
 						{inset.config.title}
 					</text>
 
-					<g clip-path="url(#ctm-clip-{inset.config.id})" class="pointer-events-none">
+					<g clip-path="url(#ctm-clip-{inset.config.id})">
 						{#each inset.items as item (item.key)}
 							<path
 								d={item.path}
 								class={hoveredState === item.name
 									? 'fill-foreground/35 stroke-foreground/50 stroke-[0.5px]'
 									: 'fill-foreground/25 stroke-foreground/25 stroke-[0.5px]'}
+								onpointerenter={(e) => {
+									if (e.pointerType !== 'touch') hoveredState = item.name;
+								}}
+								onpointerleave={(e) => {
+									if (e.pointerType !== 'touch') hoveredState = null;
+								}}
 							/>
 						{/each}
 					</g>
@@ -533,13 +461,18 @@
 					</g>
 				{/each}
 
-				<!-- Island territories shown as simple circles -->
 				{#each map.circleInsets as inset (inset.config.id)}
 					<circle
 						cx={inset.config.cx}
 						cy={inset.config.cy}
 						r={inset.config.r}
-						class="pointer-events-none fill-[#E6DECE] stroke-foreground/30 stroke-[0.5px]"
+						class="fill-[#E6DECE] stroke-foreground/30 stroke-[0.5px]"
+						onpointerenter={(e) => {
+							if (e.pointerType !== 'touch') hoveredState = inset.config.name;
+						}}
+						onpointerleave={(e) => {
+							if (e.pointerType !== 'touch') hoveredState = null;
+						}}
 					/>
 					{@render barGroup(
 						{
