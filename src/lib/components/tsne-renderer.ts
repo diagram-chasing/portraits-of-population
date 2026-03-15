@@ -2,6 +2,7 @@ export type Mode = 'grid' | 'map';
 
 export interface FigureEntry {
 	folder_id: string; filename: string; title: string; category: string; tags: string;
+	page: number | null;
 	vx: number; vy: number; tx: number; ty: number; mx: number; my: number;
 	grid_col: number; grid_row: number; state: string;
 }

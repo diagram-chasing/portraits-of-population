@@ -162,6 +162,7 @@ def generate_tsne_layout(figures_dir, metadata_csv, output_path):
             "title": fig["title"],
             "category": fig["category"],
             "tags": fig.get("tags", ""),
+            "page": int(fig["page"]) if fig.get("page", "").strip().isdigit() else None,
             "vx": round(float(vx[i]), 3),
             "vy": round(float(vy[i]), 3),
             "tx": round(float(tx[i]), 3),
@@ -189,6 +190,6 @@ def generate_tsne_layout(figures_dir, metadata_csv, output_path):
 if __name__ == "__main__":
     generate_tsne_layout(
         figures_dir="src/lib/assets/figures",
-        metadata_csv="src/lib/assets/figures/metadata.csv",
+        metadata_csv="src/lib/data/metadata.csv",
         output_path="src/lib/data/layout.json",
     )

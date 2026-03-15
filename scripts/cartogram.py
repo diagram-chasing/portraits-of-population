@@ -369,6 +369,6 @@ def generate_cartogram(geojson_path, metadata_csv, output_path, cell_size_km=56,
 if __name__ == "__main__":
     generate_cartogram(
         geojson_path="src/lib/data/india_states.geojson",
-        metadata_csv="src/lib/assets/figures/metadata.csv",
+        metadata_csv="src/lib/data/metadata.csv",
         output_path="src/lib/data/cartogram.geojson",
     )

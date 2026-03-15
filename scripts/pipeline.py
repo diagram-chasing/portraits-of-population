@@ -13,7 +13,7 @@ import os
 from collections import defaultdict
 
 FIGURES_DIR = "src/lib/assets/figures"
-METADATA_CSV = os.path.join(FIGURES_DIR, "metadata.csv")
+METADATA_CSV = "src/lib/data/metadata.csv"
 LAYOUT_JSON = "src/lib/data/layout.json"
 GEOJSON_PATH = "src/lib/data/india_states.geojson"
 CARTOGRAM_PATH = "src/lib/data/cartogram.geojson"

@@ -526,11 +526,18 @@
 					<div class="flex items-start justify-between gap-4">
 						<h2 class="lb-title">{activeItem.title}</h2>
 						<Button
-							href="#view-document"
+							href={(() => {
+								const iaId = activeItem.folder_id.replace(/_/g, '-').toLowerCase();
+								const base = `https://archive.org/details/${iaId}`;
+								return activeItem.page != null
+									? `${base}/page/n${activeItem.page - 1}/mode/1up`
+									: base;
+							})()}
+							target="_blank"
+							rel="noopener noreferrer"
 							variant="default"
 							size="sm"
 							class="mt-1 shrink-0 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase"
-							onclick={(e) => e.preventDefault()}
 						>
 							View Document
 						</Button>

@@ -10,6 +10,11 @@ declare global {
 	}
 }
 
+declare module '*.csv' {
+	const data: Record<string, string>[];
+	export default data;
+}
+
 declare module '*.md' {
 	import type { Component } from 'svelte';
 	const component: Component;

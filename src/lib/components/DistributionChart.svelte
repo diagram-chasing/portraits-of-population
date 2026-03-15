@@ -1,5 +1,5 @@
 <script lang="ts">
-	import rawData from '$lib/assets/figures/metadata.csv';
+	import rawData from '$lib/data/metadata.csv';
 	import { IndiaMap, type InsetConfig, type StateContext, type Extent } from './india-map/index.js';
 
 	let windowWidth = $state(1024);

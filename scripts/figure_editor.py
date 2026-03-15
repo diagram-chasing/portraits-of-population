@@ -24,7 +24,7 @@ from PIL import Image
 from pydantic import BaseModel
 
 FIGURES_DIR = Path(__file__).parent.parent / "src/lib/assets/figures"
-METADATA_CSV = FIGURES_DIR / "metadata.csv"
+METADATA_CSV = Path(__file__).parent.parent / "src/lib/data/metadata.csv"
 
 app = FastAPI()
 
