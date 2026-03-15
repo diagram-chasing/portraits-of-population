@@ -3,7 +3,7 @@
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
 	import { untrack } from 'svelte';
-	import { TsneRenderer, type FigureEntry, type Mode } from './utils/tsne-renderer.js';
+	import { TsneRenderer, type FigureEntry, type Mode, type StateLabel } from './utils/tsne-renderer.js';
 	import { Plus, Minus, Maximize, X, List } from '@lucide/svelte';
 	import IndiaTileMap from './MapSelector.svelte';
 	import Button from './ui/button/button.svelte';
@@ -129,7 +129,7 @@
 			gridRows: ROWS,
 			mapCols: layoutData.map_cols,
 			mapRows: layoutData.map_rows,
-			stateLabels: layoutData.state_labels,
+			stateLabels: layoutData.state_labels as StateLabel[],
 			width: initW,
 			height: initH,
 			initialMode: initMode,

@@ -54,7 +54,6 @@
 
 <style>
 	:global(.pill) {
-		/* Add will-change to hardware accelerate the transition */
 		will-change: transform, opacity;
 		transition:
 			transform 700ms

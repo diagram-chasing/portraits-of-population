@@ -26,7 +26,7 @@
 		class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 py-24 pb-4 md:px-8"
 		aria-labelledby="page-title"
 	>
-		<div class="relative drop-shadow-xl">
+		<div class="relative">
 			<div
 				class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
 			>
@@ -60,7 +60,25 @@
 			</div>
 		</div>
 	</section>
-
+	<p class="m-0 my-8 text-center font-sans text-sm md:my-20">
+		By <a
+			href="#"
+			class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
+			>Aman Bhargava</a
+		>
+		and
+		<a
+			href="#"
+			class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
+			>Vivek Matthew</a
+		>
+		<br /> Illustrations by
+		<a
+			href="#"
+			class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
+			>Aditi Ankush</a
+		>
+	</p>
 	<main>{@render children()}</main>
 </div>
 <aside class="-mt-20 mb-8 text-center font-heading-rough text-background">
@@ -68,24 +86,6 @@
 </aside>
 
 <style>
-	/* ── Hero ────────────────────────────────────────────────────────────── */
-	.hero-bg-img {
-		inset: 0;
-		width: 100%;
-		height: 100%;
-		object-fit: contain;
-
-		@media (max-width: 767px) {
-			top: 50%;
-			left: 50%;
-			right: auto;
-			bottom: auto;
-			height: 100svh;
-			transform: translate(-50%, -50%);
-			object-fit: cover;
-		}
-	}
-
 	.scooped-card {
 		--scoop-radius: 24px;
 		--border-width: 4px;
