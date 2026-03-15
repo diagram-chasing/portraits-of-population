@@ -16,7 +16,7 @@
 		src,
 		alt = '',
 		side = 'right',
-		width = '260px',
+		width = '390px',
 		class: className,
 		children
 	}: Props = $props();
@@ -29,10 +29,8 @@
 	class:comic-panel-left={side === 'left'}
 	style:--cp-width={width}
 >
-	<div class="paper-stack">
-		<div class="paper-card"></div>
-		<div class="paper-card"></div>
-		<figure class="mx-4 md:mx-0">
+	<div>
+		<figure class="mx-4 border md:mx-0">
 			{#if children}
 				<div class="border-b bg-white px-2 py-3">
 					<p class="m-0 text-center font-sans text-sm leading-snug font-medium italic">
@@ -49,20 +47,20 @@
 
 <style>
 	.comic-panel {
-		width: var(--cp-width, 260px);
+		width: var(--cp-width, 390px);
 		margin-bottom: 0.75rem;
 	}
 
-	@media (max-width: 767px) {
+	@media (max-width: 1250px) {
 		.comic-panel {
 			width: 100%;
 			float: none;
-			margin-left: 0;
-			margin-right: 0;
+			margin: 0 auto;
+			max-width: var(--content-width);
 		}
 	}
 
-	@media (min-width: 1150px) {
+	@media (min-width: 1250px) {
 		.comic-panel-right {
 			float: right;
 			transform: translateY(-30%);

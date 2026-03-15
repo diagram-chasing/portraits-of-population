@@ -93,6 +93,7 @@
   --shadow-2xl: 0px 0px 1.5px 0.5px hsl(0 0% 10.1961% / 0.47);
   --tracking-normal: 0em;
   --spacing: 0.19rem;
+  --content-width: 600px;
 }
 
 .dark {
@@ -267,13 +268,13 @@
 
 
 .content-width {
-  max-width: 600px;
+  max-width: var(--content-width);
   margin-inline: auto;
   padding-inline: 1.25rem;
 }
 
 main > p {
-  max-width: 600px;
+  max-width: var(--content-width);
   margin-inline: auto;
   padding-inline: 1.25rem;
   font-family: var(--font-sans);
@@ -288,7 +289,7 @@ main p em {
 }
 
 main > h2 {
-  max-width: 600px;
+  max-width: var(--content-width);
   margin-inline: auto;
   padding-inline: 1.25rem;
   padding-bottom: 0.75rem;
@@ -356,7 +357,7 @@ main > :nth-child(7n+6) { --c1-r: -1.6deg; --c1-tx: -3px; --c2-r: 0.9deg; --c2-t
 main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-tx: 4px; }
 
 .methodology {
-  max-width: 600px;
+  max-width: var(--content-width);
   margin-inline: auto;
   border-top: 1px solid color-mix(in oklch, var(--foreground) 20%, transparent);
   margin-top: 3rem;
