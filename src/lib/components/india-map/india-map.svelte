@@ -31,7 +31,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import * as d3 from 'd3';
-	import india from '../india.json';
+	import india from '../../data/india.json';
 	import {
 		stateName,
 		createMapProjection,

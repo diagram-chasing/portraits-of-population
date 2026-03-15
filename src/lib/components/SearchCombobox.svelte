@@ -5,7 +5,7 @@
 	import * as Popover from '$lib/components/ui/popover/index.js';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import { Search, FileText, Tag, BarChart3, MapPin, X } from '@lucide/svelte';
-	import type { FigureEntry } from './tsne-renderer.js';
+	import type { FigureEntry } from './utils/tsne-renderer.js';
 
 	function readableTag(tag: string): string {
 		const colon = tag.indexOf(':');

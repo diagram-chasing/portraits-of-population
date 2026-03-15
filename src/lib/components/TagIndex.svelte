@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
 	import * as Accordion from '$lib/components/ui/accordion/index.js';
-	import type { FigureEntry } from './tsne-renderer.js';
+	import type { FigureEntry } from './utils/tsne-renderer.js';
 	import { tick } from 'svelte';
 
 	interface Props {

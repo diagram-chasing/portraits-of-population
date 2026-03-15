@@ -3,7 +3,7 @@
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
 	import { untrack } from 'svelte';
-	import { TsneRenderer, type FigureEntry, type Mode } from './tsne-renderer.js';
+	import { TsneRenderer, type FigureEntry, type Mode } from './utils/tsne-renderer.js';
 	import { Plus, Minus, Maximize, X, List } from '@lucide/svelte';
 	import IndiaTileMap from './MapSelector.svelte';
 	import Button from './ui/button/button.svelte';
@@ -11,7 +11,7 @@
 	import TagIndex from './TagIndex.svelte';
 	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
 	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
-	import { panzoom } from '$lib/components/panzoom';
+	import { panzoom } from '$lib/components/utils/panzoom';
 
 	import { browser } from '$app/environment';
 	import { SvelteURLSearchParams } from 'svelte/reactivity';

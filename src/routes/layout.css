@@ -381,7 +381,7 @@ main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-t
 
 .methodology p {
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   line-height: 1.65;
   color: var(--muted-foreground);
   margin-block: 0 1.1rem;
