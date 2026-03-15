@@ -272,13 +272,16 @@
 		return true;
 	}
 
-	function onSvgMove(e: PointerEvent) {
-		if (e.pointerType === 'touch' || !svgEl || !qt) return;
+	function onSvgMove(e: PointerEvent, qtInstance: ReturnType<typeof buildQuadtree>) {
+		if (e.pointerType === 'touch' || !svgEl || !qtInstance) return;
+
 		tipX = e.clientX;
 		tipY = e.clientY;
+
 		const svgPt = clientToSvg(svgEl, e.clientX, e.clientY);
 		if (!svgPt) return;
-		const nearest = qt.find(svgPt.x, svgPt.y, SNAP_RADIUS);
+
+		const nearest = qtInstance.find(svgPt.x, svgPt.y, SNAP_RADIUS);
 		hoveredState = nearest?.name ?? null;
 	}
 
@@ -381,14 +384,28 @@
 		excludeFromMainland={[isAN, isLD]}
 	>
 		{#snippet children(map)}
+			{@const currentQt = buildQuadtree([
+				...map.mainlandItems.filter((item) => !item.isInsetSource),
+				...map.rectInsets.flatMap((inset) => inset.items),
+				...map.circleInsets.map((inset) => ({
+					name: inset.config.name,
+					feature: {} as any,
+					path: null,
+					centroid: [inset.config.cx, inset.config.cy] as [number, number],
+					region: inset.config.id,
+					key: inset.config.id,
+					isInsetSource: false
+				}))
+			])}
+
 			<svg
 				bind:this={svgEl}
 				class="block w-full"
 				viewBox="0 0 300 {svgH}"
 				preserveAspectRatio="xMidYMid meet"
 				role="img"
-				aria-label="Map of India showing visualization types used per state in the Portrait of Population series"
-				onpointermove={onSvgMove}
+				aria-label="Map of India showing visualization types..."
+				onpointermove={(e) => onSvgMove(e, currentQt)}
 				onpointerleave={onSvgLeave}
 			>
 				<defs>
