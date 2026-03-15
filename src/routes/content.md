@@ -19,7 +19,7 @@
 The Indian government’s digital census library houses nearly 8,000 documents. Unless you are deeply interested in the subject, these records are precisely what you would expect from Indian bureaucracy. They consist of dry appendixes, endless tables, and granular reports devoid of any narrative element. Officials themselves acknowledged this reality, noting that while the census is a "mine of information," it remains a "distant, uninteresting, even intimidating, corpus" for the common reader.
 
 <ComicPanel src={comic1Src} alt="Census official buried in stacks of census volumes" side="left" width="400px">
-The census knew everything about the people. The people knew almost nothing about the census.
+"The census knew everything about the people. The people knew almost nothing about the census."
 </ComicPanel>
 
 For example, here is a quick scroll through nearly 900 pages of the '1961 Census General Report'. Apart from the handful of maps that appear in the first few pages, the document is quite tedious to go through.

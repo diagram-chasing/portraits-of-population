@@ -2,9 +2,10 @@
 	import rawData from '$lib/data/metadata.csv';
 	import { IndiaMap, type InsetConfig, type StateContext, type Extent } from './india-map/index.js';
 	import { quadtree } from 'd3';
+	import { MediaQuery } from 'svelte/reactivity';
 
-	let windowWidth = $state(1024);
-	let isMobile = $derived(windowWidth < 640);
+	const mobile = new MediaQuery('(max-width: 639px)', false);
+	const isMobile = $derived(mobile.current);
 	let svgH = $derived(isMobile ? 600 : 300);
 
 	const MACRO_CATEGORIES = [
@@ -264,16 +265,15 @@
 	// Search radius in SVG units — large enough to snap comfortably across the gap
 	const SNAP_RADIUS = $derived(isMobile ? 22 : 14);
 
-	let qtItems = $state<StateContext[]>([]);
-	let qt = $derived(buildQuadtree(qtItems));
+	let qt: ReturnType<typeof buildQuadtree> | null = null;
 
 	function initQuadtree(items: StateContext[]): true {
-		qtItems = items;
+		qt = buildQuadtree(items);
 		return true;
 	}
 
 	function onSvgMove(e: PointerEvent) {
-		if (e.pointerType === 'touch' || !svgEl) return;
+		if (e.pointerType === 'touch' || !svgEl || !qt) return;
 		tipX = e.clientX;
 		tipY = e.clientY;
 		const svgPt = clientToSvg(svgEl, e.clientX, e.clientY);
@@ -289,8 +289,6 @@
 
 	let hoveredData = $derived(hoveredState ? STATE_DATA[hoveredState] : null);
 </script>
-
-<svelte:window bind:innerWidth={windowWidth} />
 
 {#snippet barGroup(item: StateContext, hideLabel: boolean)}
 	{@const bar = getBarData(item)}
