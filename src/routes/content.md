@@ -8,7 +8,10 @@
 	import TooltipNote from '$lib/components/TooltipNote.svelte';
 	import DonateCTA from '$lib/components/DonateCTA.svelte';
 	import DistributionChart from '$lib/components/DistributionChart.svelte';
+	import CompactVideo from '$lib/components/CompactVideo.svelte';
+	import * as Accordion from '$lib/components/ui/accordion/index.js';
 	import goaSrc from '$lib/assets/images/goa.jpg';
+	import tutorialSrc from '$lib/assets/tutorial.mp4';
 </script>
 The Indian government’s digital census library houses nearly 8,000 documents. Unless you are deeply interested in the subject, these records are precisely what you would expect from Indian bureaucracy. They consist of dry appendixes, endless tables, and granular reports devoid of any narrative element. Officials themselves acknowledged this reality, noting that while the census is a "mine of information," it remains a "distant, uninteresting, even intimidating, corpus" for the common reader.
 
@@ -84,8 +87,16 @@ And so what might have begun as an effort in state messaging, originating in the
 We have extracted, categorized, and made searchable nearly 700 visualizations from public documents.
 
 
-You can <mark>click each thumbnail to know more, as well as open to that graphic directly within the census document on Internet Archive.</mark>
+You can <mark>click each image to know more, as well as open to that graphic directly within the census document </mark> on <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
 
+<Accordion.Root type="single" class="content-width mx-auto border-t border-b border-foreground/15">
+	<Accordion.Item value="tutorial" class="border-foreground/10">
+		<Accordion.Trigger class="py-2 font-heading text-[11px] font-bold tracking-widest text-foreground/60 uppercase hover:no-underline">How to use the archive</Accordion.Trigger>
+		<Accordion.Content class="py-12">
+			<CompactVideo src={tutorialSrc} />
+		</Accordion.Content>
+	</Accordion.Item>
+</Accordion.Root>
 
 We'll continue to add to the archive as we discover more, and there are undoubtedly more. Explore it below.
 

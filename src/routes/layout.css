@@ -407,6 +407,16 @@ main > :nth-child(7n+7) { --c1-r: -3.2deg; --c1-tx: -5px; --c2-r: 2.8deg; --c2-t
   color: inherit;
 }
 
+.link {
+
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+  color: inherit;
+
+}
+
 .methodology-link:hover {
   text-decoration-style: solid;
   color: var(--foreground);
