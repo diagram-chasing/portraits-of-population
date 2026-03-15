@@ -7,19 +7,17 @@
 	import { onMount } from 'svelte';
 
 	let scrollY = $state(0);
-	let pageHeight = $state(1); // Default to 1 to prevent division by zero before mount
+	let pageHeight = $state(1);
 
 	const isMobile = new MediaQuery('max-width: 767px');
 
 	onMount(() => {
-		// Calculate height once on mount
 		const updateHeight = () => {
 			pageHeight = document.documentElement.scrollHeight;
 		};
 
 		updateHeight();
 
-		// Only recalculate when the window resizes, NOT when it scrolls
 		window.addEventListener('resize', updateHeight);
 		return () => window.removeEventListener('resize', updateHeight);
 	});
@@ -27,7 +25,6 @@
 	const pillVisible = $derived.by(() => {
 		if (pageHeight <= 1) return false;
 		const pct = scrollY / pageHeight;
-		// On mobile, visible between 2% and 12% scroll depth
 		return isMobile.current ? pct > 0.02 && pct < 0.2 : pct < 0.1;
 	});
 

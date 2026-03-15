@@ -18,13 +18,20 @@
 	let duration = $state(0);
 	let sliderValue = $state(0);
 	let playbackRate = $state(2);
+	let isDragging = $state(false); // New: Tracks when the user is holding the slider
 
 	const speeds = [1, 1.5, 2];
 
 	function toggle(e: MouseEvent) {
 		e.stopPropagation();
 		if (!videoEl) return;
-		paused ? videoEl.play() : videoEl.pause();
+
+		// MUST call play() directly in the user click event to pass browser security
+		if (videoEl.paused) {
+			videoEl.play();
+		} else {
+			videoEl.pause();
+		}
 	}
 
 	function cycleSpeed(e: MouseEvent) {
@@ -36,31 +43,39 @@
 	}
 
 	function onValueChange(v: number) {
-		if (!videoEl) return;
-		videoEl.currentTime = v;
+		sliderValue = v;
+		if (videoEl) videoEl.currentTime = v;
 	}
 
 	function seekTo(t: number) {
-		if (!videoEl) return;
-		videoEl.currentTime = t;
 		sliderValue = t;
+		if (videoEl) videoEl.currentTime = t;
 	}
 
 	const keyframes: { page: number; t: number }[] = meta.keyframes;
 	const metaDuration: number = meta.duration;
 </script>
 
+<svelte:window
+	onpointerup={() => (isDragging = false)}
+	onpointercancel={() => (isDragging = false)}
+/>
+
 <figure class={cn('content-width mx-auto my-0', className)}>
 	<div class="paper-stack mx-auto w-fit cursor-pointer leading-none" role="none" onclick={toggle}>
 		<div class="paper-card"></div>
 		<div class="paper-card"></div>
-		<!-- svelte-ignore a11y_media_has_caption -->
+
 		<video
 			bind:this={videoEl}
-			bind:paused
-			bind:duration
+			onplay={() => (paused = false)}
+			onpause={() => (paused = true)}
+			ondurationchange={() => (duration = videoEl?.duration || 0)}
 			ontimeupdate={() => {
-				sliderValue = videoEl?.currentTime ?? 0;
+				// Only let the video update the slider if the user ISN'T actively dragging it
+				if (!isDragging && videoEl) {
+					sliderValue = videoEl.currentTime;
+				}
 			}}
 			src={videoSrc}
 			playsinline
@@ -100,7 +115,8 @@
 			draggable="false"
 			class="block h-auto w-full opacity-85 select-none"
 		/>
-		<div class="absolute inset-0 flex items-center">
+
+		<div class="absolute inset-0 flex items-center" onpointerdown={() => (isDragging = true)}>
 			<Slider.Root
 				type="single"
 				bind:value={sliderValue}
@@ -138,8 +154,6 @@
 </figure>
 
 <style>
-	/* ── Button overrides (global needed for child components) ── */
-
 	:global(.play-btn) {
 		position: absolute !important;
 		top: 0.5rem;
@@ -169,8 +183,6 @@
 	:global(.speed-btn:hover) {
 		background: oklch(0 0 0 / 0.6) !important;
 	}
-
-	/* ── Slider overrides (global needed for bits-ui) ── */
 
 	:global(.filmstrip-slider) {
 		width: 100%;
@@ -208,8 +220,6 @@
 			box-shadow: none;
 		}
 	}
-
-	/* ── Annotation button override ── */
 
 	:global(.annotation-btn) {
 		height: auto !important;

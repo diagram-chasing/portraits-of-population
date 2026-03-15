@@ -91,10 +91,10 @@ In December 1991, the Office of the Registrar General of India hosted a workshop
 
 And so what might have begun as an effort in state messaging, originating in the global population panic of the 1970s, has left us with a beautiful and unrepeatable collection of Indian graphical aesthetics from that era, before we had started to move closer and closer to standardized outputs.
 
-We have extracted, categorized, and made searchable nearly 700 visualizations from public documents.
+We have extracted, categorized, and made nearly 700 visualizations from these documents searchable.
 
 
-You can <mark>click each image to know more, as well as open to that graphic directly within the census document </mark> on <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
+You can <mark>click each image to know more, as well as open to that graphic directly within the census document </mark> in our collection on the <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
 
 <Accordion.Root type="single" class="content-width mx-auto border-t border-b border-foreground/15">
 	<Accordion.Item value="tutorial" class="border-foreground/10">

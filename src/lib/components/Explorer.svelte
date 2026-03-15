@@ -2,9 +2,14 @@
 	import layoutData from '$lib/data/layout.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
-	import { untrack } from 'svelte';
-	import { TsneRenderer, type FigureEntry, type Mode, type StateLabel } from './utils/tsne-renderer.js';
-	import { Plus, Minus, Maximize, X, List } from '@lucide/svelte';
+	import { untrack, onMount } from 'svelte';
+	import {
+		TsneRenderer,
+		type FigureEntry,
+		type Mode,
+		type StateLabel
+	} from './utils/tsne-renderer.js';
+	import { Plus, Minus, Maximize, X, List, Link } from '@lucide/svelte';
 	import IndiaTileMap from './MapSelector.svelte';
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
@@ -14,7 +19,6 @@
 	import { panzoom } from '$lib/components/utils/panzoom';
 
 	import { browser } from '$app/environment';
-	import { SvelteURLSearchParams } from 'svelte/reactivity';
 	import atlasData from '$lib/assets/atlas/thumbnails.json';
 	import atlasImageUrl from '$lib/assets/atlas/thumbnails.webp?url';
 
@@ -43,7 +47,6 @@
 	];
 
 	function switchMode(next: Mode) {
-		hasInteracted = true;
 		if (next === mode) return;
 		mode = next;
 	}
@@ -51,7 +54,6 @@
 	let searchQuery = $state('');
 	let selectedState = $state<string | null>(null);
 	let selectedTheme = $state<string | null>(null);
-	let hasInteracted = $state(false);
 
 	const matchSet = $derived.by(() => {
 		const q = searchQuery.trim().toLowerCase();
@@ -106,6 +108,8 @@
 	let hoveredFig = $state<FigureEntry | null>(null);
 	let tooltipX = $state(0);
 	let tooltipY = $state(0);
+
+	let copied = $state(false);
 
 	$effect(() => {
 		const canvas = canvasEl;
@@ -163,6 +167,7 @@
 		const m = mode;
 		untrack(() => renderer?.setMode(m));
 	});
+
 	$effect(() => {
 		const ms = matchSet;
 		const m = mode;
@@ -179,10 +184,17 @@
 			}
 		});
 	});
+
 	$effect(() => {
 		const w = containerW;
 		const h = containerH;
 		if (w > 0 && h > 0) untrack(() => renderer?.resize(w, h));
+	});
+
+	$effect(() => {
+		if (!dialogOpen) {
+			activeItem = null;
+		}
 	});
 
 	function clearFilters() {
@@ -196,13 +208,12 @@
 	);
 
 	function handleSearchTitle(query: string) {
-		hasInteracted = true;
 		selectedState = null;
 		selectedTheme = null;
 		searchQuery = query;
 	}
+
 	function handleSelectState(state: string | null) {
-		hasInteracted = true;
 		if (!state) {
 			selectedState = null;
 			return;
@@ -211,8 +222,8 @@
 		selectedTheme = null;
 		selectedState = state;
 	}
+
 	function handleSelectTheme(tag: string) {
-		hasInteracted = true;
 		searchQuery = '';
 		selectedState = null;
 		selectedTheme = tag;
@@ -231,34 +242,59 @@
 		sheetOpen = false;
 	}
 
-	const params = new SvelteURLSearchParams(browser ? window.location.search : '');
 	$effect.pre(() => {
+		const params = new URLSearchParams(browser ? window.location.search : '');
 		if (params.has('q')) searchQuery = params.get('q')!;
 		if (params.has('state')) selectedState = params.get('state');
 		if (params.has('theme')) selectedTheme = params.get('theme');
 		if (params.has('mode')) mode = params.get('mode') as Mode;
+		if (params.has('fig')) {
+			const figParam = params.get('fig');
+			const found = figures.find(
+				(f) => `${f.folder_id}/${f.filename.replace(/\.png$/i, '')}` === figParam
+			);
+			if (found) {
+				openDetail(found);
+			}
+		}
 	});
 
-	$effect(() => {
-		if (!hasInteracted && params.size === 0) return;
+	onMount(() => {
+		const params = new URLSearchParams(window.location.search);
+		if (params.has('fig') || params.has('q') || params.has('state') || params.has('theme')) {
+			setTimeout(() => {
+				document.getElementById('explorer')?.scrollIntoView({ behavior: 'smooth' });
+			}, 100);
+		}
+	});
 
-		if (searchQuery) params.set('q', searchQuery);
-		else params.delete('q');
+	function generatePermalink(includeFig = false) {
+		const p = new URLSearchParams();
+		if (searchQuery) p.set('q', searchQuery);
+		if (selectedState) p.set('state', selectedState);
+		if (selectedTheme) p.set('theme', selectedTheme);
 
-		if (selectedState) params.set('state', selectedState);
-		else params.delete('state');
-
-		if (selectedTheme) params.set('theme', selectedTheme);
-		else params.delete('theme');
-
-		if (mode !== 'grid' || hasInteracted) {
-			params.set('mode', mode);
+		if (includeFig && activeItem) {
+			p.set('fig', `${activeItem.folder_id}/${activeItem.filename.replace(/\.png$/i, '')}`);
 		}
 
-		const newRelativePathQuery =
-			window.location.pathname + (params.size > 0 ? '?' + params.toString() : '');
-		history.replaceState(null, '', newRelativePathQuery);
-	});
+		if (
+			(searchQuery || selectedState || selectedTheme || (includeFig && activeItem)) &&
+			mode !== 'grid'
+		) {
+			p.set('mode', mode);
+		}
+
+		const newUrl =
+			window.location.origin + window.location.pathname + (p.size > 0 ? '?' + p.toString() : '');
+		history.replaceState(null, '', newUrl);
+
+		navigator.clipboard.writeText(newUrl);
+		copied = true;
+		setTimeout(() => {
+			copied = false;
+		}, 2000);
+	}
 </script>
 
 {#snippet bookTitle()}
@@ -357,8 +393,9 @@
 				onSearchTitle={handleSearchTitle}
 				onSelectState={handleSelectState}
 				onSelectTheme={handleSelectTheme}
-				class="flex-1"
+				class="min-w-0 flex-1"
 			/>
+
 			<Button
 				variant="outline"
 				onclick={() => (sheetOpen = true)}
@@ -385,7 +422,7 @@
 					onSearchTitle={handleSearchTitle}
 					onSelectState={handleSelectState}
 					onSelectTheme={handleSelectTheme}
-					class="flex-1"
+					class="min-w-0 flex-1"
 				/>
 				<Button
 					variant="outline"
@@ -409,8 +446,6 @@
 			<IndiaTileMap selected={selectedState} onselect={handleSelectState} />
 		</div>
 		<div class="mr-auto hidden w-full max-w-[280px] md:block">
-			<!-- {@render sidebarLabel('Browse by...')} -->
-
 			<TagIndex {figures} {selectedTheme} onSelectTheme={handleSelectTheme} />
 		</div>
 	</aside>
@@ -423,7 +458,14 @@
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-
+			<Button
+				variant="secondary"
+				onclick={() => generatePermalink(false)}
+				class="absolute top-2 right-2 hidden h-10 w-fit gap-1.5 rounded-none border-foreground/30 font-sans text-xs md:block  "
+			>
+				<Link class="size-5" />
+				{copied ? 'Copied!' : ''}
+			</Button>
 			{#if loading}
 				<div class="absolute inset-0 flex items-center justify-center">
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
@@ -446,17 +488,29 @@
 				</div>
 			{/if}
 		</div>
-		{#if hasFilters}
+		<div class="mt-2 flex justify-between md:hidden">
+			<div class="order-1">
+				{#if hasFilters}
+					<Button
+						size="sm"
+						variant="outline"
+						class=" z-20   h-9 w-fit gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs  "
+						onclick={clearFilters}
+					>
+						<X class="size-3" />
+						Clear Filters
+					</Button>
+				{/if}
+			</div>
 			<Button
-				size="sm"
 				variant="outline"
-				class=" z-20 mx-auto mt-2 h-9 w-fit gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs tracking-widest uppercase md:hidden"
-				onclick={clearFilters}
+				onclick={() => generatePermalink(false)}
+				class="h-9 w-fit shrink-0 gap-1.5 rounded-none border-foreground/30 px-3 font-sans text-xs"
 			>
-				<X class="size-3" />
-				Clear Filters
+				<Link class="size-3.5" />
+				{copied ? 'Copied' : 'Permalink'}
 			</Button>
-		{/if}
+		</div>
 	</div>
 </div>
 
@@ -528,22 +582,32 @@
 				<div class="bg-background px-5 pt-4 pb-5">
 					<div class="flex items-start justify-between gap-4">
 						<h2 class="lb-title">{activeItem.title}</h2>
-						<Button
-							href={(() => {
-								const iaId = activeItem.folder_id.replace(/_/g, '-').toLowerCase();
-								const base = `https://archive.org/details/${iaId}`;
-								return activeItem.page != null
-									? `${base}/page/n${activeItem.page - 1}/mode/1up`
-									: base;
-							})()}
-							target="_blank"
-							rel="noopener noreferrer"
-							variant="default"
-							size="sm"
-							class="mt-1 shrink-0 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase"
-						>
-							View Document
-						</Button>
+						<div class="flex gap-2">
+							<Button
+								variant="outline"
+								size="sm"
+								class="mt-1 shrink-0 rounded-none border-foreground/30 bg-background font-sans text-xs tracking-widest text-foreground uppercase"
+								onclick={() => generatePermalink(true)}
+							>
+								{copied ? 'Copied!' : 'Copy URL'}
+							</Button>
+							<Button
+								href={(() => {
+									const iaId = activeItem.folder_id.replace(/_/g, '-').toLowerCase();
+									const base = `https://archive.org/details/${iaId}`;
+									return activeItem.page != null
+										? `${base}/page/n${activeItem.page - 1}/mode/1up`
+										: base;
+								})()}
+								target="_blank"
+								rel="noopener noreferrer"
+								variant="default"
+								size="sm"
+								class="mt-1 shrink-0 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase"
+							>
+								View Document
+							</Button>
+						</div>
 					</div>
 
 					<div
@@ -590,7 +654,6 @@
 </Dialog.Root>
 
 <style>
-	/* Keep your existing non-zoom related styles */
 	.title-rule::before,
 	.title-rule::after {
 		content: '';

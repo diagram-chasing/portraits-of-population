@@ -199,9 +199,7 @@
 		return grouped;
 	});
 
-	const hasResults = $derived(
-		TYPE_CONFIG.some((cfg) => (results[cfg.type]?.length ?? 0) > 0)
-	);
+	const hasResults = $derived(TYPE_CONFIG.some((cfg) => (results[cfg.type]?.length ?? 0) > 0));
 
 	const displayLabel = $derived.by(() => {
 		if (searchQuery) return searchQuery;
@@ -256,7 +254,7 @@
 			<Button
 				{...props}
 				variant="outline"
-				class="flex h-10 w-full items-center justify-between rounded-none px-3 py-2 font-sans {className}"
+				class="flex h-10 min-w-0 w-full items-center justify-between rounded-none px-3 py-2 font-sans {className}"
 				role="combobox"
 				aria-expanded={open}
 			>
@@ -293,7 +291,9 @@
 			<Command.List class="max-h-[300px] overflow-y-auto border-none">
 				{#if inputValue.trim().length === 0}
 					<div class="px-1 py-2">
-						<p class="px-2 pb-2 text-center font-sans text-xs font-bold tracking-wide text-foreground/90">
+						<p
+							class="px-2 pb-2 text-center font-sans text-xs font-bold tracking-wide text-foreground/90"
+						>
 							Search for something like...
 						</p>
 						{#each TYPE_CONFIG as cfg}
@@ -309,11 +309,7 @@
 				{:else}
 					{#each TYPE_CONFIG as cfg}
 						{#if results[cfg.type]?.length > 0}
-							<Command.Group
-								heading={cfg.heading}
-								value={cfg.type}
-								class={GROUP_HEADING_CLASS}
-							>
+							<Command.Group heading={cfg.heading} value={cfg.type} class={GROUP_HEADING_CLASS}>
 								{#each results[cfg.type] as item (item.text)}
 									{@render searchItem(item, cfg)}
 								{/each}
