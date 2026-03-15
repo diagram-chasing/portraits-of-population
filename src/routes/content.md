@@ -81,7 +81,13 @@ In December 1991, the Office of the Registrar General of India hosted a workshop
 
 And so what might have begun as an effort in state messaging, originating in the global population panic of the 1970s, has left us with a beautiful and unrepeatable collection of Indian graphical aesthetics from that era, before we had started to move closer and closer to standardized outputs.
 
-We have extracted, categorized, and made searchable nearly 700 visualizations from public documents. We'll continue to add to the archive as we discover more, and there are undoubtedly more. You can explore it below.
+We have extracted, categorized, and made searchable nearly 700 visualizations from public documents.
+
+
+You can <mark>click each thumbnail to know more, as well as open to that graphic directly within the census document on Internet Archive.</mark>
+
+
+We'll continue to add to the archive as we discover more, and there are undoubtedly more. Explore it below.
 
 <div id="explorer" class="breakout px-4 -mt-6 pb-16 md:pb-20">
 <TsneExplorer />
