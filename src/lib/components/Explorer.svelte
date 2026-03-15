@@ -15,6 +15,8 @@
 
 	import { browser } from '$app/environment';
 	import { SvelteURLSearchParams } from 'svelte/reactivity';
+	import atlasData from '$lib/assets/atlas/thumbnails.json';
+	import atlasImageUrl from '$lib/assets/atlas/thumbnails.webp?url';
 
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
 		query: '?url',
@@ -119,7 +121,8 @@
 		r.init({
 			canvas,
 			figures,
-			atlasUrl: '/atlas/thumbnails.json',
+			atlasData,
+			atlasImageUrl,
 			fullResUrls: figureImages,
 			cellSize: CELL,
 			gridCols: COLS,

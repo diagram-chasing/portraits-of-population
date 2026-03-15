@@ -16,7 +16,8 @@ export interface StateLabel {
 export interface RendererOpts {
 	canvas: HTMLCanvasElement;
 	figures: FigureEntry[];
-	atlasUrl: string;
+	atlasData: Record<string, any>;
+	atlasImageUrl: string;
 	fullResUrls: Record<string, string>;
 	stateLabels: StateLabel[];
 
@@ -172,7 +173,9 @@ export class TsneRenderer {
 
 	private async buildSprites(opts: RendererOpts) {
 		const PIXI = this.PIXI!;
-		const sheet = await PIXI.Assets.load(opts.atlasUrl);
+		const tex = await PIXI.Assets.load(opts.atlasImageUrl);
+		const sheet = new PIXI.Spritesheet(tex, opts.atlasData as any);
+		await sheet.parse();
 		const imgSize = this.getImgSize();
 
 		for (const fig of opts.figures) {
