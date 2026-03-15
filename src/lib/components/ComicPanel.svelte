@@ -1,3 +1,9 @@
+<script module lang="ts">
+	let instanceCounter = 0;
+
+	const rotationSequence = [-1.5, 1.1, -0.8, -1.7, 1.2, -1.2, -1.0];
+</script>
+
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { cn } from '$lib/utils.js';
@@ -12,12 +18,15 @@
 		children?: Snippet;
 	}
 
+	const autoRotation = rotationSequence[instanceCounter % rotationSequence.length];
+	instanceCounter++;
+
 	let {
 		src,
 		alt = '',
 		side = 'right',
-		width = '350px',
-		rotation = -1.5,
+		width = '380px',
+		rotation = autoRotation,
 		class: className,
 		children
 	}: Props = $props();
@@ -36,7 +45,7 @@
 		{#if children}
 			<div class="clipping-caption">
 				<p
-					class="m-0 text-center font-sans text-sm leading-snug font-medium text-balance text-gray-800 italic dark:text-gray-200"
+					class="fluid-caption m-0 text-center font-sans leading-snug font-medium text-balance text-gray-800 italic dark:text-gray-200"
 				>
 					{@render children()}
 				</p>
@@ -55,7 +64,10 @@
 
 <style>
 	.comic-clipping {
-		width: var(--cp-width, 350px);
+		container-type: inline-size;
+		container-name: clipping;
+
+		width: var(--cp-width, 380px);
 		margin-bottom: 1.5rem;
 		position: relative;
 		transform: rotate(var(--cp-rotation));
@@ -73,7 +85,11 @@
 	.clipping-caption {
 		padding-bottom: 0.75rem;
 		margin-bottom: 0.75rem;
-		border-bottom: 1px dashed rgba(0, 0, 0, 0.15);
+		border-bottom: 1px dashed rgba(0, 0, 0, 0.45);
+	}
+
+	.fluid-caption {
+		font-size: clamp(0.85rem, 4cqw, 1rem);
 	}
 
 	.css-tape {
@@ -88,7 +104,7 @@
 		backdrop-filter: blur(2px);
 		z-index: 10;
 		clip-path: polygon(1% 2%, 99% 0%, 98% 98%, 2% 100%);
-		opacity: 0.85;
+		opacity: 0.95;
 	}
 
 	.dark .css-tape {
@@ -104,22 +120,27 @@
 			width: 100%;
 			float: none;
 			margin: 2rem auto;
-			max-width: 400px;
+			max-width: var(--content-width);
 			padding: 0 1rem;
 		}
 	}
 
 	@media (min-width: 1250px) {
+		.comic-clipping {
+			--dynamic-width: clamp(var(--cp-width, 380px), calc(40vw - 300px), 550px);
+			width: var(--dynamic-width);
+		}
+
 		.comic-panel-right {
 			float: right;
-			transform: translateY(-20%) rotate(var(--cp-rotation));
-			margin-right: max(1rem, calc(50vw - 300px - var(--cp-width, 350px) - 2rem));
+			transform: translateY(-30%) rotate(var(--cp-rotation));
+			margin-right: max(1rem, calc(50vw - 300px - var(--dynamic-width) - 2rem));
 		}
 
 		.comic-panel-left {
 			float: left;
-			transform: translateY(-20%) rotate(var(--cp-rotation));
-			margin-left: max(1rem, calc(50vw - 300px - var(--cp-width, 350px) - 2rem));
+			transform: translateY(-30%) rotate(var(--cp-rotation));
+			margin-left: max(1rem, calc(50vw - 300px - var(--dynamic-width) - 2rem));
 		}
 	}
 </style>
