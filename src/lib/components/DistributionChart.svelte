@@ -264,15 +264,16 @@
 	// Search radius in SVG units — large enough to snap comfortably across the gap
 	const SNAP_RADIUS = $derived(isMobile ? 22 : 14);
 
-	let qt: ReturnType<typeof buildQuadtree> | null = null;
+	let qtItems = $state<StateContext[]>([]);
+	let qt = $derived(buildQuadtree(qtItems));
 
 	function initQuadtree(items: StateContext[]): true {
-		qt = buildQuadtree(items);
+		qtItems = items;
 		return true;
 	}
 
 	function onSvgMove(e: PointerEvent) {
-		if (e.pointerType === 'touch' || !svgEl || !qt) return;
+		if (e.pointerType === 'touch' || !svgEl) return;
 		tipX = e.clientX;
 		tipY = e.clientY;
 		const svgPt = clientToSvg(svgEl, e.clientX, e.clientY);
