@@ -46,7 +46,52 @@
 		tick().then(() => triggerRef?.focus());
 	}
 
-	type SearchItem = { text: string; display: string; type: 'title' | 'tag' | 'category' | 'state' };
+	type ItemType = 'title' | 'tag' | 'category' | 'state';
+	type SearchItem = { text: string; display: string; type: ItemType };
+
+	function selectAndClose(fn: () => void) {
+		fn();
+		inputValue = '';
+		closeAndFocusTrigger();
+	}
+
+	// Central config — change icons, labels, handlers here
+	const TYPE_CONFIG = [
+		{
+			type: 'title' as const,
+			heading: 'Figures',
+			label: 'figure',
+			Icon: FileText,
+			onSelect: (item: SearchItem) => selectAndClose(() => onSearchTitle(item.text))
+		},
+		{
+			type: 'category' as const,
+			heading: 'Chart Types',
+			label: 'chart type',
+			Icon: BarChart3,
+			onSelect: (item: SearchItem) => selectAndClose(() => onSearchTitle(item.text))
+		},
+		{
+			type: 'state' as const,
+			heading: 'States',
+			label: 'state',
+			Icon: MapPin,
+			onSelect: (item: SearchItem) => selectAndClose(() => onSelectState(item.text))
+		},
+		{
+			type: 'tag' as const,
+			heading: 'Topics',
+			label: 'topic',
+			Icon: Tag,
+			onSelect: (item: SearchItem) => selectAndClose(() => onSelectTheme(item.display))
+		}
+	];
+
+	// Shared styles
+	const GROUP_HEADING_CLASS =
+		'[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:capitalize';
+	const ITEM_CLASS =
+		'flex cursor-pointer items-center gap-2 px-2 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground';
 
 	// Geo tags that map to Indian states — already in the States category
 	const STATE_GEO_TAGS = new Set([
@@ -128,13 +173,7 @@
 
 	const results = $derived.by(() => {
 		const q = inputValue.trim();
-		if (!q)
-			return {
-				titles: [] as SearchItem[],
-				tags: [] as SearchItem[],
-				categories: [] as SearchItem[],
-				states: [] as SearchItem[]
-			};
+		if (!q) return {} as Record<ItemType, SearchItem[]>;
 
 		const raw = fuse.search(q, { limit: 30 });
 
@@ -148,26 +187,20 @@
 			}
 		}
 
-		const titles: SearchItem[] = [];
-		const tags: SearchItem[] = [];
-		const categories: SearchItem[] = [];
-		const states: SearchItem[] = [];
-
+		const grouped: Record<ItemType, SearchItem[]> = {
+			title: [],
+			tag: [],
+			category: [],
+			state: []
+		};
 		for (const item of seen.values()) {
-			if (item.type === 'title' && titles.length < MAX_PER_GROUP) titles.push(item);
-			else if (item.type === 'tag' && tags.length < MAX_PER_GROUP) tags.push(item);
-			else if (item.type === 'category' && categories.length < MAX_PER_GROUP) categories.push(item);
-			else if (item.type === 'state' && states.length < MAX_PER_GROUP) states.push(item);
+			if (grouped[item.type].length < MAX_PER_GROUP) grouped[item.type].push(item);
 		}
-
-		return { titles, tags, categories, states };
+		return grouped;
 	});
 
 	const hasResults = $derived(
-		results.titles.length > 0 ||
-			results.tags.length > 0 ||
-			results.categories.length > 0 ||
-			results.states.length > 0
+		TYPE_CONFIG.some((cfg) => (results[cfg.type]?.length ?? 0) > 0)
 	);
 
 	const displayLabel = $derived.by(() => {
@@ -176,30 +209,6 @@
 		if (selectedTheme) return readableTag(selectedTheme);
 		return '';
 	});
-
-	function handleSelectTitle(title: string) {
-		onSearchTitle(title);
-		inputValue = '';
-		closeAndFocusTrigger();
-	}
-
-	function handleSelectTag(rawTag: string) {
-		onSelectTheme(rawTag);
-		inputValue = '';
-		closeAndFocusTrigger();
-	}
-
-	function handleSelectCategory(cat: string) {
-		onSearchTitle(cat);
-		inputValue = '';
-		closeAndFocusTrigger();
-	}
-
-	function handleSelectState(state: string) {
-		onSelectState(state);
-		inputValue = '';
-		closeAndFocusTrigger();
-	}
 
 	function clearFilters(e: MouseEvent) {
 		e.preventDefault();
@@ -211,26 +220,35 @@
 		inputValue = '';
 	}
 
-	// Pick a stable random subset of suggestions to show when dropdown opens
+	// Pick a stable subset of suggestions to show when dropdown opens
 	const suggestions = $derived.by(() => {
-		const picks = {
-			titles: [] as SearchItem[],
-			tags: [] as SearchItem[],
-			categories: [] as SearchItem[],
-			states: [] as SearchItem[]
-		};
 		const MAX = 3;
-
+		const grouped: Record<ItemType, SearchItem[]> = {
+			title: [],
+			tag: [],
+			category: [],
+			state: []
+		};
 		for (const item of searchItems) {
-			if (item.type === 'title' && picks.titles.length < MAX) picks.titles.push(item);
-			else if (item.type === 'tag' && picks.tags.length < MAX) picks.tags.push(item);
-			else if (item.type === 'category' && picks.categories.length < MAX)
-				picks.categories.push(item);
-			else if (item.type === 'state' && picks.states.length < MAX) picks.states.push(item);
+			if (grouped[item.type].length < MAX) grouped[item.type].push(item);
 		}
-		return picks;
+		return grouped;
 	});
 </script>
+
+{#snippet searchItem(item: SearchItem, cfg: (typeof TYPE_CONFIG)[number], compact = false)}
+	<Command.Item
+		value={`${cfg.type}:${item.text}`}
+		onSelect={() => cfg.onSelect(item)}
+		class="{ITEM_CLASS} {compact ? 'py-1' : 'py-1.5'}"
+	>
+		<cfg.Icon class="size-3 shrink-0 opacity-40" />
+		<span class="truncate text-foreground/70">{item.text}</span>
+		{#if compact}
+			<span class="ml-auto font-sans text-[9px] text-foreground/70">{cfg.label}</span>
+		{/if}
+	</Command.Item>
+{/snippet}
 
 <Popover.Root bind:open>
 	<Popover.Trigger bind:ref={triggerRef}>
@@ -238,13 +256,12 @@
 			<Button
 				{...props}
 				variant="outline"
-				class="flex h-10 w-full items-center justify-between rounded-none border border-foreground/30 bg-transparent px-3 py-2 font-sans text-[11px] font-normal text-muted-foreground hover:bg-transparent hover:text-foreground md:text-xs {className}"
+				class="flex h-10 w-full items-center justify-between rounded-none px-3 py-2 font-sans {className}"
 				role="combobox"
 				aria-expanded={open}
 			>
 				{#if displayLabel}
 					<span class="truncate text-foreground">{displayLabel}</span>
-
 					<div
 						role="button"
 						tabindex="0"
@@ -256,7 +273,7 @@
 						<span class="sr-only">Clear filters</span>
 					</div>
 				{:else}
-					<span class="truncate">Search figures, topics, states…</span>
+					<span class="truncate">Search figures, topics, charts...</span>
 					<Search class="ml-2 size-6 shrink-0 opacity-50" />
 				{/if}
 			</Button>
@@ -271,149 +288,38 @@
 			<Command.Input
 				placeholder="Type to search…"
 				bind:value={inputValue}
-				class="rounded-none   px-3 font-sans text-xs"
+				class="text-normal rounded-none px-3 font-sans"
 			></Command.Input>
 			<Command.List class="max-h-[300px] overflow-y-auto border-none">
 				{#if inputValue.trim().length === 0}
 					<div class="px-1 py-2">
-						<p
-							class="px-2 pb-1.5 font-sans text-[10px] tracking-wider text-foreground/80 uppercase"
-						>
-							Try searching for...
+						<p class="px-2 pb-2 text-center font-sans text-xs font-bold tracking-wide text-foreground/90">
+							Search for something like...
 						</p>
-						{#if suggestions.states.length > 0}
-							{#each suggestions.states as item (item.text)}
-								<Command.Item
-									value={`sug-state:${item.text}`}
-									onSelect={() => handleSelectState(item.text)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<MapPin class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-foreground/70">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/70">state</span>
-								</Command.Item>
+						{#each TYPE_CONFIG as cfg}
+							{#each suggestions[cfg.type] as item (item.text)}
+								{@render searchItem(item, cfg, true)}
 							{/each}
-						{/if}
-						{#if suggestions.tags.length > 0}
-							{#each suggestions.tags as item (item.text)}
-								<Command.Item
-									value={`sug-tag:${item.text}`}
-									onSelect={() => handleSelectTag(item.display)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<Tag class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-[10px] tracking-wider text-foreground/70 uppercase"
-										>{item.text}</span
-									>
-									<span class="ml-auto font-sans text-[9px] text-foreground/70">topic</span>
-								</Command.Item>
-							{/each}
-						{/if}
-						{#if suggestions.categories.length > 0}
-							{#each suggestions.categories as item (item.text)}
-								<Command.Item
-									value={`sug-cat:${item.text}`}
-									onSelect={() => handleSelectCategory(item.text)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<BarChart3 class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-foreground/70">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/70">chart type</span>
-								</Command.Item>
-							{/each}
-						{/if}
-						{#if suggestions.titles.length > 0}
-							{#each suggestions.titles as item (item.text)}
-								<Command.Item
-									value={`sug-title:${item.text}`}
-									onSelect={() => handleSelectTitle(item.text)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<FileText class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-foreground/70">{item.text}</span>
-									<span class="ml-auto font-sans text-[9px] text-foreground/70">figure</span>
-								</Command.Item>
-							{/each}
-						{/if}
+						{/each}
 					</div>
 				{:else if !hasResults}
-					<Command.Empty class="py-4 text-center font-sans text-xs text-muted-foreground"
-						>No results found.</Command.Empty
-					>
+					<Command.Empty class="py-4 text-center font-sans text-xs text-muted-foreground">
+						No results found.
+					</Command.Empty>
 				{:else}
-					{#if results.titles.length > 0}
-						<Command.Group
-							heading="Figures"
-							value="titles"
-							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
-						>
-							{#each results.titles as item (item.text)}
-								<Command.Item
-									value={`title:${item.text}`}
-									onSelect={() => handleSelectTitle(item.text)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<FileText class="size-3 shrink-0 opacity-40" />
-									<span class="truncate">{item.text}</span>
-								</Command.Item>
-							{/each}
-						</Command.Group>
-					{/if}
-
-					{#if results.categories.length > 0}
-						<Command.Group
-							heading="Chart Types"
-							value="categories"
-							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
-						>
-							{#each results.categories as item (item.text)}
-								<Command.Item
-									value={`cat:${item.text}`}
-									onSelect={() => handleSelectCategory(item.text)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<BarChart3 class="size-3 shrink-0 opacity-40" />
-									<span class="truncate">{item.text}</span>
-								</Command.Item>
-							{/each}
-						</Command.Group>
-					{/if}
-					{#if results.states.length > 0}
-						<Command.Group
-							heading="States"
-							value="states"
-							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[9px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
-						>
-							{#each results.states as item (item.text)}
-								<Command.Item
-									value={`state:${item.text}`}
-									onSelect={() => handleSelectState(item.text)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<MapPin class="size-3 shrink-0 opacity-40" />
-									<span class="truncate">{item.text}</span>
-								</Command.Item>
-							{/each}
-						</Command.Group>
-					{/if}
-					{#if results.tags.length > 0}
-						<Command.Group
-							heading="Topics"
-							value="tags"
-							class="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:uppercase"
-						>
-							{#each results.tags as item (item.text)}
-								<Command.Item
-									value={`tag:${item.text}`}
-									onSelect={() => handleSelectTag(item.display)}
-									class="flex cursor-pointer items-center gap-2 px-2 py-1.5 font-sans text-xs transition-colors aria-selected:bg-foreground/5 aria-selected:text-foreground"
-								>
-									<Tag class="size-3 shrink-0 opacity-40" />
-									<span class="truncate text-[10px] tracking-wider uppercase">{item.text}</span>
-								</Command.Item>
-							{/each}
-						</Command.Group>
-					{/if}
+					{#each TYPE_CONFIG as cfg}
+						{#if results[cfg.type]?.length > 0}
+							<Command.Group
+								heading={cfg.heading}
+								value={cfg.type}
+								class={GROUP_HEADING_CLASS}
+							>
+								{#each results[cfg.type] as item (item.text)}
+									{@render searchItem(item, cfg)}
+								{/each}
+							</Command.Group>
+						{/if}
+					{/each}
 				{/if}
 			</Command.List>
 		</Command.Root>
