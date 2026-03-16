@@ -1,4 +1,3 @@
-
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { cn } from '$lib/utils.js';
@@ -12,7 +11,6 @@
 		class?: string;
 		children?: Snippet;
 	}
-
 
 	let {
 		src,
@@ -112,7 +110,7 @@
 		.comic-clipping {
 			width: 100%;
 			float: none;
-			margin: 2rem auto;
+			margin: 0rem auto;
 			max-width: var(--content-width);
 			padding: 0 1rem;
 		}
