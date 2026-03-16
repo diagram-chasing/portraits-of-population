@@ -1,8 +1,3 @@
-<script module lang="ts">
-	let instanceCounter = 0;
-
-	const rotationSequence = [-1.5, 1.1, -0.8, -1.7, 1.2, -1.2, -1.0];
-</script>
 
 <script lang="ts">
 	import type { Snippet } from 'svelte';
@@ -18,15 +13,13 @@
 		children?: Snippet;
 	}
 
-	const autoRotation = rotationSequence[instanceCounter % rotationSequence.length];
-	instanceCounter++;
 
 	let {
 		src,
 		alt = '',
 		side = 'right',
 		width = '380px',
-		rotation = autoRotation,
+		rotation = 0.5,
 		class: className,
 		children
 	}: Props = $props();
@@ -115,7 +108,7 @@
 		border-bottom-color: rgba(255, 255, 255, 0.15);
 	}
 
-	@media (max-width: 1250px) {
+	@media (max-width: 2250px) {
 		.comic-clipping {
 			width: 100%;
 			float: none;
@@ -125,7 +118,7 @@
 		}
 	}
 
-	@media (min-width: 1250px) {
+	@media (min-width: 5250px) {
 		.comic-clipping {
 			--dynamic-width: clamp(var(--cp-width, 380px), calc(40vw - 300px), 550px);
 			width: var(--dynamic-width);

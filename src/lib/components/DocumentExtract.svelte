@@ -24,7 +24,7 @@
 	}: Props = $props();
 </script>
 
-<figure class={cn('mx-auto flex max-w-lg justify-center', className)}>
+<figure class={cn('mx-auto flex max-w-2xl justify-center', className)}>
 	<div class="paper-stack">
 		<div class="paper-card opacity-50"></div>
 		<div class="paper-card opacity-50"></div>
