@@ -29,18 +29,21 @@
 
 <svelte:window bind:innerHeight />
 
+{#snippet mobileComic(index: number)}
+	<div class="inline-comic">
+		<ComicPanel
+			src={comics[index].src}
+			alt="Census official comic {index + 1}"
+			side="left"
+			width="100%"
+		>
+			{comics[index].text}
+		</ComicPanel>
+	</div>
+{/snippet}
+
 {#snippet readingBlock(index: number, content: Snippet)}
 	<div class="reading-block" class:is-reading={activeStep === index}>
-		<div class="inline-comic">
-			<ComicPanel
-				src={comics[index].src}
-				alt="Census official comic {index + 1}"
-				side="left"
-				width="100%"
-			>
-				{comics[index].text}
-			</ComicPanel>
-		</div>
 		{@render content()}
 	</div>
 {/snippet}
@@ -51,6 +54,7 @@
 		before we look at the documents themselves, we should consider what changed to make this seem
 		necessary. It's best to look at it starting with the context of world history at the time.
 	</p>
+	{@render mobileComic(0)}
 	<p>
 		In the 1960s and 1970s, conversations surrounding population growth, resource depletion, and
 		family planning took on a newfound urgency worldwide. In 1968, the publication of the
@@ -63,6 +67,7 @@
 {/snippet}
 
 {#snippet step1()}
+	{@render mobileComic(1)}
 	<p>
 		The consequences of this agenda played out very differently depending on where you were. In
 		China, control measures would eventually lead to the brutally enforced one-child policy. In
@@ -74,6 +79,7 @@
 {/snippet}
 
 {#snippet step2()}
+	{@render mobileComic(2)}
 	<p>
 		A softer (and saner?) voice was used in the same campaign through public awareness campaigns,
 		educational films, and slogans about family planning. The youth, it was thought, must also be
@@ -89,6 +95,7 @@
 {/snippet}
 
 {#snippet step3()}
+	{@render mobileComic(3)}
 	<p>
 		It was in this same year that <TooltipNote note="The cabinet minister..."
 			>Home Minister</TooltipNote
@@ -120,10 +127,8 @@
 				{#if i <= activeStep}
 					<div
 						class="comic-layer"
-						// transition:fly={{ y: '100vh', duration: 600, opacity: 1, easing: cubicInOut }}
 						in:fade={{ duration: 50 }}
 						out:fade={{ duration: 50 }}
-						// out:fade
 						style="z-index: {i}; transform: rotate({getRotation(i)}deg);"
 					>
 						<ComicPanel
@@ -186,13 +191,6 @@
 		display: flex;
 		flex-direction: column;
 		gap: 1.25rem;
-		transition: opacity 0.3s ease-out;
-		opacity: 0.4;
-	}
-
-	.reading-block.is-reading {
-		opacity: 1;
-		color: #000;
 	}
 
 	.reading-block p {
@@ -213,10 +211,11 @@
 		.editorial-scrolly {
 			display: flex;
 			flex-direction: column;
-			padding: 0rem 1rem;
+			/* padding: 0rem 1rem; */
 			overflow: visible;
 			-webkit-mask-image: none;
 			mask-image: none;
+			margin: 0 auto;
 		}
 
 		.sticky-column {
@@ -232,7 +231,6 @@
 			justify-content: center;
 		}
 
-		/* All blocks fully visible on mobile regardless of scroll position */
 		.reading-block,
 		.reading-block.is-reading {
 			opacity: 1;
