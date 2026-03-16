@@ -40,31 +40,6 @@ The 1971 and 1981 Censuses, however, produced something new alongside the usual 
 
 <ComicScrolly/>
 
-This move toward telling stories about population and demographics didn't happen by itself, and before we look at the documents themselves, we should consider what changed to make this seem necessary. It's best to look at it starting with the context of world history at the time.
-
-
-In the 1960s and 1970s, conversations surrounding population growth, resource depletion, and family planning took on a newfound urgency worldwide. In 1968, the publication of the bestselling book *The Population Bomb* by American biologist Paul Ehrlich sparked a global anxiety regarding unchecked population growth, warning of mass starvation and societal upheaval. A report published a few years later called *The Limits to Growth* used "futuristic computer modelling" to show that unchecked population and economic growth would destroy the world's economic and ecological systems. These conversations in intellectual circles found their way into international development policy. The World Bank and the United Nations began to promote this global awareness actively, dedicating significant institutional resources to 'population education'. The UN would even go on to declare 1974 as the 'World Population Year', and therefore among member countries, this was the defining agenda of the times.
-
-
-
-The consequences of this agenda played out very differently depending on where you were. In China, control measures would eventually lead to the brutally enforced one-child policy. In India, the 1970s saw the government push mass forced-sterilization programs. People had to get sterilized to get <TooltipNote note="Government-issued documents that entitle holders to subsidized food and essentials">ration cards</TooltipNote>, electricity, and to go to school. In 1975, more than *eight million* men and women in India were sterilized, which is a dark time in the history of this issue.
-
-
-
-
-A softer (and saner?) voice was used in the same campaign through public awareness campaigns, educational films, and slogans about family planning. The youth, it was thought, must also be educated about population growth at a foundational level, before they became the population problem themselves.
-
-
-Several parts of the government worked together to make this happen. In 1966, the <TooltipNote note="Ministry of Health and Family Planning">MoHFP</TooltipNote> urged college teachers to involve themselves in Family Planning programmes. In 1969, the Ministry of Education and MoHFP organized the first national seminar on population education, with the objective of defining a plan of action for curriculum at different stages of schooling. One of its recommendations was that the <TooltipNote note="National Council of Educational Research and Training, the central body for school curriculum and textbooks in India">NCERT</TooltipNote> establish a 'Population Education Cell' to formulate appropriate curriculum at various levels. Among the areas identified was population dynamics; giving students a basic understanding of demographic concepts like birth rate, life expectancy, and sex ratio using census data as the primary material.
-
-
-
-
-It was in this same year that <TooltipNote note="The cabinet minister responsible for internal affairs, including the census">Home Minister</TooltipNote> Y.B. Chavan addressed the Census Conference in August 1969, speaking to the superintendents and officials preparing for the upcoming 1971 Census. Towards the end of his speech, he set down his expectations for those who were in the room: how might census data be made interesting and educational to the common man? How might it be made attractive enough to actually read?
-
-
-
-
 
 The *Portrait of Population* publications seem to have been part of that answer. The series' purpose was to simplify demographic data so that any average reader, students included, could understand it.
 

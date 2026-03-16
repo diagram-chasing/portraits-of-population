@@ -43,7 +43,11 @@
 {/snippet}
 
 {#snippet readingBlock(index: number, content: Snippet)}
-	<div class="reading-block" class:is-reading={activeStep === index}>
+	<div
+		class="reading-block"
+		class:is-reading={activeStep === index}
+		class:has-read={activeStep > index}
+	>
 		{@render content()}
 	</div>
 {/snippet}
@@ -57,22 +61,28 @@
 	{@render mobileComic(0)}
 	<p>
 		In the 1960s and 1970s, conversations surrounding population growth, resource depletion, and
-		family planning took on a newfound urgency worldwide. In 1968, the publication of the
-		bestselling book <em>The Population Bomb</em> by American biologist Paul Ehrlich sparked a
-		global anxiety regarding unchecked population growth, warning of mass starvation and societal
-		upheaval. A report published a few years later called
+		family planning took on a newfound urgency worldwide. <mark
+			>In 1968, the publication of the bestselling book <em>The Population Bomb</em> by American biologist
+			Paul Ehrlich sparked a global anxiety regarding unchecked population growth</mark
+		>, warning of mass starvation and societal upheaval. A report published a few years later called
 		<em>The Limits to Growth</em> used "futuristic computer modelling" to show that unchecked population
-		and economic growth would destroy the world's economic and ecological systems.
+		and economic growth would destroy the world's economic and ecological systems. These conversations
+		in intellectual circles found their way into international development policy. The World Bank and
+		the United Nations began to promote this global awareness actively, dedicating significant institutional
+		resources to 'population education'. The UN would even go on to declare 1974 as the 'World Population
+		Year', and therefore among member countries, this was the defining agenda of the times.
 	</p>
 {/snippet}
 
 {#snippet step1()}
 	{@render mobileComic(1)}
 	<p>
-		The consequences of this agenda played out very differently depending on where you were. In
-		China, control measures would eventually lead to the brutally enforced one-child policy. In
-		India, the 1970s saw the government push mass forced-sterilization programs. People had to get
-		sterilized to get <TooltipNote note="Government-issued documents...">ration cards</TooltipNote>,
+		<mark
+			>The consequences of this agenda played out very differently depending on where you were.</mark
+		>
+		In China, control measures would eventually lead to the brutally enforced one-child policy. In India,
+		the 1970s saw the government push mass forced-sterilization programs. People had to get sterilized
+		to get <TooltipNote note="Government-issued documents...">ration cards</TooltipNote>,
 		electricity, and to go to school. In 1975, more than <em>eight million</em> men and women in India
 		were sterilized, which is a dark time in the history of this issue.
 	</p>
@@ -87,23 +97,34 @@
 		problem themselves.
 	</p>
 	<p>
-		Several parts of the government worked together to make this happen. In 1966, the
-		<TooltipNote note="Ministry of Health and Family Planning">MoHFP</TooltipNote> urged college teachers
-		to involve themselves in Family Planning programmes. In 1969, the Ministry of Education and MoHFP
-		organized the first national seminar on population education.
+		Several parts of the government worked together to make this happen. In 1966, the <TooltipNote
+			note="Ministry of Health and Family Planning">MoHFP</TooltipNote
+		> urged college teachers to involve themselves in Family Planning programmes.
+		<mark>
+			In 1969, the Ministry of Education and MoHFP organized the first national seminar on
+			population education, with the objective of defining a plan of action for curriculum at
+			different stages of schooling.
+		</mark>
+		One of its recommendations was that the <TooltipNote
+			note="National Council of Educational Research and Training, the central body for school curriculum and textbooks in India"
+			>NCERT</TooltipNote
+		> establish a 'Population Education Cell' to formulate appropriate curriculum at various levels. Among
+		the areas identified was population dynamics; giving students a basic understanding of demographic
+		concepts like birth rate, life expectancy, and sex ratio using census data as the primary material.
 	</p>
 {/snippet}
 
 {#snippet step3()}
 	{@render mobileComic(3)}
 	<p>
-		It was in this same year that <TooltipNote note="The cabinet minister..."
-			>Home Minister</TooltipNote
+		<mark
+			>It was in this same year that Home Minister Y.B. Chavan addressed the Census Conference in
+			August 1969,</mark
 		>
-		Y.B. Chavan addressed the Census Conference in August 1969, speaking to the superintendents and officials
-		preparing for the upcoming 1971 Census. Towards the end of his speech, he set down his expectations
-		for those who were in the room: how might census data be made interesting and educational to the common
-		man? How might it be made attractive enough to actually read?
+		speaking to the superintendents and officials preparing for the upcoming 1971 Census. Towards the
+		end of his speech, he set down his expectations for those who were in the room: how might census data
+		be made interesting and educational to the common man? How might it be made attractive enough to actually
+		read?
 	</p>
 {/snippet}
 
@@ -116,7 +137,7 @@
 
 <section class="editorial-scrolly">
 	<div class="text-column">
-		<Scrolly bind:value={currentStep} top={innerHeight * 0.1} bottom={10}>
+		<Scrolly bind:value={currentStep} top={innerHeight * 0.3} bottom={12}>
 			{@render articleContent()}
 		</Scrolly>
 	</div>
@@ -150,9 +171,9 @@
 	.editorial-scrolly {
 		display: grid;
 		grid-template-columns: 1.2fr 2fr;
-		gap: 4rem;
+		/* gap: 4rem; */
 		max-width: 1100px;
-		margin: 4rem auto;
+		margin: 5rem auto -5rem auto;
 		overflow: clip;
 	}
 
@@ -163,7 +184,7 @@
 	.visual-anchor {
 		position: sticky;
 		top: 25vh;
-		height: 58vh;
+		height: 70vh;
 		display: flex;
 		justify-content: center;
 	}
@@ -177,20 +198,14 @@
 	.text-column {
 		display: flex;
 		flex-direction: column;
-		gap: 2.5rem;
+		/* gap: 15vh; */
 		max-width: 100%;
-	}
-
-	.text-column :global(> div) {
-		display: flex;
-		flex-direction: column;
-		gap: 2.5rem;
+		padding-bottom: 20vh;
 	}
 
 	.reading-block {
 		display: flex;
 		flex-direction: column;
-		gap: 1.25rem;
 	}
 
 	.reading-block p {
@@ -198,9 +213,40 @@
 		font-family: var(--font-sans);
 		font-size: 1.05rem;
 		line-height: 1.8;
-		margin-block: 1.25rem;
+		/* margin: 0; */
+		margin-bottom: 1.5rem;
 		text-wrap: pretty;
-		margin: 0;
+	}
+
+	mark {
+		/* 1. Reset defaults */
+		background-color: transparent;
+		display: inline;
+
+		/* 2. Create the highlight "ink" */
+		background-image: linear-gradient(
+			to right,
+			color-mix(in srgb, var(--color-chart-3), transparent 40%),
+			color-mix(in srgb, var(--color-chart-3), transparent 40%)
+		);
+
+		/* 3. Initial state: zero width */
+		background-repeat: no-repeat;
+		background-size: 0% 100%;
+
+		/* 4. Custom Easing: "Expo" out feels more premium/intentional */
+		transition: background-size 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+	}
+
+	/* Trigger the animation when the parent block is active */
+	.is-reading mark,
+	.has-read mark {
+		background-size: 100% 100%;
+	}
+
+	/* Optional: Add a slight delay so the text appears before the highlight starts */
+	.is-reading mark {
+		transition-delay: 200ms;
 	}
 
 	.inline-comic {
@@ -211,30 +257,17 @@
 		.editorial-scrolly {
 			display: flex;
 			flex-direction: column;
-			/* padding: 0rem 1rem; */
-			overflow: visible;
-			-webkit-mask-image: none;
-			mask-image: none;
 			margin: 0 auto;
 		}
-
 		.sticky-column {
 			display: none;
 		}
-
-		.text-column {
-			max-width: 100%;
-		}
-
 		.inline-comic {
 			display: flex;
 			justify-content: center;
 		}
-
-		.reading-block,
-		.reading-block.is-reading {
-			opacity: 1;
-			color: #000;
+		mark {
+			background-size: 100% 100%;
 		}
 	}
 </style>
