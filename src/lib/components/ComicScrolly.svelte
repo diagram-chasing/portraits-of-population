@@ -1,6 +1,5 @@
 <script lang="ts">
-	import { fade, fly } from 'svelte/transition';
-	import { cubicInOut } from 'svelte/easing';
+	import { fade } from 'svelte/transition';
 	import type { Snippet } from 'svelte';
 	import ComicPanel from '$lib/components/ComicPanel.svelte';
 	import TooltipNote from '$lib/components/TooltipNote.svelte';
@@ -12,8 +11,6 @@
 	let lastStep = $state(0);
 	let innerHeight = $state(0);
 
-	// When scrolling fast, currentStep briefly becomes undefined (nothing intersecting).
-	// lastStep keeps the most recently active step so nothing goes dim mid-scroll.
 	$effect(() => {
 		if (currentStep !== undefined) lastStep = currentStep;
 	});
@@ -112,7 +109,7 @@
 
 <section class="editorial-scrolly">
 	<div class="text-column">
-		<Scrolly bind:value={currentStep} top={innerHeight * 0.1} bottom={innerHeight * 0.4}>
+		<Scrolly bind:value={currentStep} top={innerHeight * 0.1} bottom={10}>
 			{@render articleContent()}
 		</Scrolly>
 	</div>
@@ -147,11 +144,10 @@
 <style>
 	.editorial-scrolly {
 		display: grid;
-		grid-template-columns: 1fr 2fr;
+		grid-template-columns: 1.2fr 2fr;
 		gap: 4rem;
-		max-width: 900px;
+		max-width: 1100px;
 		margin: 4rem auto;
-		/* padding: 0 0 5vh 0; */
 		overflow: clip;
 	}
 
@@ -177,7 +173,7 @@
 		display: flex;
 		flex-direction: column;
 		gap: 2.5rem;
-		max-width: 420px;
+		max-width: 100%;
 	}
 
 	.text-column :global(> div) {
