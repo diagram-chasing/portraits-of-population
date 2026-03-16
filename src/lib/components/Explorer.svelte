@@ -2,7 +2,7 @@
 	import layoutData from '$lib/data/layout.json';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
-	import { untrack, onMount } from 'svelte';
+	import { untrack } from 'svelte';
 	import {
 		TsneRenderer,
 		type FigureEntry,
@@ -18,9 +18,13 @@
 	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
 	import { panzoom } from '$lib/components/utils/panzoom';
 
-	import { browser } from '$app/environment';
+	import { page } from '$app/state';
+	import { replaceState } from '$app/navigation';
+	import { base } from '$app/paths';
 	import atlasData from '$lib/assets/atlas/thumbnails.json';
 	import atlasImageUrl from '$lib/assets/atlas/thumbnails.webp?url';
+
+	let { standalone = false } = $props<{ standalone?: boolean }>();
 
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
 		query: '?url',
@@ -243,7 +247,9 @@
 	}
 
 	$effect.pre(() => {
-		const params = new URLSearchParams(browser ? window.location.search : '');
+		if (!standalone) return;
+
+		const params = page.url.searchParams;
 		if (params.has('q')) searchQuery = params.get('q')!;
 		if (params.has('state')) selectedState = params.get('state');
 		if (params.has('theme')) selectedTheme = params.get('theme');
@@ -253,18 +259,7 @@
 			const found = figures.find(
 				(f) => `${f.folder_id}/${f.filename.replace(/\.png$/i, '')}` === figParam
 			);
-			if (found) {
-				openDetail(found);
-			}
-		}
-	});
-
-	onMount(() => {
-		const params = new URLSearchParams(window.location.search);
-		if (params.has('fig') || params.has('q') || params.has('state') || params.has('theme')) {
-			setTimeout(() => {
-				document.getElementById('explorer')?.scrollIntoView({ behavior: 'smooth' });
-			}, 100);
+			if (found) openDetail(found);
 		}
 	});
 
@@ -285,11 +280,14 @@
 			p.set('mode', mode);
 		}
 
-		const newUrl =
-			window.location.origin + window.location.pathname + (p.size > 0 ? '?' + p.toString() : '');
-		history.replaceState(null, '', newUrl);
+		const exploreUrl =
+			window.location.origin + base + '/explore' + (p.size > 0 ? '?' + p.toString() : '');
 
-		navigator.clipboard.writeText(newUrl);
+		if (standalone) {
+			replaceState(exploreUrl, {});
+		}
+
+		navigator.clipboard.writeText(exploreUrl);
 		copied = true;
 		setTimeout(() => {
 			copied = false;
@@ -298,20 +296,34 @@
 </script>
 
 {#snippet bookTitle()}
-	<header class="mx-auto max-w-80 text-center">
-		<p class="m-0 mb-0.5 font-heading text-[0.7rem] tracking-[0.15em] text-foreground/90 uppercase">
+	<header class="mx-auto text-center {standalone ? 'my-6 max-w-fit' : 'max-w-80'}">
+		<p
+			class="m-0 mb-0.5 font-heading tracking-[0.15em] text-foreground/90 uppercase {standalone
+				? 'text-[0.8rem]'
+				: 'text-[0.7rem]'}"
+		>
 			An Archive of
 		</p>
 		<p
-			class="m-0 font-heading-rough text-[2.3rem] leading-none tracking-tight text-foreground uppercase"
+			class="m-0 font-heading-rough leading-none tracking-tight text-foreground uppercase {standalone
+				? 'text-[3.5rem] md:text-[4rem]'
+				: 'text-[2.3rem]'}"
 		>
 			Portraits
 		</p>
 		<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
-			<span class="font-sans text-[0.85rem] tracking-[0.15em] text-foreground/90 italic"> of </span>
+			<span
+				class="font-sans tracking-[0.15em] text-foreground/90 italic {standalone
+					? 'text-xl'
+					: 'text-[0.85rem]'}"
+			>
+				of
+			</span>
 		</div>
 		<p
-			class="m-0 font-heading-rough text-[2.3rem] leading-none tracking-tight text-foreground uppercase"
+			class="m-0 font-heading-rough leading-none tracking-tight text-foreground uppercase {standalone
+				? 'text-[3.5rem] md:text-[4rem]'
+				: 'text-[2.3rem]'}"
 		>
 			Population
 		</p>
