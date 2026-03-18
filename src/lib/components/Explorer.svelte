@@ -3,7 +3,8 @@
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
 	import { untrack } from 'svelte';
-	import { fade } from 'svelte/transition';
+	import { fade, fly } from 'svelte/transition';
+	import { cubicOut, cubicIn } from 'svelte/easing';
 	import {
 		TsneRenderer,
 		type FigureEntry,
@@ -240,6 +241,13 @@
 		const value = colon === -1 ? tag : tag.slice(colon + 1);
 		return value.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 	}
+
+	const activeFilterLabel = $derived.by(() => {
+		if (searchQuery.trim()) return `"${searchQuery.trim()}"`;
+		if (selectedState) return selectedState;
+		if (selectedTheme) return readableTag(selectedTheme);
+		return '';
+	});
 
 	let sheetOpen = $state(false);
 
@@ -547,30 +555,56 @@
 					{hoveredFig.title}
 				</div>
 			{/if}
+
+			<!-- Active filter pill — desktop overlay only -->
+			{#if hasFilters && activeFilterLabel}
+				<div
+					in:fly={{ y: -6, duration: 200, easing: cubicOut }}
+					out:fly={{ y: -6, duration: 150, easing: cubicIn }}
+					class="pointer-events-none absolute top-3 left-1/2 z-20 hidden -translate-x-1/2 md:block"
+				>
+					<div class="filter-pill">
+						<span class="filter-pill__label">{activeFilterLabel}</span>
+						<button
+							class="filter-pill__clear pointer-events-auto"
+							onclick={clearFilters}
+							aria-label="Clear filter"
+						>
+							<X class="size-2.5" />
+						</button>
+					</div>
+				</div>
+			{/if}
 		</div>
 		<div class="mt-2 flex justify-between md:hidden">
 			<div class="order-1">
-				{#if hasFilters}
-					<Button
-						size="sm"
-						variant="outline"
-						class=" z-20   h-9 w-fit gap-1 rounded-none border-foreground/30 px-4 font-sans text-xs  "
-						onclick={clearFilters}
+				{#if hasFilters && activeFilterLabel}
+					<div
+						in:fly={{ y: 4, duration: 200, easing: cubicOut }}
+						out:fly={{ y: 4, duration: 150, easing: cubicIn }}
 					>
-						<X class="size-3" />
-						Clear Filters
-					</Button>
+						<div class="filter-pill">
+							<span class="filter-pill__label">{activeFilterLabel}</span>
+							<button class="filter-pill__clear" onclick={clearFilters} aria-label="Clear filter">
+								<X class="size-2.5" />
+							</button>
+						</div>
+					</div>
 				{/if}
 			</div>
 			<Button
 				variant="outline"
 				onclick={() => generatePermalink(false)}
 				class="h-9 w-fit shrink-0 gap-1.5 rounded-none border-foreground/30 px-3 font-sans text-xs"
+				aria-label="Copy share link"
 			>
-				<Link class="size-3.5" />
-				{#key copied}
-					<span transition:fade={{ duration: 150 }}>{copied ? 'Copied' : 'Share'}</span>
-				{/key}
+				{#if copied}
+					<Check class="size-3.5 shrink-0" />
+					<span>Copied</span>
+				{:else}
+					<Link class="size-3.5 shrink-0" />
+					<span>Share</span>
+				{/if}
 			</Button>
 		</div>
 	</div>
@@ -607,7 +641,7 @@
 <Dialog.Root bind:open={dialogOpen}>
 	<Dialog.Content
 		class="paper-texture w-full! max-w-[min(880px,calc(100vw-2rem))]! overflow-hidden rounded-none border-2 border-foreground bg-[#1E1E1E] p-0 shadow-[0_8px_40px_rgba(0,0,0,0.25)]"
-		showCloseButton={true}
+		showCloseButton={false}
 	>
 		{#if activeItem}
 			{@const tagList = activeItem.tags
@@ -639,16 +673,26 @@
 						() => lightboxApi.reset(),
 						'absolute top-3 left-3 z-10'
 					)}
+					<Dialog.Close class="absolute top-3 right-3 z-10">
+						<Button
+							size="icon"
+							variant="outline"
+							class="border-foreground/30 bg-background/80 backdrop-blur-sm"
+							aria-label="Close"
+							tabindex={-1}
+						>
+							<X class="size-4" />
+						</Button>
+					</Dialog.Close>
 				</div>
 
-				<div class="bg-background px-5 pt-4 pb-5">
-					<div class="flex items-start justify-between gap-4">
-						<h2 class="lb-title">{activeItem.title}</h2>
-						<div class="flex gap-2">
+				<div class="bg-background px-4 pt-3 pb-4 sm:px-5 sm:pt-4 sm:pb-5">
+					{#snippet dialogButtons(extraClass: string)}
+						<div class="flex shrink-0 gap-2 {extraClass}">
 							<Button
 								variant="outline"
 								size="sm"
-								class="mt-1 shrink-0 rounded-none border-foreground/30 bg-background font-sans text-xs tracking-widest text-foreground uppercase"
+								class="flex-1 rounded-none border-foreground/30 bg-background font-sans text-xs tracking-widest text-foreground uppercase sm:flex-none"
 								onclick={() => generatePermalink(true)}
 							>
 								{copied ? 'Copied!' : 'Copy URL'}
@@ -665,11 +709,17 @@
 								rel="noopener noreferrer"
 								variant="default"
 								size="sm"
-								class="mt-1 shrink-0 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase"
+								class="flex-1 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase sm:flex-none"
 							>
 								View Document
 							</Button>
 						</div>
+					{/snippet}
+
+					<!-- Title row: on desktop, buttons sit to the right -->
+					<div class="flex items-start justify-between gap-4">
+						<h2 class="lb-title">{activeItem.title}</h2>
+						{@render dialogButtons('hidden sm:flex')}
 					</div>
 
 					<div
@@ -709,6 +759,9 @@
 							{/each}
 						{/if}
 					</div>
+
+					<!-- Mobile-only: buttons below tags -->
+					{@render dialogButtons('mt-4 sm:hidden')}
 				</div>
 			</div>
 		{/if}
@@ -723,6 +776,41 @@
 		height: 1px;
 		background: var(--foreground);
 		opacity: 0.95;
+	}
+
+	.filter-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.375rem;
+		padding: 0.25rem 0.5rem 0.25rem 0.625rem;
+		background: color-mix(in oklch, var(--background) 88%, transparent);
+		border: 1px solid color-mix(in oklch, var(--foreground) 25%, transparent);
+		backdrop-filter: blur(8px);
+		-webkit-backdrop-filter: blur(8px);
+		box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+		white-space: nowrap;
+	}
+	.filter-pill__label {
+		font-family: var(--font-sans);
+		font-size: 0.7rem;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		color: var(--foreground);
+		max-width: 180px;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	.filter-pill__clear {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 18px;
+		height: 18px;
+		color: color-mix(in oklch, var(--foreground) 60%, transparent);
+		transition: color 120ms ease;
+	}
+	.filter-pill__clear:hover {
+		color: var(--foreground);
 	}
 
 	.tsne-canvas {
@@ -744,8 +832,12 @@
 		display: flex;
 		flex-direction: column;
 		width: 100%;
-		height: 80vh;
-		max-height: 800px;
+		height: min(85dvh, 800px);
+	}
+	@media (min-width: 640px) {
+		.lightbox-wrap {
+			height: min(90dvh, 800px);
+		}
 	}
 	.lightbox-stage {
 		flex: 1;
