@@ -106,7 +106,7 @@
 		border-bottom-color: rgba(255, 255, 255, 0.15);
 	}
 
-	@media (max-width: 2250px) {
+	@media (max-width: 1250px) {
 		.comic-clipping {
 			width: 100%;
 			float: none;

@@ -93,7 +93,7 @@
 	</div>
 
 	<div class="mx-auto mt-12 max-w-[600px] pt-8 pb-10">
-		<div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+		<div class="flex flex-col items-center gap-6 md:flex-row md:justify-between">
 			<div class="flex items-center gap-3">
 				<svg
 					viewBox="0 0 136 136"

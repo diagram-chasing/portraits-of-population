@@ -36,23 +36,33 @@
 <svelte:window bind:scrollY />
 
 <section
-	class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 py-24 pb-4 md:px-8"
+	class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 pt-8 pb-4 md:px-8 md:py-24"
 	aria-labelledby="page-title"
 >
-	<a href="https://diagramchasing.fun"><img src={logoSrc} alt="Diagram Chasing" class="mx-auto mb-8 h-24 w-auto mix-blend-darken" /></a>
+	<a href="https://diagramchasing.fun"
+		><img
+			src={logoSrc}
+			alt="Diagram Chasing"
+			class="mx-auto mb-8 h-20 w-auto mix-blend-darken md:h-24"
+		/></a
+	>
 	<div class="relative">
 		<div
 			class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
 		>
 			<header class="mx-auto my-4 text-center">
 				<h1 id="page-title" class="contents">
-					<span class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl block">
+					<span
+						class="m-0 block font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
+					>
 						Portraits
 					</span>
 					<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
 						<span class="font-sans text-xl tracking-[0.15em] text-foreground/90 italic"> of </span>
 					</div>
-					<span class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl block">
+					<span
+						class="m-0 block font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
+					>
 						Population
 					</span>
 				</h1>
@@ -69,18 +79,15 @@
 </section>
 
 <p class="m-0 my-8 text-center font-sans text-sm md:my-10">
-	By <span
-		class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+	By <span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
 		>Aman Bhargava</span
 	>
 	and
-	<span
-		class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+	<span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
 		>Vivek Matthew</span
 	>
 	<br /> Illustrations by
-	<span
-		class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+	<span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
 		>Aditi Ankush</span
 	>
 </p>
