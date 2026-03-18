@@ -38,7 +38,7 @@
 					class="h-auto w-8 opacity-85 mix-blend-multiply grayscale"
 				/>
 				<div class="flex flex-col">
-					<span class="text-sm leading-tight font-bold tracking-wide">{titleHi}</span>
+					<span class="text-sm leading-tight font-bold tracking-wide" lang="hi">{titleHi}</span>
 					<span
 						class="font-heading text-xs leading-tight font-bold tracking-tight text-gray-800 uppercase"
 						>{titleEn}</span

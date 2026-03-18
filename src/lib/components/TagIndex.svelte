@@ -257,6 +257,7 @@
 	<button
 		data-tag={entry.tag}
 		onclick={() => onSelectTheme(entry.tag)}
+		aria-pressed={selectedTheme === entry.tag}
 		class="group flex w-full items-baseline gap-1.5 py-[1px] text-left transition-colors hover:cursor-pointer
       {indentLevel === 1 ? 'pl-3' : indentLevel === 2 ? 'pl-6' : ''}
       {selectedTheme === entry.tag

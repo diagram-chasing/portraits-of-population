@@ -19,10 +19,8 @@
 </script>
 
 <figure class="content-width mx-auto my-0">
-	<!-- svelte-ignore a11y_media_has_caption -->
 	<div
 		class="paper-shadow relative mx-auto w-fit cursor-pointer leading-none"
-		role="none"
 		onclick={toggle}
 	>
 		<video
@@ -33,8 +31,12 @@
 			preload="metadata"
 			loop
 			autoplay
+			muted
 			class="block max-h-[55vh] w-auto max-w-full"
-		></video>
+		>
+			<track kind="captions" srclang="en" label="English" src="" default />
+			<!-- TODO: Add proper .vtt caption file -->
+		</video>
 
 		<Button
 			variant="secondary"

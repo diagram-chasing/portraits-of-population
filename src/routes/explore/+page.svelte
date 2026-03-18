@@ -13,7 +13,7 @@
 	<title>Explore — Portraits of Population</title>
 </svelte:head>
 
-<main class="relative px-4 py-8 pb-8 md:px-8">
+<main id="main-content" class="relative px-4 py-8 pb-8 md:px-8">
 	<a href="https://diagramchasing.fun" class="logo-corner"><img src={logoSrc} alt="Diagram Chasing" class="mix-blend-darken h-full w-auto" /></a>
 	<Explorer standalone />
 

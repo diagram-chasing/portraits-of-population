@@ -45,19 +45,17 @@
 			class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
 		>
 			<header class="mx-auto my-4 text-center">
-				<p
-					class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
-				>
-					Portraits
-				</p>
-				<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
-					<span class="font-sans text-xl tracking-[0.15em] text-foreground/90 italic"> of </span>
-				</div>
-				<p
-					class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
-				>
-					Population
-				</p>
+				<h1 id="page-title" class="contents">
+					<span class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl block">
+						Portraits
+					</span>
+					<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
+						<span class="font-sans text-xl tracking-[0.15em] text-foreground/90 italic"> of </span>
+					</div>
+					<span class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl block">
+						Population
+					</span>
+				</h1>
 			</header>
 
 			<p
@@ -71,26 +69,23 @@
 </section>
 
 <p class="m-0 my-8 text-center font-sans text-sm md:my-10">
-	By <a
-		href="#"
-		class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
-		>Aman Bhargava</a
+	By <span
+		class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+		>Aman Bhargava</span
 	>
 	and
-	<a
-		href="#"
-		class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
-		>Vivek Matthew</a
+	<span
+		class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+		>Vivek Matthew</span
 	>
 	<br /> Illustrations by
-	<a
-		href="#"
-		class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
-		>Aditi Ankush</a
+	<span
+		class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+		>Aditi Ankush</span
 	>
 </p>
 
-<main>
+<main id="main-content">
 	<Content />
 	<Footer />
 </main>
@@ -258,6 +253,12 @@
 		}
 		:global(.pill--hidden) {
 			transform: translateY(80px);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		:global(.pill) {
+			transition: opacity 200ms ease;
 		}
 	}
 </style>

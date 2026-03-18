@@ -153,9 +153,10 @@
 		d={item.path}
 		role={interactive ? 'button' : 'presentation'}
 		tabindex={interactive ? 0 : -1}
+		aria-pressed={interactive ? (selected === item.name) : undefined}
 		class="stroke-[0.5px] transition-colors duration-200 outline-none {pathClass(item, isFocus)}"
 		onclick={() => !item.isInsetSource && toggle(item.name)}
-		onkeydown={(e) => !item.isInsetSource && e.key === 'Enter' && toggle(item.name)}
+		onkeydown={(e) => { if (!item.isInsetSource && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(item.name); } }}
 		onpointerenter={(e) => interactive && onEnter(e, item.name)}
 		onpointermove={onMove}
 		onpointerleave={onLeave}
@@ -183,8 +184,8 @@
 				class="block h-full w-full"
 				viewBox="0 0 300 300"
 				preserveAspectRatio="xMidYMid meet"
-				role="img"
-				aria-label="Interactive India Map"
+				role="group"
+				aria-label="Filter by Indian state. Select a state to filter figures."
 			>
 				<defs>
 					{#each map.rectInsets as inset}
@@ -257,7 +258,8 @@
 							: 'cursor-default opacity-40'}
 							{active ? 'map-circle--active fill-foreground stroke-foreground' : 'fill-foreground/30 stroke-foreground/30'}"
 						onclick={() => toggle(inset.config.name)}
-						onkeydown={(e) => e.key === 'Enter' && toggle(inset.config.name)}
+						aria-pressed={AVAILABLE_SET.has(inset.config.name) ? (selected === inset.config.name) : undefined}
+					onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(inset.config.name); } }}
 						onpointerenter={(e) =>
 							AVAILABLE_SET.has(inset.config.name) && onEnter(e, inset.config.name)}
 						onpointermove={onMove}
@@ -281,6 +283,7 @@
 
 {#if hoveredName}
 	<div
+		aria-hidden="true"
 		class="pointer-events-none fixed z-50 rounded-sm bg-foreground px-2 py-1 font-sans text-[11px] font-semibold text-background shadow-md"
 		style="left: {tipX + 12}px; top: {tipY - 28}px;"
 	>
