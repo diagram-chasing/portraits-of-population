@@ -3,16 +3,21 @@
 	import ComicPanel from '$lib/components/ComicPanel.svelte';
 	import { ArrowRight } from '@lucide/svelte';
 	import comic1Src from '$lib/assets/comic-1.png';
+	import DonateCTA from '$lib/components/DonateCTA.svelte';
+	import Footer from '$lib/components/Footer.svelte';
+	import Button from '$lib/components/ui/button/button.svelte';
+	import logoSrc from '$lib/assets/log.png';
 </script>
 
 <svelte:head>
 	<title>Explore — Portraits of Population</title>
 </svelte:head>
 
-<main class="px-4 py-8 pb-8 md:px-8">
-	<Explorer />
+<main class="relative px-4 py-8 pb-8 md:px-8">
+	<a href="https://diagramchasing.fun" class="logo-corner"><img src={logoSrc} alt="Diagram Chasing" class="mix-blend-darken h-full w-auto" /></a>
+	<Explorer standalone />
 
-	<div class="story-teaser mt-20!">
+	<div class="story-teaser mt-32!">
 		<div class="story-fade">
 			<!-- Mobile: two comics side-by-side above the text -->
 			<div class="mobile-comics" aria-hidden="true" style="--content-width: 100%">
@@ -51,16 +56,21 @@
 		</div>
 
 		<div class="story-hook">
-			<p class="hook-question">
+			<p class="hook-question font-bold">
 				What made these booklets different from other documents in the Census?
 			</p>
-			<a href="/" class="hook-cta">
+			<Button href="/" variant="outline" size="lg" class="bg-white">
 				Read the Story
 				<ArrowRight class="size-3.5" />
-			</a>
+			</Button>
 		</div>
 	</div>
 </main>
+
+<div class="space-y-8 pb-20">
+	<DonateCTA />
+	<Footer />
+</div>
 
 <style>
 	.story-teaser {
@@ -71,8 +81,14 @@
 
 	.story-fade {
 		padding-bottom: 5rem;
-		mask-image: linear-gradient(to bottom, black 0%, black 30%, transparent 100%);
-		-webkit-mask-image: linear-gradient(to bottom, black 0%, black 30%, transparent 100%);
+		mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 50%, transparent 100%);
+		-webkit-mask-image: linear-gradient(
+			to bottom,
+			transparent 0%,
+			black 18%,
+			black 50%,
+			transparent 100%
+		);
 	}
 
 	.story-layout {
@@ -102,6 +118,7 @@
 	}
 
 	.story-hook {
+		position: relative;
 		margin-top: -8.5rem;
 		margin-bottom: 3rem;
 		display: flex;
@@ -119,25 +136,19 @@
 		font-size: 0.875rem;
 	}
 
-	.hook-cta {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-		border: 1px solid var(--foreground);
-		padding: 0.75rem 1.75rem;
-		font-family: var(--font-sans);
-		font-size: 0.75rem;
-		letter-spacing: 0.1em;
-		text-transform: uppercase;
-		color: var(--foreground);
-		transition:
-			background-color 0.15s,
-			color 0.15s;
+	.logo-corner {
+		display: none;
 	}
 
-	.hook-cta:hover {
-		background-color: var(--foreground);
-		color: var(--background);
+	@media (min-width: 641px) {
+		.logo-corner {
+			display: block;
+			position: absolute;
+			top: 1.5rem;
+			left: 1.5rem;
+			height: 4rem;
+			width: auto;
+		}
 	}
 
 	/* Mobile: hide side cols, show top comic row instead */
@@ -159,6 +170,11 @@
 			grid-template-columns: 1fr 1fr;
 			gap: 0.25rem;
 			margin-bottom: 1.5rem;
+			margin-top: -5rem;
+		}
+
+		.story-hook {
+			margin-top: -3.5rem;
 		}
 	}
 </style>

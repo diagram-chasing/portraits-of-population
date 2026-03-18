@@ -1,5 +1,6 @@
 <script>
 	import Footer from '$lib/components/Footer.svelte';
+	import logoSrc from '$lib/assets/log.png';
 	import Content from './content.md';
 	import { ArrowDown } from '@lucide/svelte';
 	import { MediaQuery } from 'svelte/reactivity';
@@ -38,18 +39,14 @@
 	class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 py-24 pb-4 md:px-8"
 	aria-labelledby="page-title"
 >
+	<a href="https://diagramchasing.fun"><img src={logoSrc} alt="Diagram Chasing" class="mx-auto mb-8 h-24 w-auto mix-blend-darken" /></a>
 	<div class="relative">
 		<div
 			class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
 		>
 			<header class="mx-auto my-4 text-center">
 				<p
-					class="m-0 mb-0.5 font-heading text-[0.7rem] tracking-[0.15em] text-foreground/90 uppercase"
-				>
-					Diagram Chasing Presents
-				</p>
-				<p
-					class="m-0 pt-4 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
+					class="m-0 font-heading-rough text-5xl leading-none tracking-tight text-foreground uppercase md:text-6xl"
 				>
 					Portraits
 				</p>
@@ -73,7 +70,7 @@
 	</div>
 </section>
 
-<p class="m-0 my-8 text-center font-sans text-sm md:my-20">
+<p class="m-0 my-8 text-center font-sans text-sm md:my-10">
 	By <a
 		href="#"
 		class="font-medium underline decoration-accent-foreground/40 underline-offset-3 transition-colors hover:text-foreground hover:decoration-accent-foreground"
@@ -112,7 +109,7 @@
 		--scoop-radius: 24px;
 		--border-width: 4px;
 		--border-color: var(--foreground);
-		--bg-color: var(--background);
+		--bg-color: var(--color-white);
 		--border-stop: calc(var(--scoop-radius) + var(--border-width));
 		--scoop-gradient:
 			transparent var(--scoop-radius), var(--border-color) calc(var(--scoop-radius) + 0.5px),

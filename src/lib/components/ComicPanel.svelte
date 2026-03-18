@@ -59,7 +59,7 @@
 		container-name: clipping;
 
 		width: var(--cp-width, 380px);
-		margin-bottom: 1.5rem;
+		margin: 1.5rem 0;
 		position: relative;
 		transform: rotate(var(--cp-rotation));
 		transition: transform 0.2s ease-in-out;

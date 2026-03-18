@@ -29,17 +29,17 @@
 			</p>
 
 			<p
-				class=" font-sans text-sm leading-relaxed text-foreground/70 mix-blend-multiply dark:text-muted-foreground dark:mix-blend-normal"
+				class=" font-sans text-sm leading-relaxed text-foreground mix-blend-multiply dark:text-muted-foreground dark:mix-blend-normal"
 			>
 				This project is independently produced and reader-supported. If you enjoyed it, please
-				consider supporting us in creating more such work.
+				consider sending a tip to support us in creating more such work.
 			</p>
 
 			<Button
 				variant="default"
-				class="rounded-none border-gray-800 bg-foreground px-8 py-5 font-sans text-xs font-semibold tracking-widest text-background uppercase outline-offset-4 outline-foreground transition-colors hover:bg-foreground hover:text-[#f4f1ea] hover:outline dark:border-foreground/40 dark:text-foreground dark:hover:bg-foreground dark:hover:text-background"
+				class="text-md rounded-none border-gray-800 bg-foreground px-8 py-5 font-sans tracking-wide  text-background uppercase outline-offset-4 outline-foreground transition-colors hover:bg-foreground hover:text-[#f4f1ea] hover:outline dark:border-foreground/40 dark:text-foreground dark:hover:bg-foreground dark:hover:text-background"
 			>
-				Support Us
+				₹ Support us
 			</Button>
 		</div>
 	</div>

@@ -1,5 +1,16 @@
 <script>
 	import rssFeedData from '$lib/data/rss-feed.json';
+	import RssIcon from '@lucide/svelte/icons/rss';
+	import logoSrc from '$lib/assets/dc-logo.png';
+
+	const currentYear = new Date().getFullYear();
+
+	const links = [
+		{ name: 'Authors', href: 'https://diagramchasing.fun/authors' },
+		{ name: 'Support', href: 'https://diagramchasing.fun/support' },
+		{ name: 'RSS', href: 'https://diagramchasing.fun/rss.xml', icon: true },
+		{ name: 'GitHub', href: 'https://github.com/diagram-chasing', external: true }
+	];
 
 	const loading = false;
 	const error = rssFeedData.error || null;
@@ -11,7 +22,7 @@
 			}));
 </script>
 
-<footer class="px-4 md:px-0">
+<footer class="px-4 pb-10 md:px-0">
 	<div class="mx-auto max-w-[600px]">
 		<h2 class="mb-8 text-center font-heading text-lg font-normal tracking-tight text-foreground">
 			~ More from Us ~
@@ -79,6 +90,72 @@
 				>
 			</p>
 		{/if}
+	</div>
+
+	<div class="mx-auto mt-12 max-w-[600px] pt-8 pb-10">
+		<div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+			<div class="flex items-center gap-3">
+				<svg
+					viewBox="0 0 136 136"
+					xmlns="http://www.w3.org/2000/svg"
+					xmlns:xlink="http://www.w3.org/1999/xlink"
+					class="h-auto w-12 shrink-0 md:w-14"
+				>
+					<circle cx="68" cy="68" r="65" fill="none" stroke="#000000" stroke-width="4" />
+					<circle cx="68" cy="68" r="65" fill="none" stroke="rgb(0,26,98,0.4)" stroke-width="4" />
+					<circle cx="68" cy="68" r="48" fill="none" stroke="#000000" stroke-width="1" />
+					<circle cx="68" cy="68" r="46" fill="none" stroke="#000000" stroke-width="1" />
+					<defs>
+						<path id="text-path" d="M68 128A60 60 0 1 0 68 8a60 60 0 0 0 0 120" fill="none" />
+						<clipPath id="circle-clip">
+							<circle cx="68" cy="68" r="46" />
+						</clipPath>
+					</defs>
+					<image
+						href={logoSrc}
+						x="22"
+						y="22"
+						width="92"
+						height="92"
+						clip-path="url(#circle-clip)"
+					/>
+					<text>
+						<textPath
+							xlink:href="#text-path"
+							font-family="'Atkinson Hyperlegible', sans-serif"
+							font-size="10"
+							font-weight="600"
+							fill="#000000"
+							letter-spacing="4"
+							startOffset="50%"
+							text-anchor="middle"
+						>
+							• THE DIAGRAM CHASERS OF BLR • EST 2024
+						</textPath>
+					</text>
+				</svg>
+				<h3 class="font-heading text-lg font-bold text-foreground">Diagram Chasing</h3>
+			</div>
+
+			<nav class="flex flex-wrap gap-4">
+				{#each links as link}
+					<a
+						href={link.href}
+						{...link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {}}
+						class="flex items-center gap-1 font-sans text-sm text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
+					>
+						{#if link.icon}
+							<RssIcon size={14} />
+						{/if}
+						{link.name}
+					</a>
+				{/each}
+			</nav>
+		</div>
+
+		<p class="mt-6 pt-6 text-center font-sans text-xs text-muted-foreground">
+			© {currentYear} Diagram Chasing. All rights reserved.
+		</p>
 	</div>
 </footer>
 

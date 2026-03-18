@@ -114,8 +114,7 @@
 	<NCERTExtract />
 	<p>
 		Giving students a fundamental understanding of demographic concepts such as birth rate, life
-		expectancy, and sex ratio, as well as acquainting them with data visualization concepts using
-		census data as the primary material, were among the areas identified.
+		expectancy, and sex ratio, as well as acquainting them with data visualization concepts, were among the areas identified.
 	</p>
 {/snippet}
 

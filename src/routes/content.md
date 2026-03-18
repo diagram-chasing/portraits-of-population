@@ -19,9 +19,11 @@
 
 The Indian government’s digital census library houses nearly 8,000 documents. Unless you are deeply interested in the subject, these records are precisely what you would expect from Indian bureaucracy. They consist of dry appendixes, endless tables, and granular reports devoid of any narrative element. Officials themselves acknowledged this reality, noting that while the census is a "mine of information," it remains a "distant, uninteresting, even intimidating, corpus" for the common reader.
 
-<ComicPanel src={comic1Src} alt="Census official buried in stacks of census volumes" side="left" >
-"The census knew everything about the people. The people knew almost nothing about the census."
-</ComicPanel>
+<div class="my-12">
+	<ComicPanel src={comic1Src} alt="Census official buried in stacks of census volumes" >
+	"The census knew everything about the people. The people knew almost nothing about the census."
+	</ComicPanel>
+</div>
 
 
 For example, here is a quick scroll through nearly 900 pages of the '1961 Census General Report'. Apart from the handful of maps that appear in the first few pages, the document is quite tedious to go through.
@@ -50,7 +52,7 @@ The creators were aware of both the ambition and the difficulty of the task, ack
 "[The] 1971 Census... conceived of bringing the essential <mark>Census information together in handy and readable volumes with such lay and average readers and students in view.</mark> [...] [But] <mark>it is not easy to convert dry facts and statistics into flowing narration.</mark> Very few indeed can be gifted with the talent of a Jawaharlal Nehru [...] for writing in an absorbing, story-telling style."
 </DocumentExtract>
 
-Despite this admission, the text in these documents is clear, easy to understand and as interesting as a census document can possibly read.  Each booklet is written at the state level and between each other share a common structure, framed by titles such as 'How Many Are We?' or 'The Religions We Follow' and explain terms like what a 'village' or a ‘<TooltipNote note="An administrative subdivision of a district, used in parts of South India, roughly equivalent to a county">taluk</TooltipNote>’ is, how sex ratios are calculated, and what a <TooltipNote note="The ratio of people too young or too old to work to the working-age population">dependency ratio</TooltipNote> means. They also always do so from the perspective of that particular state, which localizes the learning in the reader's familiar environment.
+Despite this admission, the text in these documents is clear, easy to understand and as interesting as a census document can possibly read.  Each booklet is written at the state level and between each other share a common structure, framed by titles such as 'How Many Are We?' or 'The Religions We Follow' and explain terms like what a 'village' or a ‘<TooltipNote note="¸">taluk</TooltipNote>’ is, how sex ratios are calculated, and what a <TooltipNote note="The ratio of people too young or too old to work to the working-age population">dependency ratio</TooltipNote> means. They also always do so from the perspective of that particular state, which localizes the learning in the reader's familiar environment.
 
 <SideFloat side="right" width="50%">
     <ImageFrame src={goaSrc} alt="Portrait of Population: Goa page showing India's share in world area and population" caption="Goa, Daman & Diu: A Portrait of Population, 1971" class="max-w-xs md:mx-0 mx-auto" />
@@ -91,7 +93,7 @@ You can <mark>click each image to know more, as well as open to that graphic dir
 
 <Accordion.Root type="single" class="content-width mx-auto border-t border-b border-foreground/15">
 	<Accordion.Item value="tutorial" class="border-foreground/10">
-		<Accordion.Trigger class="py-2 font-heading text-[11px] font-bold tracking-widest text-foreground/60 uppercase hover:no-underline">How to use the archive</Accordion.Trigger>
+		<Accordion.Trigger class="py-2 font-heading text-sm font-bold tracking-widest text-foreground uppercase hover:no-underline">Explore beyond the archive</Accordion.Trigger>
 		<Accordion.Content class="py-12">
 			<Video src={tutorialSrc} />
 		</Accordion.Content>
@@ -103,8 +105,13 @@ We'll continue to add to the archive as we discover more, and there are undoubte
 <div id="explorer" class="breakout px-4 -mt-6 pb-16 md:pb-20">
 <Explorer />
 </div>
+<div class="my-12 px-4">
+	<DonateCTA />
+</div>
 
-<div class="methodology px-4 pt-8 md:px-0">
+
+<div class="methodology  px-4 pt-8 pb-4 mb-6 md:px-0">
+
 
 ## Methodology
 
@@ -120,6 +127,3 @@ The author did use Claude for coding assistance, meaning internal logic, layout 
 </div>
 
 
-<div class="my-12 px-4">
-	<DonateCTA />
-</div>

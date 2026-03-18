@@ -306,34 +306,20 @@
 </script>
 
 {#snippet bookTitle()}
-	<header class="mx-auto text-center {standalone ? 'my-6 max-w-fit' : 'max-w-80'}">
-		<p
-			class="m-0 mb-0.5 font-heading tracking-[0.15em] text-foreground/90 uppercase {standalone
-				? 'text-[0.8rem]'
-				: 'text-[0.7rem]'}"
-		>
+	<header class="mx-auto max-w-80 text-center">
+		<p class="m-0 mb-0.5 font-heading text-[0.7rem] tracking-[0.15em] text-foreground/90 uppercase">
 			An Archive of
 		</p>
 		<p
-			class="m-0 font-heading-rough leading-none tracking-tight text-foreground uppercase {standalone
-				? 'text-[3.5rem] md:text-[4rem]'
-				: 'text-[2.3rem]'}"
+			class="m-0 font-heading-rough text-[2.3rem] leading-none tracking-tight text-foreground uppercase"
 		>
 			Portraits
 		</p>
 		<div class="title-rule mx-6 -my-0.5 flex items-center gap-2.5">
-			<span
-				class="font-sans tracking-[0.15em] text-foreground/90 italic {standalone
-					? 'text-xl'
-					: 'text-[0.85rem]'}"
-			>
-				of
-			</span>
+			<span class="font-sans text-[0.85rem] tracking-[0.15em] text-foreground/90 italic"> of </span>
 		</div>
 		<p
-			class="m-0 font-heading-rough leading-none tracking-tight text-foreground uppercase {standalone
-				? 'text-[3.5rem] md:text-[4rem]'
-				: 'text-[2.3rem]'}"
+			class="m-0 font-heading-rough text-[2.3rem] leading-none tracking-tight text-foreground uppercase"
 		>
 			Population
 		</p>
@@ -476,7 +462,8 @@
 		<div
 			bind:clientWidth={containerW}
 			bind:clientHeight={containerH}
-			class="tsne-canvas relative w-full overflow-hidden md:border md:border-foreground/20"
+			class="tsne-canvas relative w-full flex-none overflow-hidden md:border md:border-foreground/20"
+			class:tsne-canvas--standalone={standalone}
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
@@ -557,20 +544,24 @@
 			{/if}
 
 			<!-- Active filter pill — desktop overlay only -->
-			{#if hasFilters && activeFilterLabel}
+			{#if hasFilters && activeFilterLabel && !(mode === 'map' && selectedState)}
 				<div
 					in:fly={{ y: -6, duration: 200, easing: cubicOut }}
 					out:fly={{ y: -6, duration: 150, easing: cubicIn }}
 					class="pointer-events-none absolute top-3 left-1/2 z-20 hidden -translate-x-1/2 md:block"
 				>
-					<div class="filter-pill">
-						<span class="filter-pill__label">{activeFilterLabel}</span>
+					<div
+						class="filter-pill inline-flex items-center gap-1.5 py-1 pr-2 pl-2.5 whitespace-nowrap backdrop-blur-sm"
+					>
+						<span class="filter-pill__label overflow-hidden font-sans text-ellipsis text-foreground"
+							>{activeFilterLabel}</span
+						>
 						<button
-							class="filter-pill__clear pointer-events-auto"
+							class="filter-pill__clear pointer-events-auto flex items-center justify-center"
 							onclick={clearFilters}
 							aria-label="Clear filter"
 						>
-							<X class="size-2.5" />
+							<X class="size-4" />
 						</button>
 					</div>
 				</div>
@@ -578,15 +569,24 @@
 		</div>
 		<div class="mt-2 flex justify-between md:hidden">
 			<div class="order-1">
-				{#if hasFilters && activeFilterLabel}
+				{#if hasFilters && activeFilterLabel && !(mode === 'map' && selectedState)}
 					<div
 						in:fly={{ y: 4, duration: 200, easing: cubicOut }}
 						out:fly={{ y: 4, duration: 150, easing: cubicIn }}
 					>
-						<div class="filter-pill">
-							<span class="filter-pill__label">{activeFilterLabel}</span>
-							<button class="filter-pill__clear" onclick={clearFilters} aria-label="Clear filter">
-								<X class="size-2.5" />
+						<div
+							class="filter-pill inline-flex items-center gap-1.5 py-1 pr-2 pl-2.5 whitespace-nowrap backdrop-blur-sm"
+						>
+							<span
+								class="filter-pill__label overflow-hidden font-sans text-ellipsis text-foreground"
+								>{activeFilterLabel}</span
+							>
+							<button
+								class="filter-pill__clear flex items-center justify-center"
+								onclick={clearFilters}
+								aria-label="Clear filter"
+							>
+								<X class="size-4" />
 							</button>
 						</div>
 					</div>
@@ -650,16 +650,20 @@
 						.map((t) => t.trim())
 						.filter(Boolean)
 				: []}
-			<div class="lightbox-wrap">
-				<div class="lightbox-stage relative" role="presentation" tabindex="-1">
+			<div class="lightbox-wrap flex w-full flex-col">
+				<div
+					class="lightbox-stage relative flex min-h-0 flex-1 touch-none items-center justify-center overflow-hidden border-b border-foreground select-none"
+					role="presentation"
+					tabindex="-1"
+				>
 					{#if imageLoading}
-						<Skeleton class="lightbox-img mx-auto aspect-[4/3]" />
+						<Skeleton class="mx-auto aspect-[4/3] max-h-full max-w-full object-contain" />
 					{/if}
 					{#key activeItem.folder_id + activeItem.filename}
 						<img
 							src={getImgUrl(activeItem.folder_id, activeItem.filename)}
 							alt={activeItem.title}
-							class="lightbox-img mx-auto block"
+							class="pointer-events-auto mx-auto block max-h-full max-w-full object-contain transition-opacity duration-200 ease-out"
 							class:opacity-0={imageLoading}
 							draggable="false"
 							onload={() => (imageLoading = false)}
@@ -718,7 +722,9 @@
 
 					<!-- Title row: on desktop, buttons sit to the right -->
 					<div class="flex items-start justify-between gap-4">
-						<h2 class="lb-title">{activeItem.title}</h2>
+						<h2 class="lb-title m-0 font-heading font-medium text-foreground uppercase">
+							{activeItem.title}
+						</h2>
 						{@render dialogButtons('hidden sm:flex')}
 					</div>
 
@@ -779,31 +785,15 @@
 	}
 
 	.filter-pill {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.375rem;
-		padding: 0.25rem 0.5rem 0.25rem 0.625rem;
 		background: color-mix(in oklch, var(--background) 88%, transparent);
 		border: 1px solid color-mix(in oklch, var(--foreground) 25%, transparent);
-		backdrop-filter: blur(8px);
-		-webkit-backdrop-filter: blur(8px);
 		box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
-		white-space: nowrap;
 	}
 	.filter-pill__label {
-		font-family: var(--font-sans);
 		font-size: 0.7rem;
-		letter-spacing: 0.04em;
-		text-transform: uppercase;
-		color: var(--foreground);
 		max-width: 180px;
-		overflow: hidden;
-		text-overflow: ellipsis;
 	}
 	.filter-pill__clear {
-		display: flex;
-		align-items: center;
-		justify-content: center;
 		width: 18px;
 		height: 18px;
 		color: color-mix(in oklch, var(--foreground) 60%, transparent);
@@ -815,12 +805,17 @@
 
 	.tsne-canvas {
 		height: 50svh;
-		flex: none;
+	}
+	.tsne-canvas--standalone {
+		height: 56svh;
 	}
 	@media (min-width: 768px) {
 		.tsne-canvas {
 			height: min(80vh, var(--canvas-h));
 			margin: 0;
+		}
+		.tsne-canvas--standalone {
+			height: min(88vh, var(--canvas-h));
 		}
 	}
 
@@ -829,9 +824,6 @@
 	}
 
 	.lightbox-wrap {
-		display: flex;
-		flex-direction: column;
-		width: 100%;
 		height: min(85dvh, 800px);
 	}
 	@media (min-width: 640px) {
@@ -840,33 +832,12 @@
 		}
 	}
 	.lightbox-stage {
-		flex: 1;
-		min-height: 0;
-		overflow: hidden;
 		background: rgba(0, 0, 0, 0.03);
-		border-bottom: 1px solid var(--foreground, #000);
-		touch-action: none;
-		user-select: none;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-	}
-	.lightbox-img {
-		max-width: 100%;
-		max-height: 100%;
-		object-fit: contain;
-		pointer-events: auto;
-		transition: opacity 200ms ease-out;
 	}
 
 	.lb-title {
-		font-family: var(--font-heading, serif);
 		font-size: clamp(1rem, 2.5vw, 1.5rem);
-		font-weight: 500;
 		letter-spacing: -0.01em;
-		text-transform: uppercase;
 		line-height: 1.1;
-		margin: 0;
-		color: var(--foreground, #000);
 	}
 </style>

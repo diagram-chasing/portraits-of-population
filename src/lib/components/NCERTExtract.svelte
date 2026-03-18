@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { cn } from '$lib/utils.js';
-	import emblemSrc from '$lib/assets/images/emblem.svg';
+	import emblemSrc from '$lib/assets/images/ncert.png';
 
 	interface Props {
 		class?: string;
@@ -18,11 +18,11 @@
 		<!-- Main paper -->
 		<div class="paper-texture relative w-full px-5 pt-4 pb-4 font-serif text-gray-900 shadow-md">
 			<!-- Header -->
-			<div class="mb-3 flex items-center gap-3 border-b border-gray-800 pb-3">
+			<div class="mb-3 flex items-center gap-5 border-b border-gray-800 pb-3">
 				<img
 					src={emblemSrc}
 					alt="NCERT emblem"
-					class="h-auto w-8 opacity-85 mix-blend-multiply grayscale"
+					class="h-auto w-12 opacity-85 mix-blend-multiply grayscale"
 				/>
 				<div class="flex w-full flex-col items-center justify-center">
 					<span
@@ -39,7 +39,7 @@
 
 				<div class="font-sans text-sm leading-relaxed opacity-90 mix-blend-multiply">
 					<p class="mb-0.5 text-center text-sm font-bold text-gray-900">Lower Secondary Level</p>
-					<p class="mb-3 text-center text-xs text-gray-600 italic">
+					<p class="mb-3 text-center text-xs italic">
 						(3 years duration — 13 to 15 years age group)
 					</p>
 
@@ -47,15 +47,14 @@
 					<p class="my-4 text-center text-xs font-semibold">Skills, Abilities and Attitudes:</p>
 
 					<p class="mb-1.5">
-						(13) <mark
-							>to develop an ability to interpret simple line-graphs, bar-graphs or pictograms etc.
-							showing distribution of population, its growth etc.</mark
-						>
+						(13) to develop an <mark
+							>ability to interpret simple line-graphs, bar-graphs or pictograms etc.</mark
+						> showing distribution of population, its growth etc.
 					</p>
 					<p class="mb-1.5">
-						(14) <mark
-							>to develop an ability to present data relating to population growth in a tabular,
-							diagrammatic, pictorial and symbolic form.</mark
+						(14)to develop an <mark>
+							ability to present data relating to population growth in a tabular, diagrammatic,
+							pictorial and symbolic form.</mark
 						>
 					</p>
 					<p class="mb-0">

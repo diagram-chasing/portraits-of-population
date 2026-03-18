@@ -24,6 +24,3 @@
 <div class="page-wrapper">
 	{@render children()}
 </div>
-<aside class="-mt-20 mb-8 text-center font-heading-rough text-background">
-	© {new Date().getFullYear()} Diagram Chasing
-</aside>
