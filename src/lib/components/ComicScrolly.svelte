@@ -4,6 +4,7 @@
 	import ComicPanel from '$lib/components/ComicPanel.svelte';
 	import TooltipNote from '$lib/components/TooltipNote.svelte';
 	import Scrolly from '$lib/components/Scrolly.svelte';
+	import NCERTExtract from '$lib/components/NCERTExtract.svelte';
 
 	import comic1Src from '$lib/assets/comic-1.png';
 
@@ -108,9 +109,13 @@
 		One of its recommendations was that the <TooltipNote
 			note="National Council of Educational Research and Training, the central body for school curriculum and textbooks in India"
 			>NCERT</TooltipNote
-		> establish a 'Population Education Cell' to formulate appropriate curriculum at various levels. Among
-		the areas identified was population dynamics; giving students a basic understanding of demographic
-		concepts like birth rate, life expectancy, and sex ratio using census data as the primary material.
+		> establish a 'Population Education Cell' to formulate appropriate curriculum at various levels.
+	</p>
+	<NCERTExtract />
+	<p>
+		Giving students a fundamental understanding of demographic concepts such as birth rate, life
+		expectancy, and sex ratio, as well as acquainting them with data visualization concepts using
+		census data as the primary material, were among the areas identified.
 	</p>
 {/snippet}
 

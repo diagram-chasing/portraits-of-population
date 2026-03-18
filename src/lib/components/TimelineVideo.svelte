@@ -15,7 +15,6 @@
 
 	let videoEl: HTMLVideoElement | null = $state(null);
 	let paused = $state(true);
-	let duration = $state(0);
 	let sliderValue = $state(0);
 	let playbackRate = $state(2);
 	let isDragging = $state(false); // New: Tracks when the user is holding the slider
@@ -54,6 +53,10 @@
 
 	const keyframes: { page: number; t: number }[] = meta.keyframes;
 	const metaDuration: number = meta.duration;
+
+	$effect(() => {
+		if (videoEl) videoEl.playbackRate = playbackRate;
+	});
 </script>
 
 <svelte:window
@@ -70,7 +73,6 @@
 			bind:this={videoEl}
 			onplay={() => (paused = false)}
 			onpause={() => (paused = true)}
-			ondurationchange={() => (duration = videoEl?.duration || 0)}
 			ontimeupdate={() => {
 				// Only let the video update the slider if the user ISN'T actively dragging it
 				if (!isDragging && videoEl) {
@@ -122,7 +124,7 @@
 				bind:value={sliderValue}
 				{onValueChange}
 				min={0}
-				max={duration || 1}
+				max={metaDuration}
 				step={0.1}
 				class="filmstrip-slider"
 			>
