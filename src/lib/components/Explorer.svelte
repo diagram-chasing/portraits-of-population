@@ -3,13 +3,15 @@
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
 	import { untrack } from 'svelte';
+	import { fade } from 'svelte/transition';
 	import {
 		TsneRenderer,
 		type FigureEntry,
 		type Mode,
 		type StateLabel
 	} from './utils/tsne-renderer.js';
-	import { Plus, Minus, Maximize, X, List, Link } from '@lucide/svelte';
+	import { Plus, Minus, Maximize, X, List, Link, Check } from '@lucide/svelte';
+	import * as ButtonGroup from '$lib/components/ui/button-group/index.js';
 	import IndiaTileMap from './MapSelector.svelte';
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
@@ -470,29 +472,75 @@
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full"></canvas>
-			<Button
-				variant="secondary"
-				onclick={() => generatePermalink(false)}
-				class="absolute top-2 right-2 hidden h-10 w-fit gap-1.5 rounded-none border-foreground/30 font-sans text-xs md:block  "
-			>
-				<Link class="size-5" />
-				{copied ? 'Copied!' : ''}
-			</Button>
 			{#if loading}
 				<div class="absolute inset-0 flex items-center justify-center">
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
 				</div>
 			{/if}
+			<!-- Desktop: unified button cluster, bottom-left -->
+			<ButtonGroup.Root
+				orientation="vertical"
+				aria-label="Canvas controls"
+				class="absolute bottom-3 left-3 z-10 hidden md:flex"
+			>
+				<ButtonGroup.Root orientation="vertical">
+					<Button
+						size="icon"
+						variant="outline"
+						onclick={() => renderer?.resetZoom()}
+						class="border-foreground/30 bg-background/80 backdrop-blur-sm"
+						aria-label="Reset zoom"
+					>
+						<Maximize class="size-4" />
+					</Button>
+					<Button
+						size="icon"
+						variant="outline"
+						onclick={() => renderer?.zoomIn()}
+						class="border-foreground/30 bg-background/80 backdrop-blur-sm"
+						aria-label="Zoom in"
+					>
+						<Plus class="size-4" />
+					</Button>
+					<Button
+						size="icon"
+						variant="outline"
+						onclick={() => renderer?.zoomOut()}
+						class="border-foreground/30 bg-background/80 backdrop-blur-sm"
+						aria-label="Zoom out"
+					>
+						<Minus class="size-4" />
+					</Button>
+				</ButtonGroup.Root>
+				<ButtonGroup.Root orientation="vertical">
+					<Button
+						variant="outline"
+						onclick={() => generatePermalink(false)}
+						class="h-10 gap-2 border-foreground/30 bg-background/80 px-3 font-sans text-xs backdrop-blur-sm"
+						aria-label="Copy share link"
+					>
+						{#if copied}
+							<Check class="size-4 shrink-0" />
+							<span>Copied!</span>
+						{:else}
+							<Link class="size-4 shrink-0" />
+							<span>Share</span>
+						{/if}
+					</Button>
+				</ButtonGroup.Root>
+			</ButtonGroup.Root>
 
+			<!-- Mobile: zoom only, bottom-right -->
 			{@render zoomGroup(
 				() => renderer?.zoomIn(),
 				() => renderer?.zoomOut(),
 				() => renderer?.resetZoom(),
-				'absolute right-3 bottom-3 z-10'
+				'absolute right-3 bottom-3 z-10 md:hidden'
 			)}
 
 			{#if hoveredFig}
 				<div
+					transition:fade={{ duration: 100 }}
 					class="pointer-events-none absolute z-10 max-w-[200px] rounded bg-black/85 px-2 py-1 font-sans text-[10px] leading-tight text-white shadow-md"
 					style="left:{tooltipX + 12}px; top:{tooltipY - 8}px;"
 				>
@@ -520,7 +568,9 @@
 				class="h-9 w-fit shrink-0 gap-1.5 rounded-none border-foreground/30 px-3 font-sans text-xs"
 			>
 				<Link class="size-3.5" />
-				{copied ? 'Copied' : 'Permalink'}
+				{#key copied}
+					<span transition:fade={{ duration: 150 }}>{copied ? 'Copied' : 'Share'}</span>
+				{/key}
 			</Button>
 		</div>
 	</div>
@@ -534,7 +584,7 @@
 	>
 		<Sheet.Header class="shrink-0 px-5 pt-5 pb-3">
 			<div class="flex items-center justify-between">
-				<Sheet.Title class="font-heading text-sm tracking-widest uppercase"></Sheet.Title>
+				<Sheet.Title class="font-heading text-sm tracking-widest uppercase">Browse</Sheet.Title>
 			</div>
 		</Sheet.Header>
 		<ScrollArea class="min-h-0 flex-1 px-4 pb-4">
@@ -714,6 +764,7 @@
 		max-height: 100%;
 		object-fit: contain;
 		pointer-events: auto;
+		transition: opacity 200ms ease-out;
 	}
 
 	.lb-title {

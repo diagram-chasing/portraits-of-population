@@ -218,6 +218,12 @@
     background-color: transparent;
   }
 
+  button:not(:disabled):active,
+  [role="button"]:not([aria-disabled="true"]):not(path):not(circle):not(rect):active {
+    transform: scale(0.97);
+    transition: transform 100ms ease;
+  }
+
 
 .page-wrapper {
   @apply bg-background text-foreground overflow-x-clip;

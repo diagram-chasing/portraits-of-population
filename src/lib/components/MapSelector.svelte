@@ -138,11 +138,11 @@
 		if (item.isInsetSource) return 'pointer-events-none fill-foreground/5 stroke-foreground/20';
 		if (available) {
 			return (
-				'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ' +
-				(active ? 'fill-foreground stroke-[1px]' : 'fill-foreground/30 stroke-border/40')
+				'map-path cursor-pointer focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ' +
+				(active ? 'map-path--active fill-foreground stroke-foreground' : 'fill-foreground/30 stroke-foreground/30')
 			);
 		}
-		return 'cursor-default fill-foreground/30 stroke-border/40 opacity-50';
+		return 'cursor-default fill-foreground/20 stroke-foreground/20 opacity-50';
 	}
 </script>
 
@@ -251,11 +251,11 @@
 						r={inset.config.r}
 						role={AVAILABLE_SET.has(inset.config.name) ? 'button' : 'presentation'}
 						tabindex={AVAILABLE_SET.has(inset.config.name) ? 0 : -1}
-						class="stroke-[0.5px] transition-colors duration-200 outline-none
+						class="stroke-[0.5px] transition-[fill,stroke] duration-150 outline-none
 							{AVAILABLE_SET.has(inset.config.name)
-							? 'cursor-pointer hover:brightness-95 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
+							? 'map-circle cursor-pointer focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
 							: 'cursor-default opacity-40'}
-							{active ? 'fill-foreground stroke-background' : 'fill-[#E6DECE] stroke-foreground'}"
+							{active ? 'map-circle--active fill-foreground stroke-foreground' : 'fill-foreground/30 stroke-foreground/30'}"
 						onclick={() => toggle(inset.config.name)}
 						onkeydown={(e) => e.key === 'Enter' && toggle(inset.config.name)}
 						onpointerenter={(e) =>
@@ -287,3 +287,55 @@
 		{hoveredName}
 	</div>
 {/if}
+
+<style>
+	/* Map path states — fill/stroke only, no scale */
+	.map-path {
+		transition: fill 150ms ease, stroke 150ms ease;
+	}
+	.map-path:hover {
+		fill: color-mix(in oklch, var(--foreground) 48%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 55%, transparent);
+	}
+	.map-path:active {
+		fill: color-mix(in oklch, var(--foreground) 58%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 65%, transparent);
+	}
+	.map-path--active {
+		fill: var(--foreground);
+		stroke: var(--foreground);
+	}
+	.map-path--active:hover {
+		fill: color-mix(in oklch, var(--foreground) 82%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 82%, transparent);
+	}
+	.map-path--active:active {
+		fill: color-mix(in oklch, var(--foreground) 68%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 68%, transparent);
+	}
+
+	/* Circle inset states */
+	.map-circle {
+		transition: fill 150ms ease, stroke 150ms ease;
+	}
+	.map-circle:hover {
+		fill: color-mix(in oklch, var(--foreground) 48%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 55%, transparent);
+	}
+	.map-circle:active {
+		fill: color-mix(in oklch, var(--foreground) 58%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 65%, transparent);
+	}
+	.map-circle--active {
+		fill: var(--foreground);
+		stroke: var(--foreground);
+	}
+	.map-circle--active:hover {
+		fill: color-mix(in oklch, var(--foreground) 82%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 82%, transparent);
+	}
+	.map-circle--active:active {
+		fill: color-mix(in oklch, var(--foreground) 68%, transparent);
+		stroke: color-mix(in oklch, var(--foreground) 68%, transparent);
+	}
+</style>
