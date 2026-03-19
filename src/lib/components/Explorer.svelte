@@ -98,7 +98,7 @@
 
 	const visibleFigures = $derived.by(() => {
 		if (matchSet === null) return figures;
-		return figures.filter(f => matchSet.has(`${f.folder_id}/${f.filename}`));
+		return figures.filter((f) => matchSet.has(`${f.folder_id}/${f.filename}`));
 	});
 
 	let activeItem = $state<FigureEntry | null>(null);
@@ -341,7 +341,11 @@
 {/snippet}
 
 {#snippet modeTabs(containerClass: string = '')}
-	<div class="flex items-stretch border border-foreground {containerClass}" role="group" aria-label="View layout">
+	<div
+		class="flex items-stretch border border-foreground {containerClass}"
+		role="group"
+		aria-label="View layout"
+	>
 		{#each MODES as { key, label } (key)}
 			<Button
 				onclick={() => switchMode(key)}
@@ -394,8 +398,14 @@
 	</div>
 {/snippet}
 
-<div class="mb-6 md:mb-12">
+<div class="mb-4">
 	{@render bookTitle()}
+</div>
+
+<div class="mb-4 text-center">
+	<p class="font-sans text-xs text-balance text-foreground/50 md:text-sm">
+		Scroll to zoom, tap to open. Filter by state or keywords.
+	</p>
 </div>
 
 <div class="flex flex-col md:h-auto md:flex-row md:gap-6">
@@ -481,7 +491,13 @@
 			style="--canvas-h: {H}px"
 		>
 			<canvas bind:this={canvasEl} class="block h-full w-full" aria-hidden="true"></canvas>
-			<div class="sr-only" role="region" aria-label="Figure list" aria-live="polite" aria-atomic="false">
+			<div
+				class="sr-only"
+				role="region"
+				aria-label="Figure list"
+				aria-live="polite"
+				aria-atomic="false"
+			>
 				<p>{visibleFigures.length} figure{visibleFigures.length === 1 ? '' : 's'} shown</p>
 				<ul>
 					{#each visibleFigures as fig (`${fig.folder_id}/${fig.filename}`)}
@@ -494,7 +510,11 @@
 				</ul>
 			</div>
 			{#if loading}
-				<div class="absolute inset-0 flex items-center justify-center" role="status" aria-live="polite">
+				<div
+					class="absolute inset-0 flex items-center justify-center"
+					role="status"
+					aria-live="polite"
+				>
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
 				</div>
 			{/if}
@@ -564,7 +584,7 @@
 					transition:fade={{ duration: 100 }}
 					role="tooltip"
 					aria-hidden="true"
-					class="pointer-events-none absolute z-10 max-w-[200px] rounded bg-black/85 px-2 py-1 font-sans text-[10px] leading-tight text-white shadow-md"
+					class="pointer-events-none absolute z-10 max-w-[220px] rounded bg-black/85 px-2.5 py-1.5 font-sans text-xs leading-snug text-white shadow-md"
 					style="left:{tooltipX + 12}px; top:{tooltipY - 8}px;"
 				>
 					{hoveredFig.title}
@@ -574,8 +594,12 @@
 			<!-- Active filter pill — desktop overlay only -->
 			{#if hasFilters && activeFilterLabel && !(mode === 'map' && selectedState)}
 				<div
-					in:fly={reducedMotion.current ? { duration: 0 } : { y: -6, duration: 200, easing: cubicOut }}
-					out:fly={reducedMotion.current ? { duration: 0 } : { y: -6, duration: 150, easing: cubicIn }}
+					in:fly={reducedMotion.current
+						? { duration: 0 }
+						: { y: -6, duration: 200, easing: cubicOut }}
+					out:fly={reducedMotion.current
+						? { duration: 0 }
+						: { y: -6, duration: 150, easing: cubicIn }}
 					class="pointer-events-none absolute top-3 left-1/2 z-20 hidden -translate-x-1/2 md:block"
 				>
 					<div
@@ -599,8 +623,12 @@
 			<div class="order-1">
 				{#if hasFilters && activeFilterLabel && !(mode === 'map' && selectedState)}
 					<div
-						in:fly={reducedMotion.current ? { duration: 0 } : { y: 4, duration: 200, easing: cubicOut }}
-						out:fly={reducedMotion.current ? { duration: 0 } : { y: 4, duration: 150, easing: cubicIn }}
+						in:fly={reducedMotion.current
+							? { duration: 0 }
+							: { y: 4, duration: 200, easing: cubicOut }}
+						out:fly={reducedMotion.current
+							? { duration: 0 }
+							: { y: 4, duration: 150, easing: cubicIn }}
 					>
 						<div
 							class="filter-pill inline-flex items-center gap-1.5 py-1 pr-2 pl-2.5 whitespace-nowrap backdrop-blur-sm"

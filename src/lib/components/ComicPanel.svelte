@@ -59,7 +59,7 @@
 		container-name: clipping;
 
 		width: var(--cp-width, 380px);
-		margin: 1.5rem 0;
+		margin-bottom: 1.5rem;
 		position: relative;
 		transform: rotate(var(--cp-rotation));
 		transition: transform 0.2s ease-in-out;
@@ -106,7 +106,7 @@
 		border-bottom-color: rgba(255, 255, 255, 0.15);
 	}
 
-	@media (max-width: 1250px) {
+	@media (max-width: 2250px) {
 		.comic-clipping {
 			width: 100%;
 			float: none;

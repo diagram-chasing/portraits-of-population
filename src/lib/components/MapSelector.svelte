@@ -135,11 +135,18 @@
 		const active = available && selected === item.name && isFocus;
 
 		if (!isFocus) return 'pointer-events-none opacity-0';
-		if (item.isInsetSource) return 'pointer-events-none fill-foreground/5 stroke-foreground/20';
+		if (item.isInsetSource) {
+			if (isNE(item.feature)) return 'pointer-events-none fill-foreground/5 stroke-foreground/20';
+			if (active) return 'pointer-events-none map-path--active fill-foreground stroke-foreground';
+			if (available) return 'pointer-events-none fill-foreground/30 stroke-foreground/30';
+			return 'pointer-events-none fill-foreground/20 stroke-foreground/20 opacity-50';
+		}
 		if (available) {
 			return (
 				'map-path cursor-pointer focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ' +
-				(active ? 'map-path--active fill-foreground stroke-foreground' : 'fill-foreground/30 stroke-foreground/30')
+				(active
+					? 'map-path--active fill-foreground stroke-foreground'
+					: 'fill-foreground/30 stroke-foreground/30')
 			);
 		}
 		return 'cursor-default fill-foreground/20 stroke-foreground/20 opacity-50';
@@ -153,10 +160,15 @@
 		d={item.path}
 		role={interactive ? 'button' : 'presentation'}
 		tabindex={interactive ? 0 : -1}
-		aria-pressed={interactive ? (selected === item.name) : undefined}
+		aria-pressed={interactive ? selected === item.name : undefined}
 		class="stroke-[0.5px] transition-colors duration-200 outline-none {pathClass(item, isFocus)}"
 		onclick={() => !item.isInsetSource && toggle(item.name)}
-		onkeydown={(e) => { if (!item.isInsetSource && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(item.name); } }}
+		onkeydown={(e) => {
+			if (!item.isInsetSource && (e.key === 'Enter' || e.key === ' ')) {
+				e.preventDefault();
+				toggle(item.name);
+			}
+		}}
 		onpointerenter={(e) => interactive && onEnter(e, item.name)}
 		onpointermove={onMove}
 		onpointerleave={onLeave}
@@ -256,10 +268,19 @@
 							{AVAILABLE_SET.has(inset.config.name)
 							? 'map-circle cursor-pointer focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2'
 							: 'cursor-default opacity-40'}
-							{active ? 'map-circle--active fill-foreground stroke-foreground' : 'fill-foreground/30 stroke-foreground/30'}"
+							{active
+							? 'map-circle--active fill-foreground stroke-foreground'
+							: 'fill-foreground/30 stroke-foreground/30'}"
 						onclick={() => toggle(inset.config.name)}
-						aria-pressed={AVAILABLE_SET.has(inset.config.name) ? (selected === inset.config.name) : undefined}
-					onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(inset.config.name); } }}
+						aria-pressed={AVAILABLE_SET.has(inset.config.name)
+							? selected === inset.config.name
+							: undefined}
+						onkeydown={(e) => {
+							if (e.key === 'Enter' || e.key === ' ') {
+								e.preventDefault();
+								toggle(inset.config.name);
+							}
+						}}
 						onpointerenter={(e) =>
 							AVAILABLE_SET.has(inset.config.name) && onEnter(e, inset.config.name)}
 						onpointermove={onMove}
@@ -294,7 +315,9 @@
 <style>
 	/* Map path states — fill/stroke only, no scale */
 	.map-path {
-		transition: fill 150ms ease, stroke 150ms ease;
+		transition:
+			fill 150ms ease,
+			stroke 150ms ease;
 	}
 	.map-path:hover {
 		fill: color-mix(in oklch, var(--foreground) 48%, transparent);
@@ -319,7 +342,9 @@
 
 	/* Circle inset states */
 	.map-circle {
-		transition: fill 150ms ease, stroke 150ms ease;
+		transition:
+			fill 150ms ease,
+			stroke 150ms ease;
 	}
 	.map-circle:hover {
 		fill: color-mix(in oklch, var(--foreground) 48%, transparent);

@@ -375,13 +375,17 @@
 					{#each map.mainlandItems as item (item.key)}
 						<path
 							d={item.path}
-							class={item.isInsetSource
-								? 'fill-foreground/[0.03] stroke-foreground/40 stroke-[0.8px]'
-								: STATE_DATA[item.name]
-									? hoveredState === item.name
-										? 'fill-foreground/35 stroke-foreground/70 stroke-[0.3px]'
-										: 'fill-foreground/20 stroke-foreground/60 stroke-[0.2px]'
-									: 'fill-foreground/[0.04] stroke-foreground/30 stroke-[0.6px]'}
+							class={item.isInsetSource && isNE(item.feature)
+								? 'pointer-events-none fill-foreground/[0.03] stroke-foreground/40 stroke-[0.8px]'
+								: item.isInsetSource
+									? STATE_DATA[item.name]
+										? 'pointer-events-none fill-foreground/20 stroke-foreground/60 stroke-[0.2px]'
+										: 'pointer-events-none fill-foreground/[0.04] stroke-foreground/30 stroke-[0.6px]'
+									: STATE_DATA[item.name]
+										? hoveredState === item.name
+											? 'fill-foreground/35 stroke-foreground/70 stroke-[0.3px]'
+											: 'fill-foreground/20 stroke-foreground/60 stroke-[0.2px]'
+										: 'fill-foreground/[0.04] stroke-foreground/30 stroke-[0.6px]'}
 							stroke-linejoin="round"
 							stroke-linecap="round"
 							onpointerenter={(e) => {
@@ -518,6 +522,11 @@
 					</foreignObject>
 				{/each}
 			</svg>
+		{/snippet}
+		{#snippet caption()}
+			<p class="mt-1 text-center font-sans text-xs text-foreground/90">
+				State boundaries as of 1972
+			</p>
 		{/snippet}
 	</IndiaMap>
 </div>

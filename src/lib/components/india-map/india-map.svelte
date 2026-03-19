@@ -50,6 +50,7 @@
 		insets?: InsetConfig[];
 		excludeFromMainland?: ((f: GeoJSON.Feature) => boolean)[];
 		children: Snippet<[MapData]>;
+		caption?: Snippet;
 	};
 
 	let {
@@ -58,7 +59,8 @@
 		mainlandExtent,
 		insets = [],
 		excludeFromMainland = [],
-		children
+		children,
+		caption
 	}: Props = $props();
 
 	let validFeatures: GeoJSON.Feature[] = $derived(
@@ -139,3 +141,4 @@
 </script>
 
 {@render children(mapData)}
+{@render caption?.()}
