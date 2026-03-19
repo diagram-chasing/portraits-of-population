@@ -466,9 +466,21 @@ export class TsneRenderer {
 		const worldH = (isMap ? this.opts.mapRows : this.opts.gridRows) * cell;
 		const scale = Math.min(this.viewport.screenWidth / worldW, this.viewport.screenHeight / worldH) * 0.95;
 
-		this.viewport.clampZoom({ minScale: scale * 0.8, maxScale: 4 });
+		// Use a permissive clamp during the transition so the viewport doesn't
+		// snap the zoom level before the animation begins — which would cause all
+		// sprites to jump from their current screen positions.
+		const currentScale = this.viewport.scale.x;
+		this.viewport.clampZoom({ minScale: Math.min(currentScale * 0.5, scale * 0.8), maxScale: 4 });
 
-		this.animateViewport({ time: this.animDuration, position: { x: worldW / 2, y: worldH / 2 }, scale, callback: () => this.scheduleFullResLoad() });
+		this.animateViewport({
+			time: this.animDuration,
+			position: { x: worldW / 2, y: worldH / 2 },
+			scale,
+			callback: () => {
+				this.viewport?.clampZoom({ minScale: scale * 0.8, maxScale: 4 });
+				this.scheduleFullResLoad();
+			}
+		});
 	}
 
 	zoomIn() { if (this.viewport) this.animateViewport({ time: 300, scale: this.viewport.scale.x * 1.5, position: this.viewport.center, callback: () => this.scheduleFullResLoad() }); }

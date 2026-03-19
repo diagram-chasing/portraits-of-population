@@ -3,29 +3,25 @@
 	import logoSrc from '$lib/assets/log.png';
 	import Content from './content.md';
 	import { ArrowDown } from '@lucide/svelte';
-	import { MediaQuery } from 'svelte/reactivity';
 	import { onMount } from 'svelte';
 
-	let scrollY = $state(0);
-	let pageHeight = $state(1);
-
-	const isMobile = new MediaQuery('max-width: 767px');
+	// hidden = explorer is visible OR we've already scrolled past it
+	let archiveBtnHidden = $state(false);
 
 	onMount(() => {
-		const updateHeight = () => {
-			pageHeight = document.documentElement.scrollHeight;
-		};
+		const explorer = document.getElementById('explorer');
+		if (!explorer) return;
 
-		updateHeight();
+		const observer = new IntersectionObserver(
+			([entry]) => {
+				// Hide when intersecting (at archive) or top < 0 (scrolled past it)
+				archiveBtnHidden = entry.isIntersecting || entry.boundingClientRect.top <= 0;
+			},
+			{ threshold: 0.05 }
+		);
 
-		window.addEventListener('resize', updateHeight);
-		return () => window.removeEventListener('resize', updateHeight);
-	});
-
-	const pillVisible = $derived.by(() => {
-		if (pageHeight <= 1) return false;
-		const pct = scrollY / pageHeight;
-		return isMobile.current ? pct > 0.02 && pct < 0.2 : pct < 0.1;
+		observer.observe(explorer);
+		return () => observer.disconnect();
 	});
 
 	function skipToExplorer() {
@@ -33,17 +29,15 @@
 	}
 </script>
 
-<svelte:window bind:scrollY />
-
 <section
-	class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 pt-8 pb-4 md:px-8 md:py-24"
+	class="hero relative flex flex-col items-center justify-center overflow-hidden px-4 pt-8 pb-4 md:px-8"
 	aria-labelledby="page-title"
 >
-	<a href="https://diagramchasing.fun"
+	<a role="button" href="https://diagramchasing.fun"
 		><img
 			src={logoSrc}
 			alt="Diagram Chasing"
-			class="mx-auto mb-8 h-20 w-auto mix-blend-darken md:h-24"
+			class="mx-auto mb-8 h-18 w-auto border border-foreground bg-white px-2 py-1 shadow"
 		/></a
 	>
 	<div class="relative">
@@ -69,16 +63,15 @@
 			</header>
 
 			<p
-				class="m-0 max-w-[220px] text-center font-serif text-sm leading-relaxed text-pretty text-foreground italic sm:max-w-xs sm:text-base md:max-w-md"
+				class="m-0 max-w-[220px] text-center font-serif text-sm leading-relaxed text-balance text-foreground sm:max-w-xs sm:text-base md:max-w-md"
 			>
-				An archive of nearly 700 unique, hand-drawn charts from a brief experiment in state
-				messaging
+				An archive of 700 hand-drawn charts from India's census, and why they were made
 			</p>
 		</div>
 	</div>
 </section>
 
-<p class="m-0 my-8 text-center font-sans text-sm md:my-10">
+<p class="m-0 my-8 text-center font-sans text-sm md:my-8">
 	By <span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
 		>Aman Bhargava</span
 	>
@@ -97,13 +90,25 @@
 	<Footer />
 </main>
 
+<!-- Desktop: always-visible pill, bottom-right -->
 <button
 	onclick={skipToExplorer}
-	class="pill fixed bottom-6 left-1/2 z-40 cursor-pointer bg-foreground px-6 py-3.5 font-sans text-sm tracking-wider text-background shadow-md backdrop-blur-sm md:right-6 md:left-auto md:translate-x-0
-    {pillVisible ? 'pill--visible' : 'pill--hidden'}"
-	aria-label="Skip to explorer"
+	class="archive-btn-desktop fixed right-10 bottom-3 z-40 hidden cursor-pointer items-center gap-2 bg-foreground px-5 py-3 font-sans text-sm tracking-wider text-background shadow-md md:flex"
+	class:btn--hidden={archiveBtnHidden}
+	aria-label="Go to archive"
 >
-	Skip to archive <ArrowDown class="ml-1 inline size-5" />
+	Go to archive <ArrowDown class="size-4" />
+</button>
+
+<!-- Mobile: compact FAB, bottom-right -->
+<button
+	onclick={skipToExplorer}
+	class="archive-btn-mobile fixed right-5 bottom-0 z-40 flex cursor-pointer items-center gap-1.5 bg-foreground py-2.5 pr-4 pl-3 font-sans text-xs tracking-wider text-background shadow-md md:hidden"
+	class:btn--hidden={archiveBtnHidden}
+	aria-label="Go to archive"
+>
+	<ArrowDown class="size-3.5" />
+	Archive
 </button>
 
 <style>
@@ -211,61 +216,33 @@
 		background-repeat: no-repeat;
 	}
 
-	:global(.pill) {
-		will-change: transform, opacity;
+	.archive-btn-desktop,
+	.archive-btn-mobile {
+		/* ease-out: element decelerates into place (entrance) */
 		transition:
-			transform 700ms
-				linear(
-					0,
-					0.009 0.9%,
-					0.038 1.9%,
-					0.152 4%,
-					0.304 6%,
-					0.763 11.4%,
-					0.988 14.7%,
-					1.069 16.3%,
-					1.13 17.9%,
-					1.173 19.5%,
-					1.199 21.2%,
-					1.208 23.3%,
-					1.193 25.7%,
-					1.16 28.1%,
-					1.055 34.1%,
-					1.01 37.1%,
-					0.976 40.5%,
-					0.959 43.9%,
-					0.96 48.7%,
-					0.997 59.8%,
-					1.008 66.2%,
-					1
-				),
-			opacity 200ms ease;
+			opacity 220ms cubic-bezier(0, 0, 0.2, 1),
+			transform 220ms cubic-bezier(0, 0, 0.2, 1);
 	}
 
-	:global(.pill--visible) {
-		transform: translateX(-50%) translateY(0);
-		opacity: 1;
-		pointer-events: auto;
+	.archive-btn-desktop:hover,
+	.archive-btn-mobile:hover {
+		opacity: 0.75;
 	}
 
-	:global(.pill--hidden) {
-		transform: translateX(-50%) translateY(80px);
-		opacity: 0;
+	.archive-btn-desktop:active,
+	.archive-btn-mobile:active {
+		transform: scale(0.96);
+		opacity: 0.6;
+		transition-duration: 80ms;
+	}
+
+	.btn--hidden {
+		opacity: 0 !important;
+		transform: translateY(100%);
 		pointer-events: none;
-	}
-
-	@media (min-width: 768px) {
-		:global(.pill--visible) {
-			transform: translateY(0);
-		}
-		:global(.pill--hidden) {
-			transform: translateY(80px);
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		:global(.pill) {
-			transition: opacity 200ms ease;
-		}
+		/* ease-in: element accelerates out (exit) */
+		transition:
+			opacity 160ms cubic-bezier(0.4, 0, 1, 1),
+			transform 160ms cubic-bezier(0.4, 0, 1, 1) !important;
 	}
 </style>

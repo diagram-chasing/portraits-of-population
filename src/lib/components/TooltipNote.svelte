@@ -9,7 +9,7 @@
 	const desktop = new MediaQuery('min-width: 768px');
 </script>
 
-{#if desktop.current}
+<!-- {#if desktop.current}
 	<Tooltip.Provider>
 		<Tooltip.Root>
 			<Tooltip.Trigger class="note-trigger">
@@ -20,7 +20,7 @@
 			</Tooltip.Content>
 		</Tooltip.Root>
 	</Tooltip.Provider>
-{:else}
+{:else} -->
 	<Popover.Root>
 		<Popover.Trigger class="note-trigger">
 			{@render children()}
@@ -29,7 +29,7 @@
 			{note}
 		</Popover.Content>
 	</Popover.Root>
-{/if}
+<!-- {/if} -->
 
 <style>
 	:global(.note-trigger) {

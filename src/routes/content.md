@@ -121,7 +121,7 @@ The website is built with <a href="https://svelte.dev/docs/kit/introduction" cla
 
 ## AI Declaration
 
-No text (apart from the taxonomy for charts, their titles and tags) in this story was 'generated' or written by AI. The authors wrote and rewrote words, and used <a class="methodology-link" href="https://languagetool.org">LanguageTool</a> only for grammar and spellchecks. Illustrations were created using the old-school, time-tested technique of thinking about things and then drawing them by moving hands.
+No text (apart from the taxonomy for charts, their titles and tags) in this story was 'generated' or written by AI. The authors wrote and rewrote words, and used <a class="methodology-link" href="https://languagetool.org">LanguageTool</a> only for grammar and spellchecks. The artwork was created using the classical technique of thinking about things and subsequently illustrating them by moving one's hands.
 
 The author did use Claude for coding assistance, meaning internal logic, layout algorithms, and scripting may have been partially LLM-generated.
 </div>

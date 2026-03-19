@@ -247,7 +247,19 @@
 				const activeEl = rootEl?.querySelector(
 					`[data-tag="${CSS.escape(selectedTheme)}"]`
 				) as HTMLElement;
-				activeEl?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+				if (!activeEl) return;
+
+				const viewport = activeEl.closest('[data-slot="scroll-area-viewport"]') as HTMLElement;
+				if (!viewport) return;
+
+				const viewportRect = viewport.getBoundingClientRect();
+				const elRect = activeEl.getBoundingClientRect();
+				const targetScroll =
+					viewport.scrollTop +
+					(elRect.top - viewportRect.top) -
+					viewportRect.height / 2 +
+					elRect.height / 2;
+				viewport.scrollTo({ top: targetScroll, behavior: 'smooth' });
 			});
 		}
 	});
@@ -258,10 +270,10 @@
 		data-tag={entry.tag}
 		onclick={() => onSelectTheme(entry.tag)}
 		aria-pressed={selectedTheme === entry.tag}
-		class="group flex w-full items-baseline gap-1.5 py-[1px] text-left transition-colors hover:cursor-pointer
+		class="group flex w-full items-baseline gap-1.5 px-2 py-[1px] text-left transition-colors hover:cursor-pointer
       {indentLevel === 1 ? 'pl-3' : indentLevel === 2 ? 'pl-6' : ''}
       {selectedTheme === entry.tag
-			? 'font-bold text-foreground'
+			? 'bg-foreground text-background'
 			: 'text-foreground/70 hover:text-foreground'}"
 	>
 		<span class="shrink-0 font-sans text-[12px] leading-tight">{entry.label}</span>
@@ -272,7 +284,11 @@
 				: 'text-foreground/15'}"
 			aria-hidden="true"
 		></span>
-		<span class="shrink-0 font-sans text-xs text-foreground/80 tabular-nums">{entry.count}</span>
+		<span
+			class="shrink-0 font-sans text-xs {selectedTheme === entry.tag
+				? 'text-background/90'
+				: 'text-foreground/90'} tabular-nums">{entry.count}</span
+		>
 	</button>
 {/snippet}
 

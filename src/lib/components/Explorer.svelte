@@ -768,7 +768,7 @@
 								rel="noopener noreferrer"
 								variant="default"
 								size="sm"
-								class="flex-1 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase sm:flex-none"
+								class="flex-1 rounded-none bg-foreground font-sans text-xs tracking-widest text-background uppercase hover:border-border hover:text-foreground sm:flex-none"
 							>
 								View Document
 							</Button>
@@ -845,7 +845,7 @@
 		box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
 	}
 	.filter-pill__label {
-		font-size: 0.7rem;
+		font-size: 12px;
 		max-width: 180px;
 	}
 	.filter-pill__clear {
@@ -869,6 +869,10 @@
 			height: min(80vh, var(--canvas-h));
 			margin: 0;
 		}
+		.filter-pill__label {
+		font-size: 14px;
+		max-width: 180px;
+	}
 		.tsne-canvas--standalone {
 			height: min(88vh, var(--canvas-h));
 		}
