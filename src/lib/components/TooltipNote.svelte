@@ -21,14 +21,15 @@
 		</Tooltip.Root>
 	</Tooltip.Provider>
 {:else} -->
-	<Popover.Root>
-		<Popover.Trigger class="note-trigger">
-			{@render children()}
-		</Popover.Trigger>
-		<Popover.Content class="w-56 p-4 text-sm text-wrap" sideOffset={6}>
-			{note}
-		</Popover.Content>
-	</Popover.Root>
+<Popover.Root>
+	<Popover.Trigger class="note-trigger">
+		{@render children()}
+	</Popover.Trigger>
+	<Popover.Content class="w-56 p-4 text-sm text-wrap" sideOffset={6}>
+		{note}
+	</Popover.Content>
+</Popover.Root>
+
 <!-- {/if} -->
 
 <style>
@@ -38,7 +39,7 @@
 		text-decoration-color: oklch(0.45 0.01 248 / 0.85);
 		text-underline-offset: 3px;
 		text-decoration-thickness: 2px;
-		cursor: help;
+		cursor: pointer;
 		background-color: oklch(0.85 0.02 85 / 0.85);
 		padding-inline: 4px;
 		line-height: 1.4;

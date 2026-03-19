@@ -83,9 +83,12 @@
 		>
 		In China, control measures would eventually lead to the brutally enforced one-child policy. In India,
 		the 1970s saw the government push mass forced-sterilization programs. People had to get sterilized
-		to get <TooltipNote note="Government-issued documents...">ration cards</TooltipNote>,
-		electricity, and to go to school. In 1975, more than <em>eight million</em> men and women in India
-		were sterilized, which is a dark time in the history of this issue.
+		to get <TooltipNote
+			note="Government-issued documents entitling households to subsidized food and essential goods from state-run shops"
+			>ration cards</TooltipNote
+		>, electricity, and their children could be denied schooling if they hadn't. In 1975, more than
+		<em>eight million</em> men and women in India were sterilized, which is a dark time in the history
+		of this issue.
 	</p>
 {/snippet}
 
@@ -107,28 +110,35 @@
 			different stages of schooling.
 		</mark>
 		One of its recommendations was that the <TooltipNote
-			note="National Council of Educational Research and Training, the central body for school curriculum and textbooks in India"
+			note="National Council of Educational Research and Training, the central body for school curriculum in India, whose textbooks are used by millions of students and are often the definitive version of a subject"
 			>NCERT</TooltipNote
 		> establish a 'Population Education Cell' to formulate appropriate curriculum at various levels.
 	</p>
 	<NCERTExtract />
 	<p>
 		Giving students a fundamental understanding of demographic concepts such as birth rate, life
-		expectancy, and sex ratio, as well as acquainting them with data visualization concepts, were among the areas identified.
+		expectancy, and sex ratio, as well as acquainting them with data visualization concepts, were
+		among the areas identified.
 	</p>
 {/snippet}
 
 {#snippet step3()}
 	{@render mobileComic(3)}
 	<p>
-		<mark
-			>It was in this same year that Home Minister Y.B. Chavan addressed the Census Conference in
-			August 1969,</mark
+		It was in this same year that<TooltipNote
+			note="The minister responsible for internal affairs and domestic security, equivalent to an Interior Minister in most countries"
 		>
-		speaking to the superintendents and officials preparing for the upcoming 1971 Census. Towards the
-		end of his speech, he set down his expectations for those who were in the room: how might census data
-		be made interesting and educational to the common man? How might it be made attractive enough to actually
-		read?
+			Home Minister</TooltipNote
+		>
+		<TooltipNote
+			note="Yashwantrao Chavan, prominent Congress politician who served as India's first Defence Minister and later Home Minister."
+			>Y.B. Chavan</TooltipNote
+		> addressed the Census Conference in August 1969, speaking to the superintendents and officials preparing
+		for the upcoming 1971 Census.
+		<mark
+			>Towards the end of his speech, he set down his expectations for those who were in the room:
+			how might census data be made interesting and educational to the common man?
+		</mark> How might it be made attractive enough to actually read?
 	</p>
 {/snippet}
 

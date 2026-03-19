@@ -43,16 +43,14 @@ The 1971 and 1981 Censuses, however, produced something new alongside the usual 
 <ComicScrolly/>
 
 
-The *Portrait of Population* publications seem to have been part of that answer. The series' purpose was to simplify demographic data so that any average reader, students included, could understand it.
-
-The creators were aware of both the ambition and the difficulty of the task, acknowledging that this was challenging to do.
+The *Portrait of Population* publications seem to have been part of that answer. The series' purpose was to simplify demographic data so that any average reader, students included, could understand it. The creators were aware of both the ambition and the difficulty of the task, acknowledging that this was challenging to do.
 
 <DocumentExtract citation="Foreword, A Portrait of Population 1981" authorName="Vijay S. Verma" authorTitle="Registrar General, India">
 
 "[The] 1971 Census... conceived of bringing the essential <mark>Census information together in handy and readable volumes with such lay and average readers and students in view.</mark> [...] [But] <mark>it is not easy to convert dry facts and statistics into flowing narration.</mark> Very few indeed can be gifted with the talent of a Jawaharlal Nehru [...] for writing in an absorbing, story-telling style."
 </DocumentExtract>
 
-Despite this admission, the text in these documents is clear, easy to understand and as interesting as a census document can possibly read.  Each booklet is written at the state level and between each other share a common structure, framed by titles such as 'How Many Are We?' or 'The Religions We Follow' and explain terms like what a 'village' or a ‘<TooltipNote note="¸">taluk</TooltipNote>’ is, how sex ratios are calculated, and what a <TooltipNote note="The ratio of people too young or too old to work to the working-age population">dependency ratio</TooltipNote> means. They also always do so from the perspective of that particular state, which localizes the learning in the reader's familiar environment.
+Despite this admission, the text in these documents is clear, easy to understand and as interesting as a census document can possibly read.  Each booklet is written at the state level and between each other share a common structure, framed by titles such as 'How Many Are We?' or 'The Religions We Follow' and explain terms like what a 'village' or a ‘<TooltipNote note="An administrative subdivision smaller than a district, roughly equivalent to a county.">taluk</TooltipNote>’ is, how sex ratios are calculated, and what a <TooltipNote note="A measure of how many people who can't support themselves (children, elderly) exist for every person of working age.">dependency ratio</TooltipNote> means. They also always do so from the perspective of that particular state, which localizes the learning in the reader's familiar environment.
 
 <SideFloat side="right" width="50%">
     <ImageFrame src={goaSrc} alt="Portrait of Population: Goa page showing India's share in world area and population" caption="Goa, Daman & Diu: A Portrait of Population, 1971" class="max-w-xs md:mx-0 mx-auto" />
@@ -82,7 +80,7 @@ When the 1991 census arrived, the approach to map-making and data visualization 
 
 </DocumentExtract>
 
-In December 1991, the Office of the Registrar General of India hosted a workshop on 'Census Cartography' specifically to train researchers and cartographers from various states in 'Digital Mapping' and computer-assisted design. Using new tools and GIS software, the goal was to "enhance data dissemination through computer graphics at a much faster speed". While these workshops focused explicitly on maps, it is easy to see how this overarching push for digital efficiency would have entered into all forms of data visualization. As officials were increasingly trained to use software instead of traditional pen and paper, the charts, diagrams, and pictograms naturally became less reliant on the personal taste of the individual draughtsman.
+In December 1991, the Office of the <TooltipNote note="The senior official heading the Census of India and responsible for civil registration of births and deaths">Registrar General of India</TooltipNote> hosted a workshop on 'Census Cartography' specifically to train researchers and cartographers from various states in 'Digital Mapping' and computer-assisted design. Using new tools and GIS software, the goal was to "enhance data dissemination through computer graphics at a much faster speed". While these workshops focused explicitly on maps, it is easy to see how this overarching push for digital efficiency would have entered into all forms of data visualization. As officials were increasingly trained to use software instead of traditional pen and paper, the charts, diagrams, and pictograms naturally became less reliant on the personal taste of the individual draughtsman.
 
 And so what might have begun as an effort in state messaging, originating in the global population panic of the 1970s, has left us with a beautiful and unrepeatable collection of Indian graphical aesthetics from that era, before we had started to move closer and closer to standardized outputs.
 
