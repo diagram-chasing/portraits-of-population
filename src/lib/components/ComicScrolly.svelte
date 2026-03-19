@@ -283,5 +283,12 @@
 		mark {
 			background-size: 100% 100%;
 		}
+		.text-column {
+			padding-bottom: 0;
+		}
+
+		div.reading-block:nth-child(4) > p:nth-child(2) {
+			margin-bottom: 0;
+		}
 	}
 </style>
