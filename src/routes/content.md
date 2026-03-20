@@ -83,13 +83,10 @@ In December 1991, the Office of the <TooltipNote note="The senior official headi
 
 And so what might have begun as an effort in state messaging, originating in the global population panic of the 1970s, has left us with a beautiful and unrepeatable collection of Indian graphical aesthetics from that era, before we had started to move closer and closer to standardized outputs.
 
-We have extracted, categorized, and made nearly 700 visualizations from these documents searchable.
+We have extracted, categorized, and made nearly 700 visualizations from these documents searchable. You can search, filter, explore and click each image to know more, as well as open to that graphic directly within the census document in our collection on the <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
 
 
-You can <mark>click each image to know more, as well as open to that graphic directly within the census document </mark> in our collection on the <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
-
-
-We'll continue to add to the archive as we discover more, and there are undoubtedly more. Explore it below, or.
+We'll continue to add to the archive as we discover more, and there are undoubtedly more. Start by clicking 'How to use the archive' to know more, or just explore it yourself below!
 
 
 <div id="explorer" class="breakout px-4 -mt-6 pb-16 md:pb-20">
@@ -98,8 +95,6 @@ We'll continue to add to the archive as we discover more, and there are undoubte
 <div class="my-12 px-4">
 	<DonateCTA />
 </div>
-
-
 <div class="methodology  px-4 pt-8 pb-4 mb-6 md:px-0">
 
 

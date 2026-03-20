@@ -5,8 +5,11 @@
 	import TooltipNote from '$lib/components/TooltipNote.svelte';
 	import Scrolly from '$lib/components/Scrolly.svelte';
 	import NCERTExtract from '$lib/components/NCERTExtract.svelte';
+	import DocumentExtract from '$lib/components/DocumentExtract.svelte';
 
 	import comic1Src from '$lib/assets/comic-1.png';
+	import chavanSrc from '$lib/assets/chavan.png';
+	import ImageFrame from '$lib/components/ImageFrame.svelte';
 
 	let currentStep = $state<number | undefined>(0);
 	let lastStep = $state(0);
@@ -124,6 +127,14 @@
 
 {#snippet step3()}
 	{@render mobileComic(3)}
+	<div class="px-5 pb-4">
+		<ImageFrame
+			src={chavanSrc}
+			alt="Y.B. Chavan inaugurating a Census Conference of Superintendents at Vigyan Bhawan, Delhi, 1969"
+			caption="Y.B. Chavan at the Census Conference, Vigyan Bhawan, 1969 (Source: ORGI)"
+			bordered
+		/>
+	</div>
 	<p>
 		It was also in 1969 that<TooltipNote
 			note="The minister responsible for internal affairs and domestic security, equivalent to an Interior Minister in most countries"
@@ -140,6 +151,14 @@
 			how might census data be made interesting and educational to the common man?
 		</mark> How might it be made attractive enough to actually read?
 	</p>
+	<div class="px-5 pt-2 pb-4">
+		<DocumentExtract authorName="Y.B. Chavan" authorTitle="Home Minister, Government of India">
+			"The Census reports are generally so bulky and so full of figures that one is not readily
+			attracted to them. Census data are of great relevance and value to the common man. [...] I
+			trust that [...] you will be able to bring out some popular versions of the census analytical
+			reports to render them interesting to the common man and at the same time be educative."
+		</DocumentExtract>
+	</div>
 {/snippet}
 
 {#snippet articleContent()}

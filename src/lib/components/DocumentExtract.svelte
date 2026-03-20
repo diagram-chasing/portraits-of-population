@@ -18,7 +18,7 @@
 		titleEn = 'GOVERNMENT OF INDIA',
 		authorName = 'Anonymous',
 		authorTitle = 'Joint Secretary to the Govt. of India',
-		citation = 'Census of India, 1971 — Introduction',
+		citation,
 		class: className,
 		children
 	}: Props = $props();

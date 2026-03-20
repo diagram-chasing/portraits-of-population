@@ -3,9 +3,8 @@
 	import { Slider } from 'bits-ui';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import { cn } from '$lib/utils.js';
-	import videoSrc from '$lib/assets/images/pdf-animation-web.mp4';
+	import videoSrc from '$lib/assets/chavan.mp4';
 	import filmstrip from '$lib/assets/images/filmstrip.jpg';
-	import meta from '$lib/assets/images/filmstrip.json';
 
 	interface Props {
 		class?: string;
@@ -51,8 +50,12 @@
 		if (videoEl) videoEl.currentTime = t;
 	}
 
-	const keyframes: { page: number; t: number }[] = meta.keyframes;
-	const metaDuration: number = meta.duration;
+	const keyframes: { page: number; t: number }[] = [
+		{ page: 570, t: 19.0 },
+		{ page: 960, t: 32.0 },
+		{ page: 990, t: 33.0 }
+	];
+	const metaDuration: number = 36.1;
 
 	$effect(() => {
 		if (videoEl) videoEl.playbackRate = playbackRate;
@@ -82,13 +85,13 @@
 			src={videoSrc}
 			playsinline
 			preload="metadata"
-			class="paper-shadow block max-h-[45vh] w-auto max-w-full"
+			class="paper-shadow block max-h-[40vh] w-auto max-w-full"
 		></video>
 
 		<Button
 			variant="secondary"
 			size="icon"
-			class="play-btn"
+			class="absolute top-3 right-3 border-2 border-border bg-chart-1 text-white shadow-2xl backdrop-blur-sm"
 			onclick={toggle}
 			aria-label={paused ? 'Play' : 'Pause'}
 		>
@@ -102,7 +105,7 @@
 		<Button
 			variant="secondary"
 			size="icon"
-			class="speed-btn"
+			class="absolute top-3 left-3 min-w-[2.25rem] border-2 border-border bg-chart-1 text-white shadow-2xl backdrop-blur-sm text-[0.7rem] font-semibold tracking-wide"
 			onclick={cycleSpeed}
 			aria-label="Playback speed: {playbackRate}x"
 		>
@@ -156,36 +159,6 @@
 </figure>
 
 <style>
-	:global(.play-btn) {
-		position: absolute !important;
-		top: 0.5rem;
-		right: 0.5rem;
-		background: oklch(0 0 0 / 0.4) !important;
-		color: white !important;
-		backdrop-filter: blur(4px);
-	}
-
-	:global(.play-btn:hover) {
-		background: oklch(0 0 0 / 0.6) !important;
-	}
-
-	:global(.speed-btn) {
-		position: absolute !important;
-		top: 0.5rem;
-		left: 0.5rem;
-		background: oklch(0 0 0 / 0.4) !important;
-		color: white !important;
-		backdrop-filter: blur(4px);
-		font-size: 0.7rem !important;
-		font-weight: 600 !important;
-		letter-spacing: 0.03em;
-		min-width: 2.25rem;
-	}
-
-	:global(.speed-btn:hover) {
-		background: oklch(0 0 0 / 0.6) !important;
-	}
-
 	:global(.filmstrip-slider) {
 		width: 100%;
 		height: 100%;
