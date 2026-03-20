@@ -298,6 +298,7 @@
 		.inline-comic {
 			display: flex;
 			justify-content: center;
+			margin-bottom: 1.5rem;
 		}
 		mark {
 			background-size: 100% 100%;

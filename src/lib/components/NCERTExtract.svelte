@@ -9,7 +9,7 @@
 	let { class: className }: Props = $props();
 </script>
 
-<div class={cn('mx-auto mt-3 mb-8 max-w-sm', className)}>
+<div class={cn('mx-auto px-6 md:px-0 mt-3 mb-8 max-w-sm', className)}>
 	<figure class="paper-stack relative mx-auto">
 		<div class="paper-card opacity-50"></div>
 		<div class="paper-card opacity-50"></div>

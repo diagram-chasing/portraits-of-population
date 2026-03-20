@@ -2,6 +2,7 @@
 	import Footer from '$lib/components/Footer.svelte';
 	import logoSrc from '$lib/assets/log.png';
 	import Content from './content.md';
+	import AtlasBanner from '$lib/components/AtlasBanner.svelte';
 	import { ArrowDown } from '@lucide/svelte';
 	import { onMount } from 'svelte';
 
@@ -41,8 +42,33 @@
 		/></a
 	>
 	<div class="relative">
+		<!-- Visual shell only — no content inside so strip can overlay it -->
 		<div
-			class="scooped-card relative flex w-[min(340px,88vw)] flex-col items-center justify-center gap-2 px-8 py-20 md:w-auto md:px-28 md:py-16"
+			class="scooped-card w-[min(340px,88vw)] px-8 py-20 md:w-auto md:px-28 md:py-16"
+			aria-hidden="true"
+		>
+			<!-- spacer so the card keeps its visual size -->
+			<div class="pointer-events-none select-none opacity-0" aria-hidden="true">
+				<div class="my-4">
+					<span class="block text-5xl leading-none md:text-6xl">Portraits</span>
+					<span class="block text-xl"> of </span>
+					<span class="block text-5xl leading-none md:text-6xl">Population</span>
+				</div>
+				<p class="max-w-[220px] text-sm sm:max-w-xs sm:text-base md:max-w-md">
+					An archive of 700 hand-drawn charts from India's census, and why they were made
+				</p>
+			</div>
+		</div>
+
+		<!-- Strip overlays the card shell -->
+		<AtlasBanner />
+
+		<!-- Soft blob above the strip, below the text -->
+		<div class="card-halo" aria-hidden="true"></div>
+
+		<!-- Text content above everything -->
+		<div
+			class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-2 px-8 md:px-28"
 		>
 			<header class="mx-auto my-4 text-center">
 				<h1 id="page-title" class="contents">
@@ -214,6 +240,18 @@
 			var(--inner-corner-size) var(--inner-corner-size);
 
 		background-repeat: no-repeat;
+	}
+
+	.card-halo {
+		position: absolute;
+		inset: -20px;
+		pointer-events: none;
+		background: radial-gradient(
+			ellipse 62% 68% at 50% 50%,
+			rgba(255, 255, 255, 0.88) 0%,
+			rgba(255, 255, 255, 0.95) 42%,
+			transparent 70%
+		);
 	}
 
 	.archive-btn-desktop,
