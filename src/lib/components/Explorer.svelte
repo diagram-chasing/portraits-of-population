@@ -3,6 +3,7 @@
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
 	import * as Sheet from '$lib/components/ui/sheet/index.js';
 	import { untrack } from 'svelte';
+	import { on } from 'svelte/events';
 	import { fade, fly } from 'svelte/transition';
 	import { cubicOut, cubicIn } from 'svelte/easing';
 	import {
@@ -294,6 +295,8 @@
 	});
 
 	let sheetOpen = $state(false);
+
+	$effect(() => on(document, 'portrait:open-guide', () => (guideOpen = true)));
 
 	function handleIndexSelectTheme(tag: string) {
 		handleSelectTheme(tag);
@@ -873,7 +876,7 @@
 
 <Dialog.Root bind:open={guideOpen}>
 	<Dialog.Content
-		class="w-full! max-w-3xl! overflow-hidden rounded-none border border-foreground/20 bg-background p-0 shadow-lg"
+		class="rounded-none border border-foreground/20 bg-background shadow-lg md:max-w-3xl"
 		showCloseButton={false}
 	>
 		<div class="flex items-center justify-between border-b border-foreground/10 px-5 py-3">
@@ -885,9 +888,7 @@
 			</Dialog.Close>
 		</div>
 		<ScrollArea class="max-h-[min(80dvh,720px)]">
-			<div class="px-5 pb-6">
-				<ExplorerGuide />
-			</div>
+			<ExplorerGuide />
 		</ScrollArea>
 	</Dialog.Content>
 </Dialog.Root>

@@ -1,16 +1,19 @@
 <script lang="ts">
 	import { Play, Pause } from '@lucide/svelte';
 	import { Button } from '$lib/components/ui/button/index.js';
-
+	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
+	import { cn } from '$lib/utils';
 	interface Props {
 		src: string;
 		caption?: string;
+		class?: string;
 	}
 
-	let { src, caption }: Props = $props();
+	let { src, caption, class: className }: Props = $props();
 
 	let videoEl = $state<HTMLVideoElement | null>(null);
 	let paused = $state(false);
+	let loading = $state(true);
 
 	function toggle() {
 		if (!videoEl) return;
@@ -18,8 +21,11 @@
 	}
 </script>
 
-<figure class="content-width mx-auto my-0">
+<figure class={cn('mx-auto my-0', className)}>
 	<div class="paper-shadow relative mx-auto w-fit cursor-pointer leading-none" onclick={toggle}>
+		{#if loading}
+			<Skeleton class="aspect-video w-full border border-border" />
+		{/if}
 		<video
 			bind:this={videoEl}
 			bind:paused
@@ -29,7 +35,9 @@
 			loop
 			autoplay
 			muted
+			onloadeddata={() => (loading = false)}
 			class="block max-h-[55vh] w-auto max-w-full border border-border"
+			class:opacity-0={loading}
 		>
 			<track kind="captions" srclang="en" label="English" src="" default />
 			<!-- TODO: Add proper .vtt caption file -->

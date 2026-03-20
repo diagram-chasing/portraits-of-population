@@ -1,4 +1,6 @@
 <script>
+	import { Button } from '$lib/components/ui/button/index.js';
+	import { BookOpen } from '@lucide/svelte';
 	import TimelineVideo from '$lib/components/TimelineVideo.svelte';
 	import DocumentExtract from '$lib/components/DocumentExtract.svelte';
 	import Gallery from '$lib/components/Gallery.svelte';
@@ -87,7 +89,8 @@ We have extracted, categorized, and made nearly 700 visualizations from these do
 You can <mark>click each image to know more, as well as open to that graphic directly within the census document </mark> in our collection on the <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
 
 
-We'll continue to add to the archive as we discover more, and there are undoubtedly more. Explore it below.
+We'll continue to add to the archive as we discover more, and there are undoubtedly more. Explore it below, or.
+
 
 <div id="explorer" class="breakout px-4 -mt-6 pb-16 md:pb-20">
 <Explorer />

@@ -46,7 +46,7 @@
 				? 'border-b'
 				: ''}"
 		>
-			<div class="flex flex-col items-center gap-6 md:flex-row">
+			<div class="flex flex-col items-start gap-6 md:flex-row md:items-center">
 				<!-- Media column -->
 				<div class="w-full shrink-0 md:w-[52%]">
 					<Video {src} />
@@ -57,7 +57,7 @@
 					<h3 class="mb-3 font-heading text-lg font-bold tracking-tight text-foreground">
 						{step.heading}
 					</h3>
-					<p class="text-balance font-sans text-sm leading-relaxed text-foreground/70">
+					<p class="font-sans text-sm leading-relaxed text-balance text-foreground/70">
 						{step.body}
 					</p>
 				</div>
