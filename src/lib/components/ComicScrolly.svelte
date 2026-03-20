@@ -125,7 +125,7 @@
 {#snippet step3()}
 	{@render mobileComic(3)}
 	<p>
-		It was in this same year that<TooltipNote
+		It was also in 1969 that<TooltipNote
 			note="The minister responsible for internal affairs and domestic security, equivalent to an Interior Minister in most countries"
 		>
 			Home Minister</TooltipNote
