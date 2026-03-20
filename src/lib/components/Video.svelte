@@ -19,10 +19,7 @@
 </script>
 
 <figure class="content-width mx-auto my-0">
-	<div
-		class="paper-shadow relative mx-auto w-fit cursor-pointer leading-none"
-		onclick={toggle}
-	>
+	<div class="paper-shadow relative mx-auto w-fit cursor-pointer leading-none" onclick={toggle}>
 		<video
 			bind:this={videoEl}
 			bind:paused
@@ -32,7 +29,7 @@
 			loop
 			autoplay
 			muted
-			class="block max-h-[55vh] w-auto max-w-full"
+			class="block max-h-[55vh] w-auto max-w-full border border-border"
 		>
 			<track kind="captions" srclang="en" label="English" src="" default />
 			<!-- TODO: Add proper .vtt caption file -->
@@ -41,7 +38,7 @@
 		<Button
 			variant="secondary"
 			size="icon"
-			class="play-btn-compact"
+			class="absolute right-3 bottom-3 border-2 border-border bg-chart-1 text-white shadow-2xl backdrop-blur-sm "
 			onclick={(e) => {
 				e.stopPropagation();
 				toggle();
@@ -60,19 +57,3 @@
 		<figcaption class="mt-3 text-center font-sans text-xs text-foreground/50">{caption}</figcaption>
 	{/if}
 </figure>
-
-<style>
-	:global(.play-btn-compact) {
-		position: absolute !important;
-		top: 90%;
-		right: 5%;
-		transform: translateX(50%);
-		background: oklch(0 0 0 / 0.8) !important;
-		color: white !important;
-		backdrop-filter: blur(4px);
-	}
-
-	:global(.play-btn-compact:hover) {
-		background: oklch(0 0 0 / 0.6) !important;
-	}
-</style>

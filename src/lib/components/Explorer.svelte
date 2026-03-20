@@ -17,6 +17,7 @@
 	import Button from './ui/button/button.svelte';
 	import SearchCombobox from './SearchCombobox.svelte';
 	import TagIndex from './TagIndex.svelte';
+	import ExplorerGuide from './ExplorerGuide.svelte';
 	import { ScrollArea } from '$lib/components/ui/scroll-area/index.js';
 	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
 	import { panzoom } from '$lib/components/utils/panzoom';
@@ -29,6 +30,40 @@
 	import atlasImageUrl from '$lib/assets/atlas/thumbnails.webp?url';
 
 	let { standalone = false } = $props<{ standalone?: boolean }>();
+
+	const STATE_GEO_TAGS = new Set([
+		'geo:andhra_pradesh',
+		'geo:arunachal_pradesh',
+		'geo:assam',
+		'geo:bihar',
+		'geo:chandigarh',
+		'geo:delhi',
+		'geo:goa',
+		'geo:gujarat',
+		'geo:haryana',
+		'geo:himachal_pradesh',
+		'geo:jammu_and_kashmir',
+		'geo:karnataka',
+		'geo:kerala',
+		'geo:lakshadweep',
+		'geo:madhya_pradesh',
+		'geo:maharashtra',
+		'geo:manipur',
+		'geo:meghalaya',
+		'geo:mizoram',
+		'geo:nagaland',
+		'geo:orissa',
+		'geo:rajasthan',
+		'geo:sikkim',
+		'geo:tamil_nadu',
+		'geo:tripura',
+		'geo:uttar_pradesh',
+		'geo:west_bengal',
+		'geo:andaman_and_nicobar',
+		'geo:daman_and_diu',
+		'geo:pondicherry',
+		'geo:mysore'
+	]);
 
 	const figureImages = import.meta.glob('/src/lib/assets/figures/*/images/*.png', {
 		query: '?url',
@@ -125,6 +160,7 @@
 	let tooltipY = $state(0);
 
 	let copied = $state(false);
+	let guideOpen = $state(false);
 
 	$effect(() => {
 		const canvas = canvasEl;
@@ -403,9 +439,11 @@
 </div>
 
 <div class="mb-4 text-center">
-	<p class="font-sans text-xs text-balance text-foreground/50 md:text-sm">
-		Scroll to zoom, tap to open. Filter by state or keywords.
-	</p>
+	<Button
+		variant="default"
+		class="border border-foreground bg-foreground text-background"
+		onclick={() => (guideOpen = true)}>How to use this archive</Button
+	>
 </div>
 
 <div class="flex flex-col md:h-auto md:flex-row md:gap-6">
@@ -813,7 +851,11 @@
 								<button
 									class="text-foreground/45 transition-colors hover:text-foreground"
 									onclick={() => {
-										handleSelectTheme(tag);
+										if (STATE_GEO_TAGS.has(tag)) {
+											handleSelectState(readableTag(tag));
+										} else {
+											handleSelectTheme(tag);
+										}
 										dialogOpen = false;
 									}}>{readableTag(tag)}</button
 								>{#if i < tagList.length - 1}<span class="pr-1.5 text-foreground/20">,</span>{/if}
@@ -826,6 +868,27 @@
 				</div>
 			</div>
 		{/if}
+	</Dialog.Content>
+</Dialog.Root>
+
+<Dialog.Root bind:open={guideOpen}>
+	<Dialog.Content
+		class="w-full! max-w-3xl! overflow-hidden rounded-none border border-foreground/20 bg-background p-0 shadow-lg"
+		showCloseButton={false}
+	>
+		<div class="flex items-center justify-between border-b border-foreground/10 px-5 py-3">
+			<Dialog.Title class="font-heading font-bold ">How to use the archive</Dialog.Title>
+			<Dialog.Close>
+				<Button size="icon" variant="ghost" aria-label="Close" class="rounded-none">
+					<X class="size-4" />
+				</Button>
+			</Dialog.Close>
+		</div>
+		<ScrollArea class="max-h-[min(80dvh,720px)]">
+			<div class="px-5 pb-6">
+				<ExplorerGuide />
+			</div>
+		</ScrollArea>
 	</Dialog.Content>
 </Dialog.Root>
 
@@ -870,9 +933,9 @@
 			margin: 0;
 		}
 		.filter-pill__label {
-		font-size: 14px;
-		max-width: 180px;
-	}
+			font-size: 14px;
+			max-width: 180px;
+		}
 		.tsne-canvas--standalone {
 			height: min(88vh, var(--canvas-h));
 		}

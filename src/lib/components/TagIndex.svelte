@@ -242,26 +242,48 @@
 	let rootEl = $state<HTMLElement | null>(null);
 
 	$effect(() => {
-		if (selectedTheme && rootEl) {
-			tick().then(() => {
-				const activeEl = rootEl?.querySelector(
-					`[data-tag="${CSS.escape(selectedTheme)}"]`
-				) as HTMLElement;
-				if (!activeEl) return;
+		if (!selectedTheme || !rootEl) return;
+		void openSection; // re-run when accordion section changes
 
-				const viewport = activeEl.closest('[data-slot="scroll-area-viewport"]') as HTMLElement;
-				if (!viewport) return;
+		let cancelled = false;
 
-				const viewportRect = viewport.getBoundingClientRect();
-				const elRect = activeEl.getBoundingClientRect();
-				const targetScroll =
-					viewport.scrollTop +
-					(elRect.top - viewportRect.top) -
-					viewportRect.height / 2 +
-					elRect.height / 2;
-				viewport.scrollTo({ top: targetScroll, behavior: 'smooth' });
-			});
-		}
+		tick().then(async () => {
+			if (cancelled) return;
+
+			const activeEl = rootEl?.querySelector(
+				`[data-tag="${CSS.escape(selectedTheme)}"]`
+			) as HTMLElement | null;
+			if (!activeEl) return;
+
+			const viewport = activeEl.closest('[data-slot="scroll-area-viewport"]') as HTMLElement | null;
+			if (!viewport) return;
+
+			// wait for the accordion-open animation to finish before measuring
+			const accordionContent = activeEl.closest(
+				'[data-slot="accordion-content"]'
+			) as HTMLElement | null;
+			if (accordionContent) {
+				const animations = accordionContent.getAnimations?.() ?? [];
+				if (animations.length > 0) {
+					await Promise.allSettled(animations.map((a) => a.finished));
+				}
+			}
+
+			if (cancelled) return;
+
+			const viewportRect = viewport.getBoundingClientRect();
+			const elRect = activeEl.getBoundingClientRect();
+			const targetScroll =
+				viewport.scrollTop +
+				(elRect.top - viewportRect.top) -
+				viewportRect.height / 2 +
+				elRect.height / 2;
+			viewport.scrollTo({ top: targetScroll, behavior: 'smooth' });
+		});
+
+		return () => {
+			cancelled = true;
+		};
 	});
 </script>
 

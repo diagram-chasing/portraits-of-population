@@ -8,12 +8,9 @@
 	import TooltipNote from '$lib/components/TooltipNote.svelte';
 	import DonateCTA from '$lib/components/DonateCTA.svelte';
 	import DistributionChart from '$lib/components/DistributionChart.svelte';
-	import Video from '$lib/components/Video.svelte';
 	import ComicPanel from '$lib/components/ComicPanel.svelte';
 	import comic1Src from '$lib/assets/comic-1.png';
-	import * as Accordion from '$lib/components/ui/accordion/index.js';
 	import goaSrc from '$lib/assets/images/goa.jpg';
-	import tutorialSrc from '$lib/assets/tutorial.mp4';
 	import ComicScrolly from '$lib/components/ComicScrolly.svelte';
 </script>
 
@@ -89,14 +86,6 @@ We have extracted, categorized, and made nearly 700 visualizations from these do
 
 You can <mark>click each image to know more, as well as open to that graphic directly within the census document </mark> in our collection on the <a target="_blank" class="link" href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22">Internet Archive.</a>
 
-<Accordion.Root type="single" class="content-width mx-auto border-t border-b border-foreground/15">
-	<Accordion.Item value="tutorial" class="border-foreground/10">
-		<Accordion.Trigger class="py-2 font-heading text-sm font-bold tracking-widest text-foreground uppercase hover:no-underline">Explore beyond the archive</Accordion.Trigger>
-		<Accordion.Content class="py-12">
-			<Video src={tutorialSrc} />
-		</Accordion.Content>
-	</Accordion.Item>
-</Accordion.Root>
 
 We'll continue to add to the archive as we discover more, and there are undoubtedly more. Explore it below.
 
