@@ -22,7 +22,7 @@
 </script>
 
 <figure class={cn('mx-auto my-0', className)}>
-	<div class="paper-shadow relative mx-auto w-fit cursor-pointer leading-none" onclick={toggle}>
+	<div class="shadow-md relative mx-auto w-fit cursor-pointer leading-none" onclick={toggle}>
 		{#if loading}
 			<Skeleton class="aspect-video w-full border border-border" />
 		{/if}

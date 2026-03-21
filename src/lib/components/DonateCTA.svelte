@@ -11,11 +11,9 @@
 </script>
 
 <figure class={cn('mx-auto flex max-w-2xl justify-center', className)}>
-	<div class="paper-stack w-full">
-		<div class="paper-card opacity-50"></div>
-		<div class="paper-card opacity-50"></div>
+	<div class="w-full border border-border shadow-sm">
 		<div
-			class="paper-texture relative flex w-full flex-col items-center space-y-3 px-8 py-10 text-center font-serif text-gray-900 shadow-md"
+			class="paper-texture relative flex w-full flex-col items-center space-y-3 px-8 py-10 text-center font-serif text-gray-900"
 		>
 			<img
 				src={logoSrc}
@@ -25,7 +23,7 @@
 			/>
 
 			<p class=" font-heading text-lg font-bold uppercase">
-				A <a href="https://diagramchasing.fun" class="methodology-link">Diagram Chasing</a> Production
+				A <a href="https://diagramchasing.fun" class="link">Diagram Chasing</a> Production
 			</p>
 
 			<p
@@ -44,6 +42,7 @@
 		</div>
 	</div>
 </figure>
+
 
 <style>
 	.paper-texture {

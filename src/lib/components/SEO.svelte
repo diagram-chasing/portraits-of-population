@@ -1,8 +1,5 @@
 <script lang="ts">
-	interface Author {
-		name: string;
-		link: string;
-	}
+	import type { Contributor } from '$lib/story.config';
 
 	interface Props {
 		canonicalUrl: string;
@@ -14,7 +11,8 @@
 		shareImgAlt?: string;
 		publishTime?: string;
 		updateTime?: string;
-		authors?: Author[];
+		contributors?: Contributor[];
+		keywords?: string[];
 	}
 
 	let {
@@ -27,7 +25,8 @@
 		shareImgAlt = '',
 		publishTime = '',
 		updateTime = '',
-		authors = []
+		contributors = [],
+		keywords = []
 	}: Props = $props();
 
 	const orgLdJson = {
@@ -52,9 +51,9 @@
 		dateCreated: publishTime,
 		datePublished: publishTime,
 		dateModified: updateTime || publishTime,
-		author: authors.map(({ name, link }) => ({ '@type': 'Person', name, url: link })),
+		author: contributors.map(({ name, link }) => ({ '@type': 'Person', name, url: link })),
 		isAccessibleForFree: true,
-		keywords: ['India', 'census', 'data visualization', 'history', 'infographics', 'demography']
+		...(keywords.length > 0 ? { keywords } : {})
 	});
 </script>
 

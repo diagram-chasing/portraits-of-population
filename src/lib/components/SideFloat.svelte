@@ -19,6 +19,7 @@
 <style>
 	.side-float {
 		width: var(--sf-width, 55%);
+		max-width: 280px;
 		margin-bottom: 0.75rem;
 	}
 
@@ -32,15 +33,6 @@
 		margin-right: 1.25rem;
 	}
 
-	/* Only jut out when the viewport is wide enough for it */
-	@media (min-width: 768px) {
-		.side-float-right {
-			margin-right: -4rem;
-		}
-		.side-float-left {
-			margin-left: -4rem;
-		}
-	}
 
 	@media (max-width: 767px) {
 		.side-float-right,

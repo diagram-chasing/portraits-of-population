@@ -1,7 +1,17 @@
-<script>
-	import rssFeedData from '$lib/data/rss-feed.json';
+<script lang="ts">
+	import rawFeed from '$lib/data/rss-feed.json';
 	import RssIcon from '@lucide/svelte/icons/rss';
 	import logoSrc from '$lib/assets/dc-logo.png';
+
+	interface FeedItem {
+		title: string;
+		link: string;
+		description: string;
+		pubDate: string;
+		image: string;
+	}
+
+	const rssFeedData = rawFeed as { lastUpdated: string; error: string | null; items: FeedItem[] };
 
 	const currentYear = new Date().getFullYear();
 

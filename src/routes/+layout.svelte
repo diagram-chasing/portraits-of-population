@@ -1,7 +1,9 @@
 <script lang="ts">
 	import './layout.css';
+	import './story.css';
 	import favicon from '$lib/assets/favicon.svg';
 	import SEO from '$lib/components/SEO.svelte';
+	import { story } from '$lib/story.config';
 
 	let { children } = $props();
 </script>
@@ -11,14 +13,17 @@
 </svelte:head>
 
 <SEO
-	canonicalUrl="https://diagramchasing.fun/2026/portraits-of-population/"
-	seoTitle="Portraits of Population — Diagram Chasing"
-	seoDescription="An archive of nearly 700 hand-drawn charts and maps from India's 1971 and 1981 Census Portrait of Population series."
-	shareTitle="Portraits of Population"
-	shareDescription="An archive of nearly 700 unique, hand-drawn charts from a brief experiment in Indian state messaging."
-	shareImgPath="https://diagramchasing.fun/2026/portraits-of-population/sharecard.jpg"
-	shareImgAlt="A grid of hand-drawn charts from the Indian Census Portrait of Population series"
-	publishTime="2026-03-01T00:00:00.000Z"
+	canonicalUrl={story.canonicalUrl}
+	seoTitle={story.seoTitle}
+	seoDescription={story.seoDescription}
+	shareTitle={story.shareTitle}
+	shareDescription={story.shareDescription}
+	shareImgPath={story.shareImgPath}
+	shareImgAlt={story.shareImgAlt}
+	publishTime={story.publishTime}
+	updateTime={story.updateTime}
+	contributors={story.contributors}
+	keywords={story.keywords}
 />
 
 <div class="page-wrapper">

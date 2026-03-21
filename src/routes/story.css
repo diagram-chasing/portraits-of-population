@@ -1,0 +1,29 @@
+/*
+ * story.css — Story-specific styles.
+ *
+ * Add here:
+ *   - @font-face declarations for custom fonts
+ *     (bring your own .woff2 files to src/lib/assets/fonts/)
+ *   - @import for web font packages (e.g. @fontsource-variable/...)
+ *   - CSS variable overrides for :root and .dark (colors, fonts, radius)
+ *   - Paper/tape/texture aesthetics or any story-specific visual treatment
+ *   - CSS for story-specific components (.my-component { ... })
+ *
+ * This file is imported after layout.css, so anything here overrides
+ * the neutral rig defaults.
+ *
+ * Example — give the story a warm off-white background and a custom heading font:
+ *
+ *   @font-face {
+ *     font-family: "My Heading Font";
+ *     src: url('../lib/assets/fonts/MyFont.woff2') format('woff2');
+ *     font-display: swap;
+ *   }
+ *
+ *   :root {
+ *     --background: oklch(0.96 0.02 85);
+ *     --foreground: oklch(0.18 0.01 250);
+ *     --font-heading: "My Heading Font", serif;
+ *     --font-sans: Georgia, serif;
+ *   }
+ */
