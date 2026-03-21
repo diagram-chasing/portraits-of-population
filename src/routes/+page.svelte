@@ -17,9 +17,12 @@
 	const INITIAL_OFFSET = THUMB_SIZE / 2;
 	const WRAP_BUFFER = 6;
 
-	// Use 90th-percentile height so the one 280px outlier doesn't inflate the container
+	// Atlas is rendered at 2× (200px wide sprites) for retina; display at 1× (100px CSS)
+	const ATLAS_SCALE = AW / (THUMB_SIZE * COUNT);
+
+	// Use 90th-percentile height (in display px) so one tall outlier doesn't inflate the container
 	const _heights = Object.values(carouselData.frames)
-		.map((f) => f.frame.h)
+		.map((f) => f.frame.h / ATLAS_SCALE)
 		.sort((a, b) => a - b);
 	const CAROUSEL_H = _heights[Math.floor(_heights.length * 0.9)];
 
@@ -145,9 +148,9 @@
 						<div
 							class="thumb-sprite"
 							style:background-image="url({carouselImageUrl})"
-							style:background-position="-{s.bx}px -{s.by}px"
-							style:background-size="{AW}px {AH}px"
-							style:height="{s.h}px"
+							style:background-position="-{s.bx / ATLAS_SCALE}px -{s.by / ATLAS_SCALE}px"
+							style:background-size="{AW / ATLAS_SCALE}px {AH / ATLAS_SCALE}px"
+							style:height="{s.h / ATLAS_SCALE}px"
 						></div>
 					{/each}
 				</div>

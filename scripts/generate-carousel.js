@@ -21,7 +21,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 
 const COUNT = 50;
-const OUT_SIZE = 100; // final display size in px
+const OUT_SIZE = 200; // rendered size in px (2× for HiDPI/retina; display CSS stays at 100px)
 
 // Film grain parameters — tweak to taste
 const GRAIN_SIGMA = 15;    // intensity; 4–10 is a natural range
@@ -111,8 +111,7 @@ const framePaths = selected.map((key, i) => {
 	const slashIdx  = key.indexOf('/');
 	const bookId    = key.slice(0, slashIdx);
 	const pngName   = key.slice(slashIdx + 1);
-	const webpName  = pngName.replace(/\.png$/i, '.webp');
-	const hiResPath = join(figuresRoot, bookId, 'images', 'web', webpName);
+	const hiResPath = join(figuresRoot, bookId, 'images', pngName);
 
 	if (existsSync(hiResPath)) {
 		// Hi-res individual file: resize to max OUT_SIZE wide, keep aspect ratio
