@@ -1,11 +1,10 @@
 <script>
 	import Footer from '$lib/components/Footer.svelte';
 	import dcLogoSrc from '$lib/assets/dc-logo.png';
-	// @ts-ignore — mdsvex .md imports aren't resolved by TypeScript; Vite handles them at build time
+	// @ts-ignore
 	import Content from './content.md';
 	import { story } from '$lib/story.config';
 
-	// Group contributors by role for the byline
 	/** @type {Record<string, typeof story.contributors>} */
 	const byRole = {};
 	for (const c of story.contributors) {
@@ -23,12 +22,14 @@
 </a>
 
 <header class="content-width mb-10 text-center">
-	<h1 class="font-heading text-4xl font-normal leading-tight tracking-tight">
+	<h1 class="font-heading text-4xl leading-tight font-normal tracking-tight">
 		{story.shareTitle}
 	</h1>
 	<p class="mt-4 text-sm text-muted-foreground">
 		{#each Object.entries(byRole) as [role, people], i}
-			{#if i > 0} &middot; {/if}
+			{#if i > 0}
+				&middot;
+			{/if}
 			{role} by
 			{#each people as person, j}
 				{#if j > 0}{j === people.length - 1 ? ' and ' : ', '}{/if}

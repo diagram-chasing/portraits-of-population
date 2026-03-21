@@ -1,8 +1,10 @@
 <script lang="ts">
 	import './layout.css';
 	import './story.css';
+	import '$lib/chart/chart.css';
 	import favicon from '$lib/assets/favicon.svg';
 	import SEO from '$lib/components/SEO.svelte';
+	import ChartThemeProvider from '$lib/components/ChartThemeProvider.svelte';
 	import { story } from '$lib/story.config';
 
 	let { children } = $props();
@@ -26,6 +28,8 @@
 	keywords={story.keywords}
 />
 
-<div class="page-wrapper">
-	{@render children()}
-</div>
+<ChartThemeProvider>
+	<div class="page-wrapper">
+		{@render children()}
+	</div>
+</ChartThemeProvider>

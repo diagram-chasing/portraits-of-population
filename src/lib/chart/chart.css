@@ -1,0 +1,90 @@
+/* ── Svelteplot background ── */
+:root {
+	--svelteplot-bg: var(--background);
+	--chart-6: oklch(0.55 0.14 330);
+	--chart-7: oklch(0.60 0.10 60);
+	--chart-8: oklch(0.48 0.12 280);
+}
+
+.dark {
+	--svelteplot-bg: var(--background);
+	--chart-6: oklch(0.68 0.14 330);
+	--chart-7: oklch(0.72 0.10 60);
+	--chart-8: oklch(0.60 0.12 280);
+}
+
+/* ── Plot figure ── */
+.svelteplot {
+	font-family: var(--font-sans);
+	color: var(--muted-foreground);
+}
+
+/* ── Header: title & subtitle ── */
+.svelteplot .plot-header {
+	margin-top: 0 !important;
+	row-gap: 0.15rem !important;
+	margin-bottom: 0.625rem;
+}
+
+.svelteplot .plot-header h2 {
+	font-family: var(--font-heading) !important;
+	font-size: 1rem !important;
+	font-weight: 650 !important;
+	line-height: 1.35 !important;
+	color: var(--foreground) !important;
+	letter-spacing: -0.01em;
+}
+
+.svelteplot .plot-header h3 {
+	font-size: 0.8125rem !important;
+	font-weight: 400 !important;
+	line-height: 1.35 !important;
+	color: var(--muted-foreground) !important;
+}
+
+/* ── Footer / caption ── */
+.svelteplot .plot-footer {
+	margin-bottom: 0 !important;
+	margin-top: 0.25rem;
+}
+
+/* ── SVG text (axis ticks) ── */
+.svelteplot svg {
+	font-family: var(--font-sans);
+	color: var(--muted-foreground);
+}
+
+.svelteplot svg text {
+	font-size: 11px;
+}
+
+/* ── Chart container wrapper ── */
+.chart-container {
+	margin-block: 2rem;
+}
+
+/* ── Breakout: escape the 600px content column ── */
+.chart-breakout {
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+	width: min(var(--chart-max-width, 720px), 100vw);
+}
+
+/* ── Footer text helpers ── */
+.chart-note {
+	font-family: var(--font-sans);
+	font-size: 0.6875rem;
+	line-height: 1.5;
+	color: var(--muted-foreground);
+	margin: 0.25rem 0 0;
+}
+
+.chart-source {
+	font-family: var(--font-sans);
+	font-size: 0.6875rem;
+	line-height: 1.5;
+	color: var(--muted-foreground);
+	opacity: 0.7;
+	margin: 0.125rem 0 0;
+}
