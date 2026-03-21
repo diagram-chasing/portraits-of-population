@@ -19,12 +19,17 @@ export interface StoryConfig {
 }
 
 export const story: StoryConfig = {
-	canonicalUrl: 'https://diagramchasing.fun/YYYY/story-slug',
-	seoTitle: 'Story Title — Diagram Chasing',
-	seoDescription: 'One-sentence description for search engines.',
-	shareTitle: 'Story Title',
-	shareDescription: 'Pithy share card description.',
-	shareImgPath: 'https://diagramchasing.fun/YYYY/story-slug/sharecard.jpg',
-	publishTime: '2026-01-01T00:00:00.000Z',
-	contributors: [{ name: 'Author Name', link: 'https://example.com', role: 'Author' }]
+	canonicalUrl: 'https://diagramchasing.fun/3019/the-housing-crisis-of-middle-earth',
+	seoTitle: 'The Housing Crisis of Middle-earth — Diagram Chasing',
+	seoDescription: 'Minas Tirith is overbuilt, the Shire is exclusionary, and nobody is talking about Osgiliath. An investigation.',
+	shareTitle: 'The Housing Crisis of Middle-earth',
+	shareDescription: 'Minas Tirith is overbuilt, the Shire is exclusionary, and nobody is talking about Osgiliath.',
+	shareImgPath: 'https://diagramchasing.fun/3019/the-housing-crisis-of-middle-earth/sharecard.jpg',
+	publishTime: '3019-03-25T00:00:00.000Z',
+	contributors: [
+		{ name: 'Samwise Gamgee', link: 'https://diagramchasing.fun', role: 'Reporting' },
+		{ name: 'Faramir, Son of Denethor', link: 'https://diagramchasing.fun', role: 'Data' },
+		{ name: 'Gandalf the White', link: 'https://diagramchasing.fun', role: 'Editor' }
+	],
+	keywords: ['middle-earth', 'urbanism', 'housing', 'minas tirith', 'shire']
 };

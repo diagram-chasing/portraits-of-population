@@ -36,11 +36,11 @@
 	:global(.note-trigger) {
 		text-decoration: underline;
 		text-decoration-style: dotted;
-		text-decoration-color: oklch(0.45 0.01 248 / 0.85);
+		text-decoration-color: var(--muted-foreground);
 		text-underline-offset: 3px;
-		text-decoration-thickness: 2px;
+		text-decoration-thickness: 1.5px;
 		cursor: pointer;
-		background-color: oklch(0.85 0.02 85 / 0.85);
+		background-color: var(--accent);
 		padding-inline: 4px;
 		line-height: 1.4;
 		border-radius: 2px;

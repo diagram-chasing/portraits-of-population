@@ -256,6 +256,19 @@ main > h2 {
   color: inherit;
 }
 
+.cite {
+  font-size: 0.8125em;
+  color: var(--muted-foreground);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cite:hover {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -1,0 +1,61 @@
+[
+	{
+		"id": "stewards-census",
+		"type": "report",
+		"title": "Annual Census of the White City and Surrounding Territories",
+		"author": [{ "family": "Denethor II", "given": "Son of Ecthelion" }],
+		"issued": { "date-parts": [[3018]] },
+		"publisher": "Office of the Steward",
+		"publisher-place": "Minas Tirith"
+	},
+	{
+		"id": "stonemasons-survey",
+		"type": "report",
+		"title": "Quarterly Structural Integrity and Occupancy Report: Circles I–VII",
+		"author": [
+			{ "family": "Forlong", "given": "G." },
+			{ "family": "Hirluin", "given": "T." }
+		],
+		"issued": { "date-parts": [[3019]] },
+		"publisher": "Guild of Stonemasons, Minas Tirith Chapter",
+		"publisher-place": "Minas Tirith"
+	},
+	{
+		"id": "bree-registry",
+		"type": "book",
+		"title": "Land Records of Bree-land: A Continuous Registry Since the Founding",
+		"editor": [{ "family": "Butterbur", "given": "Barliman" }],
+		"issued": { "date-parts": [[3001]] },
+		"publisher": "Bree Town Hall Press",
+		"publisher-place": "Bree"
+	},
+	{
+		"id": "elrond-on-cities",
+		"type": "article-journal",
+		"title": "On the Decline of Numenorean Urbanism in the Third Age",
+		"author": [{ "family": "Elrond", "given": "Half-elven" }],
+		"issued": { "date-parts": [[2951]] },
+		"container-title": "Proceedings of the White Council",
+		"volume": "XII",
+		"page": "34-89"
+	},
+	{
+		"id": "gamgee-fieldwork",
+		"type": "report",
+		"title": "Field Notes on Settlement Patterns: Rohan, Gondor, and the Shire Compared",
+		"author": [{ "family": "Gamgee", "given": "Samwise" }],
+		"issued": { "date-parts": [[3019]] },
+		"publisher": "Diagram Chasing",
+		"URL": "https://diagramchasing.fun/3019/the-housing-crisis-of-middle-earth"
+	},
+	{
+		"id": "faramir-ithilien",
+		"type": "chapter",
+		"title": "Depopulation of Ithilien: Causes and Consequences",
+		"author": [{ "family": "Faramir", "given": "Son of Denethor" }],
+		"issued": { "date-parts": [[3017]] },
+		"container-title": "Strategic Assessments of the Southern Realm",
+		"publisher": "Rangers of Ithilien",
+		"page": "112-145"
+	}
+]
