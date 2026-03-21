@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { Play, Pause } from '@lucide/svelte';
+	import Play from '@lucide/svelte/icons/play';
+	import Pause from '@lucide/svelte/icons/pause';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
 	import { cn } from '$lib/utils';
@@ -23,9 +24,6 @@
 
 <figure class={cn('mx-auto my-0', className)}>
 	<div class="paper-shadow relative mx-auto w-fit cursor-pointer leading-none" onclick={toggle}>
-		{#if loading}
-			<Skeleton class="aspect-video w-full border border-border" />
-		{/if}
 		<video
 			bind:this={videoEl}
 			bind:paused
@@ -42,6 +40,11 @@
 			<track kind="captions" srclang="en" label="English" src="" default />
 			<!-- TODO: Add proper .vtt caption file -->
 		</video>
+		{#if loading}
+			<div class="absolute inset-0">
+				<Skeleton class="h-full w-full" />
+			</div>
+		{/if}
 
 		<Button
 			variant="secondary"

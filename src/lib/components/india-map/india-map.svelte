@@ -7,6 +7,7 @@
 		InsetBox,
 		ConnectorResult
 	} from './geo.js';
+	import type { GeoPath, GeoPermissibleObjects } from 'd3-geo';
 
 	export type ResolvedRectInset = {
 		config: InsetConfig & { shape: 'rect' };
@@ -24,13 +25,12 @@
 		mainlandItems: StateContext[];
 		rectInsets: ResolvedRectInset[];
 		circleInsets: ResolvedCircleInset[];
-		pathMain: d3.GeoPath;
+		pathMain: GeoPath<unknown, GeoPermissibleObjects>;
 	};
 </script>
 
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import * as d3 from 'd3';
 	import india from '../../data/india.json';
 	import {
 		stateName,

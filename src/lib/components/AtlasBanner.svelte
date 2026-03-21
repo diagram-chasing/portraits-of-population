@@ -1,25 +1,34 @@
 <script lang="ts">
-	import atlasData from '$lib/assets/atlas/thumbnails.json';
-	import atlasImageUrl from '$lib/assets/atlas/thumbnails.webp?url';
+	import { onMount } from 'svelte';
+	import carouselData from '$lib/assets/atlas/carousel.json';
 
-	const COUNT = 50;
-	const DISPLAY = 155; // px per thumb
-	const SCALE = DISPLAY / 128;
-	const AW = atlasData.meta.size.w * SCALE;
-	const AH = atlasData.meta.size.h * SCALE;
+	const allKeys = Object.keys(carouselData.frames);
+	const picks = [...allKeys].sort(() => Math.random() - 0.5).slice(0, 50);
 
-	const allKeys = Object.keys(atlasData.frames);
-	const picks = [...allKeys].sort(() => Math.random() - 0.5).slice(0, COUNT);
-
+	// Each sprite: background-position + its natural width/height from the manifest
 	const sprites = picks.map((key) => {
-		const { frame } = atlasData.frames[key as keyof typeof atlasData.frames];
+		const { frame } = carouselData.frames[key as keyof typeof carouselData.frames];
 		return {
-			bx: frame.x * SCALE,
-			by: frame.y * SCALE
+			bx: frame.x,
+			by: frame.y,
+			w:  frame.w,
+			h:  frame.h,
 		};
 	});
 
+	// Total strip dimensions (used for background-size)
+	const SW = carouselData.meta.size.w;
+	const SH = carouselData.meta.size.h;
+
 	const track = [...sprites, ...sprites];
+
+	let carouselImageUrl = $state('');
+
+	onMount(() => {
+		import('$lib/assets/atlas/carousel.webp?url').then((m) => {
+			carouselImageUrl = m.default;
+		});
+	});
 </script>
 
 <div class="strip" aria-hidden="true">
@@ -27,9 +36,11 @@
 		{#each track as s, i (i)}
 			<div
 				class="sprite"
-				style:background-image="url({atlasImageUrl})"
+				style:background-image="url({carouselImageUrl})"
 				style:background-position="-{s.bx}px -{s.by}px"
-				style:background-size="{AW}px {AH}px"
+				style:background-size="{SW}px {SH}px"
+				style:width="{s.w}px"
+				style:height="{s.h}px"
 			></div>
 		{/each}
 	</div>
@@ -67,8 +78,6 @@
 	}
 
 	.sprite {
-		width: 155px;
-		height: 155px;
 		flex-shrink: 0;
 		background-repeat: no-repeat;
 	}

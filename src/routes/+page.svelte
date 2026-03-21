@@ -2,7 +2,7 @@
 	import Footer from '$lib/components/Footer.svelte';
 	import logoSrc from '$lib/assets/log.png';
 	import Content from './content.md';
-	import { ArrowDown } from '@lucide/svelte';
+	import ArrowDown from '@lucide/svelte/icons/arrow-down';
 	import { onMount } from 'svelte';
 	import carouselData from '$lib/assets/atlas/carousel.json';
 	import carouselImageUrl from '$lib/assets/atlas/carousel.webp?url';
@@ -17,7 +17,13 @@
 	const INITIAL_OFFSET = THUMB_SIZE / 2;
 	const WRAP_BUFFER = 6;
 
-	/** @type {{ bx: number; by: number }[]} */
+	// Use 90th-percentile height so the one 280px outlier doesn't inflate the container
+	const _heights = Object.values(carouselData.frames)
+		.map((f) => f.frame.h)
+		.sort((a, b) => a - b);
+	const CAROUSEL_H = _heights[Math.floor(_heights.length * 0.9)];
+
+	/** @type {{ bx: number; by: number; h: number }[]} */
 	let sprites = $state([]);
 	let track = $derived([...sprites, ...sprites.slice(0, WRAP_BUFFER)]);
 
@@ -33,7 +39,7 @@
 			.map((key) => {
 				const { frame } =
 					carouselData.frames[/** @type {keyof typeof carouselData.frames} */ (key)];
-				return { bx: frame.x, by: frame.y };
+				return { bx: frame.x, by: frame.y, h: frame.h };
 			});
 
 		const explorer = document.getElementById('explorer');
@@ -57,7 +63,7 @@
 			interval = setInterval(() => {
 				index++;
 				transitioning = true;
-			}, 3000);
+			}, 1500);
 		}
 
 		function handleVisibility() {
@@ -129,7 +135,7 @@
 				</h1>
 			</header>
 
-			<div class="carousel-mask my-6" aria-hidden="true">
+			<div class="carousel-mask my-6" aria-hidden="true" style:height="{CAROUSEL_H}px">
 				<div
 					class={['carousel-track', transitioning && 'carousel-animated']}
 					style:transform="translateX(-{INITIAL_OFFSET + index * STEP}px)"
@@ -141,6 +147,7 @@
 							style:background-image="url({carouselImageUrl})"
 							style:background-position="-{s.bx}px -{s.by}px"
 							style:background-size="{AW}px {AH}px"
+							style:height="{s.h}px"
 						></div>
 					{/each}
 				</div>
@@ -214,7 +221,7 @@
 	.carousel-mask {
 		overflow: hidden;
 		margin-inline: -8.5px;
-		height: 100px; /* matches THUMB_SIZE — reserves space before sprites load */
+		/* height set via inline style from AH (strip's max frame height) */
 	}
 
 	@media (min-width: 768px) {
@@ -225,6 +232,8 @@
 
 	.carousel-track {
 		display: flex;
+		align-items: center;
+		height: 100%;
 		gap: 12px;
 		will-change: transform;
 	}
@@ -235,7 +244,6 @@
 
 	.thumb-sprite {
 		width: 100px;
-		height: 100px;
 		flex-shrink: 0;
 		background-repeat: no-repeat;
 		mix-blend-mode: multiply;

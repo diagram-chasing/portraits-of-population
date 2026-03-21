@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { Play, Pause } from '@lucide/svelte';
+	import Play from '@lucide/svelte/icons/play';
+	import Pause from '@lucide/svelte/icons/pause';
 	import { Slider } from 'bits-ui';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import { cn } from '$lib/utils.js';

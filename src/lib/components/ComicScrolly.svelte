@@ -10,7 +10,7 @@
 	import comic1Src from '$lib/assets/comic-1.png';
 	import chavanSrc from '$lib/assets/chavan.png';
 	import booksSrc from '$lib/assets/books.webp';
-	import overpopulationSrc from '$lib/assets/images/overpopulation.jpg';
+	import overpopulationSrc from '$lib/assets/images/overpopulation.webp';
 	import ImageFrame from '$lib/components/ImageFrame.svelte';
 
 	let currentStep = $state<number | undefined>(0);
@@ -34,7 +34,6 @@
 </script>
 
 <svelte:window bind:innerHeight />
-
 
 {#snippet inlineComic(index: number)}
 	<div class="inline-comic">
@@ -111,7 +110,7 @@
 		<ImageFrame
 			src={overpopulationSrc}
 			alt="Still from a documentary film on population growth"
-			caption="A still from a documentary film on the population crisis"
+			caption="A still from Chaos (1969), a Films Division of India animated short on unchecked population growth."
 			stack={false}
 			bordered
 		/>

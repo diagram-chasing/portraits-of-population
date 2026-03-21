@@ -1,4 +1,5 @@
-import * as d3 from 'd3';
+import { geoIdentity, geoPath } from 'd3-geo';
+import type { GeoPath, GeoPermissibleObjects } from 'd3-geo';
 
 export const GEOJSON_NAME_MAP: Record<string, string> = {
 	Goa: 'Goa, Daman and Diu',
@@ -61,11 +62,10 @@ export type StateContext = {
 
 /** Fit a `geoIdentity` projection (Y-reflected) to the given extent and return a path generator. */
 export function createMapProjection(extent: Extent, features: GeoJSON.Feature[]) {
-	const proj = d3
-		.geoIdentity()
+	const proj = geoIdentity()
 		.reflectY(true)
 		.fitExtent(extent, { type: 'FeatureCollection', features } as any);
-	return d3.geoPath(proj);
+	return geoPath(proj);
 }
 
 /** Return the midpoints of each side of a box, tagged with cardinal direction. */
@@ -117,7 +117,7 @@ export function orthogonalConnector(p1: BoxPoint, p2: BoxPoint): string {
  * provided, otherwise falls back to the nearest-midpoint orthogonal connector.
  */
 export function computeConnector(
-	pathGen: d3.GeoPath,
+	pathGen: GeoPath<unknown, GeoPermissibleObjects>,
 	features: GeoJSON.Feature[],
 	destBox: InsetBox,
 	connectorFn?: 'auto' | ((sourceBox: InsetBox, destBox: InsetBox) => string)

@@ -4,7 +4,12 @@
 	import * as Command from '$lib/components/ui/command/index.js';
 	import * as Popover from '$lib/components/ui/popover/index.js';
 	import { Button } from '$lib/components/ui/button/index.js';
-	import { Search, FileText, Tag, BarChart3, MapPin, X } from '@lucide/svelte';
+	import Search from '@lucide/svelte/icons/search';
+	import FileText from '@lucide/svelte/icons/file-text';
+	import Tag from '@lucide/svelte/icons/tag';
+	import BarChart3 from '@lucide/svelte/icons/bar-chart-3';
+	import MapPin from '@lucide/svelte/icons/map-pin';
+	import X from '@lucide/svelte/icons/x';
 	import type { FigureEntry } from './utils/tsne-renderer.js';
 
 	function readableTag(tag: string): string {
@@ -286,6 +291,7 @@
 			<Command.Input
 				placeholder="Type to search…"
 				bind:value={inputValue}
+				aria-label="Search figures, topics, states, or chart types"
 				class="text-normal rounded-none px-3 font-sans"
 			></Command.Input>
 			<Command.List class="max-h-[300px] overflow-y-auto border-none">

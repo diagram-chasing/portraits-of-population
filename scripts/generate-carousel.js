@@ -12,7 +12,7 @@
  */
 
 import { execFileSync, execSync } from 'child_process';
-import { readFileSync, writeFileSync, mkdirSync } from 'fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 import os from 'os';
@@ -93,25 +93,62 @@ console.log(`Using: ${magick}`);
 console.log(`Extracting ${COUNT} frames from atlas…`);
 
 // ---------------------------------------------------------------------------
-// 1. Extract + resize each frame to a temp PNG
-//    ImageMagick crop syntax:  WxH+X+Y
+// 1. Extract + resize each frame to a temp PNG.
+//    Prefer the individual high-res source file if it exists;
+//    fall back to cropping from the low-res atlas otherwise.
+//
+//    Resize to OUT_SIZE wide, preserving aspect ratio (no square crop).
+//    Key format:  "<bookId>/<pageFile>.png"  (e.g. "48837_1971_POR/page_0226_fig_01.png")
+//    Hi-res path: src/lib/assets/figures/<bookId>/images/web/<pageFile>.webp
 // ---------------------------------------------------------------------------
+const figuresRoot = join(root, 'src/lib/assets/figures');
+
 const framePaths = selected.map((key, i) => {
 	const { frame } = atlasJson.frames[key];
 	const dest = join(tmp, `frame-${String(i).padStart(3, '0')}.png`);
 
-	im(magick, [
-		atlasImagePath,
-		'-crop',    `${frame.w}x${frame.h}+${frame.x}+${frame.y}`,
-		'+repage',
-		'-resize',  `${OUT_SIZE}x${OUT_SIZE}^`,  // ^ = cover (scale to fill, then crop)
-		'-gravity', 'center',
-		'-extent',  `${OUT_SIZE}x${OUT_SIZE}`,
-		dest,
-	]);
+	// key: "26075_1971_POR/page_0023_fig_01.png"
+	const slashIdx  = key.indexOf('/');
+	const bookId    = key.slice(0, slashIdx);
+	const pngName   = key.slice(slashIdx + 1);
+	const webpName  = pngName.replace(/\.png$/i, '.webp');
+	const hiResPath = join(figuresRoot, bookId, 'images', 'web', webpName);
+
+	if (existsSync(hiResPath)) {
+		// Hi-res individual file: resize to max OUT_SIZE wide, keep aspect ratio
+		im(magick, [
+			hiResPath,
+			'-resize', `${OUT_SIZE}x`,   // width = OUT_SIZE, height scales proportionally
+			dest,
+		]);
+	} else {
+		// Fallback: crop from the low-res atlas, then resize width-only
+		im(magick, [
+			atlasImagePath,
+			'-crop',   `${frame.w}x${frame.h}+${frame.x}+${frame.y}`,
+			'+repage',
+			'-resize', `${OUT_SIZE}x`,
+			dest,
+		]);
+	}
 
 	return dest;
 });
+
+// Measure the actual dimensions of every temp frame so we can build the manifest.
+function identify(path) {
+	const out = execFileSync(magick, ['identify', '-format', '%w %h', path], { stdio: 'pipe' })
+		.toString()
+		.trim()
+		.split(' ');
+	return { w: parseInt(out[0], 10), h: parseInt(out[1], 10) };
+}
+
+const frameDims = framePaths.map(identify);
+
+// Strip height = tallest frame; shorter frames will sit at y=0 with empty below.
+const stripHeight = Math.max(...frameDims.map((d) => d.h));
+
 
 // ---------------------------------------------------------------------------
 // 2. Smash frames into a raw horizontal strip
@@ -135,11 +172,11 @@ im(magick, [...framePaths, '+append', stripRaw]);
 // ---------------------------------------------------------------------------
 console.log('Applying film grain…');
 
-const stripWidth = OUT_SIZE * COUNT;
+const stripWidth = frameDims.reduce((acc, d) => acc + d.w, 0);
 const grainPath  = join(tmp, 'grain.png');
 
 const grainArgs = [
-	'-size',      `${stripWidth}x${OUT_SIZE}`,
+	'-size',      `${stripWidth}x${stripHeight}`,
 	'xc:gray(50%)',
 	'-attenuate', String(GRAIN_SIGMA / 10),
 	'+noise',     'Gaussian',
@@ -174,20 +211,23 @@ im(magick, [
 
 // ---------------------------------------------------------------------------
 // 5. Write JSON manifest
-//    Frames sit at predictable x-offsets: x = i * OUT_SIZE, y = 0
+//    Each frame tracks its exact x-offset, width, and height.
 // ---------------------------------------------------------------------------
+let xCursor = 0;
 const carouselJson = {
-	meta: { size: { w: stripWidth, h: OUT_SIZE } },
+	meta: { size: { w: stripWidth, h: stripHeight } },
 	frames: Object.fromEntries(
-		selected.map((key, i) => [
-			key,
-			{ frame: { x: i * OUT_SIZE, y: 0, w: OUT_SIZE, h: OUT_SIZE } },
-		])
+		selected.map((key, i) => {
+			const { w, h } = frameDims[i];
+			const entry = [key, { frame: { x: xCursor, y: 0, w, h } }];
+			xCursor += w;
+			return entry;
+		})
 	),
 };
 
 writeFileSync(outJson, JSON.stringify(carouselJson, null, '\t'));
 
 const kb = (readFileSync(outImage).byteLength / 1024).toFixed(1);
-console.log(`✓  carousel.webp  ${kb} KB  (${COUNT} × ${OUT_SIZE}px, grain σ=${GRAIN_SIGMA})`);
+console.log(`✓  carousel.webp  ${kb} KB  (${COUNT} frames, max-width ${OUT_SIZE}px, grain σ=${GRAIN_SIGMA})`);
 console.log(`✓  carousel.json  (${COUNT} frames)`);

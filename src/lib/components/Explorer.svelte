@@ -12,7 +12,13 @@
 		type Mode,
 		type StateLabel
 	} from './utils/tsne-renderer.js';
-	import { Plus, Minus, Maximize, X, List, Link, Check } from '@lucide/svelte';
+	import Plus from '@lucide/svelte/icons/plus';
+	import Minus from '@lucide/svelte/icons/minus';
+	import Maximize from '@lucide/svelte/icons/maximize';
+	import X from '@lucide/svelte/icons/x';
+	import List from '@lucide/svelte/icons/list';
+	import Link from '@lucide/svelte/icons/link';
+	import Check from '@lucide/svelte/icons/check';
 	import * as ButtonGroup from '$lib/components/ui/button-group/index.js';
 	import IndiaTileMap from './MapSelector.svelte';
 	import Button from './ui/button/button.svelte';
@@ -28,7 +34,6 @@
 	import { replaceState } from '$app/navigation';
 	import { base } from '$app/paths';
 	import atlasData from '$lib/assets/atlas/thumbnails.json';
-	import atlasImageUrl from '$lib/assets/atlas/thumbnails.webp?url';
 
 	let { standalone = false } = $props<{ standalone?: boolean }>();
 
@@ -155,6 +160,7 @@
 	let loading = $state(true);
 	let containerW = $state(0);
 	let containerH = $state(0);
+	let atlasImageUrl = $state('');
 
 	let hoveredFig = $state<FigureEntry | null>(null);
 	let tooltipX = $state(0);
@@ -174,42 +180,51 @@
 		const initH = untrack(() => containerH) || H;
 		const initMode = untrack(() => mode);
 
-		r.init({
-			canvas,
-			figures,
-			atlasData,
-			atlasImageUrl,
-			fullResUrls: figureImages,
-			cellSize: CELL,
-			gridCols: COLS,
-			gridRows: ROWS,
-			mapCols: layoutData.map_cols,
-			mapRows: layoutData.map_rows,
-			stateLabels: layoutData.state_labels as StateLabel[],
-			width: initW,
-			height: initH,
-			initialMode: initMode,
-			onSpriteClick: openDetail,
-			onSpriteHover: (fig, sx, sy) => {
-				hoveredFig = fig;
-				tooltipX = sx;
-				tooltipY = sy;
-			}
-		}).then(() => {
-			loading = false;
+		let cancelled = false;
 
-			const ms = untrack(() => matchSet);
-			const hasNonStateFilter = untrack(() => !!(searchQuery || selectedTheme));
-			if (ms && ms.size > 0) {
-				r.highlightFigures(ms);
-				r.setLabelsDimmed(mode === 'map' && hasNonStateFilter);
-				r.zoomToFigures(ms);
-			} else {
-				r.resetZoom();
-			}
+		import('$lib/assets/atlas/thumbnails.webp?url').then((m) => {
+			if (cancelled) return;
+			atlasImageUrl = m.default;
+
+			r.init({
+				canvas,
+				figures,
+				atlasData,
+				atlasImageUrl: m.default,
+				fullResUrls: figureImages,
+				cellSize: CELL,
+				gridCols: COLS,
+				gridRows: ROWS,
+				mapCols: layoutData.map_cols,
+				mapRows: layoutData.map_rows,
+				stateLabels: layoutData.state_labels as StateLabel[],
+				width: initW,
+				height: initH,
+				initialMode: initMode,
+				onSpriteClick: openDetail,
+				onSpriteHover: (fig, sx, sy) => {
+					hoveredFig = fig;
+					tooltipX = sx;
+					tooltipY = sy;
+				}
+			}).then(() => {
+				if (cancelled) return;
+				loading = false;
+
+				const ms = untrack(() => matchSet);
+				const hasNonStateFilter = untrack(() => !!(searchQuery || selectedTheme));
+				if (ms && ms.size > 0) {
+					r.highlightFigures(ms);
+					r.setLabelsDimmed(mode === 'map' && hasNonStateFilter);
+					r.zoomToFigures(ms);
+				} else {
+					r.resetZoom();
+				}
+			});
 		});
 
 		return () => {
+			cancelled = true;
 			r.destroy();
 			renderer = null;
 		};
@@ -753,9 +768,6 @@
 					role="presentation"
 					tabindex="-1"
 				>
-					{#if imageLoading}
-						<Skeleton class="mx-auto aspect-[4/3] max-h-full max-w-full object-contain" />
-					{/if}
 					{#key activeItem.folder_id + activeItem.filename}
 						<img
 							src={getImgUrl(activeItem.folder_id, activeItem.filename)}
@@ -767,6 +779,11 @@
 							use:panzoom={lightboxApi}
 						/>
 					{/key}
+					{#if imageLoading}
+						<div class="absolute inset-0 flex items-center justify-center">
+							<Skeleton class="h-full w-full" />
+						</div>
+					{/if}
 
 					{@render zoomGroup(
 						() => lightboxApi.zoomIn(),

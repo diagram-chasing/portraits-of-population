@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Explorer from '$lib/components/Explorer.svelte';
 	import ComicPanel from '$lib/components/ComicPanel.svelte';
-	import { ArrowRight } from '@lucide/svelte';
+	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 	import comic1Src from '$lib/assets/comic-1.png';
 	import DonateCTA from '$lib/components/DonateCTA.svelte';
 	import Footer from '$lib/components/Footer.svelte';
