@@ -6,7 +6,7 @@
 	"scripts": {
 		"dev": "vite dev",
 		"generate": "python3 scripts/pipeline.py",
-		"editor" : "python3 scripts/figure_editor.py",
+		"editor": "python3 scripts/figure_editor.py",
 		"generate:atlas": "python3 scripts/pipeline.py --step atlas",
 		"build": "vite build",
 		"preview": "vite preview",

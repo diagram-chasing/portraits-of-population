@@ -165,7 +165,7 @@ export class TsneRenderer {
 	}
 
 	private setupViewportEvents() {
-		this.viewport!.on('zoomed', () => this.updateLabelsLOD());
+		this.viewport!.on('zoomed', () => { this.updateLabelsLOD(); this.scheduleFullResLoad(); });
 		this.viewport!.on('zoomed-end', () => this.scheduleFullResLoad());
 		this.viewport!.on('moved-end', () => this.scheduleFullResLoad());
 		this.updateLabelsLOD();
@@ -381,12 +381,12 @@ export class TsneRenderer {
 
 	private scheduleFullResLoad() {
 		if (this.fullResDebounce) clearTimeout(this.fullResDebounce);
-		this.fullResDebounce = setTimeout(() => this.loadVisibleFullRes(), 200);
+		this.fullResDebounce = setTimeout(() => this.loadVisibleFullRes(), 80);
 	}
 
 	private loadVisibleFullRes() {
 		const vp = this.viewport;
-		if (!vp || !this.opts || !this.PIXI || vp.scale.x < 3) return;
+		if (!vp || !this.opts || !this.PIXI || vp.scale.x < 1.5) return;
 
 		const bounds = vp.getVisibleBounds();
 		const imgSize = this.getImgSize();

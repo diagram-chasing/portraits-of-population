@@ -9,6 +9,8 @@
 
 	import comic1Src from '$lib/assets/comic-1.png';
 	import chavanSrc from '$lib/assets/chavan.png';
+	import booksSrc from '$lib/assets/books.webp';
+	import overpopulationSrc from '$lib/assets/images/overpopulation.jpg';
 	import ImageFrame from '$lib/components/ImageFrame.svelte';
 
 	let currentStep = $state<number | undefined>(0);
@@ -33,7 +35,8 @@
 
 <svelte:window bind:innerHeight />
 
-{#snippet mobileComic(index: number)}
+
+{#snippet inlineComic(index: number)}
 	<div class="inline-comic">
 		<ComicPanel
 			src={comics[index].src}
@@ -57,12 +60,20 @@
 {/snippet}
 
 {#snippet step0()}
+	{@render inlineComic(0)}
 	<p>
 		This move toward telling stories about population and demographics didn't happen by itself, and
 		before we look at the documents themselves, we should consider what changed to make this seem
 		necessary. It's best to look at it starting with the context of world history at the time.
 	</p>
-	{@render mobileComic(0)}
+	<div class="px-5 pb-4">
+		<ImageFrame
+			src={booksSrc}
+			alt="The Population Bomb book cover alongside a page from The Limits to Growth showing a world urban population chart"
+			caption="<em>The Population Bomb</em> (1968) by Paul R. Ehrlich, and a World Urban Population chart from <em>The Limits to Growth</em> (1972)"
+			stack={false}
+		/>
+	</div>
 	<p>
 		In the 1960s and 1970s, conversations surrounding population growth, resource depletion, and
 		family planning took on a newfound urgency worldwide. <mark
@@ -79,7 +90,6 @@
 {/snippet}
 
 {#snippet step1()}
-	{@render mobileComic(1)}
 	<p>
 		<mark
 			>The consequences of this agenda played out very differently depending on where you were.</mark
@@ -93,16 +103,26 @@
 		<em>eight million</em> men and women in India were sterilized, which is a dark time in the history
 		of this issue.
 	</p>
+	{@render inlineComic(1)}
 {/snippet}
 
 {#snippet step2()}
-	{@render mobileComic(2)}
+	<div class="px-5 pb-4">
+		<ImageFrame
+			src={overpopulationSrc}
+			alt="Still from a documentary film on population growth"
+			caption="A still from a documentary film on the population crisis"
+			stack={false}
+			bordered
+		/>
+	</div>
 	<p>
 		A softer (and saner?) voice was used in the same campaign through public awareness campaigns,
 		educational films, and slogans about family planning. The youth, it was thought, must also be
 		educated about population growth at a foundational level, before they became the population
 		problem themselves.
 	</p>
+	{@render inlineComic(2)}
 	<p>
 		Several parts of the government worked together to make this happen. In 1966, the <TooltipNote
 			note="Ministry of Health and Family Planning">MoHFP</TooltipNote
@@ -126,7 +146,6 @@
 {/snippet}
 
 {#snippet step3()}
-	{@render mobileComic(3)}
 	<div class="px-5 pb-4">
 		<ImageFrame
 			src={chavanSrc}
@@ -151,6 +170,7 @@
 			how might census data be made interesting and educational to the common man?
 		</mark> How might it be made attractive enough to actually read?
 	</p>
+	{@render inlineComic(3)}
 	<div class="px-5 pt-2 pb-4">
 		<DocumentExtract authorName="Y.B. Chavan" authorTitle="Home Minister, Government of India">
 			"The Census reports are generally so bulky and so full of figures that one is not readily
@@ -305,10 +325,6 @@
 		}
 		.text-column {
 			padding-bottom: 0;
-		}
-
-		div.reading-block:nth-child(4) > p:nth-child(2) {
-			margin-bottom: 0;
 		}
 	}
 </style>
