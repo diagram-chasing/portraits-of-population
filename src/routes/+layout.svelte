@@ -13,12 +13,12 @@
 <SEO
 	canonicalUrl="https://diagramchasing.fun/2026/portraits-of-population/"
 	seoTitle="Portraits of Population — Diagram Chasing"
-	seoDescription="An archive of nearly 700 hand-drawn charts and maps from India's 1971 and 1981 Census Portrait of Population series."
+	seoDescription="An archive of 700 hand-drawn charts and graphics from India's census, and why they were made"
 	shareTitle="Portraits of Population"
-	shareDescription="An archive of nearly 700 unique, hand-drawn charts from a brief experiment in Indian state messaging."
+	shareDescription="An archive of 700 hand-drawn charts and graphics from India's census, and why they were made"
 	shareImgPath="https://diagramchasing.fun/2026/portraits-of-population/sharecard.jpg"
 	shareImgAlt="A grid of hand-drawn charts from the Indian Census Portrait of Population series"
-	publishTime="2026-03-01T00:00:00.000Z"
+	publishTime="2026-03-28T00:00:00.000Z"
 />
 
 <div class="page-wrapper">

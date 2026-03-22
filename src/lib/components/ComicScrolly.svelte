@@ -63,7 +63,9 @@
 	<p>
 		This move toward telling stories about population and demographics didn't happen by itself, and
 		before we look at the documents themselves, we should consider what changed to make this seem
-		necessary. It's best to look at it starting with the context of world history at the time.
+		necessary. Why would a government that is constantly overworked choose to take time out to
+		create work for people for whom the census isn't intended? First, let's look at what was going
+		on in the world at the time to find an answer.
 	</p>
 	<div class="px-5 pb-4">
 		<ImageFrame

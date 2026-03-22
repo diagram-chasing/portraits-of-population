@@ -159,7 +159,7 @@
 			<p
 				class="m-0 text-center font-serif text-sm leading-relaxed text-balance text-foreground/90 sm:text-base"
 			>
-				An archive of 700 hand-drawn charts from India's census, and why they were made
+				An archive of 700 hand-drawn charts and graphics from India's census, and why they were made
 			</p>
 		</div>
 	</div>
