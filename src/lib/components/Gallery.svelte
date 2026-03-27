@@ -360,7 +360,8 @@
 				alt="{state}, {year}"
 				width={w}
 				height={h}
-				loading="lazy"
+				loading="eager"
+				fetchpriority="low"
 				decoding="async"
 				class="block h-auto w-full border border-black bg-white/20 object-cover drop-shadow-xs"
 			/>

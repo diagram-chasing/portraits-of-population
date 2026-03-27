@@ -7,7 +7,10 @@
 	import NCERTExtract from '$lib/components/NCERTExtract.svelte';
 	import DocumentExtract from '$lib/components/DocumentExtract.svelte';
 
-	import comic1Src from '$lib/assets/comic-1.png';
+	import censusSrc from '$lib/assets/comic-1.png';
+	import populationBombSrc from '$lib/assets/population-bomb-comic.webp';
+	import educationSrc from '$lib/assets/education-comic.webp';
+	import chavanComicSrc from '$lib/assets/chavan-comic.webp';
 	import chavanSrc from '$lib/assets/chavan.png';
 	import booksSrc from '$lib/assets/books.webp';
 	import overpopulationSrc from '$lib/assets/images/overpopulation.webp';
@@ -24,13 +27,22 @@
 	const activeStep = $derived(currentStep ?? lastStep);
 
 	const comics = [
-		{ src: comic1Src, text: 'The census knew everything about the people...' },
-		{ src: comic1Src, text: 'In the 1960s and 1970s, conversations...' },
-		{ src: comic1Src, text: 'The consequences of this agenda played out...' },
-		{ src: comic1Src, text: 'A softer voice was used in the same campaign...' }
+		{
+			src: populationBombSrc,
+			text: 'It appears we have vastly exceeded all our five-year production targets, sir, but only in terms of people...'
+		},
+		{ src: educationSrc, text: 'The census knew everything about the people...' },
+		{
+			src: educationSrc,
+			text: "'Not becoming a crisis' is your new homework!"
+		},
+		{
+			src: chavanComicSrc,
+			text: 'Ah yes, nothing will captivate the masses quite like a thousand gripping pages of cross-tabulations...'
+		}
 	];
 
-	const getRotation = (index: number) => Math.sin(index * 42) * 6;
+	const getRotation = (index: number) => Math.sin(index * 42) * 2;
 </script>
 
 <svelte:window bind:innerHeight />
@@ -92,6 +104,8 @@
 
 {#snippet step1()}
 	<p>
+		{@render inlineComic(1)}
+
 		<mark
 			>The consequences of this agenda played out very differently depending on where you were.</mark
 		>
@@ -104,7 +118,6 @@
 		<em>eight million</em> men and women in India were sterilized, which is a dark time in the history
 		of this issue.
 	</p>
-	{@render inlineComic(1)}
 {/snippet}
 
 {#snippet step2()}
@@ -156,7 +169,7 @@
 		/>
 	</div>
 	<p>
-		It was also in 1969 that<TooltipNote
+		It was also in 1969 that <TooltipNote
 			note="The minister responsible for internal affairs and domestic security, equivalent to an Interior Minister in most countries"
 		>
 			Home Minister</TooltipNote
@@ -169,7 +182,7 @@
 		<mark
 			>Towards the end of his speech, he set down his expectations for those who were in the room:
 			how might census data be made interesting and educational to the common man?
-		</mark> How might it be made attractive enough to actually read?
+		</mark> How might it be made attractive enough to read?
 	</p>
 	{@render inlineComic(3)}
 	<div class="px-5 pt-2 pb-4">
@@ -202,6 +215,7 @@
 				{#if i <= activeStep}
 					<div
 						class="comic-layer"
+						class:is-past={i < activeStep}
 						in:fade={{ duration: 50 }}
 						out:fade={{ duration: 50 }}
 						style="z-index: {i}; transform: rotate({getRotation(i)}deg);"
@@ -227,7 +241,8 @@
 		grid-template-columns: 1.2fr 2fr;
 		/* gap: 4rem; */
 		max-width: 1100px;
-		margin: 5rem auto -5rem auto;
+		margin: 5rem auto 0 auto;
+		padding-bottom: 4rem;
 		overflow: clip;
 	}
 
@@ -237,7 +252,7 @@
 
 	.visual-anchor {
 		position: sticky;
-		top: 25vh;
+		top: 20vh;
 		height: 70vh;
 		display: flex;
 		justify-content: center;
@@ -246,7 +261,11 @@
 	.comic-layer {
 		position: absolute;
 		width: 100%;
-		max-width: 550px;
+		transition: filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+	}
+
+	.comic-layer.is-past {
+		filter: brightness(1.5) saturate(0.3);
 	}
 
 	.text-column {
@@ -254,7 +273,7 @@
 		flex-direction: column;
 		/* gap: 15vh; */
 		max-width: 100%;
-		padding-bottom: 20vh;
+		/* padding-bottom: 80vh; */
 	}
 
 	.reading-block {

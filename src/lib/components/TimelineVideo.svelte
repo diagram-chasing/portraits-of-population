@@ -14,10 +14,10 @@
 	let { class: className }: Props = $props();
 
 	let videoEl: HTMLVideoElement | null = $state(null);
-	let paused = $state(true);
+	let paused = $state(false);
 	let sliderValue = $state(0);
-	let playbackRate = $state(2);
-	let isDragging = $state(false); // New: Tracks when the user is holding the slider
+	let playbackRate = $state(1);
+	let isDragging = $state(false);
 
 	const speeds = [1, 1.5, 2];
 
@@ -51,11 +51,7 @@
 		if (videoEl) videoEl.currentTime = t;
 	}
 
-	const keyframes: { page: number; t: number }[] = [
-		{ page: 570, t: 19.0 },
-		{ page: 960, t: 32.0 },
-		{ page: 990, t: 33.0 }
-	];
+	const keyframes: { page: number; t: number }[] = [{ page: 270, t: 3.5 }];
 	const metaDuration: number = 36.1;
 
 	$effect(() => {
@@ -85,7 +81,10 @@
 			}}
 			src={videoSrc}
 			playsinline
-			preload="metadata"
+			autoplay
+			loop
+			muted
+			preload="auto"
 			class="paper-shadow block max-h-[40vh] w-auto max-w-full"
 		></video>
 
@@ -106,7 +105,7 @@
 		<Button
 			variant="secondary"
 			size="icon"
-			class="absolute top-3 left-3 min-w-[2.25rem] border-2 border-border bg-chart-1 text-white shadow-2xl backdrop-blur-sm text-[0.7rem] font-semibold tracking-wide"
+			class="absolute top-3 left-3 min-w-[2.25rem] border-2 border-border bg-chart-1 text-[0.7rem] font-semibold tracking-wide text-white shadow-2xl backdrop-blur-sm"
 			onclick={cycleSpeed}
 			aria-label="Playback speed: {playbackRate}x"
 		>
@@ -152,7 +151,7 @@
 			>
 				<div class="mt-px h-[9px] w-px bg-chart-1" aria-hidden="true"></div>
 				<Button variant="ghost" size="sm" class="annotation-btn" onclick={() => seekTo(t)}>
-					graphic
+					Graphic here
 				</Button>
 			</div>
 		{/each}

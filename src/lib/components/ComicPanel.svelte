@@ -30,13 +30,13 @@
 	style:--cp-width={width}
 	style:--cp-rotation="{rotation}deg"
 >
-	<div class="css-tape"></div>
+	<!-- <div class="css-tape"></div> -->
 
 	<div class="clipping-paper bg-[#fcfbf9] dark:bg-card">
 		{#if children}
 			<div class="clipping-caption">
 				<p
-					class="fluid-caption m-0 text-center font-sans leading-snug font-medium text-balance text-gray-800 italic dark:text-gray-200"
+					class="fluid-caption m-0 py-2 text-center font-sans leading-snug font-medium text-balance text-gray-800 dark:text-gray-200"
 				>
 					{@render children()}
 				</p>

@@ -36,7 +36,6 @@
 	let archiveBtnHidden = $state(false);
 
 	onMount(() => {
-
 		sprites = [...Object.keys(carouselData.frames)]
 			.sort(() => Math.random() - 0.5)
 			.map((key) => {
@@ -110,7 +109,7 @@
 		><img
 			src={logoSrc}
 			alt="Diagram Chasing"
-			class="mx-auto mb-8 h-18 w-auto border border-foreground bg-white px-2 py-1 shadow"
+			class="mx-auto mb-8 h-15 w-auto border border-foreground bg-white px-2 py-1 shadow"
 		/></a
 	>
 
