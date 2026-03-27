@@ -125,7 +125,7 @@
 		<ul class="mt-3 list-none p-0 px-5 text-center">
 			<li class="mx-1.5 my-0 inline-block p-0 leading-[1.6em]">
 				<a
-					href="/rss.xml"
+					href="https://diagramchasing.fun/rss.xml"
 					class="inline-flex size-10 items-center justify-center text-foreground no-underline opacity-80 transition-colors hover:text-muted-foreground active:scale-95"
 					aria-label="RSS Feed"
 				>
