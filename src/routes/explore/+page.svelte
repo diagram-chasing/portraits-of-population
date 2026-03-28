@@ -18,7 +18,7 @@
 		<div class="paper-stack mx-auto w-fit">
 			<div class="paper-card"></div>
 			<div class="paper-card"></div>
-			<a href="/" class="story-cover doc-cover block no-underline">
+			<a href="https://diagramchasing.fun/2026/portraits-of-population" class="story-cover doc-cover block no-underline">
 				<div class="inner-frame" aria-hidden="true"></div>
 				<p class="cover-eyebrow">What's all this about?</p>
 				<h2 class="cover-title">
