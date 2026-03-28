@@ -2,7 +2,9 @@
 	import booksStackSrc from '$lib/assets/books-stack.webp';
 </script>
 
-<div class="mx-auto my-10 flex max-w-xl items-center gap-5 border border-border bg-white px-6 py-5">
+<div
+	class="mx-4 my-10 flex max-w-xl items-center gap-5 border border-border bg-white px-6 py-5 sm:mx-auto"
+>
 	<img
 		src={booksStackSrc}
 		alt=""
@@ -16,7 +18,7 @@
 				href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="font-sans text-xs tracking-wider text-foreground underline underline-offset-2 transition-opacity hover:opacity-60"
+				class="font-sans text-foreground underline underline-offset-2 transition-opacity hover:opacity-60"
 			>
 				Browse them in full on Archive.org
 			</a>
