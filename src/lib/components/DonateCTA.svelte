@@ -36,6 +36,7 @@
 			</p>
 
 			<Button
+				href="https://diagramchasing.fun/support"
 				variant="default"
 				class="text-md rounded-none border-gray-800 bg-foreground px-8 py-5 font-sans tracking-wide  text-background uppercase outline-offset-4 outline-foreground transition-colors hover:bg-foreground hover:text-[#f4f1ea] hover:outline dark:border-foreground/40 dark:text-foreground dark:hover:bg-foreground dark:hover:text-background"
 			>
