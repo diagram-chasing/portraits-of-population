@@ -98,10 +98,6 @@
 		opacity: 0.95;
 	}
 
-	.dark .css-tape {
-		background-color: rgba(255, 255, 255, 0.1);
-	}
-
 	.dark .clipping-caption {
 		border-bottom-color: rgba(255, 255, 255, 0.15);
 	}

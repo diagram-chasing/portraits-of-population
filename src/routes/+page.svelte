@@ -1,6 +1,8 @@
 <script>
 	import Footer from '$lib/components/Footer.svelte';
 	import logoSrc from '$lib/assets/log.png';
+	import man1Src from '$lib/assets/man-1.webp';
+	import man2Src from '$lib/assets/man-2.webp';
 	import Content from './content.md';
 	import ArrowDown from '@lucide/svelte/icons/arrow-down';
 	import { onMount } from 'svelte';
@@ -114,9 +116,22 @@
 	>
 
 	<div class="paper-stack">
+		<img
+			src={man1Src}
+			class="pointer-events-none absolute right-[78%] bottom-2 w-[72px] origin-bottom -rotate-15 select-none sm:right-[105%] sm:bottom-0 sm:rotate-0 md:w-[70px]"
+			alt=""
+			aria-hidden="true"
+		/>
+		<img
+			src={man2Src}
+			class="pointer-events-none absolute bottom-2 left-[88%] w-[55px] origin-bottom-left rotate-12 select-none sm:bottom-0 sm:left-[105%] sm:rotate-0 md:w-[50px]"
+			alt=""
+			aria-hidden="true"
+		/>
 		<div class="paper-card opacity-50"></div>
 		<div class="paper-card opacity-50"></div>
-		<div class="doc-cover relative w-[min(340px,88vw)] px-6 py-8 md:w-[28rem] md:px-10 md:py-12">
+
+		<div class="doc-cover relative w-[min(300px,88vw)] px-6 py-8 md:w-[28rem] md:px-10 md:py-12">
 			<div class="inner-frame" aria-hidden="true"></div>
 
 			<header class="my-6 text-center">

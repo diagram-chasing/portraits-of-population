@@ -22,7 +22,7 @@ The Indian government’s digital census library houses nearly 8,000 documents. 
 
 <div class="my-12">
 	<ComicPanel src={comic1Src} alt="Census official buried in stacks of census volumes" >
-	"The census knew everything about the people. The people knew almost nothing about the census."
+	"The census knew everything about the people. The people knew almost nothing about the census"
 	</ComicPanel>
 </div>
 
@@ -61,7 +61,7 @@ Each state also had its own artists, <TooltipNote note="Technical illustrators w
     <Gallery />
 </div>
 
-The books introduce topics within each state in their own unique way, with a mix of facts and some personal takes on local myths and culture. For instance, *Mizoram* touches on tribal spirits and traditional farming, while the *Mysore* booklet highlights local crafts like silver work from Bidar and traditional saris, and *Himachal Pradesh* contrasts the snowy views loved by tourists with the tough reality locals face just to make a living through difficult farming. These accounts should be read with a slightly critical eye, as the authors will naturally emphasize certain perspectives over others, particularly on subjects like religion. Nevertheless, these descriptions provided a useful tool for someone living far away, such as in Haryana, to learn about and discuss regions of the country that they had never even been to.
+The books introduce topics within each state in their own unique way, with a mix of facts and some personal takes on local myths and culture. For instance, *Mizoram* touches on tribal spirits and traditional farming, while the *Mysore* booklet highlights local crafts like silver work from Bidar and traditional saris, and *Himachal Pradesh* contrasts the snowy views loved by tourists with the tough reality locals face just to make a living through difficult farming. These accounts should be read with a slightly critical eye, as the authors will naturally emphasize certain perspectives over others, particularly on subjects like religion. Nevertheless, these descriptions provided a useful tool for someone living in some state to learn about and discuss regions of the country that they had never even been to.
 
 
 <div class="my-10">
@@ -75,7 +75,7 @@ The books introduce topics within each state in their own unique way, with a mix
 	</SideFloat>
 </div>
 
-Comparison of individual Indian states to other countries as a way of emphasizing the scale of numbers is a recurring pattern. For example, The Portrait of Population: Goa describes how India supports 15% of the world's population on only 2.4% of the land, with a graphic above it noting that every 7th person in the world is an Indian.
+Comparison of individual Indian states to other countries as a way of emphasizing the scale of numbers is a recurring pattern. For example, The Portrait of Population: <TooltipNote note="Formerly Portuguese colonies on India's west coast, annexed by India in 1961, among the smallest administrative units at the time">Goa and Daman & Diu</TooltipNote> describes how India supports 15% of the world's population on only 2.4% of the land, with a graphic above it noting that every 7th person in the world is an Indian.
 
 <div class="md:hidden block">
 	<SideFloat side="right" width="50%">
@@ -83,9 +83,7 @@ Comparison of individual Indian states to other countries as a way of emphasizin
 	</SideFloat>
 </div>
 
-In the same document, <TooltipNote note="Formerly Portuguese colonies on India's west coast, annexed by India in 1961, among the smallest administrative units at the time">Goa and Daman & Diu</TooltipNote>, though 'rather insignificant' compared to other states, are noted to have a collective population still larger than Luxembourg, or the Republic of Congo. There are often remarks at the end of these comparisons to emphasize once again that India's population is growing at an alarming rate and it is important to understand so.
-
-
+It is also noted that though Goa and Daman & Diu are 'rather insignificant' compared to other states, their collective population still larger than Luxembourg, or the Republic of Congo. There are often remarks at the end of these comparisons to emphasize once again that India's population is growing at an alarming rate and it is important to understand so.
 
 <div class="breakout breakout-xl">
 <DistributionChart />

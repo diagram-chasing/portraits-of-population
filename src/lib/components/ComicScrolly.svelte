@@ -13,6 +13,7 @@
 	import chavanComicSrc from '$lib/assets/chavan-comic.webp';
 	import chavanSrc from '$lib/assets/chavan.png';
 	import booksSrc from '$lib/assets/books.webp';
+	import sterilizationSrc from '$lib/assets/sterilization-comic.jpg';
 	import overpopulationSrc from '$lib/assets/images/overpopulation.webp';
 	import ImageFrame from '$lib/components/ImageFrame.svelte';
 
@@ -29,16 +30,19 @@
 	const comics = [
 		{
 			src: populationBombSrc,
-			text: 'It appears we have vastly exceeded all our five-year production targets, sir, but only in terms of people...'
+			text: '"It appears we have exceeded all our production targets, sir, but only in terms of people..."'
 		},
-		{ src: educationSrc, text: 'The census knew everything about the people...' },
+		{
+			src: sterilizationSrc,
+			text: "\"Splendid turnout! Just five hundred more 'volunteers' and the district will finally meet this month's quota\""
+		},
 		{
 			src: educationSrc,
-			text: "'Not becoming a crisis' is your new homework!"
+			text: '"Please open your textbooks to chapter four: \'How to Not Become a Demographic Burden\'"'
 		},
 		{
 			src: chavanComicSrc,
-			text: 'Ah yes, nothing will captivate the masses quite like a thousand gripping pages of cross-tabulations...'
+			text: '"Ah yes, nothing will captivate the masses quite like a thousand gripping pages of cross-tabulations..."'
 		}
 	];
 
@@ -76,7 +80,7 @@
 		This move toward telling stories about population and demographics didn't happen by itself, and
 		before we look at the documents themselves, we should consider what changed to make this seem
 		necessary. Why would a government that is constantly overworked choose to take time out to
-		create work for people for whom the census isn't intended? First, let's look at what was going
+		create work for people for whom the census isn't 'intended'? First, let's look at what was going
 		on in the world at the time to find an answer.
 	</p>
 	<div class="px-5 pb-4">
@@ -103,9 +107,8 @@
 {/snippet}
 
 {#snippet step1()}
+	{@render inlineComic(1)}
 	<p>
-		{@render inlineComic(1)}
-
 		<mark
 			>The consequences of this agenda played out very differently depending on where you were.</mark
 		>
@@ -327,8 +330,13 @@
 	}
 
 	@media (max-width: 800px) {
+		.inline-comic :global(.comic-clipping) {
+			padding-inline: 0 !important;
+		}
 		.editorial-scrolly {
 			display: flex;
+		padding-bottom: 0rem;
+
 			flex-direction: column;
 			margin: 0 auto;
 		}
@@ -339,6 +347,7 @@
 			display: flex;
 			justify-content: center;
 			margin-bottom: 1.5rem;
+			padding-inline: 1.25rem;
 		}
 		mark {
 			background-size: 100% 100%;

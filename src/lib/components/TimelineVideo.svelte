@@ -14,7 +14,7 @@
 	let { class: className }: Props = $props();
 
 	let videoEl: HTMLVideoElement | null = $state(null);
-	let paused = $state(false);
+	let paused = $state(true);
 	let sliderValue = $state(0);
 	let playbackRate = $state(1);
 	let isDragging = $state(false);
@@ -43,7 +43,10 @@
 
 	function onValueChange(v: number) {
 		sliderValue = v;
-		if (videoEl) videoEl.currentTime = v;
+		// Only seek when the user is dragging — bits-ui fires this on programmatic
+		// bind:value updates too, so without this guard every ontimeupdate triggers
+		// a redundant seek that disrupts playback.
+		if (isDragging && videoEl) videoEl.currentTime = v;
 	}
 
 	function seekTo(t: number) {
