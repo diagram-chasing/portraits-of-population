@@ -393,7 +393,7 @@
 	</p>
 </header>
 
-<div class="wall-collapse" class:expanded bind:this={galleryEl}>
+<div class="wall-collapse relative" class:expanded bind:this={galleryEl}>
 	<div class="relative w-full px-4 py-12 lg:hidden">
 		<div class="mx-auto flex w-full max-w-[500px] flex-col gap-8 md:max-w-[800px] md:gap-12">
 			{#each mobileTopics as { text, figures }, i}
@@ -419,6 +419,13 @@
 			{/each}
 		</div>
 	</div>
+
+	{#if !expanded}
+		<div
+			class="pointer-events-none absolute right-0 bottom-0 left-0 h-[100px] lg:hidden"
+			style="background: linear-gradient(to bottom, transparent, #E9E1D1)"
+		></div>
+	{/if}
 
 	<div class="relative hidden w-full overflow-hidden px-4 py-12 lg:block">
 		<div class="mx-auto grid w-full max-w-[1000px] grid-cols-3 gap-4">
@@ -447,7 +454,11 @@
 {/if}
 
 <div class="flex justify-center pb-4 lg:hidden">
-	<Button variant="outline" class="bg-white" onclick={() => expanded ? collapse() : (expanded = true)}>
+	<Button
+		variant="outline"
+		class="bg-white"
+		onclick={() => (expanded ? collapse() : (expanded = true))}
+	>
 		{#if expanded}
 			See less
 			<ChevronUp size={14} strokeWidth={1.5} />
@@ -467,14 +478,10 @@
 		.wall-collapse {
 			max-height: 1800px;
 			overflow: hidden;
-			-webkit-mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
-			mask-image: linear-gradient(to bottom, black calc(100% - 100px), transparent);
 		}
 
 		.wall-collapse.expanded {
 			max-height: none;
-			-webkit-mask-image: none;
-			mask-image: none;
 		}
 	}
 
