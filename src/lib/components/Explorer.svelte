@@ -32,7 +32,6 @@
 
 	import { page } from '$app/state';
 	import { replaceState } from '$app/navigation';
-	import { base } from '$app/paths';
 	import atlasData from '$lib/assets/atlas/thumbnails.json';
 
 	let { standalone = false } = $props<{ standalone?: boolean }>();
@@ -352,8 +351,9 @@
 			p.set('mode', mode);
 		}
 
+		const appBase = window.location.pathname.replace(/\/(explore\b.*)?$/, '');
 		const exploreUrl =
-			window.location.origin + base + '/explore' + (p.size > 0 ? '?' + p.toString() : '');
+			window.location.origin + appBase + '/explore' + (p.size > 0 ? '?' + p.toString() : '');
 
 		if (standalone) {
 			replaceState(exploreUrl, {});

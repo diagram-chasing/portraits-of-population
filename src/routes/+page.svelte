@@ -180,16 +180,16 @@
 </section>
 
 <p class="m-0 my-8 text-center font-sans text-sm md:my-8">
-	By <span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
-		>Aman Bhargava</span
+	By <a href="https://diagramchasing.fun/authors/aman" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+		>Aman Bhargava</a
 	>
 	and
-	<span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
-		>Vivek Matthew</span
+	<a href="https://diagramchasing.fun/authors/vivek" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+		>Vivek Matthew</a
 	>
 	<br /> Illustrations by
-	<span class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
-		>Aditi Ankush</span
+	<a href="https://diagramchasing.fun/authors/aditi" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-accent-foreground/40 underline-offset-3"
+		>Aditi Ankush</a
 	>
 </p>
 
