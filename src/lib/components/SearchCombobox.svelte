@@ -60,7 +60,6 @@
 		closeAndFocusTrigger();
 	}
 
-	// Central config — change icons, labels, handlers here
 	const TYPE_CONFIG = [
 		{
 			type: 'title' as const,
@@ -92,7 +91,6 @@
 		}
 	];
 
-	// Shared styles
 	const GROUP_HEADING_CLASS =
 		'[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:font-sans [&_[cmdk-group-heading]]:text-[12px] [&_[cmdk-group-heading]]:font-bold [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-foreground/60 [&_[cmdk-group-heading]]:capitalize';
 	const ITEM_CLASS =

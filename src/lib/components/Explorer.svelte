@@ -574,7 +574,6 @@
 					<p class="font-sans text-xs text-muted-foreground">Loading figures…</p>
 				</div>
 			{/if}
-			<!-- Desktop: unified button cluster, bottom-left -->
 			<ButtonGroup.Root
 				orientation="vertical"
 				aria-label="Canvas controls"
@@ -627,7 +626,6 @@
 				</ButtonGroup.Root>
 			</ButtonGroup.Root>
 
-			<!-- Mobile: zoom only, bottom-right -->
 			{@render zoomGroup(
 				() => renderer?.zoomIn(),
 				() => renderer?.zoomOut(),
@@ -647,7 +645,6 @@
 				</div>
 			{/if}
 
-			<!-- Active filter pill — desktop overlay only -->
 			{#if hasFilters && activeFilterLabel && !(mode === 'map' && selectedState)}
 				<div
 					in:fly={reducedMotion.current
@@ -833,7 +830,6 @@
 						</div>
 					{/snippet}
 
-					<!-- Title row: on desktop, buttons sit to the right -->
 					<div class="flex items-start justify-between gap-4">
 						<h2 class="lb-title m-0 font-heading font-medium text-foreground uppercase">
 							{activeItem.title}
@@ -883,7 +879,6 @@
 						{/if}
 					</div>
 
-					<!-- Mobile-only: buttons below tags -->
 					{@render dialogButtons('mt-4 sm:hidden')}
 				</div>
 			</div>
@@ -911,15 +906,6 @@
 </Dialog.Root>
 
 <style>
-	.title-rule::before,
-	.title-rule::after {
-		content: '';
-		flex: 1;
-		height: 1px;
-		background: var(--foreground);
-		opacity: 0.95;
-	}
-
 	.filter-pill {
 		background: color-mix(in oklch, var(--background) 88%, transparent);
 		border: 1px solid color-mix(in oklch, var(--foreground) 25%, transparent);

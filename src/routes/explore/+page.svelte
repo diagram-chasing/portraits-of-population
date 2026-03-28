@@ -94,15 +94,6 @@
 		text-transform: uppercase;
 	}
 
-	.title-rule::before,
-	.title-rule::after {
-		content: '';
-		flex: 1;
-		height: 1px;
-		background: var(--foreground);
-		opacity: 0.95;
-	}
-
 	.cover-body {
 		margin: 0 0 1.25rem;
 		font-family: var(--font-sans);

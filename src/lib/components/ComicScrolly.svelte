@@ -52,7 +52,7 @@
 <svelte:window bind:innerHeight />
 
 {#snippet inlineComic(index: number)}
-	<div class="inline-comic">
+	<div class="inline-comic hidden">
 		<ComicPanel
 			src={comics[index].src}
 			alt="Census official comic {index + 1}"
@@ -66,7 +66,7 @@
 
 {#snippet readingBlock(index: number, content: Snippet)}
 	<div
-		class="reading-block"
+		class="reading-block flex flex-col"
 		class:is-reading={activeStep === index}
 		class:has-read={activeStep > index}
 	>
@@ -206,13 +206,13 @@
 {/snippet}
 
 <section class="editorial-scrolly">
-	<div class="text-column">
+	<div class="text-column flex flex-col max-w-full">
 		<Scrolly bind:value={currentStep} top={innerHeight * 0.3} bottom={12}>
 			{@render articleContent()}
 		</Scrolly>
 	</div>
 
-	<div class="sticky-column">
+	<div class="sticky-column relative">
 		<div class="visual-anchor">
 			{#each comics as comic, i}
 				{#if i <= activeStep}
@@ -242,15 +242,10 @@
 	.editorial-scrolly {
 		display: grid;
 		grid-template-columns: 1.2fr 2fr;
-		/* gap: 4rem; */
 		max-width: 1100px;
 		margin: 5rem auto 0 auto;
 		padding-bottom: 4rem;
 		overflow: clip;
-	}
-
-	.sticky-column {
-		position: relative;
 	}
 
 	.visual-anchor {
@@ -271,62 +266,35 @@
 		filter: brightness(1.5) saturate(0.3);
 	}
 
-	.text-column {
-		display: flex;
-		flex-direction: column;
-		/* gap: 15vh; */
-		max-width: 100%;
-		/* padding-bottom: 80vh; */
-	}
-
-	.reading-block {
-		display: flex;
-		flex-direction: column;
-	}
-
 	.reading-block p {
 		padding-inline: 1.25rem;
 		font-family: var(--font-sans);
 		font-size: 1.05rem;
 		line-height: 1.8;
-		/* margin: 0; */
 		margin-bottom: 1.5rem;
 		text-wrap: pretty;
 	}
 
 	mark {
-		/* 1. Reset defaults */
 		background-color: transparent;
 		display: inline;
-
-		/* 2. Create the highlight "ink" */
 		background-image: linear-gradient(
 			to right,
 			color-mix(in srgb, var(--color-chart-3), transparent 40%),
 			color-mix(in srgb, var(--color-chart-3), transparent 40%)
 		);
-
-		/* 3. Initial state: zero width */
 		background-repeat: no-repeat;
 		background-size: 0% 100%;
-
-		/* 4. Custom Easing: "Expo" out feels more premium/intentional */
 		transition: background-size 1.2s cubic-bezier(0.22, 1, 0.36, 1);
 	}
 
-	/* Trigger the animation when the parent block is active */
 	.is-reading mark,
 	.has-read mark {
 		background-size: 100% 100%;
 	}
 
-	/* Optional: Add a slight delay so the text appears before the highlight starts */
 	.is-reading mark {
 		transition-delay: 200ms;
-	}
-
-	.inline-comic {
-		display: none;
 	}
 
 	@media (max-width: 800px) {
@@ -335,8 +303,7 @@
 		}
 		.editorial-scrolly {
 			display: flex;
-		padding-bottom: 0rem;
-
+			padding-bottom: 0;
 			flex-direction: column;
 			margin: 0 auto;
 		}

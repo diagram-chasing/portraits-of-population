@@ -30,8 +30,6 @@
 	style:--cp-width={width}
 	style:--cp-rotation="{rotation}deg"
 >
-	<!-- <div class="css-tape"></div> -->
-
 	<div class="clipping-paper bg-[#fcfbf9] dark:bg-card">
 		{#if children}
 			<div class="clipping-caption">
@@ -81,21 +79,6 @@
 
 	.fluid-caption {
 		font-size: clamp(0.85rem, 4cqw, 1rem);
-	}
-
-	.css-tape {
-		position: absolute;
-		top: -12px;
-		left: 50%;
-		transform: translateX(-50%) rotate(2deg);
-		width: 90px;
-		height: 28px;
-		background-color: rgba(255, 255, 255, 0.4);
-		box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
-		backdrop-filter: blur(2px);
-		z-index: 10;
-		clip-path: polygon(1% 2%, 99% 0%, 98% 98%, 2% 100%);
-		opacity: 0.95;
 	}
 
 	.dark .clipping-caption {

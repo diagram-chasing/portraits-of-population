@@ -83,7 +83,6 @@
 </script>
 
 <div class="mx-auto max-w-md">
-	<!-- Main document with flanking nav buttons -->
 	<div class="flex items-center gap-3">
 		<button
 			class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center border border-border bg-background transition-colors hover:bg-secondary"
@@ -121,7 +120,6 @@
 		</button>
 	</div>
 
-	<!-- Metadata strip -->
 	<div
 		class="mx-auto mt-2 flex max-w-md items-baseline justify-between border-y border-foreground py-1.5"
 	>
@@ -143,7 +141,6 @@
 		>
 	</div>
 
-	<!-- Filmstrip thumbnails -->
 	<div class="py-2">
 		<Carousel.Root
 			opts={{ containScroll: 'keepSnaps', dragFree: true, align: 'start' }}

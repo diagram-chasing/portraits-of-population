@@ -2,7 +2,6 @@
 	import ChevronDown from '@lucide/svelte/icons/chevron-down';
 	import ChevronUp from '@lucide/svelte/icons/chevron-up';
 	import { Button } from '$lib/components/ui/button/index.js';
-	import emblemSrc from '$lib/assets/images/emblem.svg';
 
 	let expanded = $state(false);
 
@@ -329,14 +328,6 @@
 	<div
 		class="paper-texture relative border border-border/60 p-8 font-serif text-gray-900 shadow-lg sm:p-12"
 	>
-		<!-- <div class="mb-3 flex flex-col items-center pb-3">
-			<img
-				src={emblemSrc}
-				alt="National Emblem of India"
-				class="h-auto w-8 opacity-85 mix-blend-multiply grayscale"
-			/>
-		</div> -->
-
 		<h3
 			class="my-2 w-full text-center font-heading-rough text-lg font-bold text-balance whitespace-pre-line text-gray-900 uppercase sm:text-xl"
 			style="line-height: 1.1;"

@@ -15,7 +15,6 @@
 		<div class="paper-card opacity-50"></div>
 
 		<div class="paper-texture paper-shadow relative flex py-2">
-			<!-- Ring-binder gutter: no background so holes show through to paper texture -->
 			<div
 				class="flex w-[20px] shrink-0 flex-col items-center justify-evenly border-r border-black/10 py-4"
 				aria-hidden="true"
@@ -25,7 +24,6 @@
 				<div class="ring-hole size-[8px] rounded-full"></div>
 			</div>
 
-			<!-- Page content -->
 			<div class="flex flex-1 flex-col px-3.5 pt-3.5 pb-3 text-gray-900">
 				<div class="mb-2.5 flex items-center gap-2.5 border-b border-gray-800 pb-2.5">
 					<img
@@ -84,13 +82,11 @@
 </div>
 
 <style>
-	/* Paper texture — SVG data URL must stay in CSS */
 	.paper-texture {
 		background-color: #f4f1ea;
 		background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.06'/%3E%3C/svg%3E");
 	}
 
-	/* Transparent hole — rim + inset shadow give punch-through depth */
 	.ring-hole {
 		box-shadow:
 			0 0 0 1px rgba(0, 0, 0, 0.18),

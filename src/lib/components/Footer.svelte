@@ -20,7 +20,6 @@
 </script>
 
 <footer class="px-4 pb-10 md:px-0">
-	<!-- More from us -->
 	<div class="mx-auto max-w-[600px]">
 		<h2 class="mb-8 text-center font-heading text-lg font-normal tracking-tight text-foreground">
 			~ More from Us ~
@@ -90,7 +89,6 @@
 		{/if}
 	</div>
 
-	<!-- Logo + nav + social -->
 	<div
 		class="mx-0 mb-0 mt-16 px-0 py-8 text-center text-lg leading-normal text-foreground antialiased max-sm:px-5 max-sm:py-10 max-sm:text-base"
 	>

@@ -14,7 +14,7 @@
 	import comic1Src from '$lib/assets/comic-1.png';
 	import goaSrc from '$lib/assets/images/goa.jpg';
 	import ComicScrolly from '$lib/components/ComicScrolly.svelte';
-	import DocumentReader from '$lib/components/DocumentReader.svelte';
+	import ArchiveCTA from '$lib/components/ArchiveCTA.svelte';
 </script>
 
 The Indian government’s digital census library houses nearly 8,000 documents. Unless you are deeply interested in the subject, these records are precisely what you would expect from Indian bureaucracy. They consist of dry appendixes, endless tables, and granular reports devoid of any narrative element. Officials themselves acknowledged this reality, noting that while the census is a "mine of information," it remains a "distant, uninteresting, even intimidating, corpus" for the common reader.
@@ -64,9 +64,7 @@ Each state also had its own artists, <TooltipNote note="Technical illustrators w
 The books introduce topics within each state in their own unique way, with a mix of facts and some personal takes on local myths and culture. For instance, *Mizoram* touches on tribal spirits and traditional farming, while the *Mysore* booklet highlights local crafts like silver work from Bidar and traditional saris, and *Himachal Pradesh* contrasts the snowy views loved by tourists with the tough reality locals face just to make a living through difficult farming. These accounts should be read with a slightly critical eye, as the authors will naturally emphasize certain perspectives over others, particularly on subjects like religion. Nevertheless, these descriptions provided a useful tool for someone living in some state to learn about and discuss regions of the country that they had never even been to.
 
 
-<div class="my-10">
-	<DocumentReader />
-</div>
+<ArchiveCTA />
 
 
 <div class="md:block hidden">

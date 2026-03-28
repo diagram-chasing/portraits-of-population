@@ -38,7 +38,6 @@
 			class:opacity-0={loading}
 		>
 			<track kind="captions" srclang="en" label="English" src="" default />
-			<!-- TODO: Add proper .vtt caption file -->
 		</video>
 		{#if loading}
 			<div class="absolute inset-0">

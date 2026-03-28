@@ -47,12 +47,10 @@
 				: ''}"
 		>
 			<div class="flex flex-col items-start gap-6 md:flex-row md:items-center">
-				<!-- Media column -->
 				<div class="w-full shrink-0 md:w-[52%]">
 					<Video {src} />
 				</div>
 
-				<!-- Text column -->
 				<div class="w-full md:w-[45%]">
 					<h3 class="mb-3 font-heading text-lg font-bold tracking-tight text-foreground">
 						{step.heading}
