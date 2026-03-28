@@ -15,7 +15,7 @@
 	<div>
 		<p class="font-serif text-sm leading-relaxed text-foreground/80">
 			We've put all the Portrait of Population booklets on the Internet Archive. <a
-				href="https://archive.org/search?query=subject%3A%22Portrait+of+Population%22"
+				href="https://archive.org/details/@diagram_chasing?query=subject%3A%22Portrait+of+Population%22"
 				target="_blank"
 				rel="noopener noreferrer"
 				class="font-sans text-foreground underline underline-offset-2 transition-opacity hover:opacity-60"

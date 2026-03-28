@@ -2,8 +2,26 @@
 	import ChevronDown from '@lucide/svelte/icons/chevron-down';
 	import ChevronUp from '@lucide/svelte/icons/chevron-up';
 	import { Button } from '$lib/components/ui/button/index.js';
+	import { tick } from 'svelte';
 
 	let expanded = $state(false);
+
+	async function collapse() {
+		expanded = false;
+		await tick();
+		galleryEl?.scrollIntoView({ behavior: 'instant', block: 'end' });
+	}
+	let galleryEl = $state<HTMLElement | null>(null);
+	let scrollY = $state(0);
+
+	const showFloatingButton = $derived.by(() => {
+		if (!expanded || !galleryEl) return false;
+		scrollY;
+		const rect = galleryEl.getBoundingClientRect();
+		const scrolledPast = Math.max(0, -rect.top);
+		const progress = scrolledPast / rect.height;
+		return rect.top < window.innerHeight && progress < 0.85;
+	});
 
 	const figureImages = import.meta.glob('/src/lib/assets/gallery-figures/*/images/*.png', {
 		query: '?url',
@@ -360,6 +378,8 @@
 	{/if}
 {/snippet}
 
+<svelte:window bind:scrollY />
+
 <header class="content-width mx-auto text-center md:mb-8">
 	<h2
 		class="font-heading-rough text-2xl font-bold tracking-tight text-balance uppercase sm:text-3xl"
@@ -373,7 +393,7 @@
 	</p>
 </header>
 
-<div class="wall-collapse" class:expanded>
+<div class="wall-collapse" class:expanded bind:this={galleryEl}>
 	<div class="relative w-full px-4 py-12 lg:hidden">
 		<div class="mx-auto flex w-full max-w-[500px] flex-col gap-8 md:max-w-[800px] md:gap-12">
 			{#each mobileTopics as { text, figures }, i}
@@ -417,8 +437,17 @@
 	</div>
 </div>
 
+{#if showFloatingButton}
+	<div class="fixed bottom-4 left-1/2 z-40 -translate-x-1/2 lg:hidden">
+		<Button variant="outline" class="bg-white shadow-md" onclick={collapse}>
+			See less
+			<ChevronUp size={14} strokeWidth={1.5} />
+		</Button>
+	</div>
+{/if}
+
 <div class="flex justify-center pb-4 lg:hidden">
-	<Button variant="outline" class="bg-white" onclick={() => (expanded = !expanded)}>
+	<Button variant="outline" class="bg-white" onclick={() => expanded ? collapse() : (expanded = true)}>
 		{#if expanded}
 			See less
 			<ChevronUp size={14} strokeWidth={1.5} />
