@@ -3,7 +3,10 @@
 declare global {
 	namespace App {
 		// interface Error {}
-		// interface Locals {}
+		interface Locals {
+			analyticsID?: string;
+			baseUrl?: string;
+		}
 		// interface PageData {}
 		// interface PageState {}
 		// interface Platform {}
