@@ -42,6 +42,9 @@ jobs:
       - name: Build artifact
         run: |
           pnpm run build
+        env:
+          ANALYTICS_ID: ${{ vars.ANALYTICS_ID }}
+          BASE_URL: ${{ vars.BASE_URL }}
 
       - name: Deploy to Netlify
         uses: nwtgck/actions-netlify@v3.0
