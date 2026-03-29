@@ -1,42 +1,86 @@
-# sv
+# Diagram Chasing — Story Template
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Starter template for Diagram Chasing data stories.
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
+## Setup
 
 ```sh
-# create a new project
-npx sv create my-app
+pnpm install
+pnpm run dev
 ```
 
-To recreate this project with the same configuration:
+### Story metadata
+
+Edit `src/lib/story.config.ts` — the single place for all per-story config:
+
+```ts
+export const story: StoryConfig = {
+  canonicalUrl: 'https://diagramchasing.fun/YYYY/story-slug',
+  seoTitle: 'Story Title — Diagram Chasing',
+  seoDescription: '...',
+  shareTitle: 'Story Title',
+  shareDescription: '...',
+  shareImgPath: 'https://diagramchasing.fun/YYYY/story-slug/sharecard.jpg',
+  publishTime: '2025-01-01T00:00:00.000Z',
+  contributors: [
+    { name: 'Name', link: 'https://diagramchasing.fun/authors/name', role: 'Reporting' }
+  ],
+  keywords: ['india', 'data', '...']
+};
+```
+
+### Footer RSS feed
+
+Pull the latest posts from diagramchasing.fun before building:
 
 ```sh
-# recreate this project
-pnpm dlx sv create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" sveltekit-adapter="adapter:static" devtools-json --install pnpm .
+pnpm run fetch-rss
 ```
 
-## Developing
+---
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Deployment
 
-```sh
-npm run dev
+Deploys to Netlify via GitHub Actions. Two workflows:
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+| Workflow | Trigger | Target |
+|---|---|---|
+| `netlify-pages-preview.yaml` | Push to `main` | Preview deploy (alias: `preview`) |
+| `netlify-pages-publish.yaml` | Manual (`workflow_dispatch`) | Production deploy |
+
+### GitHub Secrets required
+
+Set under **Settings → Secrets and variables → Actions**:
+
+| Secret | Where to find it |
+|---|---|
+| `NETLIFY_AUTH_TOKEN` | Netlify → User settings → Personal access tokens |
+| `NETLIFY_SITE_ID` | Netlify → Site → Site configuration → Site ID |
+
+### Environment variables
+
+Set under **Netlify → Site → Environment variables**:
+
+| Variable | Example | Purpose |
+|---|---|---|
+| `ANALYTICS_ID` | `story-slug` | Plausible analytics domain |
+| `BASE_URL` | `https://story-slug.netlify.app/` | Base href for static asset paths |
+
+---
+
+## Bibliography
+
+References live in `src/lib/data/references.json` as a CSL-JSON array. Minimum shape:
+
+```json
+{
+  "id": "unique-key",
+  "type": "report",
+  "title": "Source Title",
+  "author": [{ "family": "Last", "given": "First" }],
+  "issued": { "date-parts": [[2024]] },
+  "publisher": "Publisher Name"
+}
 ```
 
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+Cite inline in `.md` files with `[@unique-key]`. The `<Bibliography />` component renders the full reference list.
